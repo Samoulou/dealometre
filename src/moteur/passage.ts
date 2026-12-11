@@ -1,7 +1,7 @@
 // Le passage : collecte, prix de référence, verdict (plan : docs/plans/mvp.md).
 import { ErreurAcces } from "./http.ts";
 import type { Juge } from "./ia.ts";
-import { estRetenu } from "./marchands.ts";
+import { estRetenu, statutMarchand } from "./marchands.ts";
 import type { SourcePrix } from "./serper.ts";
 import { PRODUITS_PAR_OFFRE } from "./seuils.ts";
 import type { ContenuOffreQoqa, OffreQoqa, OffreVerifiee, Preuve, ProduitQoqa, ProduitVerifie, TypeOffre } from "./types.ts";
@@ -34,7 +34,7 @@ export interface Outils {
 export async function verifierOffre(offre: ContenuOffreQoqa, outils: Outils, maintenant: Date): Promise<OffreVerifiee> {
   const selection = offre.products.slice(0, PRODUITS_PAR_OFFRE);
   let type: TypeOffre = "experience";
-  let analyse: Awaited<ReturnType<Juge["analyser"]>> = { type, produits: [] };
+  let analyse: Awaited<ReturnType<Juge["analyser"]>> = { type, marque: null, produits: [] };
   if (offre.universe !== "Expériences") {
     analyse = await outils.juge.analyser(offre, selection);
     type = analyse.type;
@@ -50,7 +50,17 @@ export async function verifierOffre(offre: ContenuOffreQoqa, outils: Outils, mai
     {
       const { prix, barre } = prixDuProduit(produit);
       const resultats = await outils.source.chercher(a.requete);
-      const retenus = resultats.filter((r) => estRetenu(r.marchand)).slice(0, RESULTATS_JUGES);
+      const vus = new Set<string>();
+      const retenus = resultats
+        .filter((r) => estRetenu(r.marchand, analyse.marque))
+        .filter((r) => {
+          // Une même annonce revient parfois plusieurs fois : on la garde une fois.
+          const cle = `${r.marchand.toLowerCase()}|${r.titre.toLowerCase()}|${r.prix}`;
+          if (vus.has(cle)) return false;
+          vus.add(cle);
+          return true;
+        })
+        .slice(0, RESULTATS_JUGES);
       const jugements = await outils.juge.juger(a.description, retenus);
       const preuves: Preuve[] = [];
       for (const j of jugements) {
@@ -59,6 +69,7 @@ export async function verifierOffre(offre: ContenuOffreQoqa, outils: Outils, mai
         const suspect = j.correspondance === "meme" && prix !== null && r.prix < prix * PRIX_SUSPECT;
         preuves.push({
           ...r,
+          officiel: statutMarchand(r.marchand) !== "suisse",
           correspondance: suspect ? "proche" : j.correspondance,
           raison: suspect ? `Prix très inférieur à celui de QoQa : à vérifier. ${j.raison}` : j.raison,
         });
@@ -70,9 +81,10 @@ export async function verifierOffre(offre: ContenuOffreQoqa, outils: Outils, mai
         prixQoqa: prix,
         prixBarreQoqa: barre,
         requete: a.requete,
+        bonus: a.bonus,
         preuves,
         ecartes: resultats.length - preuves.length,
-        verdict: verdictProduit(type, prix, preuves),
+        verdict: verdictProduit(type, prix, preuves, a.bonus),
       });
     }
   }

@@ -7,7 +7,9 @@ export const MODELE_PAR_DEFAUT = "anthropic/claude-haiku-5.5";
 
 export interface AnalyseOffre {
   type: TypeOffre;
-  produits: { id: string; requete: string; description: string }[];
+  /** La marque de l'offre, pour reconnaître sa boutique officielle. */
+  marque: string | null;
+  produits: { id: string; requete: string; description: string; bonus: string | null }[];
 }
 
 export interface Jugement {
@@ -33,17 +35,19 @@ export function extraireJson(texte: string): unknown {
 }
 
 export function validerAnalyse(brut: unknown, produits: ProduitQoqa[]): AnalyseOffre {
-  const objet = brut as { type?: unknown; produits?: unknown };
+  const objet = brut as { type?: unknown; marque?: unknown; produits?: unknown };
   const type = TYPES.includes(objet.type as TypeOffre) ? (objet.type as TypeOffre) : "non_comparable";
   const ids = new Set(produits.map((p) => p.id));
   const liste = Array.isArray(objet.produits) ? objet.produits : [];
   const resultat: AnalyseOffre["produits"] = [];
-  for (const p of liste as { id?: unknown; requete?: unknown; description?: unknown }[]) {
+  for (const p of liste as { id?: unknown; requete?: unknown; description?: unknown; bonus?: unknown }[]) {
     if (typeof p?.id !== "string" || !ids.has(p.id)) continue;
     if (typeof p.requete !== "string" || p.requete.trim() === "") continue;
-    resultat.push({ id: p.id, requete: p.requete.trim().slice(0, 120), description: String(p.description ?? p.requete).slice(0, 300) });
+    const bonus = typeof p.bonus === "string" && p.bonus.trim() !== "" ? p.bonus.trim().slice(0, 150) : null;
+    resultat.push({ id: p.id, requete: p.requete.trim().slice(0, 120), description: String(p.description ?? p.requete).slice(0, 300), bonus });
   }
-  return { type, produits: resultat };
+  const marque = typeof objet.marque === "string" && objet.marque.trim() !== "" ? objet.marque.trim().slice(0, 60) : null;
+  return { type, marque, produits: resultat };
 }
 
 export function validerJugements(brut: unknown, nombre: number): Jugement[] {
@@ -72,18 +76,20 @@ function resumeProduits(produits: ProduitQoqa[]): string {
 export const CONSIGNE_ANALYSE = `Tu aides un service suisse qui vérifie si une offre du jour est une vraie bonne affaire.
 On te donne une offre et ses produits. Réponds en JSON seulement :
 {"type": "marque" | "producteur" | "experience" | "non_comparable",
- "produits": [{"id": "<id du produit>", "requete": "<requête Google Shopping>", "description": "<produit exact>"}]}
+ "marque": "<la marque, ou null>",
+ "produits": [{"id": "<id du produit>", "requete": "<requête Google Shopping>", "description": "<produit exact>", "bonus": "<ce que QoQa ajoute en plus, ou null>"}]}
 - marque : produit d'une marque vendu par d'autres marchands (électronique, sport, maison, vêtements, spiritueux, vin de grande diffusion).
 - producteur : vin ou produit alimentaire vendu surtout par son producteur.
 - experience : hôtel, séjour, restaurant, spa, activité, concert.
 - non_comparable : bon de réduction, lot créé pour l'offre, produit introuvable ailleurs.
 - requete : marque + modèle exact, sans couleur ni taille, comme un acheteur la taperait (ex. « Leki Hevon Zero gants »).
-- description : marque, modèle, génération, contenance ou quantité, ce qui est inclus dans le lot.
+- description : marque, modèle, génération, contenance ou quantité, sans les accessoires offerts en plus.
+- bonus : accessoires ou consommables que QoQa ajoute gratuitement au produit (ex. « 3 sacs et 10 flacons de nettoyant »), sinon null.
 Pour une expérience ou un produit non comparable, renvoie "produits": [].`;
 
 export const CONSIGNE_JUGEMENT = `Tu compares un produit à des résultats Google Shopping de marchands suisses.
 Pour chaque résultat, dis si c'est :
-- "meme" : même marque, même modèle, même génération, même contenance ou taille de lot (la couleur peut différer) ;
+- "meme" : même marque, même modèle, même génération, même contenance ou nombre d'unités (la couleur ou la taille de vêtement peuvent différer) ;
 - "proche" : même marque et même gamme, mais autre version, génération, contenance ou lot ;
 - "autre" : autre produit, accessoire, pièce détachée, ou doute.
 Dans le doute, choisis la catégorie la plus prudente. Réponds en JSON seulement :

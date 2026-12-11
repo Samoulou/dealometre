@@ -2,9 +2,9 @@
 // Règle : on garde seulement les marchands suisses reconnus ; occasions, petites annonces
 // et marchands étrangers sont écartés. Dans le doute, on écarte (garde-fou 2).
 
-const OCCASIONS = ["ricardo", "tutti", "anibis", "ebay", "facebook", "marketplace", "vinted", "willhaben", "kleinanzeigen"];
+const OCCASIONS = ["stockx", "vestiaire", "ricardo", "tutti", "anibis", "ebay", "facebook", "marketplace", "vinted", "willhaben", "kleinanzeigen"];
 
-const ETRANGERS = ["amazon", "onbuy", "made-in-china", "aliexpress", "temu", "reichelt", "cdiscount", "fnac", "idealo", "wish", "alibaba", "yoho", "big apple buddy"];
+const ETRANGERS = ["farfetch", "amazon", "onbuy", "made-in-china", "aliexpress", "temu", "reichelt", "cdiscount", "fnac", "idealo", "wish", "alibaba", "yoho", "big apple buddy"];
 
 const SUISSES = [
   "digitec", "galaxus", "brack", "mediamarkt", "media markt", "interdiscount", "fust", "microspot", "melectronics",
@@ -35,8 +35,16 @@ export function statutMarchand(nom: string): Statut {
   return "inconnu";
 }
 
-export function estRetenu(nom: string): boolean {
-  return statutMarchand(nom) === "suisse";
+/**
+ * Le marchand compte-t-il pour le prix de référence ?
+ * Un marchand suisse reconnu, ou la boutique officielle de la marque (son prix public suisse, D-007).
+ */
+export function estRetenu(nom: string, marque: string | null = null): boolean {
+  const statut = statutMarchand(nom);
+  if (statut === "suisse") return true;
+  if (statut !== "inconnu" || !marque) return false;
+  const n = normaliser(nom).replace(/\b(official|store|shop|online|boutique|officiel(le)?)\b/g, "").trim();
+  return n === normaliser(marque);
 }
 
 /** Enseignes d'une même société : elles comptent pour un seul marchand dans la confiance. */

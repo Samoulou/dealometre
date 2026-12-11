@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { statutMarchand } from "./marchands";
+import { estRetenu, statutMarchand } from "./marchands";
 import { lirePrixChf } from "./prix";
 
 describe("marchands retenus", () => {
@@ -16,6 +16,15 @@ describe("marchands retenus", () => {
     "%s est étranger",
     (nom) => expect(statutMarchand(nom)).toBe("etranger"),
   );
+
+  it("la boutique officielle de la marque est retenue, pas un marchand inconnu", () => {
+    expect(estRetenu("BIRKENSTOCK", "Birkenstock")).toBe(true);
+    expect(estRetenu("Birkenstock Official Store", "Birkenstock")).toBe(true);
+    expect(estRetenu("We in Style", "Birkenstock")).toBe(false);
+    expect(estRetenu("BIRKENSTOCK", null)).toBe(false);
+    expect(estRetenu("farfetch.com", "Birkenstock")).toBe(false);
+    expect(estRetenu("StockX", "Birkenstock")).toBe(false);
+  });
 
   it("un marchand inconnu n'est pas retenu", () => {
     expect(statutMarchand("Big Bazar Online")).toBe("inconnu");

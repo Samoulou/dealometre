@@ -17,7 +17,15 @@ describe("lecture des réponses de l'IA", () => {
       produits,
     );
     expect(a.type).toBe("marque");
+    expect(a.marque).toBeNull();
+    expect(a.produits[0].bonus).toBeNull();
     expect(a.produits.map((p) => p.id)).toEqual([produits[0].id]);
+  });
+
+  it("lit la marque et le bonus offert par QoQa", () => {
+    const a = validerAnalyse({ type: "marque", marque: "Roborock", produits: [{ id: produits[0].id, requete: "x", bonus: "3 sacs" }] }, produits);
+    expect(a.marque).toBe("Roborock");
+    expect(a.produits[0].bonus).toBe("3 sacs");
   });
 
   it("un type inconnu devient non comparable", () => {

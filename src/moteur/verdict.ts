@@ -1,4 +1,5 @@
 // Verdict d'un produit et d'une offre : fonctions pures, sans IA (plan : docs/plans/mvp.md, étape 4).
+// Seul un « même produit » fait un prix de référence ; les produits proches servent de garde-fou.
 import { societe } from "./marchands.ts";
 import { MARCHANDS_CONFIANCE_HAUTE, SEUIL_ROUGE, SEUIL_VERT } from "./seuils.ts";
 import type { Confiance, Couleur, Preuve, TypeOffre, Verdict } from "./types.ts";
@@ -22,42 +23,61 @@ function formatChf(n: number): string {
  * Verdict d'un produit.
  * @param prixQoqa prix QoQa, livraison comprise
  * @param preuves résultats des marchands retenus, déjà jugés par l'IA
+ * @param bonus ce que QoQa ajoute en plus du produit (accessoires offerts), ou null
  */
-export function verdictProduit(type: TypeOffre, prixQoqa: number | null, preuves: Preuve[]): Verdict {
+export function verdictProduit(type: TypeOffre, prixQoqa: number | null, preuves: Preuve[], bonus: string | null = null): Verdict {
   if (type === "experience") return blanc("Expérience : la méthode de comparaison des séjours et prestations n'est pas encore en service.");
   if (type === "non_comparable") return blanc("Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible.");
   if (prixQoqa === null) return blanc("Le prix QoQa n'est pas public.");
 
   const memes = preuves.filter((p) => p.correspondance === "meme");
   const proches = preuves.filter((p) => p.correspondance === "proche");
-  const base = memes.length > 0 ? memes : proches;
-  if (base.length === 0) return blanc("Aucun marchand suisse sérieux ne vend ce produit, ou rien d'assez proche pour comparer.");
+  if (memes.length === 0) {
+    return blanc(
+      proches.length > 0
+        ? "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        : "Aucun marchand suisse sérieux ne vend ce produit.",
+    );
+  }
 
-  let confiance: Confiance;
-  if (memes.length === 0) confiance = "basse";
-  else confiance = marchandsDistincts(memes) >= MARCHANDS_CONFIANCE_HAUTE ? "haute" : "moyenne";
-
-  const reference = Math.min(...base.map((p) => p.prix));
+  const confiance: Confiance = marchandsDistincts(memes) >= MARCHANDS_CONFIANCE_HAUTE ? "haute" : "moyenne";
+  const reference = Math.min(...memes.map((p) => p.prix));
   const ecart = (reference - prixQoqa) / reference;
   const reserves = [RESERVE_PORT];
-  if (confiance === "basse") reserves.push("Pas de vente du même produit trouvée : comparaison au plus proche.");
   if (confiance === "moyenne") reserves.push("Un seul marchand suisse vend ce produit.");
+  if (bonus) reserves.push(`QoQa inclut en plus : ${bonus}.`);
 
   let couleur: Couleur;
   if (ecart >= SEUIL_VERT) couleur = "vert";
   else if (ecart >= SEUIL_ROUGE) couleur = "jaune";
   else couleur = "rouge";
 
-  // Garde-fou 2 : un 🔴 exige une confiance haute ; sinon on reste invérifiable, en le disant.
-  if (couleur === "rouge" && confiance !== "haute") {
-    return blanc(
-      `Trouvé à ${formatChf(reference)} chez un marchand suisse, mais pas assez de sources pour conclure.`,
-      reference,
-      ecart,
-    );
+  if (couleur === "rouge") {
+    // Garde-fou 2 : un 🔴 exige une confiance haute et un produit vendu tel quel.
+    if (confiance !== "haute") {
+      return blanc(`Trouvé à ${formatChf(reference)} chez un seul marchand suisse : pas assez de sources pour conclure.`, reference, ecart);
+    }
+    if (bonus) {
+      return blanc(
+        `Trouvé dès ${formatChf(reference)} ailleurs, mais QoQa ajoute : ${bonus}. Sans la valeur de ces extras, pas de conclusion.`,
+        reference,
+        ecart,
+      );
+    }
   }
-  // Une comparaison au plus proche ne suffit pas pour dire « vraie affaire ».
-  if (couleur === "vert" && confiance === "basse") couleur = "jaune";
+
+  // Le seul prix public de la marque ne suffit pas pour dire « vraie affaire ».
+  if (couleur === "vert" && memes.every((p) => p.officiel)) {
+    couleur = "jaune";
+    reserves.push("Seul le prix public de la boutique de la marque a été trouvé : souvent plus haut que le marché.");
+  }
+
+  // Une version proche vendue moins cher que la référence retire la « vraie affaire ».
+  const procheMoinsCher = proches.filter((p) => p.prix < reference).sort((a, b) => a.prix - b.prix)[0];
+  if (couleur === "vert" && procheMoinsCher) {
+    couleur = "jaune";
+    reserves.push(`Une version proche est vendue ${formatChf(procheMoinsCher.prix)} chez ${procheMoinsCher.marchand}.`);
+  }
 
   return { couleur, confiance, reference, ecart, reserves };
 }

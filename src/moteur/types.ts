@@ -56,6 +56,8 @@ export interface ResultatPrix {
 export interface Preuve extends ResultatPrix {
   correspondance: Correspondance;
   raison: string;
+  /** Boutique officielle de la marque : son prix public, souvent au-dessus du marché. */
+  officiel?: boolean;
 }
 
 export interface Verdict {
@@ -75,6 +77,8 @@ export interface ProduitVerifie {
   /** Prix « barré » annoncé par QoQa, pour information seulement. */
   prixBarreQoqa: number | null;
   requete: string | null;
+  /** Ce que QoQa ajoute en plus du produit, d'après l'analyse ; null sinon. */
+  bonus?: string | null;
   preuves: Preuve[];
   /** Nombre de résultats écartés d'office (occasion, étranger, marchand inconnu). */
   ecartes: number;
