@@ -22,7 +22,7 @@ jobs:
     # Jamais sur main : le bot pousse sur la branche lancée.
     if: github.ref != 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     env:
       SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
@@ -35,6 +35,8 @@ jobs:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - name: Lecture des cartes PDF
+        run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
       - name: Enregistrer ce qui manque, rejouer, noter
         id: score
         run: |

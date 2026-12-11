@@ -31,4 +31,4 @@ maj: 2026-12-11
 - Page : accueil trié, page de preuves, 390 px sans débordement, `noindex` conservé.
 
 ## Hors MVP
-Méthode des expériences et des producteurs (pages des vendeurs), Telegram et e-mail (E5), courbe d'historique (E6).
+Telegram et e-mail (E5), courbe d'historique (E6).

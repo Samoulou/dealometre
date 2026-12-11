@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { idsOffres, offre } from "@/site/donnees";
+import type { Preuve } from "@/moteur/types";
 import { chf, dateHeure, ecart, fourchette, LIBELLE, LIBELLE_CONFIANCE, LIBELLE_CORRESPONDANCE, PASTILLE } from "@/site/format";
 
 export const dynamicParams = false;
@@ -54,7 +55,7 @@ export default async function Preuves(props: PageProps<"/offres/[id]">) {
             <span aria-hidden="true">{PASTILLE[p.verdict.couleur]}</span> {p.nom}
           </h2>
           <dl>
-            <dt>Prix QoQa</dt>
+            <dt>Prix QoQa{p.variante ? ` (${p.variante.trim()})` : ""}</dt>
             <dd>{chf(p.prixQoqa)}</dd>
             {p.prixBarreQoqa !== null && (
               <>
@@ -77,42 +78,26 @@ export default async function Preuves(props: PageProps<"/offres/[id]">) {
               <li key={r}>{r}</li>
             ))}
           </ul>
-          {p.preuves.length > 0 && (
-            <table>
-              <caption>Prix relevés chez les marchands suisses</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Marchand</th>
-                  <th scope="col">Prix</th>
-                  <th scope="col">Produit</th>
-                </tr>
-              </thead>
-              <tbody>
-                {p.preuves.map((preuve, i) => (
-                  <tr key={i}>
-                    <td>{preuve.marchand}</td>
-                    <td>{chf(preuve.prix)}</td>
-                    <td>
-                      {preuve.lien ? (
-                        <a href={preuve.lien} rel="noopener nofollow">
-                          {preuve.titre}
-                        </a>
-                      ) : (
-                        preuve.titre
-                      )}
-                      <br />
-                      <span className="discret">{LIBELLE_CORRESPONDANCE[preuve.correspondance]}</span>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          )}
-          {p.requete && (
-            <p className="discret">
-              Recherche « {p.requete} » sur Google Shopping Suisse ; {p.ecartes} résultat(s) écarté(s) : occasion,
-              marchand étranger ou inconnu, autre produit.
-            </p>
+          {p.composants && (p.composants.length > 1 || p.composants[0]?.quantite !== 1 || p.composants.some((c) => c.preuves.some((x) => x.source && x.source !== "shopping"))) ? (
+            p.composants.map((c, i) => (
+              <div key={i} className="composant">
+                <h3>
+                  {c.quantite} × {c.description}
+                  {c.unite ? ` (prix par ${c.unite})` : ""}
+                </h3>
+                {c.preuves.length > 0 ? <TablePreuves preuves={c.preuves} /> : <p className="discret">Aucun prix sûr trouvé.</p>}
+              </div>
+            ))
+          ) : (
+            <>
+              {p.preuves.length > 0 && <TablePreuves preuves={p.preuves} />}
+              {p.requete && (
+                <p className="discret">
+                  Recherche « {p.requete} » sur Google Shopping Suisse ; {p.ecartes} résultat(s) écarté(s) : occasion,
+                  marchand étranger ou inconnu, autre produit.
+                </p>
+              )}
+            </>
           )}
         </section>
       ))}
@@ -124,5 +109,54 @@ export default async function Preuves(props: PageProps<"/offres/[id]">) {
         d&apos;acheter.
       </footer>
     </main>
+  );
+}
+
+const LIBELLE_SOURCE: Record<NonNullable<Preuve["source"]>, string> = {
+  shopping: "Google Shopping",
+  web: "page du marchand",
+  site: "site officiel",
+  qoqa: "valeur indiquée par QoQa",
+};
+
+function TablePreuves({ preuves }: { preuves: Preuve[] }) {
+  return (
+    <table>
+      <caption>Prix relevés</caption>
+      <thead>
+        <tr>
+          <th scope="col">Vendeur</th>
+          <th scope="col">Prix</th>
+          <th scope="col">Produit</th>
+        </tr>
+      </thead>
+      <tbody>
+        {preuves.map((preuve, i) => (
+          <tr key={i}>
+            <td>{preuve.marchand}</td>
+            <td>{chf(preuve.prix)}</td>
+            <td>
+              {preuve.lien ? (
+                <a href={preuve.lien} rel="noopener nofollow">
+                  {preuve.titre}
+                </a>
+              ) : (
+                preuve.titre
+              )}
+              <br />
+              <span className="discret">
+                {LIBELLE_CORRESPONDANCE[preuve.correspondance]} · {LIBELLE_SOURCE[preuve.source ?? "shopping"]}
+              </span>
+              {preuve.citation && (
+                <>
+                  <br />
+                  <q className="discret">{preuve.citation}</q>
+                </>
+              )}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
   );
 }

@@ -19,32 +19,74 @@ function formatChf(n: number): string {
   return `${n.toFixed(2)} CHF`;
 }
 
+/** Une part du produit vendu par QoQa, avec les preuves de son prix à l'unité. */
+export interface PartAPrixer {
+  description: string;
+  quantite: number;
+  preuves: Preuve[];
+}
+
 /**
- * Verdict d'un produit.
+ * Verdict d'un produit vendu tel quel.
  * @param prixQoqa prix QoQa, livraison comprise
  * @param preuves résultats des marchands retenus, déjà jugés par l'IA
  * @param bonus ce que QoQa ajoute en plus du produit (accessoires offerts), ou null
  */
 export function verdictProduit(type: TypeOffre, prixQoqa: number | null, preuves: Preuve[], bonus: string | null = null): Verdict {
-  if (type === "experience") return blanc("Expérience : la méthode de comparaison des séjours et prestations n'est pas encore en service.");
+  if (type === "experience") return blanc("Expérience : la prestation n'a pas été trouvée sur le site officiel de l'établissement.");
+  return verdictComposants(type, prixQoqa, [{ description: "", quantite: 1, preuves }], bonus);
+}
+
+/**
+ * Verdict d'un lot, d'un carton ou d'un bon (D-011) : la référence est la somme des prix à l'unité
+ * de chaque part, multipliés par leur quantité. Une part sans prix sûr rend le tout invérifiable.
+ */
+export function verdictComposants(type: TypeOffre, prixQoqa: number | null, parts: PartAPrixer[], bonus: string | null = null): Verdict {
+  if (type === "experience") {
+    if (parts.length === 0) return blanc("Expérience : aucune prestation à comparer n'a été reconnue dans l'offre.");
+    // Une expérience se compare seulement au site officiel de l'établissement (référence, section 3.1).
+    parts = parts.map((p) => ({ ...p, preuves: p.preuves.filter((x) => x.source === "site" || x.source === "qoqa") }));
+  }
   if (type === "non_comparable") return blanc("Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible.");
   if (prixQoqa === null) return blanc("Le prix QoQa n'est pas public.");
+  if (parts.length === 0) return blanc("Aucun produit à comparer n'a été reconnu.");
 
-  const memes = preuves.filter((p) => p.correspondance === "meme");
-  const proches = preuves.filter((p) => p.correspondance === "proche");
-  if (memes.length === 0) {
-    return blanc(
-      proches.length > 0
-        ? "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
-        : "Aucun marchand suisse sérieux ne vend ce produit.",
-    );
+  const multi = parts.length > 1 || parts[0].quantite !== 1 || type === "experience";
+  const memes = (p: PartAPrixer) => p.preuves.filter((x) => x.correspondance === "meme");
+  const proches = (p: PartAPrixer) => p.preuves.filter((x) => x.correspondance === "proche");
+
+  const manquantes = parts.filter((p) => memes(p).length === 0);
+  if (manquantes.length > 0) {
+    if (!multi) {
+      return blanc(
+        proches(parts[0]).length > 0
+          ? "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+          : "Aucun marchand suisse sérieux ne vend ce produit.",
+      );
+    }
+    return blanc(`Pas de prix sûr pour : ${manquantes.map((p) => p.description).join(" ; ")}.`);
   }
 
-  const confiance: Confiance = marchandsDistincts(memes) >= MARCHANDS_CONFIANCE_HAUTE ? "haute" : "moyenne";
-  const reference = Math.min(...memes.map((p) => p.prix));
+  const prixUnitaire = (p: PartAPrixer) => Math.min(...memes(p).map((x) => x.prix));
+  const reference = arrondi(parts.reduce((s, p) => s + p.quantite * prixUnitaire(p), 0));
   const ecart = (reference - prixQoqa) / reference;
-  const reserves = [RESERVE_PORT];
-  if (confiance === "moyenne") reserves.push("Un seul marchand suisse vend ce produit.");
+
+  // Confiance haute : deux sociétés vendent la même chose, ou le prix vient du site officiel de l'établissement, cité mot pour mot.
+  const sure = (p: PartAPrixer) => marchandsDistincts(memes(p)) >= MARCHANDS_CONFIANCE_HAUTE || memes(p).every((x) => x.source === "site" || x.source === "qoqa");
+  const fragiles = parts.filter((p) => !sure(p));
+  const confiance: Confiance = fragiles.length === 0 ? "haute" : "moyenne";
+
+  const toutes = parts.flatMap(memes);
+  const reserves: string[] = [];
+  if (toutes.some((x) => (x.source ?? "shopping") === "shopping")) reserves.push(RESERVE_PORT);
+  if (toutes.some((x) => x.source === "web")) reserves.push("Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.");
+  if (toutes.some((x) => x.source === "site")) reserves.push("Prix lus sur le site officiel de l'établissement ; boissons et suppléments non compris sauf mention.");
+  if (confiance === "moyenne") {
+    reserves.push(multi ? `Un seul marchand pour : ${fragiles.map((p) => p.description).join(" ; ")}.` : "Un seul marchand suisse vend ce produit.");
+  }
+  if (multi) {
+    reserves.push(`Référence : ${parts.map((p) => `${p.quantite} × ${formatChf(prixUnitaire(p))} (${p.description})`).join(" + ")}.`);
+  }
   if (bonus) reserves.push(`QoQa inclut en plus : ${bonus}.`);
 
   let couleur: Couleur;
@@ -54,8 +96,31 @@ export function verdictProduit(type: TypeOffre, prixQoqa: number | null, preuves
 
   if (couleur === "rouge") {
     // Garde-fou 2 : un 🔴 exige une confiance haute et un produit vendu tel quel.
+    // Et un deuxième vendeur doit le confirmer : un seul prix bas peut être une erreur de format ou de page.
+    const deuxieme = (p: PartAPrixer) => {
+      const m = memes(p);
+      if (m.every((x) => x.source === "site" || x.source === "qoqa")) return prixUnitaire(p);
+      const moinsCher = m.reduce((a, b) => (b.prix < a.prix ? b : a));
+      const premier = societe(moinsCher.marchand);
+      const autres = m.filter((x) => societe(x.marchand) !== premier).map((x) => x.prix);
+      return autres.length > 0 ? Math.min(...autres) : Infinity;
+    };
+    const confirmation = parts.reduce((s, p) => s + p.quantite * deuxieme(p), 0);
+    if (confiance === "haute" && (confirmation - prixQoqa) / confirmation >= SEUIL_ROUGE) {
+      return blanc(
+        `Trouvé à ${formatChf(reference)} chez un seul vendeur ; les autres sont plus chers que QoQa : à confirmer avant de conclure.`,
+        reference,
+        ecart,
+      );
+    }
     if (confiance !== "haute") {
-      return blanc(`Trouvé à ${formatChf(reference)} chez un seul marchand suisse : pas assez de sources pour conclure.`, reference, ecart);
+      return blanc(
+        multi
+          ? `Trouvé à ${formatChf(reference)} au total, mais avec un seul marchand pour une partie : pas assez de sources pour conclure.`
+          : `Trouvé à ${formatChf(reference)} chez un seul marchand suisse : pas assez de sources pour conclure.`,
+        reference,
+        ecart,
+      );
     }
     if (bonus) {
       return blanc(
@@ -67,21 +132,34 @@ export function verdictProduit(type: TypeOffre, prixQoqa: number | null, preuves
   }
 
   // Le seul prix public de la marque ne suffit pas pour dire « vraie affaire ».
-  if (couleur === "vert" && memes.every((p) => p.officiel)) {
+  if (couleur === "vert" && toutes.every((p) => p.officiel)) {
     couleur = "jaune";
     reserves.push("Seul le prix public de la boutique de la marque a été trouvé : souvent plus haut que le marché.");
   }
 
   // Une version proche vendue moins cher retire la « vraie affaire » si, comparé à elle, QoQa n'est plus 15 % en dessous.
-  const procheMoinsCher = proches
-    .filter((p) => p.prix < reference && (p.prix - prixQoqa) / p.prix < SEUIL_VERT)
-    .sort((a, b) => a.prix - b.prix)[0];
-  if (couleur === "vert" && procheMoinsCher) {
-    couleur = "jaune";
-    reserves.push(`Une version proche est vendue ${formatChf(procheMoinsCher.prix)} chez ${procheMoinsCher.marchand}.`);
+  if (couleur === "vert") {
+    const procheMoinsCher = (p: PartAPrixer) =>
+      proches(p)
+        .filter((x) => x.prix < prixUnitaire(p))
+        .sort((a, b) => a.prix - b.prix)[0];
+    const alternative = arrondi(parts.reduce((s, p) => s + p.quantite * (procheMoinsCher(p)?.prix ?? prixUnitaire(p)), 0));
+    if (alternative < reference && (alternative - prixQoqa) / alternative < SEUIL_VERT) {
+      couleur = "jaune";
+      const proche = procheMoinsCher(parts.find((p) => procheMoinsCher(p)) as PartAPrixer) as Preuve;
+      reserves.push(
+        multi
+          ? `Avec des versions proches, le tout reviendrait à ${formatChf(alternative)} (dont ${proche.marchand} à ${formatChf(proche.prix)}).`
+          : `Une version proche est vendue ${formatChf(proche.prix)} chez ${proche.marchand}.`,
+      );
+    }
   }
 
   return { couleur, confiance, reference, ecart, reserves };
+}
+
+function arrondi(n: number): number {
+  return Math.round(n * 100) / 100;
 }
 
 const ORDRE: Couleur[] = ["vert", "jaune", "rouge"];

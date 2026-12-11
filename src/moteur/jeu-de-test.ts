@@ -11,11 +11,17 @@ export interface Enregistrement {
   /** Réponse JSON réduite ; ou bien `texte` pour une page lue (HTML). */
   reponse?: unknown;
   texte?: string;
+  /** Contenu binaire (PDF), en base64. */
+  binaire?: string;
   typeContenu?: string;
+  /** Statut HTTP s'il n'est pas 200 (robots.txt absent, page refusée). */
+  status?: number;
 }
 
 function rejouer(e: Enregistrement): Response {
-  if (e.texte !== undefined) return new Response(e.texte, { status: 200, headers: { "Content-Type": e.typeContenu ?? "text/html" } });
+  const status = e.status ?? 200;
+  if (e.binaire !== undefined) return new Response(Buffer.from(e.binaire, "base64"), { status, headers: { "Content-Type": e.typeContenu ?? "application/pdf" } });
+  if (e.texte !== undefined) return new Response(e.texte, { status, headers: { "Content-Type": e.typeContenu ?? "text/html" } });
   return new Response(JSON.stringify(e.reponse), { status: 200, headers: { "Content-Type": "application/json" } });
 }
 
@@ -57,7 +63,14 @@ function resumer(url: string, corps: string): string {
  * et sa réponse est ajoutée ; en mode « rejeu », il lève ReponseManquante.
  * `utilises` reçoit les clés lues, pour nettoyer la cassette des appels devenus inutiles.
  */
-export function fetchEnregistre(cassette: Cassette, mode: "rejeu" | "enregistrer", utilises: Set<string>, vrai: Fetch = fetch): Fetch {
+export function fetchEnregistre(
+  cassette: Cassette,
+  mode: "rejeu" | "enregistrer",
+  utilises: Set<string>,
+  vrai: Fetch = fetch,
+  /** Reçoit les appels absents en rejeu, même si le moteur avale l'erreur (lecteur de pages). */
+  manquants: Set<string> = new Set(),
+): Fetch {
   return (async (entree: string | URL | Request, init?: RequestInit) => {
     const url = String(entree instanceof Request ? entree.url : entree);
     const corps = typeof init?.body === "string" ? init.body : "";
@@ -65,10 +78,23 @@ export function fetchEnregistre(cassette: Cassette, mode: "rejeu" | "enregistrer
     utilises.add(cle);
     const connu = cassette[cle];
     if (connu) return rejouer(connu);
-    if (mode === "rejeu") throw new ReponseManquante(`réponse non enregistrée (${resumer(url, corps)})`);
+    if (mode === "rejeu") {
+      manquants.add(cle);
+      throw new ReponseManquante(`réponse non enregistrée (${resumer(url, corps)})`);
+    }
     const reponse = await vrai(entree, init);
-    if (!reponse.ok) return reponse;
     const typeContenu = reponse.headers.get("Content-Type") ?? "";
+    const methode = init?.method ?? "GET";
+    if (!reponse.ok) {
+      // Une erreur d'API (POST) n'est pas enregistrée : on la retentera. Une page absente ou refusée l'est.
+      if (methode !== "GET" || reponse.status >= 500 || reponse.status === 429) return reponse;
+      cassette[cle] = { resume: `page : ${url}`, texte: await reponse.text(), typeContenu, status: reponse.status };
+      return rejouer(cassette[cle]);
+    }
+    if (/pdf|octet-stream/.test(typeContenu)) {
+      cassette[cle] = { resume: `page : ${url}`, binaire: Buffer.from(await reponse.arrayBuffer()).toString("base64"), typeContenu };
+      return rejouer(cassette[cle]);
+    }
     const texte = await reponse.text();
     let json: unknown;
     try {

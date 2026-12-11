@@ -51,6 +51,22 @@ describe("cassette", () => {
     expect(await rejeu.text()).toBe("<html>CHF 49.90</html>");
     expect(Object.values(cassette)[0].resume).toBe("page : https://marchand.ch/p");
   });
+
+  it("enregistre un 404 de page et un PDF, et signale un manque même avalé par le lecteur", async () => {
+    const vrai = vi.fn(async (u: string) =>
+      u.endsWith("robots.txt") ? new Response("absent", { status: 404 }) : new Response(new Uint8Array([37, 80, 68, 70, 0, 255]), { headers: { "Content-Type": "application/pdf" } }),
+    );
+    const cassette: Cassette = {};
+    const f = fetchEnregistre(cassette, "enregistrer", new Set(), vrai as unknown as typeof fetch);
+    await f("https://resto.ch/robots.txt");
+    await f("https://resto.ch/carte.pdf");
+    const rejeu = fetchEnregistre(cassette, "rejeu", new Set());
+    expect((await rejeu("https://resto.ch/robots.txt")).status).toBe(404);
+    expect([...new Uint8Array(await (await rejeu("https://resto.ch/carte.pdf")).arrayBuffer())]).toEqual([37, 80, 68, 70, 0, 255]);
+    const manquants = new Set<string>();
+    await fetchEnregistre(cassette, "rejeu", new Set(), fetch, manquants)("https://autre.ch/").catch(() => null);
+    expect(manquants.size).toBe(1);
+  });
 });
 
 describe("score", () => {

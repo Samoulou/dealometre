@@ -128,3 +128,8 @@ footer {
   font-size: 0.85rem;
   opacity: 0.75;
 }
+
+.composant h3 {
+  font-size: 1rem;
+  margin: 0.75rem 0 0.25rem;
+}

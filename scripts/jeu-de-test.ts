@@ -6,6 +6,8 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { jugeOpenRouter, MODELE_PAR_DEFAUT } from "../src/moteur/ia.ts";
+import { lecteurPoli } from "../src/moteur/lecteur.ts";
+import { rechercheSerper } from "../src/moteur/web.ts";
 import {
   calculerScore,
   estEnRecul,
@@ -17,7 +19,6 @@ import {
 } from "../src/moteur/jeu-de-test.ts";
 import { verifierOffre } from "../src/moteur/passage.ts";
 import { sourceSerper } from "../src/moteur/serper.ts";
-import { PRODUITS_PAR_OFFRE } from "../src/moteur/seuils.ts";
 import type { ContenuOffreQoqa, Couleur, OffreVerifiee } from "../src/moteur/types.ts";
 
 const RACINE = "jeu-de-test";
@@ -25,6 +26,8 @@ const enregistrer = process.argv.includes("--enregistrer");
 const verifier = process.argv.includes("--verifier");
 /** Date fixe : le rejeu ne dépend pas du jour où il tourne. */
 const RELEVE = new Date("2026-12-11T12:00:00Z");
+/** Produits notés par offre, fixe pour que les scores restent comparables (le moteur peut en vérifier plus). */
+const PRODUITS_NOTES = 3;
 
 const lire = <T>(chemin: string): T => JSON.parse(readFileSync(chemin, "utf8")) as T;
 const ecrire = (chemin: string, valeur: unknown) => writeFileSync(chemin, `${JSON.stringify(valeur, null, 2)}\n`);
@@ -57,10 +60,20 @@ for (const c of cas) {
   const cassette: Cassette = existsSync(chemin) ? lire<Cassette>(chemin) : {};
   const avant = Object.keys(cassette).length;
   const utilises = new Set<string>();
-  const f = fetchEnregistre(cassette, enregistrer ? "enregistrer" : "rejeu", utilises);
+  const absents = new Set<string>();
+  const f = fetchEnregistre(cassette, enregistrer ? "enregistrer" : "rejeu", utilises, fetch, absents);
   const options = { fetch: f, dormir: enregistrer ? undefined : sansPause, pause: enregistrer ? 500 : 0 };
+  const outils = {
+    source: sourceSerper(cleSerper || "rejeu", options),
+    juge: jugeOpenRouter(cleIa || "rejeu", modele, options),
+    web: rechercheSerper(cleSerper || "rejeu", options),
+    // Lecture polie en enregistrement (1 s entre deux pages), immédiate en rejeu.
+    lecteur: lecteurPoli({ fetch: f, dormir: options.dormir, pause: enregistrer ? 1000 : 0 }),
+  };
   try {
-    resultats[c.id] = await verifierOffre(offre, { source: sourceSerper(cleSerper || "rejeu", options), juge: jugeOpenRouter(cleIa || "rejeu", modele, options) }, RELEVE);
+    const verifiee = await verifierOffre(offre, outils, RELEVE);
+    if (absents.size > 0) throw new ReponseManquante(`${absents.size} réponse(s) non enregistrée(s)`);
+    resultats[c.id] = verifiee;
   } catch (erreur) {
     if (!(erreur instanceof ReponseManquante)) console.error(`${c.id} : ${(erreur as Error).message}`);
     manquantes.push(c.id);
@@ -73,7 +86,7 @@ for (const c of cas) {
   }
 }
 
-const score = calculerScore(cas, produitsDuJeu, resultats, PRODUITS_PAR_OFFRE);
+const score = calculerScore(cas, produitsDuJeu, resultats, PRODUITS_NOTES);
 const EMOJI: Record<Couleur, string> = { vert: "🟢", jaune: "🟡", rouge: "🔴", blanc: "⚪" };
 const MARQUE: Record<string, string> = { juste: "✅", manque: "·", faux_rouge: "❌ faux 🔴", faux_vert: "❌ faux 🟢", erreur: "❌" };
 

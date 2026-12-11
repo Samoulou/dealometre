@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Preuve, Verdict } from "./types";
-import { verdictOffre, verdictProduit } from "./verdict";
+import { verdictComposants, verdictOffre, verdictProduit } from "./verdict";
 
 function preuve(marchand: string, prix: number, correspondance: Preuve["correspondance"] = "meme"): Preuve {
   return { titre: "Produit", marchand, prix, lien: null, correspondance, raison: "" };
@@ -132,5 +132,88 @@ describe("verdict d'une offre", () => {
 
   it("garde la confiance la plus faible des produits de la couleur retenue", () => {
     expect(verdictOffre([v("vert", "haute"), v("vert", "basse")]).confiance).toBe("basse");
+  });
+});
+
+describe("verdict d'un lot, d'un carton ou d'un bon (D-011)", () => {
+  const p = (marchand: string, prix: number, extra: Partial<Preuve> = {}): Preuve => ({ ...preuve(marchand, prix), ...extra });
+
+  it("un carton de 3 bouteilles se compare à 3 fois le prix d'une bouteille", () => {
+    const v = verdictComposants("producteur", 96, [{ description: "Trocla Nera 2024", quantite: 3, preuves: [p("flaschenpost.ch", 39), p("gerstl.ch", 42)] }]);
+    expect(v).toMatchObject({ couleur: "vert", confiance: "haute", reference: 117 });
+    expect(v.reserves.join(" ")).toMatch(/3 × 39\.00 CHF/);
+  });
+
+  it("une dégustation « 1 de chaque » se compare à la somme des prix unitaires", () => {
+    const v = verdictComposants("producteur", 85, [
+      { description: "Barolo 2006", quantite: 1, preuves: [p("a.ch", 50), p("b.ch", 52)] },
+      { description: "Barolo 2005", quantite: 1, preuves: [p("a.ch", 45), p("c.ch", 47)] },
+    ]);
+    expect(v.reference).toBe(95);
+    expect(v.couleur).toBe("jaune");
+  });
+
+  it("un article du lot sans prix sûr rend le tout invérifiable, en le nommant", () => {
+    const v = verdictComposants("producteur", 85, [
+      { description: "Barolo 2006", quantite: 1, preuves: [p("a.ch", 50)] },
+      { description: "Barolo 2005", quantite: 1, preuves: [p("a.ch", 45, { correspondance: "proche" })] },
+    ]);
+    expect(v.couleur).toBe("blanc");
+    expect(v.reserves[0]).toMatch(/Barolo 2005/);
+  });
+
+  it("jamais rouge si un article n'a qu'un seul marchand", () => {
+    const v = verdictComposants("producteur", 200, [
+      { description: "A", quantite: 2, preuves: [p("a.ch", 50), p("b.ch", 50)] },
+      { description: "B", quantite: 1, preuves: [p("a.ch", 90)] },
+    ]);
+    expect(v.couleur).toBe("blanc");
+    expect(v.reference).toBe(190);
+  });
+
+  it("des versions proches moins chères retirent le vert du lot", () => {
+    const v = verdictComposants("producteur", 80, [
+      { description: "A", quantite: 2, preuves: [p("a.ch", 50), p("b.ch", 50), p("c.ch", 42, { correspondance: "proche" })] },
+    ]);
+    expect(v.couleur).toBe("jaune");
+    expect(v.reserves.join(" ")).toMatch(/84\.00 CHF/);
+  });
+
+  it("jamais rouge si un seul vendeur est moins cher : le deuxième doit confirmer", () => {
+    expect(verdictProduit("marque", 100, [preuve("ullrich.ch", 99), preuve("Brack", 130)]).couleur).toBe("blanc");
+    expect(verdictProduit("marque", 100, [preuve("ullrich.ch", 99), preuve("Brack", 101)]).couleur).toBe("rouge");
+    // Digitec et Galaxus sont une seule société : Galaxus ne confirme pas Digitec.
+    expect(verdictProduit("marque", 100, [preuve("digitec.ch", 99), preuve("galaxus.ch", 100), preuve("Brack", 130)]).couleur).toBe("blanc");
+  });
+
+  it("restaurant : le même menu au prix du site officiel, cité, donne une confiance haute", () => {
+    const site = { source: "site" as const, citation: "Cent quarante francs" };
+    const v = verdictComposants("experience", 189, [{ description: "Menu d'Antan", quantite: 2, preuves: [p("dupeyrou.ch", 140, site)] }]);
+    expect(v).toMatchObject({ couleur: "vert", confiance: "haute", reference: 280 });
+    expect(v.reserves.join(" ")).toMatch(/site officiel/);
+  });
+
+  it("restaurant : le menu et l'accord mets-vins s'additionnent", () => {
+    const site = { source: "site" as const };
+    const v = verdictComposants("experience", 285, [
+      { description: "Menu d'Antan", quantite: 2, preuves: [p("dupeyrou.ch", 140, site)] },
+      { description: "Accord mets et vins", quantite: 2, preuves: [p("dupeyrou.ch", 50, site)] },
+    ]);
+    expect(v.reference).toBe(380);
+    expect(v.couleur).toBe("vert");
+  });
+
+  it("une expérience ne se compare pas à Google Shopping ni à un menu introuvable", () => {
+    expect(verdictComposants("experience", 189, [{ description: "Menu", quantite: 2, preuves: [p("digitec.ch", 140), p("brack.ch", 140)] }]).couleur).toBe("blanc");
+    expect(verdictComposants("experience", 189, []).couleur).toBe("blanc");
+  });
+
+  it("un crédit compris dans l'offre compte à sa valeur, mais ne suffit pas sans la nuitée", () => {
+    const v = verdictComposants("experience", 699, [
+      { description: "Nuitée chambre Deluxe", quantite: 1, preuves: [] },
+      { description: "Crédit spa", quantite: 1, preuves: [p("QoQa", 180, { source: "qoqa" })] },
+    ]);
+    expect(v.couleur).toBe("blanc");
+    expect(v.reserves[0]).toMatch(/Nuitée/);
   });
 });

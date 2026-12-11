@@ -5,6 +5,13 @@ import robots from "./__fixtures__/qoqa-offre-101799.json";
 import dolder from "./__fixtures__/qoqa-offre-101220.json";
 import serperSony from "./__fixtures__/serper-sony.json";
 import serperRoborock from "./__fixtures__/serper-roborock.json";
+import obrecht from "./__fixtures__/qoqa-offre-102104.json";
+import dupeyrou from "./__fixtures__/qoqa-offre-101426.json";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import type { AnalyseExperience, PrixLu } from "./ia";
+import type { Lecteur, Page } from "./lecteur";
+import type { RechercheWeb } from "./web";
 import { ErreurAcces } from "./http";
 import type { Juge } from "./ia";
 import { lancerPassage, prixDuProduit, verifierOffre } from "./passage";
@@ -23,7 +30,7 @@ function juge(type: "marque" | "experience" | "non_comparable" = "marque", reque
     analyser: vi.fn(async (_o: ContenuOffreQoqa, produits: ProduitQoqa[]) => ({
       type,
       marque: null,
-      produits: produits.map((p) => ({ id: p.id, requete: requetes[p.id] ?? p.name ?? "", description: p.name ?? "", bonus: null })),
+      produits: produits.map((p) => ({ id: p.id, composants: [{ requete: requetes[p.id] ?? p.name ?? "", description: p.name ?? "", quantite: 1, unite: null }], bonus: null })),
     })),
     juger: vi.fn(async (description: string, resultats) =>
       resultats.map((r: { titre: string }, index: number) => ({
@@ -86,12 +93,12 @@ describe("vérification d'une offre", () => {
     expect(j.analyser).not.toHaveBeenCalled();
   });
 
-  it("limite à 3 produits vérifiés par offre et compte les autres", async () => {
+  it("limite à 4 produits vérifiés par offre et compte les autres", async () => {
     const s = source({});
     const verifiee = await verifierOffre(gants as ContenuOffreQoqa, { source: s, juge: juge() }, maintenant);
-    expect(verifiee.produits).toHaveLength(3);
-    expect(verifiee.produitsNonVerifies).toBe(gants.products.length - 3);
-    expect(s.chercher).toHaveBeenCalledTimes(3);
+    expect(verifiee.produits).toHaveLength(4);
+    expect(verifiee.produitsNonVerifies).toBe(gants.products.length - 4);
+    expect(s.chercher).toHaveBeenCalledTimes(4);
   });
 
   it("un « même produit » vendu à moins de 40 % du prix QoQa devient « proche »", async () => {
@@ -141,5 +148,142 @@ describe("passage", () => {
     expect(bilan.nouvelles.map((o) => o.id)).toEqual(["101220"]);
     expect(bilan.erreurs).toEqual([{ id: "97435", message: "introuvable" }]);
     expect(collecte.contenuOffre).not.toHaveBeenCalledWith("101179");
+  });
+});
+
+describe("vins, lots et cartons (D-011)", () => {
+  const offre = obrecht as ContenuOffreQoqa;
+  const [trocla, monolith, , duo] = offre.products;
+  const t = { requete: "Obrecht Trocla Nera", description: "Obrecht Trocla Nera 2024 75 cl", quantite: 1, unite: "bouteille" };
+  const m = { requete: "Obrecht Monolith", description: "Obrecht Monolith 2024 75 cl", quantite: 1, unite: "bouteille" };
+
+  function jugeVin(): Juge {
+    return {
+      analyser: vi.fn(async () => ({
+        type: "producteur" as const,
+        marque: "Obrecht",
+        produits: [
+          { id: trocla.id, composants: [{ ...t, quantite: 3 }], bonus: null },
+          { id: monolith.id, composants: [{ ...m, quantite: 2 }], bonus: null },
+          { id: duo.id, composants: [t, m], bonus: null },
+        ],
+      })),
+      juger: vi.fn(async () => []),
+      lirePrix: vi.fn(async (articles, pages: Page[]): Promise<PrixLu[]> =>
+        pages.map((p, page) => ({ article: 0, page, titre: articles[0].description, prix: Number(/(\d+) CHF/.exec(p.texte)?.[1]), unites: 1, correspondance: "meme" as const, raison: "", citation: p.texte })),
+      ),
+    };
+  }
+
+  const pagesVin: Record<string, string> = {
+    "https://www.flaschenpost.ch/trocla": "Trocla Nera 2024 38 CHF",
+    "https://www.gerstl.ch/trocla": "Trocla Nera 2024 40 CHF",
+    "https://www.flaschenpost.ch/monolith": "Monolith 2024 62 CHF",
+    "https://www.gerstl.ch/monolith": "Monolith 2024 65 CHF",
+  };
+  const web: RechercheWeb = {
+    chercher: vi.fn(async (q: string) => {
+      const cle = /Monolith/.test(q) ? "monolith" : "trocla";
+      return [{ titre: "", lien: "https://www.qoqa.ch/x" }, { titre: "", lien: `https://www.flaschenpost.ch/${cle}` }, { titre: "", lien: `https://www.gerstl.ch/${cle}` }];
+    }),
+  };
+  const lecteur: Lecteur = { lire: vi.fn(async (u: string) => (pagesVin[u] ? { url: u, texte: pagesVin[u], liens: [] } : null)) };
+
+  it("compare chaque carton au prix unitaire multiplié, et la dégustation à la somme", async () => {
+    const s = source({});
+    const v = await verifierOffre(offre, { source: s, juge: jugeVin(), web, lecteur }, maintenant);
+    const par = (id: string) => v.produits.find((x) => x.id === id)!;
+    const [p3, p2, pDuo] = [par(trocla.id), par(monolith.id), par(duo.id)];
+    expect(p3).toMatchObject({ prixQoqa: 96, variante: "3 bouteilles" });
+    expect(p3.verdict).toMatchObject({ reference: 114, confiance: "haute", couleur: "vert" });
+    expect(p3.composants?.[0].preuves.map((x) => x.source)).toEqual(["web", "web"]);
+    expect(p2.verdict.reference).toBe(124);
+    expect(pDuo.verdict.reference).toBe(100);
+    expect(pDuo.verdict.couleur).toBe("jaune");
+    // Chaque vin est cherché une seule fois, même s'il revient dans la dégustation.
+    expect(s.chercher).toHaveBeenCalledTimes(2);
+    expect(web.chercher).toHaveBeenCalledTimes(2);
+  });
+
+  it("un titre Google Shopping sans contenance ne fait pas de référence pour un vin : on lit les pages", async () => {
+    const j = jugeVin();
+    j.juger = vi.fn(async (_d: string, r: unknown[]) => r.map((_x, index) => ({ index, correspondance: "meme" as const, raison: "" })));
+    const s = source({ "Obrecht Trocla Nera": { shopping: [{ title: "Obrecht Trocla Nera 2024", source: "Globus.ch", price: "80.00 CHF" }, { title: "Trocla Nera 2024 37.5cl", source: "Coop", price: "19.00 CHF" }] } });
+    const v = await verifierOffre(offre, { source: s, juge: j, web, lecteur }, maintenant);
+    const preuves = v.produits.find((x) => x.id === trocla.id)!.composants![0].preuves;
+    expect(preuves.filter((x) => x.source === "shopping").every((x) => x.correspondance === "proche")).toBe(true);
+    expect(preuves.filter((x) => x.correspondance === "meme").map((x) => x.prix)).toEqual([38, 40]);
+  });
+
+  it("un prix par caisse de 6 ne sert pas de référence pour un carton de 3", async () => {
+    const j = jugeVin();
+    j.lirePrix = vi.fn(async (articles, pages: Page[]): Promise<PrixLu[]> =>
+      pages.map((p, page) => ({ article: 0, page, titre: "", prix: 6 * Number(/(\d+) CHF/.exec(p.texte)?.[1]), unites: 6, correspondance: "meme" as const, raison: "", citation: p.texte })),
+    );
+    const v = await verifierOffre(offre, { source: source({}), juge: j, web, lecteur }, maintenant);
+    const p3 = v.produits.find((x) => x.id === trocla.id)!;
+    expect(p3.composants![0].preuves.every((x) => x.correspondance === "proche")).toBe(true);
+    expect(p3.verdict.couleur).toBe("blanc");
+  });
+
+  it("sans recherche web, Google Shopping seul : invérifiable plutôt qu'un prix faux", async () => {
+    const v = await verifierOffre(offre, { source: source({}), juge: jugeVin() }, maintenant);
+    expect(v.produits.every((p) => p.verdict.couleur === "blanc")).toBe(true);
+  });
+});
+
+describe("restaurant : le même menu sur le site officiel (D-011)", () => {
+  const offre = dupeyrou as ContenuOffreQoqa;
+  const [antan, degustation] = offre.products;
+  const carte = readFileSync(join(__dirname, "__fixtures__", "dupeyrou-carte.txt"), "utf8");
+  const pages: Record<string, Page> = {
+    "https://www.dupeyrou.ch/": { url: "https://www.dupeyrou.ch/", texte: "Accueil", liens: [{ url: "https://www.dupeyrou.ch/la-carte/", texte: "La carte" }] },
+    "https://www.dupeyrou.ch/la-carte/": { url: "https://www.dupeyrou.ch/la-carte/", texte: "Menu dégustation\n169\nCHF\n6 plats et fromages", liens: [{ url: "https://www.dupeyrou.ch/media/carte-fr.pdf", texte: "Carte complète" }] },
+    "https://www.dupeyrou.ch/media/carte-fr.pdf": { url: "https://www.dupeyrou.ch/media/carte-fr.pdf", texte: carte, liens: [] },
+  };
+  const variante = (p: ProduitQoqa, nom: string) => p.variants.find((v) => v.name === nom)!.id;
+  const analyse: AnalyseExperience = {
+    genre: "restaurant",
+    etablissement: "Restaurant de l'Hôtel DuPeyrou",
+    requete: "Restaurant Hôtel DuPeyrou Neuchâtel",
+    prestations: [
+      { produit: antan.id, variante: variante(antan as ProduitQoqa, "Menu uniquement"), elements: [{ libelle: "Menu d'Antan (4 plats)", quantite: 2, unite: "personne", valeur: null }] },
+      { produit: antan.id, variante: variante(antan as ProduitQoqa, "Menu avec accord"), elements: [{ libelle: "Menu d'Antan (4 plats)", quantite: 2, unite: "personne", valeur: null }, { libelle: "Accord mets et vins du Menu d'Antan", quantite: 2, unite: "personne", valeur: null }] },
+      { produit: degustation.id, variante: degustation.variants[0].id, elements: [{ libelle: "Menu Dégustation (6 plats et fromages)", quantite: 2, unite: "personne", valeur: null }] },
+    ],
+  };
+  const lus: PrixLu[] = [
+    { article: 0, page: 2, titre: "Menu d'Antan", prix: 140, unites: 1, correspondance: "meme", raison: "Même menu", citation: "Cent quarante francs" },
+    { article: 1, page: 2, titre: "Accord des vins", prix: 50, unites: 1, correspondance: "meme", raison: "", citation: "Accord des vins · cinquante francs" },
+    { article: 2, page: 1, titre: "Menu dégustation", prix: 169, unites: 1, correspondance: "meme", raison: "", citation: "169" },
+  ];
+
+  function outils(trouve = true) {
+    const j: Juge = { ...juge(), analyserExperience: vi.fn(async () => analyse), lirePrix: vi.fn(async () => lus) };
+    const web: RechercheWeb = { chercher: vi.fn(async () => (trouve ? [{ titre: "", lien: "https://www.tripadvisor.ch/x" }, { titre: "", lien: "https://www.dupeyrou.ch/" }] : [])) };
+    const lecteur: Lecteur = { lire: vi.fn(async (u: string) => pages[u] ?? null) };
+    return { source: source({}), juge: j, web, lecteur };
+  }
+
+  it("Menu d'Antan pour 2 à 189 CHF contre 2 × 140 CHF à la carte : vraie affaire, prouvée", async () => {
+    const o = outils();
+    const v = await verifierOffre(offre, o, maintenant);
+    expect(v.type).toBe("experience");
+    const seul = v.produits.find((p) => p.variante === "Menu uniquement" && p.nom.includes("Antan"))!;
+    expect(seul.verdict).toMatchObject({ couleur: "vert", confiance: "haute", reference: 280 });
+    expect(seul.composants?.[0].preuves[0]).toMatchObject({ marchand: "dupeyrou.ch", source: "site", citation: "Cent quarante francs" });
+    const accord = v.produits.find((p) => p.variante === "Menu avec accord")!;
+    expect(accord.verdict.reference).toBe(380);
+    const deg = v.produits.find((p) => p.nom.includes("Dégustation"))!;
+    expect(deg.verdict).toMatchObject({ reference: 338, couleur: "vert" });
+    expect(v.verdict.couleur).toBe("vert");
+    expect(o.source.chercher).not.toHaveBeenCalled();
+    expect(o.juge.lirePrix).toHaveBeenCalledTimes(1);
+  });
+
+  it("sans site officiel : invérifiable, avec la raison", async () => {
+    const v = await verifierOffre(offre, outils(false), maintenant);
+    expect(v.verdict.couleur).toBe("blanc");
+    expect(v.produits[0].verdict.reserves[0]).toMatch(/introuvable/);
   });
 });

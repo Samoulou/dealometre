@@ -52,12 +52,36 @@ export interface ResultatPrix {
   lien: string | null;
 }
 
+/** D'où vient un prix : Google Shopping, une page lue par l'IA, le site officiel d'un établissement, ou la valeur faciale d'un bon. */
+export type SourcePreuve = "shopping" | "web" | "site" | "qoqa";
+
 /** Un résultat avec le jugement porté dessus. */
 export interface Preuve extends ResultatPrix {
   correspondance: Correspondance;
   raison: string;
   /** Boutique officielle de la marque : son prix public, souvent au-dessus du marché. */
   officiel?: boolean;
+  /** Absent dans les verdicts d'avant D-011 : Google Shopping. */
+  source?: SourcePreuve;
+  /** Extrait exact de la page qui porte le prix (sources « web » et « site »). */
+  citation?: string;
+  /** Nombre d'unités couvertes par le prix lu (caisse de 6 : 6) ; le prix affiché est déjà ramené à l'unité. */
+  unitesPrix?: number;
+}
+
+/**
+ * Une part de ce que QoQa vend (D-011) : un article d'un lot, une bouteille d'un carton,
+ * un menu ou un accord mets-vins d'un bon. Son prix de référence est un prix à l'unité.
+ */
+export interface ComposantVerifie {
+  description: string;
+  quantite: number;
+  /** Unité comptée : « bouteille », « personne », « article »… */
+  unite?: string | null;
+  /** Requête Google Shopping, ou recherche web ; null si aucune. */
+  requete: string | null;
+  preuves: Preuve[];
+  ecartes: number;
 }
 
 export interface Verdict {
@@ -82,6 +106,10 @@ export interface ProduitVerifie {
   preuves: Preuve[];
   /** Nombre de résultats écartés d'office (occasion, étranger, marchand inconnu). */
   ecartes: number;
+  /** Variante QoQa comparée (« 3 bouteilles », « Menu avec accord ») ; absente avant D-011. */
+  variante?: string | null;
+  /** Ce que contient la variante comparée, avec les preuves de chaque part (D-011). Absent avant D-011 : voir preuves. */
+  composants?: ComposantVerifie[];
   verdict: Verdict;
 }
 
