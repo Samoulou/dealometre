@@ -1,16 +1,4 @@
 {
-  "9c50ac824c46d35edca6ad55": {
-    "resume": "ia : analyse de l'offre",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"type\": \"marque\", \"marque\": \"Woowind\", \"produits\": [{\"id\": \"168732\", \"requete\": \"Woowind Ventus Race\", \"description\": \"Woowind Ventus Race Mini Bike Pump\", \"bonus\": null}]}"
-          }
-        }
-      ]
-    }
-  },
   "84a297e87e6c697e6fd44dcd": {
     "resume": "shopping : Woowind Ventus Race",
     "reponse": {
@@ -232,13 +220,25 @@
       ]
     }
   },
-  "03c0215d974bc0d778922a53": {
+  "2ffa1326317a41bf94d219bf": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Woowind\", \"produits\": [{\"id\": \"168732\", \"composants\": [{\"requete\": \"Woowind Ventus Race\", \"description\": \"Woowind Ventus Race Mini Bike Pump, pompe à vélo compacte\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "62b15cd199d316471905d37a": {
     "resume": "ia : jugement même produit",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle, Woowind Ventus Race en mini pompe à vélo.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle, Woowind Ventus Race en mini pompe à vélo.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Même modèle Woowind Ventus Race, mini compresseur électrique pour vélo, avec titre en allemand.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Le titre ne nomme pas le modèle Ventus Race, seulement « Woowind, Pompa bici » : identification impossible, donc doute.\"}]}"
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Ventus Race, mini pompe à vélo.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Ventus Race, mini pompe à vélo.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Même modèle Ventus Race en version mini compresseur électrique, avec des caractéristiques détaillées cohérentes avec le produit.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Le titre indique seulement la marque et « pompa bici » sans nommer le modèle Ventus Race, impossible à confirmer.\"}]}"
           }
         }
       ]

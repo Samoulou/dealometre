@@ -1,14 +1,237 @@
 {
-  "1c83b6185cd7d2535a9b96b8": {
+  "2b3b994e043c69b8b37fc8dc": {
     "resume": "ia : analyse de l'offre",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"type\": \"non_comparable\", \"marque\": \"Viven\", \"produits\": []}"
+            "content": "{\"type\":\"producteur\",\"marque\":\"Viven\",\"produits\":[{\"id\":\"171816\",\"composants\":[{\"requete\":\"Viven bière\",\"description\":\"Viven bière belge 33cl, lot de 6 bouteilles (assortiment Découverte)\",\"quantite\":6,\"unite\":\"bouteille\"}],\"bonus\":null},{\"id\":\"171817\",\"composants\":[{\"requete\":\"Viven bière\",\"description\":\"Viven bière belge 33cl, lot de 6 bouteilles (assortiment Classiques belges)\",\"quantite\":6,\"unite\":\"bouteille\"}],\"bonus\":null},{\"id\":\"171818\",\"composants\":[{\"requete\":\"Viven bière\",\"description\":\"Viven bière belge 33cl, lot de 6 bouteilles (assortiment Bières maltées)\",\"quantite\":6,\"unite\":\"bouteille\"}],\"bonus\":null}]}"
           }
         }
       ]
+    }
+  },
+  "60627f45664ca6d48e354e2f": {
+    "resume": "shopping : Viven bière",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Viven 11° Master Ipa",
+          "source": "Beershop.eu",
+          "price": "3.53 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Viven+bi%C3%A8re&prds=localAnnotatedOfferId:1,catalogid:4427090193668036331,gpcid:18353836573973818569,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Viven 11° Champ Weisse",
+          "source": "Beershop.eu",
+          "price": "3.16 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Viven+bi%C3%A8re&prds=localAnnotatedOfferId:1,catalogid:8973312136682600903,gpcid:8003348881487342173,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Calvinus Bière blonde Bio",
+          "source": "coop.ch",
+          "price": "13.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Viven+bi%C3%A8re&prds=localAnnotatedOfferId:1,catalogid:12761887364305195431,gpcid:10793369816265300342,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Veltins Pilsener 0,33l - Pilsener mit 4,8% Vol 12 Flaschen",
+          "source": "Haus der Biere Berlin",
+          "price": "18.00 CHF"
+        },
+        {
+          "title": "Weihenstephan Vitus 7.7% - 20 x 50 cl MW",
+          "source": "Bieronlineshop.ch",
+          "price": "66.00 CHF"
+        },
+        {
+          "title": "Veltins Pilsner 4.8% German Premium Pilsner Beer 500ml",
+          "source": "McGrocer",
+          "price": "6.54 CHF"
+        },
+        {
+          "title": "Weihenstephaner Hefeweissbier Hell",
+          "source": "Bieronlineshop.ch",
+          "price": "49.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Viven+bi%C3%A8re&prds=localAnnotatedOfferId:1,catalogid:5179598079779129310,gpcid:14260117846473780285,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Budvar VÝČEPNÍ 10 - Sklep Impuls Piwo Czeskie i Kraftowe",
+          "source": "Sklep Impuls - Piwo Czeskie i Kraftowe",
+          "price": "1.10 CHF"
+        },
+        {
+          "title": "Veltins Pilsener",
+          "source": "liefertempel.de",
+          "price": "21.37 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Viven+bi%C3%A8re&prds=localAnnotatedOfferId:1,catalogid:786043783495922838,gpcid:9669836382205330383,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brasserie des Voirons – Bière Vivante de Terre 2025",
+          "source": "Cave de Chaz",
+          "price": "12.08 CHF"
+        },
+        {
+          "title": "Brasserie des Voirons Bière Vivante Mûres Anisette",
+          "source": "spon.bar",
+          "price": "29.16 CHF"
+        },
+        {
+          "title": "Veltins V + Curuba 5 % vol. 0,5 L Dose, 24er Pack (24 x 0,5 L) Einweg-Pfand",
+          "source": "Hood.de - Hood Feed",
+          "price": "30.63 CHF"
+        },
+        {
+          "title": "Veltins Pilsener 0,33l - Pilsener mit 4,8% Vol 24 Flaschen",
+          "source": "Haus der Biere Berlin",
+          "price": "34.00 CHF"
+        },
+        {
+          "title": "Weihenstephan Hefeweissbier HA 20 MW 5.4° 50cl",
+          "source": "ullrich.ch",
+          "price": "2.70 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Viven+bi%C3%A8re&prds=localAnnotatedOfferId:1,catalogid:13452219894817621727,gpcid:124242248337132253,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Weihenstephaner Hefe Weissbier",
+          "source": "eBay",
+          "price": "20.73 CHF"
+        },
+        {
+          "title": "Brasserie des Voirons – Bière Vivante de la Roche de Mûrs 2025",
+          "source": "Cave de Chaz",
+          "price": "13.01 CHF"
+        },
+        {
+          "title": "Little Joy Kombucha IPA Zéro 75cl",
+          "source": "Vinaland",
+          "price": "5.76 CHF"
+        },
+        {
+          "title": "Poya (bière IPA), Là Haut sur la Montagne - 33 cl",
+          "source": "Pittet Vins SA",
+          "price": "4.30 CHF"
+        },
+        {
+          "title": "Veltins Pilsener Longneck",
+          "source": "liefertempel.de",
+          "price": "23.69 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Viven+bi%C3%A8re&prds=localAnnotatedOfferId:1,catalogid:8476275432431523676,gpcid:1611377654676952665,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Little Joy Kombucha IPA Zéro 33cl",
+          "source": "Vinaland",
+          "price": "2.97 CHF"
+        },
+        {
+          "title": "Brasserie des Voirons – Bière Vivante Bitter Oranges 2025",
+          "source": "Cave de Chaz",
+          "price": "12.08 CHF"
+        },
+        {
+          "title": "Viven 16° Barley Wine",
+          "source": "Beershop.eu",
+          "price": "3.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Viven+bi%C3%A8re&prds=localAnnotatedOfferId:1,catalogid:879127671396449649,gpcid:2607865407853222009,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "BELGIA ST FEUILLIEN BLONDE - Sklep Impuls Piwo Czeskie i Kraftowe",
+          "source": "Sklep Impuls - Piwo Czeskie i Kraftowe",
+          "price": "2.25 CHF"
+        },
+        {
+          "title": "Bière blonde Kwaremont 0.0% sans alcool",
+          "source": "Sanzalc, cave sans alcool",
+          "price": "3.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Viven+bi%C3%A8re&prds=localAnnotatedOfferId:1,catalogid:15221137340873716202,gpcid:6518099640695798938,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leffe Ruby Bière Fruitée Pack 20 Bouteilles 25cl",
+          "source": "Amazon.fr",
+          "price": "13.42 CHF"
+        },
+        {
+          "title": "Durfort Vivens Le Plateau 2020 Organic",
+          "source": "7-bio.ch",
+          "price": "28.40 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Viven+bi%C3%A8re&prds=localAnnotatedOfferId:1,catalogid:13440259471668863462,gpcid:6439767834527423557,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "GRIMBERGEN BLANCHE - Sklep Impuls Piwo Czeskie i Kraftowe",
+          "source": "Sklep Impuls - Piwo Czeskie i Kraftowe",
+          "price": "1.27 CHF"
+        },
+        {
+          "title": "Chope de bière Vivien Super Papa Verre Alcool Pinte Fête des Pères Humour",
+          "source": "Planetee",
+          "price": "27.87 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Viven+bi%C3%A8re&prds=localAnnotatedOfferId:1,catalogid:9899109290268905860,gpcid:6429280523296414554,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cusqueña de Blé 4,9° 33cl",
+          "source": "DistriLatina",
+          "price": "3.15 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Viven+bi%C3%A8re&prds=localAnnotatedOfferId:1,catalogid:7392476315612518434,gpcid:4133879157159080381,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gruérienne (bière blonde), Là Haut sur la Montagne - 33 cl",
+          "source": "Pittet Vins SA",
+          "price": "4.30 CHF"
+        }
+      ]
+    }
+  },
+  "5fa72048124b3812061e5aa9": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Calvinus) et bière blonde bio, sans rapport avec la bière Viven.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Weihenstephan), lot de 20 bouteilles de 50 cl, bière Vitus différente du produit.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Weihenstephaner), bière blanche de froment en 50 cl, ne correspond pas à la Viven.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Weihenstephan), bière de froment en 50 cl, format et produit différents.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un vin (Durfort Vivens), pas d'une bière.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "4c63994f9fd38d1b29302766": {
+    "resume": "shopping : Viven bière belge 33cl, lot de 6 bouteilles (assortiment Découverte)",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "6058c12456a6a2488ddf5c8f": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Calvinus est une autre marque, et il s'agit d'une blonde bio, pas d'un assortiment de bières belges en 33 cl.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Weihenstephan Vitus est une bière allemande de 50 cl, vendue en carton de 20, et non un lot de 6 bières belges de 33 cl.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Weihenstephaner Hefeweissbier est une bière allemande de blé, d'une autre marque et d'un autre style que le produit.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Weihenstephan Hefeweissbier est une bière allemande en bouteille de 50 cl, d'un autre style et d'un autre format que le lot de 6 bières belges de 33 cl.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Durfort Vivens est un vin de Bordeaux, un produit d'une catégorie totalement différente de la bière.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "0a499e9fa0058783d2afdba2": {
+    "resume": "shopping : Viven bière belge 33cl, lot de 6 bouteilles (assortiment Classiques belges)",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "48dd659e1a44db6d2a34dc01": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Bière blonde biologique d'une autre marque (Calvinus), sans rapport avec le modèle Viven.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Weihenstephan Vitus est une autre marque et une autre bière, de format 50 cl en lot de 20.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Weihenstephaner Hefeweissbier est une bière de blé d'une autre marque, sans lien avec Viven.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Weihenstephan Hefeweissbier est une autre marque et un autre style, au format 50 cl à l'unité.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Durfort Vivens est un vin de Bordeaux, pas une bière.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "bbad5b0e60075bc42a623a29": {
+    "resume": "shopping : Viven bière belge 33cl, lot de 6 bouteilles (assortiment Bières maltées)",
+    "reponse": {
+      "shopping": []
     }
   }
 }

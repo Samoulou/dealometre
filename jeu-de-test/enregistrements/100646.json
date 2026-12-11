@@ -1,16 +1,4 @@
 {
-  "8a1efc617c9e7c43cebc4c78": {
-    "resume": "ia : analyse de l'offre",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"type\": \"marque\", \"marque\": \"POC\", \"produits\": [{\"id\": \"167506\", \"requete\": \"POC Spine VPD Air\", \"description\": \"POC Spine VPD Air Vest homme\", \"bonus\": null}, {\"id\": \"167507\", \"requete\": \"POC Spine VPD Air\", \"description\": \"POC Spine VPD Air Vest femme\", \"bonus\": null}]}"
-          }
-        }
-      ]
-    }
-  },
   "0d99623e49403777e2b93033": {
     "resume": "shopping : POC Spine VPD Air",
     "reponse": {
@@ -242,6 +230,30 @@
           "price": "38.08 CHF"
         }
       ]
+    }
+  },
+  "49b057d8b4f21b9ca920dd08": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"POC\", \"produits\": [{\"id\": \"167506\", \"composants\": [{\"requete\": \"POC Spine VPD Air\", \"description\": \"POC Spine VPD Air Vest, protection dorsale homme\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}, {\"id\": \"167507\", \"composants\": [{\"requete\": \"POC Spine VPD Air\", \"description\": \"POC Spine VPD Air Vest, protection dorsale femme\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "ae93b49c408a75615084dfb7": {
+    "resume": "shopping : POC Spine VPD Air Vest, protection dorsale homme",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "c1a0c419dbfc96a0e5258206": {
+    "resume": "shopping : POC Spine VPD Air Vest, protection dorsale femme",
+    "reponse": {
+      "shopping": []
     }
   }
 }

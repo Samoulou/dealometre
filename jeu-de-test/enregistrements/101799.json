@@ -1,16 +1,4 @@
 {
-  "9c31e727a5bf6322e7537652": {
-    "resume": "ia : analyse de l'offre",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"type\": \"marque\", \"marque\": \"Roborock\", \"produits\": [{\"id\": \"171503\", \"requete\": \"Roborock Saros 20 Sonic\", \"description\": \"Roborock Saros 20 Sonic Complete\", \"bonus\": \"3 sacs à poussière et 10 flacons de liquide nettoyant pour sols\"}, {\"id\": \"171504\", \"requete\": \"Roborock Saros 20X\", \"description\": \"Roborock Saros 20X\", \"bonus\": \"3 sacs à poussière et 10 flacons de liquide nettoyant pour sols\"}, {\"id\": \"171505\", \"requete\": \"Roborock Qrevo 2 ProX\", \"description\": \"Roborock Qrevo 2 ProX\", \"bonus\": \"3 sacs à poussière et 10 flacons de liquide nettoyant pour sols\"}]}"
-          }
-        }
-      ]
-    }
-  },
   "4e123e14213f9f36ad8f75f9": {
     "resume": "shopping : Roborock Saros 20 Sonic",
     "reponse": {
@@ -254,18 +242,6 @@
       ]
     }
   },
-  "091a7b46d966a7c4118b9345": {
-    "resume": "ia : jugement même produit",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Festool CLEANTEC, une autre marque et un autre modèle d'aspirateur sans fil professionnel.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Greenworks ACCU, une autre marque d'aspirateur, sans lien avec le Roborock Saros 20.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Bosch bcrdw3bab, une autre marque et un autre référence, sans rapport avec le produit.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Rowenta Silence Force, une autre marque d'aspirateur, différent du Roborock Saros 20.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Kärcher VCH 4 UVClean, une autre marque d'aspirateur à main, sans rapport avec le produit.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Dyson V12s Detect Slim, une autre marque d'aspirateur sans fil, différent du Roborock Saros 20.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Sprintus Ares, une autre marque d'aspirateur, sans lien avec le Roborock Saros 20.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Metabo ASA 30 L PC, aspirateur universel d'une autre marque, pas un robot Roborock.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Koenic KVBR 11124, mini aspirateur à main d'une autre marque, sans rapport avec le produit.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Metabo AS 36-18 L 20, aspirateur sans fil d'une autre marque, différent du Roborock Saros 20.\"}]}"
-          }
-        }
-      ]
-    }
-  },
   "11b42cdef4e3acb912b04fe3": {
     "resume": "shopping : Roborock Saros 20X",
     "reponse": {
@@ -368,18 +344,6 @@
           "title": "Zubehör Roborock Saros 20x",
           "source": "tutti",
           "price": "100.00 CHF"
-        }
-      ]
-    }
-  },
-  "84f917d89b913b5ab36e09f1": {
-    "resume": "ia : jugement même produit",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"meme\",\"raison\":\"Même marque et même modèle exact, le Roborock Saros 20X.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"Le Saros Z70 est un autre modèle de la gamme, et non une génération voisine du 20X.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Il s'agit d'un kit d'accessoires et non de l'aspirateur lui-même.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Le Qrevo S Pro est un autre modèle de robot Roborock, différent du Saros 20X.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Ce sont des sacs à poussière de rechange, un accessoire et non le produit.\"}]}"
-          }
         }
       ]
     }
@@ -609,13 +573,55 @@
       ]
     }
   },
-  "f6c39d68d6852b31e75a5ef2": {
+  "2821a3ab18a2e675c9e47660": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Roborock\", \"produits\": [{\"id\": \"171503\", \"composants\": [{\"requete\": \"Roborock Saros 20 Sonic\", \"description\": \"Roborock Saros 20 Sonic Complete, robot aspirateur laveur\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": \"3 sacs à poussière et 10 flacons de liquide nettoyant pour sols\"}, {\"id\": \"171504\", \"composants\": [{\"requete\": \"Roborock Saros 20X\", \"description\": \"Roborock Saros 20X, robot aspirateur laveur\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": \"3 sacs à poussière et 10 flacons de liquide nettoyant pour sols\"}, {\"id\": \"171505\", \"composants\": [{\"requete\": \"Roborock Qrevo 2 ProX\", \"description\": \"Roborock Qrevo 2 ProX, robot aspirateur laveur\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": \"3 sacs à poussière et 10 flacons de liquide nettoyant pour sols\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "10c36e22d71e785813f94742": {
     "resume": "ia : jugement même produit",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle exact, Roborock Qrevo 2 ProX, aspirateur robot.\"}, {\"index\": 1, \"correspondance\": \"proche\", \"raison\": \"Qrevo 2 Pro sans le suffixe ProX : même gamme et génération, mais variante différente.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Qrevo Curv 2 ProX est une autre ligne de produit (Curv), pas le même modèle.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Qrevo Edge 2 FlowX est un modèle différent de la gamme Qrevo 2 ProX.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Qrevo Curv 2 FlowX est un autre modèle (Curv, FlowX) et non le Qrevo 2 ProX.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Kit d'accessoires ou pièces de rechange, pas un aspirateur robot.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Kit Qrevo S Pro désigne un autre modèle ou un kit, pas l'aspirateur Qrevo 2 ProX.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Filtres, c'est un accessoire ou une pièce détachée.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Kit d'accessoires et pièces de rechange, pas l'appareil lui-même.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Brosse principale de rechange, c'est une pièce détachée.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Lot de serpillières rotatives, accessoire et non l'aspirateur.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Tampons de nettoyage, accessoire et non l'aspirateur.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Set de pièces détachées pour plusieurs modèles, pas l'aspirateur Qrevo 2 ProX.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Sacs à poussière de rechange, accessoire et non l'aspirateur.\"}]}"
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Aspirateur sans fil Festool, pas un robot aspirateur laveur.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Aspirateur sans fil Greenworks, pas un robot aspirateur laveur.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Appareil Bosch bcrdw3bab, qui est un produit d'électroménager différent (aspirateur sans fil) et non un robot.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Aspirateur Rowenta Silence Force, aspirateur traditionnel et non un robot laveur.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Aspirateur à main Kärcher VCH 4, autre type de produit et autre modèle.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Aspirateur balai sans fil Dyson V12s, autre type de produit.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Aspirateur Sprintus Ares, appareil traditionnel et non un robot laveur.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Aspirateur universel Metabo ASA 30 L, appareil professionnel de chantier et non un robot.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Mini aspirateur à main Koenic avec fonction soufflante, autre type de produit.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Aspirateur sans fil Metabo AS 36-18 L, appareil d'atelier et non un robot.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "77e0a88d14c62f75403b3f90": {
+    "resume": "shopping : Roborock Saros 20 Sonic Complete, robot aspirateur laveur",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "485936c87b67a6145cdede50": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"meme\",\"raison\":\"Même marque et même modèle, Roborock Saros 20X, robot aspirateur laveur.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"Il s'agit du Saros Z70, un autre modèle de la gamme et non la même référence.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"C'est un kit d'accessoires, pas le robot lui-même.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Le Qrevo S Pro est un autre modèle Roborock, pas le Saros 20X.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Ce sont des sacs à poussière de rechange, c'est-à-dire des consommables et non le produit.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "b59cbdb88b6857c234feacf5": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"meme\",\"raison\":\"Même marque et même modèle exact : Roborock Qrevo 2 ProX, robot aspirateur laveur.\"},{\"index\":1,\"correspondance\":\"proche\",\"raison\":\"Qrevo 2 Pro sans le suffixe X : même gamme et génération, mais variante différente que l'acheteur pourrait toutefois accepter.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Qrevo Curv 2 ProX est une autre lignée de modèle (Curv) et non le Qrevo 2 ProX.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Qrevo Edge 2 FlowX est un modèle différent (Edge, FlowX).\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Qrevo Curv 2 FlowX est un modèle différent de la lignée Curv, avec une version FlowX.\"},{\"index\":5,\"correspondance\":\"autre\",\"raison\":\"Kit d'accessoires / pièces de rechange, pas un robot aspirateur.\"},{\"index\":6,\"correspondance\":\"autre\",\"raison\":\"Kit Qrevo S Pro : modèle ou kit différent, non identifiable comme le Qrevo 2 ProX.\"},{\"index\":7,\"correspondance\":\"autre\",\"raison\":\"Filtres, pièce détachée ou accessoire.\"},{\"index\":8,\"correspondance\":\"autre\",\"raison\":\"Kit d'accessoires / pièces de rechange, pas un robot.\"},{\"index\":9,\"correspondance\":\"autre\",\"raison\":\"Brosse de rechange, accessoire.\"},{\"index\":10,\"correspondance\":\"autre\",\"raison\":\"Lot de serpillières, accessoire, et pour le Saros 20 en plus.\"},{\"index\":11,\"correspondance\":\"autre\",\"raison\":\"Tampons de nettoyage, accessoire.\"},{\"index\":12,\"correspondance\":\"autre\",\"raison\":\"Set de pièces pour plusieurs modèles, accessoire.\"},{\"index\":13,\"correspondance\":\"autre\",\"raison\":\"Sacs à poussière de rechange, accessoire.\"}]}"
           }
         }
       ]

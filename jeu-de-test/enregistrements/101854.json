@@ -1,16 +1,4 @@
 {
-  "efcd0a0a784a9b04dce560b9": {
-    "resume": "ia : analyse de l'offre",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"type\": \"producteur\", \"marque\": \"Cascina del Monastero\", \"produits\": [{\"id\": \"171769\", \"requete\": \"Barolo Annunziata 2006\", \"description\": \"Cascina del Monastero Barolo Annunziata 2006, 75cl\", \"bonus\": null}, {\"id\": \"171770\", \"requete\": \"Barolo Annunziata 2005\", \"description\": \"Cascina del Monastero Barolo Annunziata 2005, 75cl\", \"bonus\": null}]}"
-          }
-        }
-      ]
-    }
-  },
   "c2e9d73af6da4387377f45fc": {
     "resume": "shopping : Barolo Annunziata 2006",
     "reponse": {
@@ -130,18 +118,6 @@
           "title": "Aurelio Settimo Barolo Rocche Dell'Annunziata 2011",
           "source": "Glenbotal",
           "price": "143.43 CHF"
-        }
-      ]
-    }
-  },
-  "df9da534d4ffb7d0af5beef2": {
-    "resume": "ia : jugement même produit",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"autre\",\"raison\":\"Il s'agit d'un Barolo d'un autre producteur (Renato Corino, Rocche dell'Annunziata) : seul le lieu-dit Annunziata est commun, pas la marque ni le domaine.\"}]}"
-          }
         }
       ]
     }
@@ -376,16 +352,52 @@
       ]
     }
   },
-  "015342d22295bf50f2854e09": {
+  "e35ae2fcfc4456c5705d0c88": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"producteur\", \"marque\": null, \"produits\": [{\"id\": \"171769\", \"composants\": [{\"requete\": \"Barolo Annunziata 2006\", \"description\": \"Cascina del Monastero Barolo Annunziata 2006 75cl\", \"quantite\": 1, \"unite\": \"bouteille\"}], \"bonus\": null}, {\"id\": \"171770\", \"composants\": [{\"requete\": \"Barolo Annunziata 2005\", \"description\": \"Cascina del Monastero Barolo Annunziata 2005 75cl\", \"quantite\": 1, \"unite\": \"bouteille\"}], \"bonus\": null}, {\"id\": \"171771\", \"composants\": [{\"requete\": \"Barolo Annunziata 2006\", \"description\": \"Cascina del Monastero Barolo Annunziata 2006 75cl\", \"quantite\": 1, \"unite\": \"bouteille\"}, {\"requete\": \"Barolo Annunziata 2005\", \"description\": \"Cascina del Monastero Barolo Annunziata 2005 75cl\", \"quantite\": 1, \"unite\": \"bouteille\"}], \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "ccdbacaadad88a00fee247ec": {
     "resume": "ia : jugement même produit",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"jugements\": [\n{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Morellino di Scansano, un autre vin d'une autre appellation et d'un autre producteur.\"},\n{\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Cuentaviñas Septeno, un vin espagnol d'un autre producteur, sans rapport avec le Barolo.\"},\n{\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Cabernet Franc de Bordeaux, un autre cépage et une autre région.\"},\n{\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Brunello di Montalcino Riserva de Biondi-Santi, un autre vin et une autre appellation, 2015.\"},\n{\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Basa1t, un vin en pot en pierre d'un autre producteur, sans rapport avec le Barolo.\"},\n{\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Titre « Anforti Paolo Conterno » qui ne nomme ni Cascina del Monastero ni Annunziata ; millésime et référence non identifiables.\"},\n{\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Syrah Cayenne de Domaine de Castelnau, un autre cépage et une autre région.\"},\n{\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Bastianich Vespa Bianco, un vin blanc d'un autre producteur.\"},\n{\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Riesling Kabinett allemand, un autre cépage et une autre région.\"},\n{\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Devant Le Mas, un vin du Languedoc d'un autre producteur, 2017.\"}\n]}"
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"autre\",\"raison\":\"Le producteur est différent (Renato Corino au lieu de Cascina del Monastero) : il s'agit d'un autre vin, même si le nom de cru « Annunziata » apparaît dans le titre.\"}]}"
           }
         }
       ]
+    }
+  },
+  "9ce0bca5c64634f73aafef59": {
+    "resume": "shopping : Cascina del Monastero Barolo Annunziata 2006 75cl",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "93121b6a5ae902f788dc2fd6": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [\n{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Autre vin (Morellino di Scansano) d'un autre domaine et d'une autre appellation que le Barolo Annunziata.\"},\n{\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Cuentaviñas Septeno est un vin espagnol d'un autre domaine, sans rapport avec le Barolo.\"},\n{\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Cabernet Franc du Château Clos Séric, un autre vin de Bordeaux, d'un autre cépage et d'une autre région.\"},\n{\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Brunello di Montalcino Riserva de Biondi-Santi, autre appellation, autre domaine et autre millésime.\"},\n{\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Basa1t est un vin allemand en contenant spécial (vin en pierre), sans rapport avec le produit.\"},\n{\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Anforti de Paolo Conterno n'est pas le Barolo Annunziata de Cascina del Monastero, bien que la région soit proche.\"},\n{\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Syrah Cayenne du Domaine de Castelnau, un vin du Languedoc sans rapport avec le Barolo.\"},\n{\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Bastianich Vespa Bianco est un vin blanc frioulan, alors que le produit est un Barolo rouge.\"},\n{\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Riesling Kabinett allemand, un vin blanc d'un autre domaine et d'un autre cépage.\"},\n{\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Devant Le Mas du Domaine des Schistes, un vin du Languedoc sans rapport avec le Barolo.\"}\n]}"
+          }
+        }
+      ]
+    }
+  },
+  "07a05117e7662f90d3249131": {
+    "resume": "shopping : Cascina del Monastero Barolo Annunziata 2005 75cl",
+    "reponse": {
+      "shopping": []
     }
   }
 }

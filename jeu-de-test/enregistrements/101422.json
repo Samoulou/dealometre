@@ -1,16 +1,4 @@
 {
-  "653378f12d8e92c581a4a37d": {
-    "resume": "ia : analyse de l'offre",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"type\": \"marque\", \"marque\": \"Columbia\", \"produits\": [{\"id\": \"169959\", \"requete\": \"Columbia Last Tracks III\", \"description\": \"Columbia Last Tracks III veste de ski homme\", \"bonus\": null}, {\"id\": \"169960\", \"requete\": \"Columbia Snowy Summit\", \"description\": \"Columbia Snowy Summit veste de ski femme\", \"bonus\": null}, {\"id\": \"169961\", \"requete\": \"Columbia Shafer Canyon II\", \"description\": \"Columbia Shafer Canyon II pantalon de ski homme\", \"bonus\": null}]}"
-          }
-        }
-      ]
-    }
-  },
   "0711d14e2a806588300e3d17": {
     "resume": "shopping : Columbia Last Tracks III",
     "reponse": {
@@ -115,18 +103,6 @@
           "source": "Amazon.it - Seller",
           "price": "82.47 CHF",
           "link": "https://www.google.com/search?ibp=oshop&q=Columbia+Last+Tracks+III&prds=localAnnotatedOfferId:1,catalogid:1316701011806093448,gpcid:3665367352350748355,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        }
-      ]
-    }
-  },
-  "c62e058a9cc2d1d19c439c43": {
-    "resume": "ia : jugement même produit",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"meme\",\"raison\":\"Même veste Columbia Last Tracks III pour homme, avec le même nom de modèle et de génération.\"},{\"index\":1,\"correspondance\":\"meme\",\"raison\":\"Même veste Columbia Last Tracks III pour homme, chez la marque elle-même.\"},{\"index\":2,\"correspondance\":\"meme\",\"raison\":\"Même veste Last Tracks III homme, le titre décrit simplement le produit plus en détail.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Il s'agit de gants pour femme, et non d'une veste pour homme.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Il s'agit de gants pour homme de la gamme Last Tracks II, et non d'une veste.\"},{\"index\":5,\"correspondance\":\"autre\",\"raison\":\"Il s'agit de gants pour femme de la gamme Last Tracks II, et non d'une veste.\"},{\"index\":6,\"correspondance\":\"autre\",\"raison\":\"Il s'agit de gants pour homme, et non d'une veste de ski.\"}]}"
-          }
         }
       ]
     }
@@ -371,18 +347,6 @@
           "source": "galaxus.ch",
           "price": "444.00 CHF",
           "link": "https://www.google.com/search?ibp=oshop&q=Columbia+Summit+Snowy&prds=localAnnotatedOfferId:1,catalogid:17563320006809608129,gpcid:10414645694172503035,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        }
-      ]
-    }
-  },
-  "6470ce97e15124e5f0e03dec": {
-    "resume": "ia : jugement même produit",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même marque, même modèle Snowy Summit, version femme, avec le même type de produit (veste).\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Modèle différent (Highland Summit II) et version homme.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Modèle Superior Summit en polaire quadrillée, homme, pas une veste de ski.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Veste de ski homme sans nom de modèle Snowy Summit, doute sur l'identité du produit.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Modèle Superior Summit en polaire quadrillée, pas le même modèle que Snowy Summit.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Modèle Arctic Crest, homme, doudoune : autre modèle et autre type de produit.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Pantalon de jogging, autre type de produit.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Modèle Bird Mountain III, autre modèle que Snowy Summit.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Gant, accessoire et non une veste.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Bottes de randonnée, autre type de produit.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Bottes de neige, autre type de produit.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Modèle Platinum Peak, homme, autre modèle que Snowy Summit.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Polaire pour enfant, autre modèle et autre type de produit.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Pantalon de ski, autre type de produit.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Modèle Platinum Peak II 3L, autre modèle que Snowy Summit.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"Modèle Winter District III, homme, autre modèle.\"}, {\"index\": 16, \"correspondance\": \"autre\", \"raison\": \"Modèle Peak Pursuit, homme, autre modèle.\"}, {\"index\": 17, \"correspondance\": \"autre\", \"raison\": \"Pantalon de ski, autre type de produit.\"}, {\"index\": 18, \"correspondance\": \"autre\", \"raison\": \"Pantalon, autre type de produit.\"}, {\"index\": 19, \"correspondance\": \"autre\", \"raison\": \"Bottes de neige Slopeside, autre type de produit.\"}]}"
-          }
         }
       ]
     }
@@ -633,16 +597,76 @@
       ]
     }
   },
-  "5843e4a654a12c60ed613a7d": {
+  "b00f6f89531a7b9df1167207": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Columbia\", \"produits\": [{\"id\": \"169959\", \"composants\": [{\"requete\": \"Columbia Last Tracks III\", \"description\": \"Columbia Last Tracks III, veste de ski homme\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}, {\"id\": \"169960\", \"composants\": [{\"requete\": \"Columbia Snowy Summit\", \"description\": \"Columbia Snowy Summit, veste de ski femme\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}, {\"id\": \"169961\", \"composants\": [{\"requete\": \"Columbia Shafer Canyon II\", \"description\": \"Columbia Shafer Canyon II, pantalon de ski homme\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}, {\"id\": \"169962\", \"composants\": [{\"requete\": \"Columbia Shafer Canyon II\", \"description\": \"Columbia Shafer Canyon II, pantalon de ski femme\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "114d245aa6ec96c9a9e932a6": {
     "resume": "ia : jugement même produit",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Pantalon femme Raffaello Rossi, mauvaise marque et mauvaise catégorie (pantalon de ville pour femme).\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Pantalon médical de cuisine (Gastro) d'une autre marque, sans rapport avec un pantalon de ski.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Pantalon femme Cecil 7/8, autre marque et autre type de coupe.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Pantalon femme Vero Moda, autre marque et autre type de vêtement.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Pantalon chino Timberland, autre marque et autre type de pantalon.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Pantalon de travail e.s.concrete, autre marque et usage professionnel.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Pantalon de travail e.s.t:aktik, autre marque et usage professionnel.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Pantalon femme WE Fashion classique, autre marque et autre type de vêtement.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Pantalon de jogging French Terry adidas, autre marque et autre type de vêtement.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Pantalon Gramicci, autre marque, pantalon d'outdoor sans lien avec le modèle Shafer Canyon.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Pantalon Regatta Highton, autre marque, randonnée et non ski.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Pantalon de travail Projob, autre marque et usage professionnel.\"}]}"
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même produit : la veste Columbia Last Tracks III pour homme.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même produit : la veste Columbia Last Tracks III pour homme.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Même veste de ski Columbia Last Tracks III pour homme, avec une description plus détaillée.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Ce sont des gants pour femme, pas une veste de ski homme.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Ce sont des gants, et il s'agit de la Last Tracks II, pas de la veste.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Ce sont des gants pour femme de la Last Tracks II, pas une veste.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Ce sont des gants pour homme, pas une veste de ski.\"}]}"
           }
         }
       ]
+    }
+  },
+  "7015199b93267c350606e0b2": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"meme\",\"raison\":\"Même modèle Columbia Snowy Summit pour femme, avec le même type de produit (veste).\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"Modèle différent (Highland Summit II) et version homme.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Modèle Superior Summit en polaire quadrillée, version homme, pas une veste de ski Snowy Summit.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Veste de ski d'une autre marque ou sans modèle identifiable Columbia Snowy Summit, et version homme.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Polaire quadrillée Superior Summit, modèle différent du Snowy Summit, malgré la version femme.\"},{\"index\":5,\"correspondance\":\"autre\",\"raison\":\"Doudoune Arctic Crest homme, modèle et type de produit différents.\"},{\"index\":6,\"correspondance\":\"autre\",\"raison\":\"Pantalon de jogging, autre type de produit.\"},{\"index\":7,\"correspondance\":\"autre\",\"raison\":\"Veste Bird Mountain III, modèle différent du Snowy Summit.\"},{\"index\":8,\"correspondance\":\"autre\",\"raison\":\"Gant, accessoire et non une veste.\"},{\"index\":9,\"correspondance\":\"autre\",\"raison\":\"Bottes de randonnée, autre type de produit.\"},{\"index\":10,\"correspondance\":\"autre\",\"raison\":\"Bottes de neige Bugaboot, autre type de produit.\"},{\"index\":11,\"correspondance\":\"autre\",\"raison\":\"Veste Platinum Peak, modèle différent et version homme.\"},{\"index\":12,\"correspondance\":\"autre\",\"raison\":\"Polaire enfant Helvetia II, autre modèle et public.\"},{\"index\":13,\"correspondance\":\"autre\",\"raison\":\"Pantalon de ski Platinum Peak, autre type de produit.\"},{\"index\":14,\"correspondance\":\"autre\",\"raison\":\"Veste Platinum Peak II 3L femme, modèle différent du Snowy Summit.\"},{\"index\":15,\"correspondance\":\"autre\",\"raison\":\"Veste Winter District III homme, modèle et version différents.\"},{\"index\":16,\"correspondance\":\"autre\",\"raison\":\"Veste Peak Pursuit homme, modèle et version différents.\"},{\"index\":17,\"correspondance\":\"autre\",\"raison\":\"Pantalon Platinum Peak homme, autre type de produit.\"},{\"index\":18,\"correspondance\":\"autre\",\"raison\":\"Pantalon Peak Pursuit homme, autre type de produit.\"},{\"index\":19,\"correspondance\":\"autre\",\"raison\":\"Bottes Slopeside Peak, autre type de produit.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "91c48c066aa70abab936e5b9": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Pantalon femme d'une autre marque (Raffaello Rossi), sans rapport avec le pantalon de ski Columbia homme.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Pantalon de travail médical de type gastro, d'une autre marque et d'un autre usage.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Pantalon femme Cecil, autre marque et autre type de produit.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Pantalon femme Vero Moda, autre marque et autre type de produit.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Pantalon chino Timberland, autre marque et autre type de produit.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Pantalon de travail Strauss, autre marque et usage professionnel.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Pantalon de travail Strauss ripstop, autre marque et usage professionnel.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Pantalon classique femme WE Fashion, autre marque et autre type de produit.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Pantalon de loisir adidas en French Terry, autre marque et autre matière.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Pantalon Gramicci, autre marque, même si c'est aussi un pantalon outdoor.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Pantalon Regatta Highton, autre marque, même si c'est aussi un pantalon outdoor.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Pantalon de travail Projob, autre marque et usage professionnel.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "a582f7ada5d83706e37b3332": {
+    "resume": "shopping : Columbia Shafer Canyon II, pantalon de ski homme",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "5363c4572cb0d81063015662": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Raffaello Rossi) et pantalon de ville, pas un pantalon de ski Columbia.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Pantalon de travail médical pour homme, sans rapport avec le Columbia Shafer Canyon II.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Marque Cecil, pantalon de ville 7/8 pour femme, pas de ski.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Marque Vero Moda, pantalon de ville, pas un pantalon de ski Columbia.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Timberland, pantalon chino homme, pas de ski.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Pantalon de travail e.s.concrete, marque et usage différents.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Pantalon de travail e.s.t:aktik, marque et usage différents.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"WE Fashion, pantalon classique de ville, pas de ski.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"adidas, pantalon de jogging homme en French Terry, pas de ski.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Gramicci, pantalon homme de randonnée ou loisirs, marque et modèle différents.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Regatta Highton, pantalon de randonnée homme, marque et modèle différents.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Projob, pantalon de travail homme, sans rapport avec le produit.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "9a0ca37c576de37696f15c7f": {
+    "resume": "shopping : Columbia Shafer Canyon II, pantalon de ski femme",
+    "reponse": {
+      "shopping": []
     }
   }
 }

@@ -1,16 +1,4 @@
 {
-  "e0db6dd7a9074337c344eb3f": {
-    "resume": "ia : analyse de l'offre",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"type\": \"marque\", \"marque\": \"Leki\", \"produits\": [{\"id\": \"169167\", \"requete\": \"Leki Hevon Zero\", \"description\": \"Leki Gant de ski Hevon Zero\", \"bonus\": null}, {\"id\": \"169168\", \"requete\": \"Leki Hevon Zero Mitt\", \"description\": \"Leki Moufle de ski Hevon Zero Mitt\", \"bonus\": null}, {\"id\": \"169169\", \"requete\": \"Leki Tyton Zero\", \"description\": \"Leki Gant de ski Tyton Zero\", \"bonus\": null}]}"
-          }
-        }
-      ]
-    }
-  },
   "317ed523c013c3f63a371be4": {
     "resume": "shopping : Leki Hevon Zero",
     "reponse": {
@@ -254,18 +242,6 @@
       ]
     }
   },
-  "fe02eb508efce5fd9c13c0a1": {
-    "resume": "ia : jugement même produit",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de ski de randonnée, pas de gants de ski.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons Leki Sherpa, pas de gants de ski.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de trail, pas de gants de ski.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de trail La Sportiva, pas de gants de ski.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de randonnée Mammut, pas de gants de ski.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons Leki Khumbu, pas de gants de ski.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de trail TSL, pas de gants de ski.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de ski Black Diamond, pas de gants de ski.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons Leki Legend Series, pas de gants de ski.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons Leki Instructor Lite, pas de gants de ski.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de trail en carbone, pas de gants de ski.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un bâton de trekking Manor Sport, pas de gants de ski.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de trail running pliables, pas de gants de ski.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de randonnée Steinwood, pas de gants de ski.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons Salewa Pedroc, pas de gants de ski.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de randonnée TSL Outdoor, pas de gants de ski.\"}, {\"index\": 16, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons CMP Bern, pas de gants de ski.\"}, {\"index\": 17, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons Leki Cressida, pas de gants de ski.\"}, {\"index\": 18, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de marche nordique Newfeel, pas de gants de ski.\"}, {\"index\": 19, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de randonnée Elementerre, pas de gants de ski.\"}]}"
-          }
-        }
-      ]
-    }
-  },
   "b283a0960e1474bdfe495a92": {
     "resume": "shopping : Leki Hevon Zero Mitt",
     "reponse": {
@@ -356,18 +332,6 @@
           "source": "Sport Ski Willy",
           "price": "127.99 CHF",
           "link": "https://www.google.com/search?ibp=oshop&q=Mitt+Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:226738958518267423,gpcid:6218064696602313410,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        }
-      ]
-    }
-  },
-  "36604f08ad21a72964ca3986": {
-    "resume": "ia : jugement même produit",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Ce sont des gants et non une moufle, et la variante « Pro » est un autre modèle de la gamme Hevon.\"}, {\"index\": 1, \"correspondance\": \"proche\", \"raison\": \"C'est une moufle de la même gamme Hevon, mais la variante 3D n'est pas le modèle Zero, ce qui reste une différence acceptable pour un acheteur.\"}]}"
-          }
         }
       ]
     }
@@ -503,16 +467,326 @@
       ]
     }
   },
-  "58d412e269b75606f67da354": {
+  "5785f12a6c5b31097b10cf81": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Leki\", \"produits\": [{\"id\": \"169167\", \"composants\": [{\"requete\": \"Leki Hevon Zero\", \"description\": \"Leki Hevon Zero, gants de ski, taille 8\\\"\", \"quantite\": 1, \"unite\": \"paire\"}], \"bonus\": null}, {\"id\": \"169168\", \"composants\": [{\"requete\": \"Leki Hevon Zero Mitt\", \"description\": \"Leki Hevon Zero Mitt, moufles de ski, taille 7,5\\\"\", \"quantite\": 1, \"unite\": \"paire\"}], \"bonus\": null}, {\"id\": \"169169\", \"composants\": [{\"requete\": \"Leki Tyton Zero\", \"description\": \"Leki Tyton Zero, gants de ski, taille 7\\\"\", \"quantite\": 1, \"unite\": \"paire\"}], \"bonus\": null}, {\"id\": \"169170\", \"composants\": [{\"requete\": \"Leki Sveia Zero GTX\", \"description\": \"Leki Sveia Zero GTX femme, gants de ski, taille 7\\\"\", \"quantite\": 1, \"unite\": \"paire\"}], \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "c3e4e85f0690aa90ee8a59db": {
     "resume": "ia : jugement même produit",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Tyton Zero, seul le mot « gants » est ajouté au titre.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Tyton Zero, le titre ne précise pas le type de produit mais nomme le bon modèle.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Tyton Zero, le titre est simplement plus court.\"}, {\"index\": 3, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Tyton Zero, avec le mot « gants » dans le titre.\"}, {\"index\": 4, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Tyton Zero, le titre est abrégé mais désigne le même produit.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Il s'agit du modèle Tyton Pro TR, une gamme différente de la Tyton Zero, à un prix nettement plus élevé.\"}]}"
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Bâtons de randonnée d'une autre marque, alors que le produit recherché est un gant de ski Leki.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Bâtons de ski Leki, et non des gants de ski Hevon Zero.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Bâtons de trail d'une autre marque, sans rapport avec des gants de ski.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Bâtons de trail La Sportiva, sans rapport avec des gants de ski.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Bâtons de randonnée Mammut, sans rapport avec des gants de ski.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Bâtons de randonnée Leki, et non des gants de ski Hevon Zero.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Bâtons de trail TSL Outdoor, sans rapport avec des gants de ski.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Bâtons de ski Black Diamond, sans rapport avec des gants de ski.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Bâtons Leki Legend Series, et non des gants de ski.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Bâtons Leki Instructor Lite, et non des gants de ski.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Bâtons de trail en carbone Mountain King, sans rapport avec des gants de ski.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Bâton de trekking Manor Sport, sans rapport avec des gants de ski.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Bâtons de trail pliables, sans rapport avec des gants de ski.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Bâtons de randonnée Steinwood, sans rapport avec des gants de ski.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Bâtons Salewa Pedroc Carbonium, sans rapport avec des gants de ski.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"Bâtons de randonnée TSL Outdoor, sans rapport avec des gants de ski.\"}, {\"index\": 16, \"correspondance\": \"autre\", \"raison\": \"Bâtons CMP Bern, sans rapport avec des gants de ski.\"}, {\"index\": 17, \"correspondance\": \"autre\", \"raison\": \"Bâtons Leki Cressida, et non des gants de ski Hevon Zero.\"}, {\"index\": 18, \"correspondance\": \"autre\", \"raison\": \"Bâton de marche nordique Newfeel, sans rapport avec des gants de ski.\"}, {\"index\": 19, \"correspondance\": \"autre\", \"raison\": \"Bâtons de randonnée Elementerre, sans rapport avec des gants de ski.\"}]}"
           }
         }
       ]
+    }
+  },
+  "f7db47a49733d2c4cc12b84d": {
+    "resume": "shopping : Leki Hevon Zero, gants de ski, taille 8\"",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "583464abb61a40bee8fa2b3c": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de gants et d'une édition « Pro », alors que le produit recherché est une moufle (modèle Zero).\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Même gamme Hevon et type moufle, mais le modèle « 3D » diffère du modèle « Zero » recherché, et rien n'indique qu'il s'agit du même produit.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "e291f1b46867cd39da21cdd4": {
+    "resume": "shopping : Leki Hevon Zero Mitt, moufles de ski, taille 7,5\"",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "5e868426c95884ce0a3bb100": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même modèle Leki Tyton Zero, le titre ne précise que la catégorie sans changer le produit.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même modèle Leki Tyton Zero, titre abrégé sans mention de taille ou de couleur.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Même modèle Leki Tyton Zero chez un autre marchand, titre abrégé.\"}, {\"index\": 3, \"correspondance\": \"meme\", \"raison\": \"Même modèle Leki Tyton Zero, avec la mention « Gants » qui ne change pas le produit.\"}, {\"index\": 4, \"correspondance\": \"meme\", \"raison\": \"Même modèle Leki Tyton Zero, titre abrégé sans précision de taille.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Il s'agit du modèle Leki Tyton Pro TR, une gamme différente de la Tyton Zero, et non du même gant.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "ef1ac4c6e92dcabfc8d0f8c4": {
+    "resume": "shopping : Leki Sveia Zero GTX",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Guidetti Bâtons de randonnée",
+          "source": "Glisshop",
+          "price": "55.67 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:8250854508494397421,gpcid:2497147833667536930,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Elementerre Bâtons de randonnée",
+          "source": "galaxus.ch",
+          "price": "60.16 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:15436991684787073171,gpcid:9921679848121976587,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Bâtons Sherpa FX Carbon Strong",
+          "source": "galaxus.ch",
+          "price": "158.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:9150910269130865989,gpcid:5421186306443488640,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Plum Trail Tour FL Carbon EF",
+          "source": "Ekosport CH",
+          "price": "92.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:6263812268214900102,gpcid:9348987198514083014,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Trail Lite",
+          "source": "bergzeit.ch",
+          "price": "64.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:10884029275533834096,gpcid:651964697565593877,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Quechua Bâtons de randonnée",
+          "source": "Decathlon.ch",
+          "price": "15.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:3454316713507719628,gpcid:8892627097198298303,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Guidetti Bâtons de ski de randonnée",
+          "source": "Glisshop",
+          "price": "64.97 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:7067101741218297061,gpcid:716971810461955492,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Black Diamond Distance Carbon Z",
+          "source": "Alltricks",
+          "price": "131.97 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:13048354605660491745,gpcid:11276719605756706182,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lacal Alu Stick",
+          "source": "galaxus.ch",
+          "price": "69.24 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:17342695324434113927,gpcid:997935062724642750,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Tsl Outdoor Bâtons randonnée / trekking",
+          "source": "Dupasquier Sports Cycles Vuadens",
+          "price": "90.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:876438355269154990,gpcid:2782054539614813828,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Guidetti Platinium Aero Perf Bâtons trail",
+          "source": "galaxus.ch",
+          "price": "149.59 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:10149664280179183389,gpcid:2393158498393658192,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Bâtons Trail Lite",
+          "source": "galaxus.ch",
+          "price": "61.40 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:4982235081540802969,gpcid:4400275076744243016,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Granna Bâtons de randonnée",
+          "source": "galaxus.ch",
+          "price": "39.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:12826892766462384250,gpcid:9591351796399031882,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Tsl outdoor PP Jack V2 Bâton randonnée",
+          "source": "AlpinStore",
+          "price": "16.70 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:6159085310761543887,gpcid:4468648772672792452,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lacal - Alu Stick Light 125 Blue - Bâton",
+          "source": "Alltricks",
+          "price": "65.05 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:1697863468536511567,gpcid:5294077346520549101,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Quechua bâton de randonnée enfant",
+          "source": "Decathlon.ch",
+          "price": "9.40 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:14803857456379181433,gpcid:991559868487432130,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bâton De Randonnée Pliable Carbone | Les Baroudeurs, Gris / S (103-120cm) - Utilisateurs 1m50–1m70 / 2 Bâtons (Paire Complète)",
+          "source": "Les Baroudeurs",
+          "price": "111.31 CHF"
+        },
+        {
+          "title": "Black Diamond Trail Vista Flz Trekking Poles",
+          "source": "Sports Loisirs Equipements",
+          "price": "130.12 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:13016198381210072613,gpcid:132300679065374728,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Newfeel Bâtons marche nordique nw P700 turquoise",
+          "source": "galaxus.ch",
+          "price": "84.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:17291970497024500638,gpcid:1467589442687228753,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gabel Bâtons Light Ncs",
+          "source": "galaxus.ch",
+          "price": "44.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:8802128757753169228,gpcid:6249272173876765018,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Camp Laser ADJ W",
+          "source": "Telemark Pyrenees",
+          "price": "54.14 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:1993569054363356660,gpcid:12238859276286675702,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Bâtons de randonnée Legacy",
+          "source": "galaxus.ch",
+          "price": "74.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:15239804342370343816,gpcid:1600726702033279604,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bâtons Leki Skysolo FX One Carbon",
+          "source": "galaxus.ch",
+          "price": "105.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:8292658057607151294,gpcid:6073952056672232341,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Bâtons Makalu FX Carbon AS",
+          "source": "galaxus.ch",
+          "price": "286.99 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:14202619325397155416,gpcid:174679040063061363,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Forclaz 1 bâton canne de randonnée",
+          "source": "Decathlon.ch",
+          "price": "18.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:13067729206575796698,gpcid:6214965440012611553,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Black Diamond Distance Z",
+          "source": "Glisshop",
+          "price": "84.49 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:16730860416841255901,gpcid:2248103937128287166,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bungypump Bâtons de randonnée à ressorts",
+          "source": "proidee.ch",
+          "price": "89.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:2370816771845099730,gpcid:483400448191679372,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bâtons de Randonnée Pliables en Aluminium",
+          "source": "Bivouacamp",
+          "price": "55.76 CHF"
+        },
+        {
+          "title": "Tsl outdoor Alti C3 Ultra CROSS Twist",
+          "source": "Hardloop",
+          "price": "90.97 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:4437513249551156615,gpcid:592557187987004147,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bâtons de randonnée Fizan Ultrax Aluminium",
+          "source": "galaxus.ch",
+          "price": "96.38 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:1931516605128377871,gpcid:16025599535001245457,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bâton De Randonnée Ultra Léger 135CM | Les Baroudeurs, Rouge / 2 Bâtons (Paire Complète)",
+          "source": "Les Baroudeurs",
+          "price": "42.59 CHF"
+        },
+        {
+          "title": "Mountain Warehouse Ensemble de Bâtons de randonnée Hiker",
+          "source": "Decathlon.ch",
+          "price": "51.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:7194077343317296180,gpcid:1083899030730678320,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Newfeel Bâton marche nordique nw p500",
+          "source": "galaxus.ch",
+          "price": "59.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:14348239328021927299,gpcid:310149797019754216,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bâtons de marche nordique Sport-Thieme « Move »",
+          "source": "galaxus.ch",
+          "price": "51.70 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:17080015450593157175,gpcid:4402476270125936492,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kit de marche nordique Sport-Thieme « Premium »",
+          "source": "galaxus.ch",
+          "price": "821.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:7081362065909430881,gpcid:2690925611810189361,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Komperdell Bâtons FXP Composite Trail",
+          "source": "galaxus.ch",
+          "price": "145.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:4700112224486395781,gpcid:2257998272271052368,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Bâtons de randonnée Sherpa FX Carbon Strong",
+          "source": "galaxus.ch",
+          "price": "194.36 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:13010899101208825030,gpcid:1582320205198494495,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Salewa Pedroc Carbonium",
+          "source": "galaxus.ch",
+          "price": "95.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:13907971210746460960,gpcid:15040510838920127719,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bâtons Leki Voyager",
+          "source": "Alltricks",
+          "price": "39.03 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:13324785740646607455,gpcid:15341765511132999206,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Guidetti Rando île de la réunion",
+          "source": "www.guidetti-sport.com",
+          "price": "65.05 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:8350244538902195106,gpcid:2967094733329925957,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "4df35a118d00b462f4468979": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"autre\",\"raison\":\"Bâtons de randonnée, alors que le produit recherché est un gant de ski.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"Bâtons de ski/randonnée Leki, alors que le produit recherché est un gant de ski.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Bâtons de randonnée Plum, alors que le produit recherché est un gant de ski.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Bâtons Leki Trail Lite, alors que le produit recherché est un gant de ski.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Bâtons de randonnée Quechua, alors que le produit recherché est un gant de ski.\"},{\"index\":5,\"correspondance\":\"autre\",\"raison\":\"Bâton de randonnée Lacal, alors que le produit recherché est un gant de ski.\"},{\"index\":6,\"correspondance\":\"autre\",\"raison\":\"Bâtons trail Guidetti, alors que le produit recherché est un gant de ski.\"},{\"index\":7,\"correspondance\":\"autre\",\"raison\":\"Bâtons Leki Trail Lite, alors que le produit recherché est un gant de ski.\"},{\"index\":8,\"correspondance\":\"autre\",\"raison\":\"Bâtons de randonnée Granna, alors que le produit recherché est un gant de ski.\"},{\"index\":9,\"correspondance\":\"autre\",\"raison\":\"Bâton de randonnée enfant Quechua, alors que le produit recherché est un gant de ski.\"},{\"index\":10,\"correspondance\":\"autre\",\"raison\":\"Bâtons de marche nordique Newfeel, alors que le produit recherché est un gant de ski.\"},{\"index\":11,\"correspondance\":\"autre\",\"raison\":\"Bâtons Gabel, alors que le produit recherché est un gant de ski.\"},{\"index\":12,\"correspondance\":\"autre\",\"raison\":\"Bâtons de randonnée Leki Legacy, alors que le produit recherché est un gant de ski.\"},{\"index\":13,\"correspondance\":\"autre\",\"raison\":\"Bâtons Leki Skysolo, alors que le produit recherché est un gant de ski.\"},{\"index\":14,\"correspondance\":\"autre\",\"raison\":\"Bâtons Leki Makalu, alors que le produit recherché est un gant de ski.\"},{\"index\":15,\"correspondance\":\"autre\",\"raison\":\"Bâton de canne de randonnée Forclaz, alors que le produit recherché est un gant de ski.\"},{\"index\":16,\"correspondance\":\"autre\",\"raison\":\"Bâtons de randonnée à ressorts Bungypump, alors que le produit recherché est un gant de ski.\"},{\"index\":17,\"correspondance\":\"autre\",\"raison\":\"Bâtons de randonnée Fizan, alors que le produit recherché est un gant de ski.\"},{\"index\":18,\"correspondance\":\"autre\",\"raison\":\"Ensemble de bâtons de randonnée Mountain Warehouse, alors que le produit recherché est un gant de ski.\"},{\"index\":19,\"correspondance\":\"autre\",\"raison\":\"Bâton de marche nordique Newfeel, alors que le produit recherché est un gant de ski.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "9206f8f5f66f18866162a9f5": {
+    "resume": "shopping : Leki Sveia Zero GTX femme, gants de ski, taille 7\"",
+    "reponse": {
+      "shopping": []
     }
   }
 }

@@ -1,16 +1,4 @@
 {
-  "e9baccb757f16958135e9015": {
-    "resume": "ia : analyse de l'offre",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"type\": \"marque\", \"marque\": \"Don Papa\", \"produits\": [{\"id\": \"167047\", \"requete\": \"Don Papa Gayuma\", \"description\": \"Don Papa Gayuma rhum 70 cl\", \"bonus\": null}]}"
-          }
-        }
-      ]
-    }
-  },
   "b6aaab298263023d5c28f0dc": {
     "resume": "shopping : Don Papa Gayuma",
     "reponse": {
@@ -234,13 +222,25 @@
       ]
     }
   },
-  "927fdc17f5505deb9b1988e5": {
+  "b6478f33604428861d05ed9d": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Don Papa\", \"produits\": [{\"id\": \"167047\", \"composants\": [{\"requete\": \"Don Papa Gayuma\", \"description\": \"Don Papa Gayuma rhum 40% vol, 70 cl\", \"quantite\": 1, \"unite\": \"bouteille\"}], \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "9d863ff90d6c0e60d2eb1457": {
     "resume": "ia : jugement même produit",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Don Papa Gayuma ; le titre ne précise pas la contenance, ce qui est acceptable.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Don Papa Gayuma, sans mention de contenance.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Don Papa Gayuma, 70 cl, rhum : correspondance exacte.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Coffret cadeau « Stormy Papa » : il s'agit d'un autre produit, pas du Gayuma.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Le titre annonce « Don Papa Rhum + cachaça », sans Gayuma, et laisse douter d'un autre produit ou d'un lot.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Même libellé « Don Papa Rhum + cachaça » sans Gayuma, avec un prix très différent : doute sur le produit.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de l'édition « Eternal Spring In Sugarlandia », une autre expression de Don Papa.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Don Papa Baroko est une autre expression de la gamme, pas le Gayuma.\"}]}"
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même produit Don Papa Gayuma, le titre ne précise pas le volume mais nomme le même modèle.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même produit Don Papa Gayuma chez Manor, titre abrégé mais modèle identique.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Don Papa Gayuma en 70 cl, même modèle et même contenance.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Coffret cadeau « Stormy Papa » : il s'agit d'un ensemble ou d'un autre produit, pas du Gayuma seul.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Le titre « Don Parpa Rhum + cachaça » ne nomme pas le Gayuma et le prix suggère un autre produit ou un lot, doute.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"« Rhum + cachaça » indique un lot ou un coffret, et le titre ne nomme pas le Gayuma.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Édition « Eternal Spring In Sugarlandia » avec « GB » (probablement un coffret ou étui), édition spéciale différente du Gayuma.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Il s'agit du Don Papa Baroko, une autre expression de la gamme et non le Gayuma.\"}]}"
           }
         }
       ]

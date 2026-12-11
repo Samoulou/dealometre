@@ -1,1 +1,20 @@
-{}
+{
+  "fc3cdcd4c5ec59f8fdde6a22": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"genre\": \"hotel\", \"etablissement\": \"Six Senses Crans-Montana\", \"requete\": \"Six Senses Crans-Montana hôtel site officiel Crans-Montana\", \"prestations\": [{\"produit\": \"169943\", \"variante\": \"f396e941-1b11-4930-a5d0-944e82a71796\", \"elements\": [{\"libelle\": \"Chambre Terrace Room\", \"quantite\": 1, \"unite\": \"nuit\", \"valeur\": null}, {\"libelle\": \"Petit-déjeuner buffet au restaurant principal\", \"quantite\": 2, \"unite\": \"personne\", \"valeur\": null}, {\"libelle\": \"Crédit à utiliser au restaurant ou au spa (non fractionnable)\", \"quantite\": 1, \"unite\": \"forfait\", \"valeur\": 180}]}]}"
+          }
+        }
+      ]
+    }
+  },
+  "4048905a7172e4ec1222685e": {
+    "resume": "shopping : Six Senses Crans-Montana hôtel site officiel Crans-Montana",
+    "reponse": {
+      "shopping": []
+    }
+  }
+}

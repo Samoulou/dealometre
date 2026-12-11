@@ -1,16 +1,4 @@
 {
-  "64903810500aec9009fa3150": {
-    "resume": "ia : analyse de l'offre",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"type\": \"producteur\", \"marque\": \"Castello di Cacchiano\", \"produits\": [{\"id\": \"171399\", \"requete\": \"Cacchiano Chianti Classico Riserva\", \"description\": \"Castello di Cacchiano Chianti Classico Riserva DOCG 2020\", \"bonus\": null}]}"
-          }
-        }
-      ]
-    }
-  },
   "3dc71f11aeb9a762553acd98": {
     "resume": "shopping : Cacchiano Chianti Classico Riserva",
     "reponse": {
@@ -242,6 +230,24 @@
           }
         }
       ]
+    }
+  },
+  "8182c26d178ebc221abbb6eb": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\":\"producteur\",\"marque\":null,\"produits\":[{\"id\":\"171399\",\"composants\":[{\"requete\":\"Cacchiano Chianti Classico Riserva\",\"description\":\"Castello di Cacchiano Chianti Classico Riserva DOCG 2020\",\"quantite\":3,\"unite\":\"bouteille\"}],\"bonus\":null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "5a6a11f8c04fdc586eb4d631": {
+    "resume": "shopping : Castello di Cacchiano Chianti Classico Riserva DOCG 2020",
+    "reponse": {
+      "shopping": []
     }
   }
 }

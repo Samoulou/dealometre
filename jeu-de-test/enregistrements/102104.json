@@ -1,387 +1,772 @@
 {
-  "8b824fc100afd9e9c7c46e8e": {
+  "97ec8a36eb1cc68378856133": {
     "resume": "ia : analyse de l'offre",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"type\": \"producteur\", \"marque\": \"Obrecht\", \"produits\": [{\"id\": \"172481\", \"requete\": \"Obrecht Trocla Nera 2024\", \"description\": \"Obrecht Trocla Nera 2024, 75 cl\", \"bonus\": null}, {\"id\": \"172482\", \"requete\": \"Obrecht Monolith 2024\", \"description\": \"Obrecht Monolith 2024, 75 cl\", \"bonus\": null}, {\"id\": \"172484\", \"requete\": \"Obrecht Monolith 2024\", \"description\": \"Obrecht Monolith 2024, magnum 150 cl\", \"bonus\": null}]}"
+            "content": "{\"type\": \"producteur\", \"marque\": null, \"produits\": [{\"id\": \"172481\", \"composants\": [{\"requete\": \"Obrecht Trocla Nera\", \"description\": \"Obrecht Trocla Nera 2024 75cl\", \"quantite\": 3, \"unite\": \"bouteille\"}], \"bonus\": null}, {\"id\": \"172482\", \"composants\": [{\"requete\": \"Obrecht Monolith\", \"description\": \"Obrecht Monolith 2024 75cl\", \"quantite\": 2, \"unite\": \"bouteille\"}], \"bonus\": null}, {\"id\": \"172484\", \"composants\": [{\"requete\": \"Obrecht Monolith magnum\", \"description\": \"Obrecht Monolith 2024 150cl\", \"quantite\": 1, \"unite\": \"bouteille\"}], \"bonus\": null}, {\"id\": \"172487\", \"composants\": [{\"requete\": \"Obrecht Trocla Nera\", \"description\": \"Obrecht Trocla Nera 2024 75cl\", \"quantite\": 1, \"unite\": \"bouteille\"}, {\"requete\": \"Obrecht Monolith\", \"description\": \"Obrecht Monolith 2024 75cl\", \"quantite\": 1, \"unite\": \"bouteille\"}], \"bonus\": null}]}"
           }
         }
       ]
     }
   },
-  "c2a2d3ac47ac272ab0c5252d": {
-    "resume": "shopping : Obrecht Trocla Nera 2024",
+  "344fd629848978dd446c8206": {
+    "resume": "shopping : Obrecht Trocla Nera",
     "reponse": {
       "shopping": [
         {
-          "title": "Trocla Nera Pinot Noir 2024 - Obrecht Weingut zur Sonne",
-          "source": "südhang",
-          "price": "74.00 CHF"
+          "title": "Pocket, Fiction, Tous des animaux (Français, Greene Morgan)",
+          "source": "La Bourse aux Livres",
+          "price": "6.26 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:15356023348500439556,gpcid:887094341606448525,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Obrecht Trocla Nera 2024",
-          "source": "Globus.ch",
-          "price": "80.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Trocla+Nera+2024&prds=localAnnotatedOfferId:1,catalogid:7602434574087637296,gpcid:5309453289860214682,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Faut-il bruler la galigai ? - Pierre Combescot - broché",
+          "source": "ChouetteCoop",
+          "price": "3.71 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:7315155191439696180,gpcid:7590519472739204551,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Trocla Nera Pinot Noir 2024 - Obrecht Weingut zur Sonne",
-          "source": "südhang",
-          "price": "35.00 CHF"
+          "title": "Abdellah Taïa Debout dans tes rêves",
+          "source": "Amazon.fr",
+          "price": "19.52 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:5047216131375434681,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Obrecht Pinot Noir Trocla Nera 2024 Graubünden AOC BIO 13° 75cl",
-          "source": "ullrich.ch",
-          "price": "39.00 CHF"
+          "title": "100 créations culinaires inspirées par la terre et le vivant - Sulpice",
+          "source": "Amazon.fr",
+          "price": "42.66 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:6303354906439455742,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Trocla Nera MG",
-          "source": "Uvarara SA",
-          "price": "64.00 CHF"
+          "title": "P'tit Loup a peur du noir - P'tit Loup de Orianne Lallemand, Eléonore Thuillier",
+          "source": "Amazon.fr",
+          "price": "5.57 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:310479667578142506,gpcid:7664972280321266359,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Trocla Nera",
-          "source": "Uvarara SA",
-          "price": "32.00 CHF"
+          "title": "L'Africain - Jean-Marie Gustave Le Clézio - broché",
+          "source": "ChouetteCoop",
+          "price": "2.96 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:5915843607385745658,gpcid:2425303615597328335,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Trocla Nera",
-          "source": "Uvarara SA",
-          "price": "32.00 CHF"
+          "title": "Thérapie - Fitzek, Sebastian",
+          "source": "Amazon.fr",
+          "price": "8.27 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:4987452770144867118,gpcid:6964708663179426382,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Trocla Nera Year 2024",
-          "source": "Globus.ch",
-          "price": "80.00 CHF"
+          "title": "Enfermée : Inside out",
+          "source": "La Bourse aux Livres",
+          "price": "3.97 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:5370298827120146708,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Trocla Nera millesime 2024",
-          "source": "Globus.ch",
-          "price": "80.00 CHF"
+          "title": "Le Petit Sauvage - Alexandre Jardin - broché",
+          "source": "ChouetteCoop",
+          "price": "1.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:12489515892463227395,gpcid:3093320998396808693,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Trocla Nera Pinot Noir AOC 2021 150 cl",
-          "source": "Pimus sàrl",
-          "price": "35.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Trocla+Nera+2024&prds=localAnnotatedOfferId:1,catalogid:6503669618082256435,gpcid:13499883234800644313,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Immersion : Rencontre des mondes atlantique et pacifique - Artaud",
+          "source": "La Bourse aux Livres",
+          "price": "16.59 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:12371850162698595198,gpcid:15205227380470482766,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Vin suisse | Trocla Nera | Weingut Obrecht",
-          "source": "SwissGrapes",
-          "price": "47.00 CHF"
+          "title": "Karen Swan Natale sotto la neve di Copenaghen",
+          "source": "Amazon.it",
+          "price": "11.39 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:8964983514009297970,gpcid:1464073297733032345,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Trocla Nera Pinot Noir 2023 - Obrecht Weingut zur Sonne",
-          "source": "südhang",
-          "price": "74.00 CHF"
+          "title": "Béguin secret et renouveau par Anyta Sunday - Livre Romance Contemporaine",
+          "source": "Les éditions Bookmark",
+          "price": "17.66 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:16705598860108322044,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Trocla Nera Pinot Noir 150cl 2023 - Weingut Obrecht",
-          "source": "Berthaudin SA",
-          "price": "75.00 CHF"
+          "title": "Les Frères Hayes - Tome 2 : Too Wrong",
+          "source": "Amazon.fr",
+          "price": "18.54 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:9187134019880859134,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Trocla Nera Pinot Noir 75cl 2023 - Weingut Obrecht",
-          "source": "Berthaudin SA",
-          "price": "35.00 CHF"
+          "title": "Les dinosaures à la loupe",
+          "source": "ChouetteCoop",
+          "price": "2.96 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:3212485798864390830,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Trocla Nera Year 2023",
-          "source": "Globus.ch",
-          "price": "38.00 CHF"
+          "title": "Ruy Blas - Victor Hugo - Poche",
+          "source": "ChouetteCoop",
+          "price": "1.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:1653513286156879486,gpcid:15206942012390691629,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Pinot Noir \"Trocla Nera\" Bio AOC",
-          "source": "Martel Weinwelt",
-          "price": "78.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Trocla+Nera+2024&prds=localAnnotatedOfferId:1,catalogid:10125914671567214606,gpcid:5448766233655110633,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Le petit Lord - Frances Hodgson Burnett - Livre",
+          "source": "ChouetteCoop",
+          "price": "14.86 CHF"
         },
         {
-          "title": "Trocla Nera Pinot Noir 2023 - 150 cl",
-          "source": "Martel Weinwelt",
-          "price": "74.00 CHF"
+          "title": "Comment notre monde est devenu chrétien - Baslez",
+          "source": "La Bourse aux Livres",
+          "price": "8.22 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:12544716677607208915,gpcid:13887570038788372934,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Pinot Noir \"Trocla Nera\" Bio AOC",
-          "source": "Martel Weinwelt",
-          "price": "37.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Trocla+Nera+2024&prds=localAnnotatedOfferId:1,catalogid:10125914671567214606,gpcid:5448766233655110633,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "La perra (Hispánica)",
+          "source": "Amazon.de",
+          "price": "23.14 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:12092798371836413051,gpcid:6937056403120099858,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Pinot Noir \"Trocla Nera\" Bio AOC",
-          "source": "flaschenpost.ch",
-          "price": "35.95 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Trocla+Nera+2024&prds=localAnnotatedOfferId:1,catalogid:10125914671567214606,gpcid:5448766233655110633,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Livre Winnie L'ourson Et Le Jour de La Tempête",
+          "source": "ChouetteCoop",
+          "price": "3.71 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:12881194587673307649,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "El emblema del traidor, Fiction",
+          "source": "Amazon.de",
+          "price": "16.91 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:11635373727725778229,gpcid:14392509744629667411,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Odile Quand les animaux et les végétaux nous inspirent",
+          "source": "La Bourse aux Livres",
+          "price": "4.97 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:16191024878745997564,gpcid:10179547499595705019,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Petite mère - Henriette Bernier - Livre",
+          "source": "ChouetteCoop",
+          "price": "4.45 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:13958510116129040193,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Un seul amour",
+          "source": "La Bourse aux Livres",
+          "price": "3.60 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:7627035105062656856,gpcid:18308876853225628264,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Le roman de Néfertiti",
+          "source": "ChouetteCoop",
+          "price": "1.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:3535962855032308683,gpcid:17955965301733117355,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "La 6e. Tout pour réussir son année - Charlotte Grossetête - broché",
+          "source": "La Bourse aux Livres",
+          "price": "2.74 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:15191150941706030727,gpcid:10588336508305702588,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Choses que je croyais perdues - Mélois, Clémentine",
+          "source": "Amazon.de",
+          "price": "24.02 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:2858636527990853219,gpcid:581102258471509096,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Proche, Fiction, Un été 79 (Français, Blondel Jean-Philippe)",
+          "source": "Fnac.ch",
+          "price": "12.60 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:3273791709390544477,gpcid:15023816401253659769,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Georges Brassens Et L'Effet de Vie : Les Secrets de La Jouvence Esthétique",
+          "source": "Amazon.fr",
+          "price": "14.86 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:2037029726439152372,gpcid:16467371411383808803,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Trilogía Wallace D. Wattles",
+          "source": "Amazon.de",
+          "price": "13.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:10949332219320994651,gpcid:631550217048316929,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Les prénoms épicènes, Amélie Nothomb",
+          "source": "fairplace",
+          "price": "28.53 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:1020987672790006848,gpcid:17810784378311404863,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Le pamplemousse",
+          "source": "ChouetteCoop",
+          "price": "3.71 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:17084113078297818747,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Le rendez-vous des atypiques, Amélie Grataloup",
+          "source": "Amazon.fr",
+          "price": "13.94 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:5770639873983851307,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ya casi no me acuerdo",
+          "source": "Amazon.de",
+          "price": "19.78 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:12386656639894459702,gpcid:8089481367503622054,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "La Fille qui n'aimait pas Noël - Zoe Brisby - broché",
+          "source": "Amazon.fr",
+          "price": "17.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:7320737520085474665,gpcid:5762952691095019269,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Assouline Hamptons Private",
+          "source": "Blush Concept Store",
+          "price": "97.59 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:16762309753430722953,gpcid:3703885677770982090,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Nils Hazard chasseur d'énigmes : La dame qui tue",
+          "source": "La Bourse aux Livres",
+          "price": "2.74 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:17301531018328818135,gpcid:3223368567744946570,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "NEED",
+          "source": "La Bourse aux Livres",
+          "price": "3.76 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:8182786911578929673,gpcid:11318375146381682179,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Les Fantômes de Versailles",
+          "source": "La Bourse aux Livres",
+          "price": "4.51 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:8280508023919002266,gpcid:1664263136387418634,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Le Grand Nulle Part de James Ellroy",
+          "source": "ChouetteCoop",
+          "price": "5.05 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:17118517622251256170,gpcid:17929119051558872164,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Comme des étoiles – Franca Henriette Coray",
+          "source": "BLFStore",
+          "price": "18.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Nera+Trocla+Obrecht&prds=localAnnotatedOfferId:1,catalogid:6931643664835745494,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         }
       ]
     }
   },
-  "240715ca79d8e79665967da6": {
-    "resume": "ia : jugement même produit",
+  "e50e9f9501652347a58f38b0": {
+    "resume": "shopping : Obrecht Trocla Nera 2024 75cl",
     "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même vin, même millésime 2024 et même contenance de 75 cl chez Globus.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Obrecht Trocla Nera 2024 75 cl, même vin et même millésime (la mention bio ne change pas le modèle).\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"« Trocla Nera Year 2024 » désigne le même vin et le même millésime, le nom du domaine est simplement omis.\"}, {\"index\": 3, \"correspondance\": \"meme\", \"raison\": \"« Trocla Nera millesime 2024 » correspond au même vin et au même millésime, avec un titre abrégé.\"}, {\"index\": 4, \"correspondance\": \"proche\", \"raison\": \"Même vin mais millésime 2023, donc une génération voisine plutôt que le 2024 recherché.\"}, {\"index\": 5, \"correspondance\": \"proche\", \"raison\": \"Même vin Trocla Nera, mais le millésime et la contenance ne sont pas indiqués, donc impossible de confirmer le 2024 ; dans le doute, on reste prudent.\"}]}"
-          }
-        }
-      ]
+      "shopping": []
     }
   },
-  "80278c2b5cef942c835abb82": {
-    "resume": "shopping : Obrecht Monolith 2024",
+  "a2590ba6837b85032221cbf2": {
+    "resume": "shopping : Obrecht Monolith",
     "reponse": {
       "shopping": [
-        {
-          "title": "Monolith 2024 - Weingut Obrecht",
-          "source": "World Web Wines",
-          "price": "62.00 CHF"
-        },
-        {
-          "title": "Monolith 2024 - Weingut Obrecht (magnum, 1.5 L)",
-          "source": "World Web Wines",
-          "price": "129.00 CHF"
-        },
-        {
-          "title": "Monolith 2024 - Weingut Obrecht",
-          "source": "World Web Wines",
-          "price": "62.00 CHF"
-        },
-        {
-          "title": "Monolith",
-          "source": "Uvarara SA",
-          "price": "60.00 CHF"
-        },
-        {
-          "title": "Monolith 2024 - Weingut Obrecht (magnum, 1.5 L)",
-          "source": "World Web Wines",
-          "price": "129.00 CHF"
-        },
-        {
-          "title": "Obrecht Pinot Noir Monolith 2024 Graubünden AOC BIO 13° 1.5l",
-          "source": "ullrich.ch",
-          "price": "150.80 CHF"
-        },
-        {
-          "title": "Obrecht Pinot Noir Monolith 2024 Graubünden AOC BIO 13° 75cl",
-          "source": "ullrich.ch",
-          "price": "63.00 CHF"
-        },
-        {
-          "title": "Obrecht/Weingut zur Sonne Monolith Pinot Noir Graubünden - 2024 - Suisse",
-          "source": "flaschenpost.ch",
-          "price": "61.95 CHF"
-        },
-        {
-          "title": "Obrecht/Weingut zur Sonne Monolith Pinot Noir Graubünden - 2024 - Svizzera",
-          "source": "flaschenpost.ch",
-          "price": "61.95 CHF"
-        },
-        {
-          "title": "Obrecht/Weingut zur Sonne Monolith Pinot Noir Graubünden - 2024 - Switzerland",
-          "source": "flaschenpost.ch",
-          "price": "61.95 CHF"
-        },
-        {
-          "title": "Monolith",
-          "source": "Uvarara SA",
-          "price": "60.00 CHF"
-        },
-        {
-          "title": "Monolith Pinot Noir 2024 - 150 cl",
-          "source": "Martel Weinwelt",
-          "price": "130.00 CHF"
-        },
         {
           "title": "Geberit Monolith module sanitaire pour WC suspendu",
           "source": "Megabad.com",
-          "price": "892.26 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:16126347316740782710,gpcid:17398825346146729801,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Geberit Monolith module sanitaire pour WC suspendu",
-          "source": "Edles Bad",
-          "price": "1'288.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:3181860343361366959,gpcid:5509772916531446352,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Geberit Monolith module sanitaire pour WC suspendu",
-          "source": "Sanitärhandel Ing. Smuk",
-          "price": "1'874.88 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:16126347316740782710,gpcid:17398825346146729801,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Geberit Monolith Plus module sanitaire pour WC suspendu 114cm 131.231",
-          "source": "Sanitärprofi",
-          "price": "3'368.31 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:10842910579694802969,gpcid:17317689547296117794,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Geberit Monolith Plus module sanitaire pour WC au sol",
-          "source": "Edles Bad",
-          "price": "1'363.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:5762526835836076329,gpcid:25116526456808037,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "price": "910.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:12419200359593172571,gpcid:5509772916531446352,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
           "title": "Geberit Monolith module sanitaire pour WC suspendu",
           "source": "Rockyshop",
-          "price": "831.09 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:3181860343361366959,gpcid:5509772916531446352,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "price": "746.04 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:12419200359593172571,gpcid:5509772916531446352,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Geberit Monolith Plus module sanitaire pour cuvette suspendue",
-          "source": "Sanitärprofi",
-          "price": "3'368.31 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:6327295845426204395,gpcid:17856336221479363115,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Geberit Monolith Plus module sanitaire pour WC suspendu 114cm 131.231",
+          "source": "Megabad.com",
+          "price": "1'579.13 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:10842910579694802969,gpcid:17317689547296117794,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Geberit Module sanitaire Monolith pour WC 131.022",
-          "source": "Sanitärhandel Ing. Smuk",
-          "price": "1'673.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:9130003907671938560,gpcid:2838590633551465054,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Geberit Monolith Plus module sanitaire pour WC suspendu 114cm 131.231",
+          "source": "SHK Vertriebsgesellschaft mbH",
+          "price": "1'355.53 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:10842910579694802969,gpcid:17317689547296117794,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Geberit Module sanitaire Monolith pour WC 131.022",
-          "source": "Sanitärhandel Ing. Smuk",
-          "price": "1'285.98 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:9130003907671938560,gpcid:2838590633551465054,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Geberit Module sanitaire Monolith Plus pour WC 131222005",
+          "source": "Rockyshop",
+          "price": "1'781.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:7228541090261481143,gpcid:2856313896898758985,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Geberit Monolith Plus module sanitaire pour cuvette suspendue",
-          "source": "Sanitärprofi",
-          "price": "3'368.31 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:6327295845426204395,gpcid:17856336221479363115,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Geberit Monolith Plus module sanitaire pour WC suspendu",
-          "source": "raleo.de",
-          "price": "2'113.56 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:4175731719448299569,gpcid:18060543349521733754,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Geberit Module sanitaire Monolith pour WC 131.022",
+          "title": "131.021 MONOLITH WC-Modul für Wand-WC, Steinzeug Betonoptik",
           "source": "nettobadshop.ch",
-          "price": "1'590.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:9130003907671938560,gpcid:2838590633551465054,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "price": "2'354.50 CHF"
+        },
+        {
+          "title": "Geberit Monolith Module sanitaire pour cuvette suspendue 131.031.jk.5",
+          "source": "Megabad.com",
+          "price": "938.73 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:1761878984814723210,gpcid:12131192850467424404,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geberit Monolith module sanitaire pour WC suspendu",
+          "source": "Swiss-VFG",
+          "price": "689.89 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:12419200359593172571,gpcid:5509772916531446352,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
           "title": "Geberit Monolith Plus module sanitaire pour WC suspendu",
           "source": "Megabad.com",
           "price": "2'183.27 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:4175731719448299569,gpcid:18060543349521733754,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:17846600384220955412,gpcid:18060543349521733754,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "MONOLITH PLUS WC-Modul 101 für Wand-WC, kundenindividuell",
-          "source": "nettobadshop.ch",
-          "price": "2'562.00 CHF"
+          "title": "monolith Rock L1 XL Grigio Oristano, Speicherofen",
+          "source": "glutform.ch",
+          "price": "8'695.00 CHF"
+        },
+        {
+          "title": "Geberit, Réservoir de chasse d'eau, 131.031.JL.5",
+          "source": "Megabad.com",
+          "price": "901.55 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:6985823494175893050,gpcid:7482272730429274507,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geberit Monolith Sanitärmodul für Wand-WC",
+          "source": "Sanigroup",
+          "price": "669.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:1457668944993891249,gpcid:753024011106819208,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geberit Monolith Sanitärmodul für Wand-WC",
+          "source": "Sanigroup",
+          "price": "589.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:551129505355337479,gpcid:17616139760128848122,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geberit Module sanitaire Monolith Plus pour WC 131222005",
+          "source": "Rockyshop",
+          "price": "1'781.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:7228541090261481143,gpcid:2856313896898758985,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
           "title": "Geberit Monolith Plus module sanitaire pour WC suspendu",
-          "source": "Sanitärprofi",
-          "price": "3'690.64 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:4175731719448299569,gpcid:18060543349521733754,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "source": "Megabad.com",
+          "price": "2'025.26 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:17846600384220955412,gpcid:18060543349521733754,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "131.002 MONOLITH WC-Modul für Stand-WC, Steinzeug Betonoptik",
+          "title": "Geberit Monolith module sanitaire pour WC suspendu",
+          "source": "Megabad.com",
+          "price": "892.26 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:16126347316740782710,gpcid:17398825346146729801,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "131.021 MONOLITH WC-Modul für Wand-WC, Glas sand-grau",
           "source": "nettobadshop.ch",
-          "price": "2'354.50 CHF"
+          "price": "1'816.00 CHF"
+        },
+        {
+          "title": "Geberit Monolith Plus Sanitärmodul für Wand-WC",
+          "source": "nettobadshop.ch",
+          "price": "2'063.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:8620192286783187313,gpcid:8028710469849194190,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
           "title": "Geberit Monolith Plus module sanitaire pour cuvette suspendue",
-          "source": "Edles Bad",
-          "price": "2'668.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:6327295845426204395,gpcid:17856336221479363115,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "source": "nettobadshop.ch",
+          "price": "3'330.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:6327295845426204395,gpcid:17856336221479363115,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Geberit Panneau sanitaire Monolith pour WC suspendu",
-          "source": "HLK Shop",
-          "price": "1'181.42 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:14210127889602284894,gpcid:1364262079044273623,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Geberit Module sanitaire Monolith pour WC mural",
+          "source": "Swiss-VFG",
+          "price": "697.89 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:18048852232187813084,gpcid:3934870593090872042,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Microsoft Office 2024 Professional Plus",
-          "source": "Lichtauf.Computer",
-          "price": "204.47 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:12362346247279169585,gpcid:2065604260141592131,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Geberit Module sanitaire Monolith Plus pour WC 131222005",
+          "source": "Rockyshop",
+          "price": "1'781.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:7228541090261481143,gpcid:2856313896898758985,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Microsoft Office 2024 Professional Plus - Sofort-Download - Product Key - Blitzversand | Vollversion-Software.de",
-          "source": "Vollversion-Software.de",
-          "price": "26.94 CHF"
+          "title": "Geberit 131",
+          "source": "nettobadshop.ch",
+          "price": "1'982.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:12283583730508599547,gpcid:2503953075995908942,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Geberit Module sanitaire Monolith pour WC au sol",
-          "source": "Sanitärhandel Ing. Smuk",
-          "price": "1'285.98 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:18052720387307151989,gpcid:5990720760265987425,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Microsoft Office 2021 Professionnel Clé licence à télécharger",
-          "source": "Softload",
-          "price": "9.25 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:10375484246427046320,gpcid:759884089664805763,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Geberit Monolith module sanitaire pour WC au sol",
-          "source": "Edles Bad",
-          "price": "1'259.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:10415233975683482335,gpcid:4531915913043947606,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Geberit Monolith module sanitaire pour WC suspendu, H:101cm",
+          "source": "Swiss-VFG",
+          "price": "1'597.55 CHF"
         },
         {
           "title": "Geberit Monolith Plus module sanitaire pour WC au sol",
-          "source": "Sanitärhandel Ing. Smuk",
-          "price": "3'368.31 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:5762526835836076329,gpcid:25116526456808037,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "source": "Megabad.com",
+          "price": "2'025.26 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:15480367716892097533,gpcid:25116526456808037,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Vin suisse | Monolith | Weingut Obrecht",
-          "source": "SwissGrapes",
-          "price": "83.00 CHF"
+          "title": "Geberit Monolith module sanitaire pour WC suspendu, H:101cm, Menthe",
+          "source": "Swiss-VFG",
+          "price": "602.05 CHF"
         },
         {
-          "title": "Monolith Pinot Noir 2023 - 150 cl",
-          "source": "Martel Weinwelt",
-          "price": "130.00 CHF"
+          "title": "Geberit Monolith Plus module sanitaire pour WC suspendu",
+          "source": "Megabad.com",
+          "price": "2'183.27 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:17846600384220955412,gpcid:18060543349521733754,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Pinot Noir \"Monolith\" Bio AOC",
-          "source": "ullrich.ch",
-          "price": "150.80 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:13615486157555884684,gpcid:1902268009797781662,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Habillage frontal Geberit pour le module sanitaire Monolith WC suspendu 242.530.td.1",
+          "source": "SHK Vertriebsgesellschaft mbH",
+          "price": "131.96 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:2644207508196232397,gpcid:11393345191364675070,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Pinot Noir \"Monolith\" Bio AOC",
-          "source": "Smith & Smith Wine Company",
-          "price": "135.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+2024&prds=localAnnotatedOfferId:1,catalogid:13615486157555884684,gpcid:1902268009797781662,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Geberit Monolith module sanitaire pour WC suspendu, H:101cm, Lava",
+          "source": "Swiss-VFG",
+          "price": "784.76 CHF"
+        },
+        {
+          "title": "Geberit panneau en verre pour Monolith 242662sj1",
+          "source": "SHK Vertriebsgesellschaft mbH",
+          "price": "131.96 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:9942493479959604348,gpcid:5829938558697801469,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geberit Monolith module sanitaire pour WC suspendu",
+          "source": "Megabad.com",
+          "price": "910.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:12419200359593172571,gpcid:5509772916531446352,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geberit Monolith Module sanitaire pour cuvette suspendue 131.031.jk.5",
+          "source": "Rockyshop",
+          "price": "835.68 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:1761878984814723210,gpcid:12131192850467424404,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geberit Monolith Plus module sanitaire pour WC suspendu 114cm 131.231",
+          "source": "SHK Vertriebsgesellschaft mbH",
+          "price": "1'355.53 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:10842910579694802969,gpcid:17317689547296117794,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geberit Monolith module sanitaire pour WC au sol",
+          "source": "Megabad.com",
+          "price": "910.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:5870698997955502567,gpcid:4531915913043947606,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geberit Monolith module sanitaire pour WC suspendu",
+          "source": "Megabad.com",
+          "price": "817.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:12419200359593172571,gpcid:5509772916531446352,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geberit 131",
+          "source": "Megabad.com",
+          "price": "985.11 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:12283583730508599547,gpcid:2503953075995908942,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "GEBERIT Monolith Plus sanitary module for wall-hung toilet 114cm, stoneware concrete look/aluminium Stoneware slate look / Aluminum black chrome /",
+          "source": "emmenbaum.ch",
+          "price": "2'188.60 CHF"
+        },
+        {
+          "title": "Geberit 131.002.jv.5",
+          "source": "nettobadshop.ch",
+          "price": "1'757.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+Monolith+*&prds=localAnnotatedOfferId:1,catalogid:9646991111960109886,gpcid:5832957107238796593,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "GEBERIT Monolith Plus sanitary module for wall-hung toilet 114cm, stoneware concrete look/aluminium Stoneware slate look / Aluminum black chrome /",
+          "source": "emmenbaum.ch",
+          "price": "2'306.95 CHF"
+        },
+        {
+          "title": "131.202 MONOLITH PLUS WC-Modul für Stand-WC, Steinzeug Betonoptik",
+          "source": "nettobadshop.ch",
+          "price": "3'394.50 CHF"
+        },
+        {
+          "title": "MONOLITH PLUS WC-Modul 101 für Wand-WC, Steinzeug Betonoptik",
+          "source": "nettobadshop.ch",
+          "price": "4'337.00 CHF"
         }
       ]
     }
   },
-  "7cb3e5d33bf300d467209d1a": {
+  "990a5fca4561e3d825808ec6": {
     "resume": "ia : jugement même produit",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"proche\", \"raison\": \"Même vin et même millésime, mais en 1,5 l au lieu de 75 cl (autre contenance).\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même cuvée, même millésime 2024 et même contenance de 75 cl.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Même Pinot Noir Monolith 2024 du Weingut zur Sonne ; la contenance n'est pas indiquée mais le prix correspond à une bouteille de 75 cl.\"}, {\"index\": 3, \"correspondance\": \"meme\", \"raison\": \"Même Pinot Noir Monolith 2024 du Weingut zur Sonne, titre en italien ; contenance non indiquée, prix identique à 75 cl.\"}, {\"index\": 4, \"correspondance\": \"meme\", \"raison\": \"Même Pinot Noir Monolith 2024 du Weingut zur Sonne, titre en anglais ; contenance non indiquée, prix identique à 75 cl.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Module sanitaire Geberit pour WC, produit sans rapport avec le vin.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Module WC Monolith Plus pour toilettes murales, sans rapport avec le vin.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Module WC Monolith pour WC sur pied, sans rapport avec le vin.\"}, {\"index\": 8, \"correspondance\": \"proche\", \"raison\": \"Même vin Monolith Pinot Noir Bio AOC, millésime non indiqué ; le prix de 150.8 CHF correspond au format 1,5 l, donc autre contenance.\"}]}"
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"autre\",\"raison\":\"Module WC Geberit Monolith pour sanitaire, sans lien avec une bouteille de vin Obrecht Monolith 2024 75cl.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"Poêle de chauffage à accumulation Rock, produit totalement différent du vin Obrecht Monolith.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Module WC Geberit Monolith en verre pour sanitaire, sans rapport avec un vin.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Module sanitaire Geberit Monolith Plus pour WC suspendu, sans rapport avec un vin.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Module sanitaire Geberit Monolith Plus pour WC suspendu, sans rapport avec un vin.\"},{\"index\":5,\"correspondance\":\"autre\",\"raison\":\"Référence Geberit 131 désignant un élément sanitaire, sans rapport avec un vin.\"},{\"index\":6,\"correspondance\":\"autre\",\"raison\":\"Module sanitaire Geberit Monolith Plus pour WC suspendu, sans rapport avec un vin.\"},{\"index\":7,\"correspondance\":\"autre\",\"raison\":\"Référence Geberit 131.002 désignant un élément sanitaire, sans rapport avec un vin.\"},{\"index\":8,\"correspondance\":\"autre\",\"raison\":\"Module sanitaire Geberit Monolith Plus pour WC suspendu, sans rapport avec un vin.\"},{\"index\":9,\"correspondance\":\"autre\",\"raison\":\"Module WC Geberit Monolith Plus pour WC sur pied, sans rapport avec un vin.\"},{\"index\":10,\"correspondance\":\"autre\",\"raison\":\"Module WC Geberit Monolith Plus pour WC suspendu, sans rapport avec un vin.\"}]}"
           }
         }
       ]
     }
   },
-  "491efae2defbf9478f2e0dc0": {
+  "025f5b9854dda2a83e3db506": {
+    "resume": "shopping : Obrecht Monolith 2024 75cl",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "4da3c7de82416f8e1e3b0bf7": {
+    "resume": "shopping : Obrecht Monolith magnum",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "La Vinyeta Sols 2010 (0.5 L)",
+          "source": "Hispavinus.de",
+          "price": "19.56 CHF"
+        },
+        {
+          "title": "Côte-Rôtie Viallière Clusel-Roch 2015",
+          "source": "iDealwine",
+          "price": "184.96 CHF"
+        },
+        {
+          "title": "Cascina Luisin Barbaresco Rabaja 2021",
+          "source": "Divo",
+          "price": "39.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:16116393676804264478,gpcid:13568365891996667939,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Monthélie 1er Cru Les Duresses",
+          "source": "iDealwine",
+          "price": "69.71 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:14167576880340128830,gpcid:6565648378021462629,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bastianich Vespa Bianco",
+          "source": "coop.ch",
+          "price": "36.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:4634855550929418139,gpcid:679773685840785706,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Château Pontet-Canet Pauillac 5eme Cru Classé",
+          "source": "cavissima.ch",
+          "price": "1'620.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:3539359300576643723,gpcid:10033826103565796363,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Feudi Bizantini Passofino Rosato Terre di Chieti IGT 2023 0,75 l",
+          "source": "by Vinello.ch",
+          "price": "123.75 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:13540310631538735598,gpcid:6815676024494793639,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cool Baby Lamont White 2024 - Vignobles Lamont - Vin de Pays de L'atlantique",
+          "source": "thewineilove.com",
+          "price": "9.29 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:11912428976021896767,gpcid:16304373018395519497,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vinha de Reis Vinha de Reis Blanc 2020",
+          "source": "Uncork Wines - Garrafeira Online",
+          "price": "11.59 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:11795171128708714091,gpcid:14546056544011838781,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Frescobaldi Castelgiocondo Brunello di Montalcino DOCG",
+          "source": "Globus.ch",
+          "price": "55.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:7213628433586301113,gpcid:3721685779193554193,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cuentaviñas Septeno 2023",
+          "source": "Decantalo.ch",
+          "price": "82.99 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:17486799241454247905,gpcid:10046474957828550271,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "João Portugal Ramos Loureiro 2021",
+          "source": "Wine & Stuff",
+          "price": "5.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:270891180366875501,gpcid:10004718787376047220,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kalkstein Chardonnay Weingut Winter",
+          "source": "by Vinello.ch",
+          "price": "17.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:17990441236512945331,gpcid:5517864152553336714,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Small Hill Red Weingut Leo Hillinger",
+          "source": "thewineilove.com",
+          "price": "10.09 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:4005104127689240719,gpcid:9971311158718973746,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vin de France Blanc \"Vain de Ru",
+          "source": "iDealwine",
+          "price": "13.94 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:10188992245301601561,gpcid:10814267098195480999,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "HeusSS Tinto 2025 75cl",
+          "source": "Hispavinus.de",
+          "price": "7.62 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:10528785753099040261,gpcid:8406855530001018253,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Chanson les vergelesses 2018",
+          "source": "Wineswan Club",
+          "price": "30.21 CHF"
+        },
+        {
+          "title": "Brunello di Montalcino Riserva DOCG 2015 - Biondi-Santi",
+          "source": "Tannico.ch",
+          "price": "509.00 CHF"
+        },
+        {
+          "title": "Cuvee Evidence Sauvignon White 2025 La Belle Pierre",
+          "source": "thewineilove.com",
+          "price": "6.97 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:5671128513526715258,gpcid:2313763329098711539,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cuvée Pourpre - Vin rouge du Valais | Vinnà réva",
+          "source": "La grappe",
+          "price": "174.00 CHF"
+        },
+        {
+          "title": "VANZINI Pinot Nero Spumante TEUCRO",
+          "source": "Wine Shop IT",
+          "price": "12.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:14705095750587073164,gpcid:7033186075659157443,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Wine Witch Blanc 2025, Les Grandes Serres - Vin Nature",
+          "source": "Culinaries",
+          "price": "13.12 CHF"
+        },
+        {
+          "title": "The Struie Barossa Valley Torbreck Vins rouges",
+          "source": "iDealwine",
+          "price": "44.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:6313318551685498935,gpcid:2804870563913526873,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Basa1t Wein im Stein",
+          "source": "neunweine.ch",
+          "price": "71.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:16307657704638372311,gpcid:439013059664469661,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vitrail Sur L’abbaye White 2023 - Abbaye De Valmagne - Vin De Pays D'oc",
+          "source": "thewineilove.com",
+          "price": "8.37 CHF"
+        },
+        {
+          "title": "Pépin d'ailleurs gamay - jura rouge - domaine kevin bouillet",
+          "source": "Par amour du vin",
+          "price": "19.52 CHF"
+        },
+        {
+          "title": "Coffret Cadeau Château Ferrande AOP Graves Vin Rouge Bordeaux 75cl | Caisse bois 1 bouteille 75cl, AOP Graves, vin rouge, Château Ferrande, Bordeaux,",
+          "source": "Amazon.fr",
+          "price": "18.49 CHF"
+        },
+        {
+          "title": "Comax Ethylix, Casot des Mailloles, Vin Rouge (Marsanne)",
+          "source": "Le Naturiste",
+          "price": "26.00 CHF"
+        },
+        {
+          "title": "Vinos del Atlántico A Portela Mencía Valdeorras 75 cl",
+          "source": "iDealwine",
+          "price": "21.38 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:16750461851625987442,gpcid:11864866230925148612,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Collines Rhodaniennes Kamaka Viognier Graeme & Julie Bott 2023",
+          "source": "iDealwine",
+          "price": "46.47 CHF"
+        },
+        {
+          "title": "Et Mon Vin... Tu L'aimes Mon Vin ? Cuvée Margaux Chatelier",
+          "source": "thewineilove.com",
+          "price": "12.08 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:13622717060586988426,gpcid:9896115955250499534,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Montenisa Blanc de Blancs Marchese Antinori Franciacorta DOCG",
+          "source": "thewineilove.com",
+          "price": "39.67 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:16120331691215920482,gpcid:425741860320099343,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "6x Heida Paien 5 Bercoula SA",
+          "source": "flaschenpost.ch",
+          "price": "149.70 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:10376586148143226419,gpcid:3048042990414358221,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Klein Constantia Klein Constantia Vin de Constance 2015 150cl",
+          "source": "laboutique.bagherawines.com",
+          "price": "360.00 CHF"
+        },
+        {
+          "title": "David & Nadia Elpidios",
+          "source": "Kapweine",
+          "price": "29.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:3438185351522622146,gpcid:1733439566285699488,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Georges Vernay Condrieu Les Terrasses de L'Empire",
+          "source": "Le-meilleur-du-vin",
+          "price": "66.92 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:12714712378695934163,gpcid:3204208779019083677,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ivre De Toi White 2019 - Domaine Orgasmic - Vin De France (rhône)",
+          "source": "thewineilove.com",
+          "price": "10.04 CHF"
+        },
+        {
+          "title": "Valais Fully La Petite Grange Marie-Thérèse Chappaz 2022",
+          "source": "iDealwine",
+          "price": "54.84 CHF"
+        },
+        {
+          "title": "Rosière Chardonnay-Viognier Vin Blanc France",
+          "source": "flaschenpost.ch",
+          "price": "7.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:11895289365470186264,gpcid:11237631837161532300,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sunlodge Dry White wine New Cape Wines",
+          "source": "flaschenpost.ch",
+          "price": "5.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Obrecht+magnum+Monolith&prds=localAnnotatedOfferId:1,catalogid:2508977327663971035,gpcid:1618155188140789362,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "b565a7399aa0a5c81256843e": {
     "resume": "ia : jugement même produit",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"meme\",\"raison\":\"Même vin Obrecht Monolith Pinot Noir 2024 au format 1,5 l, soit le magnum de 150 cl recherché.\"},{\"index\":1,\"correspondance\":\"proche\",\"raison\":\"Même cuvée et même millésime 2024, mais au format 75 cl au lieu du magnum de 150 cl.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Même cuvée 2024, mais la contenance n'est pas indiquée et le prix de 61.95 CHF suggère une bouteille de 75 cl.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Même cuvée 2024, mais la contenance n'est pas indiquée et le prix de 61.95 CHF suggère une bouteille de 75 cl.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Même cuvée 2024, mais la contenance n'est pas indiquée et le prix de 61.95 CHF suggère une bouteille de 75 cl.\"},{\"index\":5,\"correspondance\":\"autre\",\"raison\":\"Module sanitaire Geberit pour WC, sans rapport avec le vin Obrecht.\"},{\"index\":6,\"correspondance\":\"autre\",\"raison\":\"Module WC mural Monolith Plus, sans rapport avec le vin Obrecht.\"},{\"index\":7,\"correspondance\":\"autre\",\"raison\":\"Module WC sur pied en grès, sans rapport avec le vin Obrecht.\"},{\"index\":8,\"correspondance\":\"meme\",\"raison\":\"Pinot Noir Monolith Bio AOC au prix du magnum (150.8 CHF), titre abrégé sans millésime mais nommant le même modèle.\"}]}"
+            "content": "{\"jugements\": [\n{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Bastianich) et autre vin, qui ne correspond pas au Obrecht Monolith.\"},\n{\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Autre marque et autre appellation (Pauillac, Château Pontet-Canet), sans rapport avec l'Obrecht Monolith.\"},\n{\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Feudi Bizantini) et format 0,75 l, alors que le produit est en 150 cl.\"},\n{\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Frescobaldi Castelgiocondo Brunello), sans rapport avec l'Obrecht Monolith.\"},\n{\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Cuentaviñas Septeno), vin différent du Obrecht Monolith.\"},\n{\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Autre marque et autre cépage (Kalkstein Chardonnay, Weingut Winter), sans rapport avec le Monolith.\"},\n{\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Biondi-Santi Brunello di Montalcino Riserva), vin différent du Obrecht Monolith.\"},\n{\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Basa1t Wein im Stein), vin différent du Obrecht Monolith.\"},\n{\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Bercoula) et lot de 6 bouteilles, vin différent du Obrecht Monolith.\"},\n{\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Rosière), vin de France d'entrée de gamme, sans rapport avec le Obrecht Monolith.\"},\n{\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Autre marque (New Cape Wines), vin différent du Obrecht Monolith.\"}\n]}"
           }
         }
       ]
+    }
+  },
+  "18669a6232df1f245e9bb5da": {
+    "resume": "shopping : Obrecht Monolith 2024 150cl",
+    "reponse": {
+      "shopping": []
     }
   }
 }

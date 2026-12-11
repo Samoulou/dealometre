@@ -1,378 +1,540 @@
 {
-  "82347e715eb58546716b9fcf": {
+  "bee616e2ebaa63d5fc8da1d8": {
     "resume": "ia : analyse de l'offre",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"type\": \"marque\", \"marque\": \"Quiksilver / Roxy\", \"produits\": [{\"id\": \"157404\", \"requete\": \"Quiksilver Smoke Trail\", \"description\": \"Quiksilver Smoke Trail Cord, chemise homme en velours côtelé coton 170 g/m², coupe regular\", \"bonus\": null}, {\"id\": \"157405\", \"requete\": \"Roxy Let It Go\", \"description\": \"Roxy Let It Go Cord, chemise femme en velours côtelé coton 205 g/m², coupe boyfriend\", \"bonus\": null}]}"
+            "content": "{\"type\": \"marque\", \"marque\": \"Quiksilver / Roxy\", \"produits\": [{\"id\": \"157404\", \"composants\": [{\"requete\": \"Quiksilver Smoke Trail Cord\", \"description\": \"Quiksilver Smoke Trail Cord, chemise homme en velours côtelé coton 170 g/m²\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}, {\"id\": \"157405\", \"composants\": [{\"requete\": \"Roxy Let It Go Cord\", \"description\": \"Roxy Let It Go Cord, chemise femme en coton velours côtelé 205 g/m²\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}]}"
           }
         }
       ]
     }
   },
-  "031231206e8eaaeccf0b7b55": {
-    "resume": "shopping : Quiksilver Smoke Trail",
+  "6688878c5849dc30d19ed04f": {
+    "resume": "shopping : Quiksilver Smoke Trail Cord",
     "reponse": {
       "shopping": [
         {
-          "title": "Quiksilver Smoke Trail Cord Chemise Homme",
-          "source": "Snowleader.ch",
-          "price": "47.90 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:11106565811379664811,gpcid:5173941040991017759,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Quiksilver Smoke Trail Oxford Chemise Homme vert",
-          "source": "Sarenza.com Suisse",
-          "price": "49.50 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:7767375040408202205,gpcid:9396094687582579667,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "enfants Quiksilver polaire Venture Polar",
-          "source": "Tablas Surf Shop",
-          "price": "41.80 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:5287167986990424495,gpcid:1278816875841406852,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Quiksilver Everyday Mix Volley 15 Short de bain Homme",
-          "source": "Hermivo PL",
-          "price": "37.90 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:9434358471213227018,gpcid:17726665425001423096,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Homme Quiksilver Veste Cold Days",
-          "source": "Tablas Surf Shop",
-          "price": "130.06 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:445687525708184014,gpcid:8889933730948540436,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Quiksilver Men's Motu Polo Shirt",
-          "source": "Tags Weekly",
-          "price": "19.71 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:8716148800095374659,gpcid:13012994827573274489,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Quiksilver Everyday Surfwash Volley Short de bain Homme",
-          "source": "Hart Beach",
-          "price": "41.80 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:7470445199795448175,gpcid:17953421209385232209,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Quiksilver Mountain Wave Camo Logo Mens Teal Heather T Shirt Size M",
-          "source": "eBay - shirtsandgigglesinc",
-          "price": "11.15 CHF"
-        },
-        {
-          "title": "Quiksilver Short de Bain Homme Re-mix Volley 17nb",
-          "source": "Hermivo PL",
-          "price": "40.13 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:17501042609231894699,gpcid:13375405739144513116,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Quiksilver Lunettes de soleil Homme",
+          "title": "Superdry Short Femme",
           "source": "galaxus.ch",
-          "price": "89.01 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:17027591814823082489,gpcid:17465309388634391136,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "price": "43.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:11743111396109736648,gpcid:17865836957660164168,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Homme Quiksilver Veste Sycamore",
-          "source": "sport-bittl.com",
-          "price": "120.77 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:4622256582564000589,gpcid:13872255331667709136,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Accent Minimalist Spats Shorts",
+          "source": "XMartial",
+          "price": "36.36 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:5414799893850579521,gpcid:4016260936694246233,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Quiksilver Fishy Polarized Lunettes de soleil",
-          "source": "Blue Tomato",
-          "price": "129.95 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:395127174013012874,gpcid:4590040333825278748,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Quiksilver Veste de ski Sycamore Block Homme",
-          "source": "sport-bittl.com",
-          "price": "162.57 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:7276783131242062114,gpcid:17464668316085648103,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Quiksilver Men's Regular Fit Active Performance Heavyweight Jacquard Mesh and Polar Fleece Pullover Hoodie",
-          "source": "Sithimy.com",
-          "price": "46.68 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:3222946911691065405,gpcid:4248976342568084344,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Quiksilver Smoke Trail Cord Chemise Homme",
-          "source": "Sarenza.com Suisse",
-          "price": "72.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:11106565811379664811,gpcid:5173941040991017759,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        }
-      ]
-    }
-  },
-  "e6406cec0c896840321a1065": {
-    "resume": "ia : jugement même produit",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"meme\",\"raison\":\"Même modèle Smoke Trail Cord en chemise homme ; le titre ne précise pas la matière velours côtelé, ce qui reste acceptable.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"C'est le modèle Smoke Trail Oxford, une autre matière (Oxford) et non le velours côtelé Cord.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Il s'agit de lunettes de soleil, pas d'une chemise.\"},{\"index\":3,\"correspondance\":\"meme\",\"raison\":\"Même modèle Smoke Trail Cord en chemise homme, sans précision de matière dans le titre.\"}]}"
-          }
-        }
-      ]
-    }
-  },
-  "7a8652e6dc17c50bffc1d0e3": {
-    "resume": "shopping : Roxy Let It Go",
-    "reponse": {
-      "shopping": [
-        {
-          "title": "inakustik-Passion For Music",
-          "source": "jpc.de",
-          "price": "27.86 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:2937903494650163911,gpcid:7617333759348121232,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Buxtehude Collection - Dietrich Buxtehude",
-          "source": "Amazon.fr - Seller",
-          "price": "37.90 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:1550837844171561206,gpcid:8165431544179410865,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Concert a la cour des Habsbourg (CD)",
-          "source": "jpc.de",
-          "price": "18.57 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:10468093017114520754,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Il Mosè - Bernardo Pasquini",
-          "source": "jpc.de",
-          "price": "16.71 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:12816222270153117584,gpcid:3093447277258085888,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Lenco LS-470WA",
-          "source": "MediaMarkt Marketplace CH",
-          "price": "407.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:5571280461600287321,gpcid:5317370925342672306,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Chris Rea - Original Album Series (CD)",
-          "source": "cdandlp.com",
-          "price": "18.58 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:8140944371881929385,gpcid:15413635466777958389,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Mein Herz Will Fliegen",
+          "title": "ONLY Femmes Short",
           "source": "Amazon.de",
-          "price": "21.41 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:13017434776226226722,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "price": "32.08 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:952213816220291859,gpcid:15713966835659483207,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Pbo Pannonisches Blasorchester - Europa Sinfonie 1 - CD",
-          "source": "jpc.de",
-          "price": "18.57 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:5499873167610367784,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "DC Shoes Short Baggy en jean Homme",
+          "source": "skatedeluxe.ch",
+          "price": "60.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:17405197837152777726,gpcid:10973908335100742431,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Œuvres Pour Duo de Piano - Jeremy Menuhin",
-          "source": "Fnac.ch",
-          "price": "24.90 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:10518313014480375248,gpcid:10905218345512135706,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Damen Dedicated Shorts Djupvik Linen",
+          "source": "Dedicated Brand",
+          "price": "46.45 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:16123237315861367856,gpcid:7800702863488462877,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Gurdjieff / de Harmann Van Veen, Jeroen Brilliant Classics B.V.",
-          "source": "jpc.de",
-          "price": "13.93 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:1600958924717932538,gpcid:17651321002501805779,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "adidas Originals Short Firebird Homme",
+          "source": "Reversible",
+          "price": "28.33 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:9904258107492589647,gpcid:5368999389864858809,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Cortar Todo - Zu",
-          "source": "Denovali",
-          "price": "15.33 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:13210286954461855013,gpcid:12672178313328528764,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Icon New Generation Ice Surfer Shorts",
+          "source": "StyleMe",
+          "price": "159.67 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:15844099888570113985,gpcid:8401515471598354845,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "LP de Svartsot - Peregrinus - pour Indifférent - Standard",
-          "source": "EMP-Online.ch",
-          "price": "37.95 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:6624053783860281832,gpcid:15801338824588268477,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Emmah Seamless Scrunch Gym Shorts",
+          "source": "Lifesopeche",
+          "price": "26.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:9445878204157383245,gpcid:6232309758462665172,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Pièces de Clavecin Avec Voix Ou Violon - Jean-joseph Cassanéa de Mondonville",
-          "source": "Fnac.ch",
-          "price": "24.90 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:1557070385252691507,gpcid:1389021159967061697,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "adidas short adidas 3-Stripes Homme",
+          "source": "eBay DE",
+          "price": "40.87 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:14718951323636829514,gpcid:7472822944571876730,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Enregistrements 1953-1957 - Richard Strauss",
-          "source": "Fnac.ch",
-          "price": "20.90 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:16902178776264482376,gpcid:2447619096702371831,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Flora Woven Short",
+          "source": "Staple Pigeon",
+          "price": "59.23 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:3474883509396879432,gpcid:16054232246353387487,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Costway Clavier Electronique Portable à 61 Touches avec Support et Tabouret Touches Semi-lestées Fonction Audio MIDI Sans Fil Pupitre",
-          "source": "Amazon.fr - Seller",
-          "price": "137.48 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:11333384974870978992,gpcid:1958983116404727947,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Emphasize Mid Waist 5\" Shorts",
+          "source": "Women's Best DE",
+          "price": "23.23 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:5622829521980780314,gpcid:10131605334141721535,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Start: Initiation (CD)",
-          "source": "jpc.de",
-          "price": "8.35 CHF"
+          "title": "The Easy Shorts",
+          "source": "Ogun",
+          "price": "66.39 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:552300346628021422,gpcid:17915030983792475556,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Morricone Ennio - Collected",
-          "source": "Amazon.de",
-          "price": "21.09 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:4624956878615668927,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Skims Homme Short Fleece Lounge",
+          "source": "ssense.com",
+          "price": "68.78 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:16953645505855190069,gpcid:3374719363021198802,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Various-Klassik Ohne Krise: Romantik Orchestral",
-          "source": "jpc.de",
-          "price": "18.57 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:6101930607417761222,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Planam Short de travail",
+          "source": "galaxus.ch",
+          "price": "31.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:3640640002794349801,gpcid:1881270473473705713,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Ortega Chitarra Classica Serie Famiglia r122l",
-          "source": "music world brilon",
-          "price": "175.58 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:5296144945091657045,gpcid:2475370119900334821,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Projob Pantalon de travail Femme",
+          "source": "galaxus.ch",
+          "price": "65.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:9664858041804670881,gpcid:10725539209720971894,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Alfred Music Publications, Documentaires, Alfred/'s Max Drumset : See It * Hear It * Play It, Book & DVD (Anglais, Dave Black, Sandy Feldstein)",
-          "source": "partitions-musicales.net",
-          "price": "19.46 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:13852827964423164238,gpcid:13005744647358544917,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Oh Polly Knit Mid-Rise Mini Shorts",
+          "source": "Oh Polly",
+          "price": "57.63 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:14549550116685422105,gpcid:1515421873241918613,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Paiste 900 Series Heavy Crash Cymbale Crash",
-          "source": "Gear4music.ch",
-          "price": "181.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:7919898378610359884,gpcid:10150298019394764261,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "s.Oliver, Short, Denim Short John Regular Fit / Mid Rise, (29)",
+          "source": "ABOUT YOU",
+          "price": "18.13 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:9406034967379443717,gpcid:8288220968254240136,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Fargo - Constellation (CD)",
-          "source": "jpc.de",
-          "price": "11.14 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:15992482759180257848,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Grazie Mille",
-          "source": "Amazon.de",
-          "price": "17.72 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:8210055639995958041,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "As Time Goes By - A New Consort Of Music - Ludi Musici - 1621 - Instrumental Music Of The Early 17th Century",
-          "source": "jpc.de",
-          "price": "16.71 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:1345980777080278356,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Salvador Sobral & Silvia Perez Cruz: Silvia & Salvador (CD)",
-          "source": "Amazon.de",
-          "price": "14.34 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:8364912965843725153,gpcid:7125388791474376955,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Lecteur MP3 Lenco CD-200",
-          "source": "My shopstop",
-          "price": "50.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:6429406988142619766,gpcid:13165856636583067765,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Roto Sound rs995ldg",
-          "source": "MusiX",
-          "price": "49.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:114162446763982109,gpcid:5998631117312519845,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Echomania - Dub Syndicate",
-          "source": "Souffle Continu",
-          "price": "29.63 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:17212084900093690311,gpcid:15548212233149501012,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Led Zeppelin III (2014 Reissue)",
-          "source": "Musik Hug Webshop",
-          "price": "39.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:4108996449777214406,gpcid:11616361916030468842,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "The Source - Kenny Barron",
-          "source": "Amazon.de",
-          "price": "18.56 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:5672246251032287147,gpcid:8211355107680037681,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "MoriMori Lampe Design avec haut-parleur",
-          "source": "Interismo CH",
-          "price": "149.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:9888631815631244666,gpcid:15506142393277733350,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Musikanten Und Volksmusik Vol. 2 Cd Austria Germany Compilation Top",
+          "title": "Women’s Express Design Studio Gray Cuffed Shorts. Sz4 42395",
           "source": "eBay",
           "price": "11.15 CHF"
         },
         {
-          "title": "Trigon Ensemble: Songs Of Peace And Consolation CD",
-          "source": "jpc.de",
-          "price": "18.57 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:7607675229120707449,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Dora Damen Shorts online kaufen",
+          "source": "M.O.D.",
+          "price": "39.03 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:15162684832218560625,gpcid:10799477903822976951,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Symphonies Numéros 1 et 2 - Carl Czerny",
-          "source": "Amazon.de",
-          "price": "15.18 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:1872777050634169399,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "hommes Short Deerhunter Atlas",
+          "source": "glücksthaler.ch",
+          "price": "49.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:7834279443255579036,gpcid:2429442244632960403,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Kalimba Original (Modèles: Bleu)",
-          "source": "Kalimba Sanza",
-          "price": "88.24 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:11188362739545352855,gpcid:15648544759349226286,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "BOSS Piranha Swim Shorts",
+          "source": "Mainline Menswear",
+          "price": "52.28 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:8432768302049599960,gpcid:9618958540203273589,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Cortar Todo - Zu",
-          "source": "Denovali",
-          "price": "15.33 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:13210286954461855013,gpcid:12672178313328528764,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "G-STAR Hommes Short Deeggie Cargo",
+          "source": "G-STAR",
+          "price": "89.97 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:9502133310458173027,gpcid:14590893925169346661,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Disney Interactive Studios, Livres spécialisés, the Pirates of the Caribbean : On Stranger Tides : Piano Solo (Anglais, Salle Hans)",
-          "source": "partitions-musicales.net",
-          "price": "23.21 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:556916861288152964,gpcid:6912058639885369911,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Shorts – Women’s High-Waisted",
+          "source": "Swim Fit Gear",
+          "price": "13.46 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:572365393330712493,gpcid:5490174739014004768,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Pendule à coucou à quartz Maison suisse avec musique",
-          "source": "eBay - isdd-gmbh",
-          "price": "238.27 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:6199452279640072292,gpcid:11436950564306418984,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Arena Short de bain Homme",
+          "source": "Arena",
+          "price": "45.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:2167831809253652735,gpcid:2257869240264964621,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Ln (cd 1996 A-musik Germany) Abstract, Experimental Rare Very Good",
-          "source": "eBay - mostlymedia",
-          "price": "16.26 CHF"
+          "title": "Babolat Short Lebron Homme",
+          "source": "Tennis Warehouse Europe - Italy",
+          "price": "35.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:7988859362292564980,gpcid:1845397888497463223,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         },
         {
-          "title": "Pm - CD",
-          "source": "jpc.de",
-          "price": "13.93 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:2589730310115396164,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "title": "Siorai Elwood Shorts White",
+          "source": "Siorai",
+          "price": "74.30 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:6765392770988188956,gpcid:14258271578943652302,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Men’s Climbing Shorts SHORTY - L , Blue royal",
+          "source": "Monvic",
+          "price": "79.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:17774405810764195528,gpcid:8687434376159683188,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Inesis Short Golf Homme Mw500",
+          "source": "Decathlon.ch",
+          "price": "29.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:6596126890336711691,gpcid:1479383464936178261,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "homme Joma Short R-night",
+          "source": "BSH Store | Caldas da Rainha",
+          "price": "41.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:11821328743004680886,gpcid:3785260369891209524,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "femme Nike Pantalon de sport 'One",
+          "source": "handballdirekt.de",
+          "price": "20.78 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:13538673004458880456,gpcid:17671210027138488146,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Everyday Training Short",
+          "source": "Alphalete Athletics UK",
+          "price": "44.49 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:16108051478204120480,gpcid:16592657727785415346,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Hommes BOSS BOSS Sh_flex TCL Short",
+          "source": "Mainline Menswear",
+          "price": "70.08 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:11861926277792921164,gpcid:2397336560556908661,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Short Cargo Noir Patchwork – Short à Sangles et Zip",
+          "source": "Cyber Techwear",
+          "price": "112.41 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:194443785182280694,gpcid:12135540529082838605,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Crewroom The Essence Short Men's Shorts",
+          "source": "Crewroom",
+          "price": "46.72 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:17957829039896055195,gpcid:10272388105761161525,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The North Face Homme Simple Dome Light Short",
+          "source": "Emvora",
+          "price": "39.98 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:6755653760447251425,gpcid:15581266292805753662,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Harbor Shorts 3XL",
+          "source": "wearaverie.com",
+          "price": "41.79 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:8783301119998467292,gpcid:5214347049276160757,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vans Range Relaxed Elastic Short Homme",
+          "source": "Sickboards",
+          "price": "55.72 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:4319700756119584561,gpcid:5174144215726504435,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bon'A Parte Bpnanna LONG Shorts Short en jean Femme",
+          "source": "de.Zalando.ch",
+          "price": "48.65 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:11722118574075142952,gpcid:2156756048818943864,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "VIPER shorts men's men's navy shorts with branded tapes Azul",
+          "source": "Just Unique",
+          "price": "40.81 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:12560282295707718829,gpcid:8442873887885763786,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Smilodox Femmes Short etty",
+          "source": "galaxus.ch",
+          "price": "31.99 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail+Cord&prds=localAnnotatedOfferId:1,catalogid:8126655234647028878,gpcid:2770209647243205600,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
         }
       ]
     }
   },
-  "b5c88b3d9568e2fd2466c5ec": {
+  "ff670830f39512dc59e05b41": {
     "resume": "ia : jugement même produit",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un vinyle (LP) de musique, sans rapport avec une chemise en velours côtelé.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'une cymbale de batterie Paiste, sans rapport avec un vêtement.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'une lampe design avec haut-parleur, sans rapport avec un vêtement.\"}]}"
+            "content": "{\"jugements\": [\n{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un short pour femme, alors que le produit est une chemise homme en velours côtelé.\"},\n{\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"C'est un short baggy en jean pour homme, et non une chemise en velours côtelé.\"},\n{\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"C'est un short de travail, un autre type de vêtement que la chemise recherchée.\"},\n{\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"C'est un pantalon de travail pour femme, sans rapport avec une chemise homme.\"},\n{\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"C'est un short pour homme, et non une chemise en velours côtelé.\"},\n{\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"C'est un short de golf, un autre type de produit que la chemise recherchée.\"},\n{\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"C'est un short en jean pour femme, sans rapport avec la chemise homme recherchée.\"},\n{\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"C'est un short pour femme, alors que le produit recherché est une chemise homme.\"}\n]}"
           }
         }
       ]
+    }
+  },
+  "1b9400fa2fd3a08541f3a413": {
+    "resume": "shopping : Quiksilver Smoke Trail Cord, chemise homme en velours côtelé coton 170 g/m²",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "defccb45ef2ea424747bd10f": {
+    "resume": "shopping : Roxy Let It Go Cord",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Polo bio recyclé certifié OCS de 180 g/m² Graphite à manches courtes unisexe",
+          "source": "Hach.ch",
+          "price": "8.22 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:15239372337123366491,gpcid:9027101740870050191,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sweat-shirt Graystar en forme géométrique",
+          "source": "Litlookz Studio",
+          "price": "57.52 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:6378817623389027365,gpcid:8144401091079896176,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Canadian Peak Fleecejacke in schwarz für Damen",
+          "source": "Amazon.fr - Seller",
+          "price": "30.76 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:3470668011697061052,gpcid:5733917989221411870,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Adulte Tee Jays Hommes Pull-over",
+          "source": "galaxus.ch",
+          "price": "70.27 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:18267472712500424229,gpcid:16039173710909253984,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Diemme Cornaro",
+          "source": "ssense.com",
+          "price": "418.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:450528148071368991,gpcid:12756036351660176297,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Femme Otso T-shirt à Manches Courtes Smiley Festival",
+          "source": "OTSO Sport",
+          "price": "50.19 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:16378861840877241500,gpcid:14780906608967934368,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Scott Veste homme Ultimate Dryo Utility",
+          "source": "bergzeit.ch",
+          "price": "259.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:3669743761389100296,gpcid:12116220646050430513,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Tunisien Monastir Zadig&Voltaire Hommes",
+          "source": "The Village Outlet",
+          "price": "69.71 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:3142866101553323391,gpcid:5978703632434795379,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "JDY JDYLORRAINE Femme Pull",
+          "source": "galaxus.ch",
+          "price": "29.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:10567261566673838447,gpcid:17398529247218578429,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "femme iDeal Basic Vestes d'extérieur",
+          "source": "galaxus.ch",
+          "price": "59.40 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:17293584400382845494,gpcid:9359581064266003686,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "homme Jordan Brooklyn Statement Fleece Open Hem Pant",
+          "source": "snipes.com",
+          "price": "69.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:8429914843823386500,gpcid:7089295898216060524,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sweat à capuche zippé pour homme - Veste légère et athlétique en polaire douce et confortable à manches longues",
+          "source": "Amazon.fr - Seller",
+          "price": "18.57 CHF"
+        },
+        {
+          "title": "Bella Canvas T-Shirt Femme",
+          "source": "galaxus.ch",
+          "price": "24.86 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:13396423950827890863,gpcid:13277674691186731530,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Comma Femmes Pantalon",
+          "source": "Manor.ch",
+          "price": "81.30 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:9976040680073025299,gpcid:2559222236501671815,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pantalon sweat light e.s.trail taille",
+          "source": "Strauss CH",
+          "price": "49.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:15258067281061317159,gpcid:17525207989089500854,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Spirit of Om Femmes Pull-over",
+          "source": "Sat Nam Europe",
+          "price": "82.67 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:1248050727015767414,gpcid:9986750311260796695,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Adulte Kipsta Coupe pluie Viralto Club",
+          "source": "Decathlon.ch",
+          "price": "29.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:3969897710374816350,gpcid:18414654760262130474,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "CLINIC DRESS Tunique médicale Coton Mixte",
+          "source": "clinicdress.ch",
+          "price": "59.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:12814430695684905024,gpcid:1813631389178950627,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Desoto Hommes Chemise",
+          "source": "Breuninger",
+          "price": "109.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:14888563683823337627,gpcid:2371505228301298064,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "A.P.C. Chemise bleue en denim",
+          "source": "ssense.com",
+          "price": "210.98 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:12203045139272028226,gpcid:16356045731088395503,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Aottori Gilet Zippé Femme Cardigan Col Montant Veste Chic Elegant Tricot | Pull Léger, Basique, Couleur Unie, Manches Longues, Doux Confortable,",
+          "source": "Amazon.fr - Seller",
+          "price": "18.58 CHF"
+        },
+        {
+          "title": "Stormline Veste longue Crew 211",
+          "source": "Mer.fr",
+          "price": "147.78 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:197434983379576208,gpcid:1882944173675222420,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "CLINIC DRESS T-Shirt médical Stretch Homme",
+          "source": "clinicdress.ch",
+          "price": "42.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:11160352325903126828,gpcid:5041881148053017859,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "s.Oliver Femmes Pantalon",
+          "source": "s.Oliver Online Shop",
+          "price": "62.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:8808715189108939393,gpcid:9772401114522729773,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gildan Sweat à Capuche Homme",
+          "source": "galaxus.ch",
+          "price": "31.35 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:2712878475273447656,gpcid:15228371774264580779,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Project X Paris cheise Col ao bicolore",
+          "source": "galaxus.ch",
+          "price": "55.62 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:15229422892952617605,gpcid:13826129740210879055,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Jack & Jones Pantalon cargo Homme",
+          "source": "Amazon.fr - Seller",
+          "price": "31.55 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:4778218162536215812,gpcid:16360688756013563947,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Femme s.Oliver Manteau en laine mélangée",
+          "source": "s.Oliver Online Shop",
+          "price": "153.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:5127354803240653564,gpcid:2126390464690499562,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fruit of the Loom Sweat ICONIC PREMIUM Homme",
+          "source": "Manor.ch",
+          "price": "23.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:14296872669612749732,gpcid:13255794725125024534,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Payper Wear Pantalon worker stretch",
+          "source": "galaxus.ch",
+          "price": "71.94 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:2175411356427393940,gpcid:2801707920560919654,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "JENJON Femme Ensemble Deux Pièces Leggings à Manches Longues Tricot Côtelé Survêtement Col en V Tenue de Loisirs Sport Automne Hiver",
+          "source": "Amazon.fr - Seller",
+          "price": "26.94 CHF"
+        },
+        {
+          "title": "homme Quechua Pantalon de ski",
+          "source": "Decathlon.ch",
+          "price": "84.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:6426235492618493882,gpcid:9755885758492496920,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Homme Urban Classics",
+          "source": "galaxus.ch",
+          "price": "31.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:2572338024319377134,gpcid:1373459724078441094,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Femme Jupe mi-longue Rockabilly de Hell Bunny",
+          "source": "EMP-Online.ch",
+          "price": "78.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:7499009167358571419,gpcid:11802539146097257193,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "G-Star Hommes Jean 'Dakota",
+          "source": "G-STAR",
+          "price": "139.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:16317798068115778566,gpcid:11281641647861306709,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "HAUT HOMME YES ZEE",
+          "source": "Gipys",
+          "price": "42.22 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:13385301241219052050,gpcid:7493290446551833341,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mascot Pantalon de Travail Unique 12679 Gris 46 / 35 12679-442-88809-90C46",
+          "source": "247work.de",
+          "price": "93.59 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:17524967079749461159,gpcid:90750832458478679,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Chemise Homme Venti Comfort Uni",
+          "source": "HemdenBox.de",
+          "price": "51.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:8492963111188843169,gpcid:17598956591337690714,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Homme s.Oliver",
+          "source": "s.Oliver Online Shop",
+          "price": "94.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:5240487195804417848,gpcid:17828992843607338427,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brooks Homme Veste Canopy Packable",
+          "source": "bergzeit.ch",
+          "price": "98.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord&prds=localAnnotatedOfferId:1,catalogid:5997081414294601344,gpcid:15987457518042370080,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "6a3f5ca89c19cf4619f579d7": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Polo unisexe à manches courtes, pas une chemise femme en velours côtelé.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Pull-over homme Tee Jays, autre type de vêtement et autre marque.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Veste homme Scott, autre produit et autre marque.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Pull femme JDY, autre type de vêtement et autre marque.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Veste d'extérieur femme iDeal, autre type de vêtement et autre marque.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"T-shirt femme Bella Canvas, autre type de vêtement et autre marque.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Pantalon femme Comma, autre type de vêtement et autre marque.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Pantalon de sport e.s.trail, autre type de vêtement et autre marque.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Coupe-pluie Kipsta, produit de sport sans rapport.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Tunique médicale CLINIC DRESS, autre produit et autre marque.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"T-shirt médical homme CLINIC DRESS, autre produit et autre marque.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Sweat à capuche homme Gildan, autre type de vêtement et autre marque.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Haut Project X Paris, autre type de vêtement et autre marque.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Sweat homme Fruit of the Loom, autre type de vêtement et autre marque.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Pantalon worker homme Payper Wear, autre type de vêtement et autre marque.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"Pantalon de ski homme Quechua, autre type de vêtement et autre marque.\"}, {\"index\": 16, \"correspondance\": \"autre\", \"raison\": \"Produit homme Urban Classics non identifiable comme chemise femme, autre marque.\"}, {\"index\": 17, \"correspondance\": \"autre\", \"raison\": \"Jupe mi-longue Hell Bunny, autre type de vêtement et autre marque.\"}, {\"index\": 18, \"correspondance\": \"autre\", \"raison\": \"Veste homme Brooks, autre type de vêtement et autre marque.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "be6c57972af5563e44323fd9": {
+    "resume": "shopping : Roxy Let It Go Cord, chemise femme en coton velours côtelé 205 g/m²",
+    "reponse": {
+      "shopping": []
     }
   }
 }

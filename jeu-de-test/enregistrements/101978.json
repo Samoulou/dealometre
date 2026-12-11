@@ -1,16 +1,4 @@
 {
-  "e6d0e266c56a1e50346c3b7f": {
-    "resume": "ia : analyse de l'offre",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"type\": \"marque\", \"marque\": \"Withings\", \"produits\": [{\"id\": \"172856\", \"requete\": \"Withings Body Scan\", \"description\": \"Withings Body Scan, balance connectée\", \"bonus\": null}, {\"id\": \"172857\", \"requete\": \"Withings Body Comp\", \"description\": \"Withings Body Comp, balance connectée\", \"bonus\": null}, {\"id\": \"172335\", \"requete\": \"Withings BPM Connect\", \"description\": \"Withings BPM Connect, tensiomètre connecté\", \"bonus\": null}]}"
-          }
-        }
-      ]
-    }
-  },
   "cdebca9e291eb5f48d6902b3": {
     "resume": "shopping : Withings Body Scan",
     "reponse": {
@@ -256,18 +244,6 @@
       ]
     }
   },
-  "e6d3724462ef0126ea345bc0": {
-    "resume": "ia : jugement même produit",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Marque Beurer, alors que le produit recherché est un Withings Body Scan.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Marque Healthkeep, différente de Withings.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Marque Medisana (modèle BS 600), différente de Withings.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Marque Beurer (modèle BF 105), différente de Withings.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Marque Beurer (modèle BF 410), différente de Withings.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Marque Beurer (modèle GS 10), différente de Withings.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Marque Beurer (modèle BF 400), différente de Withings.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Marque TFA Dostmann, différente de Withings.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Marque Kern, différente de Withings.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Marque Kern (modèle Max 250 kg), différente de Withings.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Marque Beurer (modèle GS 10), différente de Withings.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Marque Tanita (modèle RD-953), différente de Withings.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Marque Beurer, générique, différente de Withings.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Marque Tanita, différente de Withings.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Marque Kern (modèle MPB 300K100), différente de Withings.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"Marque Beurer (modèle GS 215), différente de Withings.\"}, {\"index\": 16, \"correspondance\": \"autre\", \"raison\": \"Marque Tanita (modèle HD-386), différente de Withings.\"}, {\"index\": 17, \"correspondance\": \"autre\", \"raison\": \"Marque Medisana (modèle PS 470), différente de Withings.\"}, {\"index\": 18, \"correspondance\": \"autre\", \"raison\": \"Marque Renpho, différente de Withings.\"}]}"
-          }
-        }
-      ]
-    }
-  },
   "592e99ae156d107fc50034a3": {
     "resume": "shopping : Withings Body Comp",
     "reponse": {
@@ -506,18 +482,6 @@
           "source": "TieDex",
           "price": "325.05 CHF",
           "link": "https://www.google.com/search?ibp=oshop&q=Withings+Body+Comp&prds=localAnnotatedOfferId:1,catalogid:6155115131866459468,gpcid:3772530045314499656,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        }
-      ]
-    }
-  },
-  "53c0ab2cc78751681f5843b3": {
-    "resume": "ia : jugement même produit",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Withings Body Scan est un modèle différent du Body Comp, avec d'autres fonctions.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Withings Body est un modèle d'entrée de gamme différent du Body Comp.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Withings Body Scan est un modèle différent du Body Comp.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Le BodyScan 2 est un autre modèle, plus avancé, que le Body Comp.\"}, {\"index\": 4, \"correspondance\": \"meme\", \"raison\": \"Même modèle Withings Body Comp, seul le marchand Manor.ch diffère.\"}, {\"index\": 5, \"correspondance\": \"meme\", \"raison\": \"Même modèle Withings Body Comp vendu directement par Withings.\"}, {\"index\": 6, \"correspondance\": \"meme\", \"raison\": \"Même modèle Withings Body Comp chez Brack.\"}, {\"index\": 7, \"correspondance\": \"meme\", \"raison\": \"Même modèle Withings Body Comp chez Interdiscount.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Withings Body est un modèle différent du Body Comp.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Le titre ne nomme aucun modèle précis, impossible de confirmer qu'il s'agit du Body Comp.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Withings Body Smart est un autre modèle que le Body Comp.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Withings BodyFit est un autre modèle que le Body Comp.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Le titre ne nomme aucun modèle précis, impossible de confirmer qu'il s'agit du Body Comp.\"}]}"
-          }
         }
       ]
     }
@@ -774,6 +738,66 @@
           }
         }
       ]
+    }
+  },
+  "58a309ac569aaf9a1d517626": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Withings\", \"produits\": [{\"id\": \"172856\", \"composants\": [{\"requete\": \"Withings Body Scan\", \"description\": \"Withings Body Scan, balance connectée, coloris noir\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}, {\"id\": \"172857\", \"composants\": [{\"requete\": \"Withings Body Comp\", \"description\": \"Withings Body Comp, balance connectée, coloris noir\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}, {\"id\": \"172335\", \"composants\": [{\"requete\": \"Withings BPM Connect\", \"description\": \"Withings BPM Connect, tensiomètre connecté\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}, {\"id\": \"172336\", \"composants\": [{\"requete\": \"Withings BPM Core\", \"description\": \"Withings BPM Core, tensiomètre connecté avec ECG et stéthoscope intégré\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "af4358eeb605d019d02580a5": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Marque Beurer, pas Withings : c'est un autre produit.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Marque Healthkeep, pas Withings : c'est un autre produit.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Marque Medisana, pas Withings : c'est un autre produit.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Marque Beurer, pas Withings : c'est un autre produit.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Marque Beurer, pas Withings : c'est un autre produit.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Marque Beurer, pas Withings : c'est un autre produit.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Marque Beurer, pas Withings : c'est un autre produit.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Marque TFA Dostmann, pas Withings : c'est un autre produit.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Marque Kern, pas Withings : c'est un autre produit.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Marque Kern, pas Withings : c'est un autre produit.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Marque Beurer, pas Withings : c'est un autre produit.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Marque Tanita, pas Withings : c'est un autre produit.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Marque Beurer, pas Withings : c'est un autre produit.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Marque Tanita, pas Withings : c'est un autre produit.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Marque Kern, pas Withings : c'est un autre produit.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"Marque Beurer, pas Withings : c'est un autre produit.\"}, {\"index\": 16, \"correspondance\": \"autre\", \"raison\": \"Marque Tanita, pas Withings : c'est un autre produit.\"}, {\"index\": 17, \"correspondance\": \"autre\", \"raison\": \"Marque Medisana, pas Withings : c'est un autre produit.\"}, {\"index\": 18, \"correspondance\": \"autre\", \"raison\": \"Marque Renpho, pas Withings : c'est un autre produit.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "7144b08a9319de0de898e13f": {
+    "resume": "shopping : Withings Body Scan, balance connectée, coloris noir",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "38622753ff189d379a25fae1": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"autre\",\"raison\":\"Il s'agit de la Body Scan, un autre modèle de pèse-personne avec des fonctions supplémentaires.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"Il s'agit de la Withings Body, un modèle différent et plus simple que la Body Comp.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Il s'agit de la Body Scan, un autre modèle que la Body Comp.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Il s'agit de la BodyScan 2, un modèle différent de la Body Comp.\"},{\"index\":4,\"correspondance\":\"meme\",\"raison\":\"Le titre désigne bien la Withings Body Comp, le coloris n'étant pas précisé.\"},{\"index\":5,\"correspondance\":\"meme\",\"raison\":\"Le titre désigne bien la Withings Body Comp, le coloris n'étant pas précisé.\"},{\"index\":6,\"correspondance\":\"meme\",\"raison\":\"Le titre désigne bien la Withings Body Comp, le coloris n'étant pas précisé.\"},{\"index\":7,\"correspondance\":\"meme\",\"raison\":\"Le titre désigne bien la Withings Body Comp, le coloris n'étant pas précisé.\"},{\"index\":8,\"correspondance\":\"autre\",\"raison\":\"Il s'agit de la Withings Body, un modèle différent de la Body Comp.\"},{\"index\":9,\"correspondance\":\"autre\",\"raison\":\"Le titre ne précise pas le modèle (pèse-personne générique) et le prix élevé suggère un autre modèle, donc le doute impose la prudence.\"},{\"index\":10,\"correspondance\":\"autre\",\"raison\":\"Il s'agit de la Withings Body Smart, un autre modèle que la Body Comp.\"},{\"index\":11,\"correspondance\":\"autre\",\"raison\":\"Il s'agit de la Withings BodyFit, un autre modèle que la Body Comp.\"},{\"index\":12,\"correspondance\":\"autre\",\"raison\":\"Le titre ne précise pas le modèle (pèse-personne générique) et le prix élevé suggère un autre modèle, donc le doute impose la prudence.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "0b7a934f0058f0e833576840": {
+    "resume": "shopping : Withings BPM Connect, tensiomètre connecté",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "f590f7cd03d3b73b1565b921": {
+    "resume": "shopping : Withings BPM Core",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "f4cbea4c4885e4e040033052": {
+    "resume": "shopping : Withings BPM Core, tensiomètre connecté avec ECG et stéthoscope intégré",
+    "reponse": {
+      "shopping": []
     }
   }
 }

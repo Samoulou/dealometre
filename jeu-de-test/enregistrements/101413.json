@@ -1,16 +1,4 @@
 {
-  "11fe5a6d87cad98d67d13eb7": {
-    "resume": "ia : analyse de l'offre",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"type\": \"marque\", \"marque\": \"AL-KO\", \"produits\": [{\"id\": \"169900\", \"requete\": \"AL-KO ST 4048\", \"description\": \"AL-KO fraise à neige à batterie ST 4048, batterie 36 V 8.0 Ah et chargeur inclus\", \"bonus\": null}, {\"id\": \"169901\", \"requete\": \"AL-KO 620.4 E III\", \"description\": \"AL-KO fraise à neige à essence 620.4 E III LED, moteur 302 cm³\", \"bonus\": null}]}"
-          }
-        }
-      ]
-    }
-  },
   "3b0b8116aa463e1999e562a9": {
     "resume": "shopping : AL-KO ST 4048",
     "reponse": {
@@ -243,18 +231,6 @@
       ]
     }
   },
-  "8e6dc09c51a42e8d402d5a07": {
-    "resume": "ia : jugement même produit",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"autre\",\"raison\":\"Marque GeoTech, différente d'AL-KO, et le titre ne précise ni modèle ni batterie.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"Marque Hecht, différente d'AL-KO.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Marque Husqvarna, modèle ST 124 différent du ST 4048.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Marque Makita, différente d'AL-KO.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Marque GeoTech, différente d'AL-KO, sans précision de modèle ni de batterie.\"},{\"index\":5,\"correspondance\":\"autre\",\"raison\":\"Marque Alpina Garden, différente d'AL-KO.\"},{\"index\":6,\"correspondance\":\"autre\",\"raison\":\"Même marque AL-KO, mais modèle 46 E Snowline, qui est un modèle électrique filaire et non le ST 4048 à batterie.\"},{\"index\":7,\"correspondance\":\"autre\",\"raison\":\"Marque Blackstone, différente d'AL-KO.\"},{\"index\":8,\"correspondance\":\"autre\",\"raison\":\"Marque Okay, différente d'AL-KO, et fraise électrique filaire 1600 W.\"},{\"index\":9,\"correspondance\":\"autre\",\"raison\":\"Marque Hecht, fraise à essence, différente d'AL-KO.\"},{\"index\":10,\"correspondance\":\"autre\",\"raison\":\"Marque Fuxtec, différente d'AL-KO.\"},{\"index\":11,\"correspondance\":\"autre\",\"raison\":\"Marque Blackstone, différente d'AL-KO.\"},{\"index\":12,\"correspondance\":\"autre\",\"raison\":\"Marque eurosystems, différente d'AL-KO, et modèle Eve différent.\"},{\"index\":13,\"correspondance\":\"autre\",\"raison\":\"Marque GeoTech, différente d'AL-KO, sans précision de modèle.\"}]}"
-          }
-        }
-      ]
-    }
-  },
   "421110144447f6c1c27ca3dd": {
     "resume": "shopping : AL-KO 620.4 E III",
     "reponse": {
@@ -292,13 +268,43 @@
       ]
     }
   },
-  "a83dec9855392c53a55bc0bf": {
+  "fae86f7f6ad0e61d395dc812": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"AL-KO\", \"produits\": [{\"id\": \"169900\", \"composants\": [{\"requete\": \"AL-KO ST 4048\", \"description\": \"AL-KO ST 4048 fraise à neige à batterie 36 V 8.0 Ah avec batterie et chargeur\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}, {\"id\": \"169901\", \"composants\": [{\"requete\": \"AL-KO 620.4 E III\", \"description\": \"AL-KO 620.4 E III LED fraise à neige thermique à essence 302 cm³\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "ab8a94018db33715d6ecdc73": {
     "resume": "ia : jugement même produit",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même marque AL-KO et même modèle 620.4 E III LED (Snow Line) que le produit recherché.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même marque AL-KO et même modèle 620.4 E III LED (Snow Line) que le produit recherché.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Même marque AL-KO et même modèle 620.4 E III LED (Snow Line) que le produit recherché.\"}]}"
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"autre\",\"raison\":\"Titre générique « Fraise à neige » sans marque ni référence AL-KO ST 4048, impossible de confirmer le même modèle.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"Marque Hecht et titre générique, aucun lien établi avec le modèle AL-KO ST 4048.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Husqvarna ST 124 est un autre modèle et une autre marque que l'AL-KO ST 4048.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Makita SN001GZ est un autre modèle et une autre marque, probablement vendu sans batterie ni chargeur.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Titre générique « Fraise à neige » sans référence AL-KO ST 4048, correspondance non vérifiable.\"},{\"index\":5,\"correspondance\":\"autre\",\"raison\":\"Alpina Garden AS 56 P est un autre modèle et une autre marque.\"},{\"index\":6,\"correspondance\":\"autre\",\"raison\":\"AL-KO 46 E Snowline est une autre référence (modèle électrique filaire) que l'ST 4048 à batterie.\"},{\"index\":7,\"correspondance\":\"autre\",\"raison\":\"Titre générique « Fraise à neige » sans référence, marque Blackstone différente d'AL-KO.\"},{\"index\":8,\"correspondance\":\"autre\",\"raison\":\"Modèle Okay électrique filaire 1600 W, autre marque et autre motorisation que l'ST 4048 sur batterie.\"},{\"index\":9,\"correspondance\":\"autre\",\"raison\":\"Hecht 9661 est une fraise à essence, autre marque et autre type de motorisation.\"},{\"index\":10,\"correspondance\":\"autre\",\"raison\":\"Fuxtec, titre générique sans référence AL-KO ST 4048, correspondance non vérifiable.\"},{\"index\":11,\"correspondance\":\"autre\",\"raison\":\"Titre générique « Fraise à neige » sans référence, marque Blackstone différente d'AL-KO.\"},{\"index\":12,\"correspondance\":\"autre\",\"raison\":\"Eurosystems Eve, autre marque et autre modèle (cheminée 65x54 cm).\"},{\"index\":13,\"correspondance\":\"autre\",\"raison\":\"Titre générique « Fraise à neige » sans référence AL-KO ST 4048, correspondance non vérifiable.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "bbbfda5e6b10bed9dd59be7e": {
+    "resume": "shopping : AL-KO ST 4048 fraise à neige à batterie 36 V 8.0 Ah avec batterie et chargeur",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "375b2d642128e0f0588736af": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle (Snow Line 620.4 E III LED), fraise à neige à essence.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle (Snow Line 620.4 E III LED), fraise à neige à essence.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle (Snow Line 620.4 E III LED), fraise à neige à essence.\"}]}"
           }
         }
       ]

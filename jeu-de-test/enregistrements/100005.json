@@ -1,16 +1,4 @@
 {
-  "b404de2726e2101b0831a1d4": {
-    "resume": "ia : analyse de l'offre",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"type\": \"marque\", \"marque\": \"Pierre Cardin\", \"produits\": [{\"id\": \"165570\", \"requete\": \"Pierre Cardin Calais 501\", \"description\": \"Tapis Pierre Cardin Calais 501\", \"bonus\": null}, {\"id\": \"165571\", \"requete\": \"Pierre Cardin Calais 503\", \"description\": \"Tapis Pierre Cardin Calais 503\", \"bonus\": null}, {\"id\": \"165572\", \"requete\": \"Pierre Cardin Chalet 703\", \"description\": \"Tapis Pierre Cardin Chalet 703\", \"bonus\": null}]}"
-          }
-        }
-      ]
-    }
-  },
   "a82e9a6622473bd5e2979f58": {
     "resume": "shopping : Pierre Cardin Calais 501",
     "reponse": {
@@ -258,18 +246,6 @@
       ]
     }
   },
-  "d673610cd6262226b43d20dd": {
-    "resume": "ia : jugement même produit",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Pantalon de vêtement, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Pantalon médical, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Pantalon femme, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Pantalon de randonnée Regatta, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Pantalon Vero Moda, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Pantalon de sport e.s.trail, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Pantalon e.s.t:aktik, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Pantalon de montagne Black Diamond, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Pantalon de survêtement adidas, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Pantalon outdoor Rock Experience, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Pantalon de travail Projob, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Pantalon médical femme, alors que le produit est un tapis Pierre Cardin Calais 501.\"}]}"
-          }
-        }
-      ]
-    }
-  },
   "6034de6fe34a4fdf828bb1d6": {
     "resume": "shopping : Pierre Cardin Calais 503",
     "reponse": {
@@ -510,18 +486,6 @@
       ]
     }
   },
-  "d5cdbb548c72e64a4861913e": {
-    "resume": "ia : jugement même produit",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Pantalon chino homme de la gamme Calais, alors que le produit recherché est un tapis.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Manteau pour homme, sans rapport avec un tapis.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Manteau pour homme, sans rapport avec un tapis.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Pantalon chino de la gamme Colmar, pas un tapis.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Blouson bomber pour homme, pas un tapis.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Jean de la gamme Lyon, pas un tapis.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Manteau pour homme, pas un tapis.\"}]}"
-          }
-        }
-      ]
-    }
-  },
   "0a41134a456bf483b238bf73": {
     "resume": "shopping : Pierre Cardin Chalet 703",
     "reponse": {
@@ -728,6 +692,115 @@
           "price": "23.09 CHF"
         }
       ]
+    }
+  },
+  "e9d231517337a0f9c21cf6cc": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Pierre Cardin\", \"produits\": [{\"id\": \"165570\", \"composants\": [{\"requete\": \"Pierre Cardin Calais 501\", \"description\": \"Pierre Cardin Calais 501 tapis beige 80x150 cm\", \"quantite\": 1, \"unite\": \"tapis\"}], \"bonus\": null}, {\"id\": \"165571\", \"composants\": [{\"requete\": \"Pierre Cardin Calais 503\", \"description\": \"Pierre Cardin Calais 503 tapis argent 80x150 cm\", \"quantite\": 1, \"unite\": \"tapis\"}], \"bonus\": null}, {\"id\": \"165572\", \"composants\": [{\"requete\": \"Pierre Cardin Chalet 703\", \"description\": \"Pierre Cardin Chalet 703 tapis beige/argent 80x150 cm\", \"quantite\": 1, \"unite\": \"tapis\"}], \"bonus\": null}, {\"id\": \"165573\", \"composants\": [{\"requete\": \"Pierre Cardin Chalet 704\", \"description\": \"Pierre Cardin Chalet 704 tapis beige/argent 80x150 cm\", \"quantite\": 1, \"unite\": \"tapis\"}], \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "81f5c698160d69c8956f092f": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un pantalon de vêtement, alors que le produit est un tapis.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un pantalon médical, alors que le produit est un tapis.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un pantalon femme, alors que le produit est un tapis.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un pantalon de randonnée, alors que le produit est un tapis.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un pantalon femme, alors que le produit est un tapis.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un pantalon de sport, alors que le produit est un tapis.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un pantalon technique, alors que le produit est un tapis.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un pantalon de montagne, alors que le produit est un tapis.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un pantalon de jogging homme, alors que le produit est un tapis.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un pantalon outdoor femme, alors que le produit est un tapis.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un pantalon de travail, alors que le produit est un tapis.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un pantalon médical femme, alors que le produit est un tapis.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "05f55862127c251c5685d59a": {
+    "resume": "shopping : Pierre Cardin Calais 501 tapis beige 80x150 cm",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "e8104acd3868fcb6ad675bdd": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"autre\",\"raison\":\"Pantalon chino Calais, alors que le produit est un tapis.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"Manteau Pierre Cardin, un vêtement et non un tapis.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Manteau Pierre Cardin, un vêtement et non un tapis.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Pantalon chino Colmar, un vêtement et non un tapis.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Blouson bomber, un vêtement et non un tapis.\"},{\"index\":5,\"correspondance\":\"autre\",\"raison\":\"Jean Lyon, un vêtement et non un tapis.\"},{\"index\":6,\"correspondance\":\"autre\",\"raison\":\"Manteau Regular Fit, un vêtement et non un tapis.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "9189298c67790ffaa68e146a": {
+    "resume": "shopping : Pierre Cardin Calais 503 tapis argent 80x150 cm",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "5aa9e1d1ec7029b7d2c7226c": {
+    "resume": "shopping : Pierre Cardin Chalet 703 tapis beige/argent 80x150 cm",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "eacaeab756f97f949e6031f8": {
+    "resume": "shopping : Pierre Cardin Chalet 704",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Pierre Cardin Veste Veste à capuche",
+          "source": "Manor.ch",
+          "price": "269.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Chalet+Cardin+Pierre+704&prds=localAnnotatedOfferId:1,catalogid:13635493951308012099,gpcid:15020838595010470292,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Veste Veste à capuche",
+          "source": "Manor.ch",
+          "price": "269.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Chalet+Cardin+Pierre+704&prds=localAnnotatedOfferId:1,catalogid:13635493951308012099,gpcid:15020838595010470292,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Veste Veste à capuche",
+          "source": "Manor.ch",
+          "price": "269.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Chalet+Cardin+Pierre+704&prds=localAnnotatedOfferId:1,catalogid:13635493951308012099,gpcid:15020838595010470292,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Veste Veste à capuche",
+          "source": "Manor.ch",
+          "price": "269.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Chalet+Cardin+Pierre+704&prds=localAnnotatedOfferId:1,catalogid:13635493951308012099,gpcid:15020838595010470292,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Veste Veste à capuche",
+          "source": "Manor.ch",
+          "price": "269.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Chalet+Cardin+Pierre+704&prds=localAnnotatedOfferId:1,catalogid:13635493951308012099,gpcid:15020838595010470292,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "f8aba78fc2c94d5232376d4e": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'une veste à capuche et non d'un tapis, donc ce n'est pas le même type de produit.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "22b1fbec9de51b3e9954ef4d": {
+    "resume": "shopping : Pierre Cardin Chalet 704 tapis beige/argent 80x150 cm",
+    "reponse": {
+      "shopping": []
     }
   }
 }

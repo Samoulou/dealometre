@@ -1,16 +1,4 @@
 {
-  "4a80b57d6f43e8c36b920c96": {
-    "resume": "ia : analyse de l'offre",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"type\": \"marque\", \"marque\": \"Birkenstock\", \"produits\": [{\"id\": \"165288\", \"requete\": \"Birkenstock Boston\", \"description\": \"Birkenstock Boston en cuir velours, largeur étroite, unisexe\", \"bonus\": null}, {\"id\": \"165289\", \"requete\": \"Birkenstock Boston\", \"description\": \"Birkenstock Boston en cuir velours, largeur normale, unisexe\", \"bonus\": null}]}"
-          }
-        }
-      ]
-    }
-  },
   "74757818c809aae7bff6fa3a": {
     "resume": "shopping : Birkenstock Boston",
     "reponse": {
@@ -251,28 +239,52 @@
       ]
     }
   },
-  "796204c1bacb866a7096d71f": {
-    "resume": "ia : jugement même produit",
+  "8327d80f81ce48aea2ce7f2c": {
+    "resume": "ia : analyse de l'offre",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Marque Scholl, pas Birkenstock : ce n'est pas le même modèle Boston.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Marque Steve Madden, modèle Astro différent de la Birkenstock Boston.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Marque Ara, sandales, ne correspond pas au modèle Boston.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Marque Reef, modèle Bondi différent de la Birkenstock Boston.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Marque Jonak, modèle WIN différent de la Birkenstock Boston.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Marque Michael Kors, modèle Erin différent de la Birkenstock Boston.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Marque Scholl, modèle Monique : ce n'est pas la Birkenstock Boston.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Même marque Birkenstock mais modèle Gizeh (tong), pas le modèle Boston.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Marque El Naturalista, sandales N1847, ne correspond pas au modèle Boston.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Marque Scholl, modèle Mango Comfort : ce n'est pas la Birkenstock Boston.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Marque MADE BY, modèle Thsmula, ne correspond pas au modèle Boston.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Marque Buffalo, sandales Eve Sol, ne correspond pas au modèle Boston.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Marque Colors of California, sandales, ne correspond pas au modèle Boston.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Marque Colors of California, ne correspond pas au modèle Boston.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Marque Scholl, modèle Bali Buckle : ce n'est pas la Birkenstock Boston.\"}]}"
+            "content": "{\"type\": \"marque\", \"marque\": \"Birkenstock\", \"produits\": [{\"id\": \"165288\", \"composants\": [{\"requete\": \"Birkenstock Boston\", \"description\": \"Birkenstock Boston cuir velours, largeur étroite, couleur Dark Tea, pointure 36\", \"quantite\": 1, \"unite\": \"paire\"}], \"bonus\": null}, {\"id\": \"165289\", \"composants\": [{\"requete\": \"Birkenstock Boston\", \"description\": \"Birkenstock Boston cuir velours, largeur normale, couleur Black, pointure 41\", \"quantite\": 1, \"unite\": \"paire\"}], \"bonus\": null}]}"
           }
         }
       ]
     }
   },
-  "b35aac73ac839f879b2fcfe5": {
+  "a8acf2367e0778e602b719f7": {
     "resume": "ia : jugement même produit",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Scholl) et modèle différent (Noelle), ce n'est pas une Birkenstock Boston.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Steve Madden) et modèle différent (Astro Mules).\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Ara) et type de produit différent (sandale).\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Reef) et type de produit différent (sandale).\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Jonak) et modèle différent (WIN).\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Michael Kors) et modèle différent (Erin Flat).\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Scholl) et modèle différent (Monique).\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Même marque Birkenstock mais modèle différent (Gizeh, sandale) au lieu du Boston.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Autre marque (El Naturalista) et type de produit différent (sandale).\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Scholl) et modèle différent (Mango Comfort).\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Autre marque (MADE BY) et modèle différent (Thsmula), en synthétique.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Buffalo) et type de produit différent (sandale).\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Colors of California) et type de produit différent (sandale).\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Colors of California) et modèle différent (mule).\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Scholl) et modèle différent (Bali Buckle Comfort).\"}]}"
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"autre\",\"raison\":\"Autre marque (Scholl) et autre modèle (mules NOELLE) que le Birkenstock Boston.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"Autre marque (Steve Madden) et autre modèle (Astro Mules).\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Autre marque (Ara) et type de produit générique (sandales), sans modèle Boston.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Autre marque (Reef) et autre modèle (Cushion Bondi 2 Bar).\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Autre marque (Jonak) et autre modèle (WIN).\"},{\"index\":5,\"correspondance\":\"autre\",\"raison\":\"Autre marque (Michael Kors) et autre modèle (Erin Flat).\"},{\"index\":6,\"correspondance\":\"autre\",\"raison\":\"Autre marque (Scholl) et autre modèle (Monique).\"},{\"index\":7,\"correspondance\":\"autre\",\"raison\":\"Même marque Birkenstock mais modèle Gizeh (tong), différent du Boston.\"},{\"index\":8,\"correspondance\":\"autre\",\"raison\":\"Autre marque (El Naturalista) et autre modèle (N1847).\"},{\"index\":9,\"correspondance\":\"autre\",\"raison\":\"Autre marque (Scholl) et autre modèle (Mango Comfort).\"},{\"index\":10,\"correspondance\":\"autre\",\"raison\":\"Autre marque (MADE BY) et autre modèle (Thsmula), en synthétique noir.\"},{\"index\":11,\"correspondance\":\"autre\",\"raison\":\"Autre marque (Buffalo) et autre modèle (Eve Sol).\"},{\"index\":12,\"correspondance\":\"autre\",\"raison\":\"Autre marque (Colors of California) et type de produit générique (sandales), sans modèle Boston.\"},{\"index\":13,\"correspondance\":\"autre\",\"raison\":\"Autre marque (Colors of California) et modèle non comparable (mules).\"},{\"index\":14,\"correspondance\":\"autre\",\"raison\":\"Autre marque (Scholl) et autre modèle (Bali Buckle Comfort).\"}]}"
           }
         }
       ]
+    }
+  },
+  "048f17598ed507cf2e8c246b": {
+    "resume": "shopping : Birkenstock Boston cuir velours, largeur étroite, couleur Dark Tea, pointure 36",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "e9aa2810528c486ffda1cfcb": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Marque Scholl et modèle NOELLE, pas un Birkenstock Boston.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Marque Steve Madden, modèle Astro Mules, pas un Birkenstock Boston.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Marque Ara, sandales, pas un Birkenstock Boston.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Marque Reef, modèle Bondi 2 Bar, pas un Birkenstock Boston.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Marque Jonak, modèle WIN, pas un Birkenstock Boston.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Marque Michael Kors, modèle Erin Flat, pas un Birkenstock Boston.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Marque Scholl, modèle Monique, pas un Birkenstock Boston.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Birkenstock, mais modèle Gizeh (sandale tongs), pas le Boston.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Marque El Naturalista, sandales N1847, pas un Birkenstock Boston.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Marque Scholl, modèle Mango Comfort, pas un Birkenstock Boston.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Marque MADE BY, modèle Thsmula en synthétique, pas un Birkenstock Boston.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Marque Buffalo, sandales Eve Sol, pas un Birkenstock Boston.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Marque Colors of California, sandales, pas un Birkenstock Boston.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Marque Colors of California, mules, pas un Birkenstock Boston.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Marque Scholl, modèle Bali Buckle Comfort, pas un Birkenstock Boston.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "181c503ede5d9b36b7e114b8": {
+    "resume": "shopping : Birkenstock Boston cuir velours, largeur normale, couleur Black, pointure 41",
+    "reponse": {
+      "shopping": []
     }
   }
 }

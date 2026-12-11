@@ -1,16 +1,4 @@
 {
-  "06c54f720392eb398d4e8fb8": {
-    "resume": "ia : analyse de l'offre",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"type\": \"marque\", \"marque\": \"POC\", \"produits\": [{\"id\": \"167504\", \"requete\": \"POC Obex MIPS\", \"description\": \"Casque de ski POC Obex MIPS\", \"bonus\": null}, {\"id\": \"167505\", \"requete\": \"POC Zonula\", \"description\": \"Masque de ski POC Zonula\", \"bonus\": \"2e verre Clarity Intense Cloudy Coral\"}]}"
-          }
-        }
-      ]
-    }
-  },
   "f1ac4b0ec602fb1bb85ab7c5": {
     "resume": "shopping : POC Obex MIPS",
     "reponse": {
@@ -265,259 +253,145 @@
       ]
     }
   },
-  "a0b653dc2489ff02edce1b0e": {
-    "resume": "shopping : POC Zonula",
+  "599bf14a7b49c25cd9950eb2": {
+    "resume": "ia : analyse de l'offre",
     "reponse": {
-      "shopping": [
+      "choices": [
         {
-          "title": "Smith Masque de ski Tribute",
-          "source": "galaxus.ch",
-          "price": "45.90 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:10878752532555065632,gpcid:15313190640312272512,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Head Masque de ski Contex Pro 5K",
-          "source": "Hardloop",
-          "price": "82.50 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:3632028368791531904,gpcid:548931717397182883,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Head, Masque de ski",
-          "source": "galaxus.ch",
-          "price": "45.50 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:7837919874530844825,gpcid:10865486633840159970,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Aphex Masque de ski Aphex Xpr",
-          "source": "Decathlon.ch",
-          "price": "131.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:17698942375602887449,gpcid:2437113926992739582,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Bollé - Nevada Black Matte Sunrise - Masque de ski",
-          "source": "Hardloop",
-          "price": "79.92 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:2023080575102947874,gpcid:247534445071876901,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Wed'ze Wedze Masque de ski",
-          "source": "Decathlon.ch",
-          "price": "49.90 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:4369611940505281475,gpcid:4309009381472229348,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Masque de ski POC Vitrea Mid",
-          "source": "Glisshop",
-          "price": "232.15 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:13281186321438526516,gpcid:4045203130507698227,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Aphex Masque de ski",
-          "source": "Decathlon.ch",
-          "price": "98.50 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:2091574320900980844,gpcid:3389906450300500352,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Aphex Masque de ski Aphex Orion",
-          "source": "Decathlon.ch",
-          "price": "97.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:12475237498417631788,gpcid:3993847377837776735,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Masques de ski et Snowboard OTG Siroko GX Ampezzo",
-          "source": "Siroko Snow",
-          "price": "54.95 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:18096640181800578578,gpcid:16228520835712819198,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Dragon masque de ski",
-          "source": "Decathlon.ch",
-          "price": "82.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:9857591469121050737,gpcid:7270133386656240359,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Oakley Masque de ski Mont Scape M",
-          "source": "Hardloop",
-          "price": "190.40 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:17997536713606110759,gpcid:15841736433261585960,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Julbo Launcher",
-          "source": "Decathlon.ch",
-          "price": "276.95 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:4540758880899056096,gpcid:2193846112834265925,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Rossignol Masque de ski",
-          "source": "galaxus.ch",
-          "price": "64.90 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:4028881956110414685,gpcid:2642345254607154755,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Red Bull Spect Rush Lunettes de ski",
-          "source": "Amazon.fr - Seller",
-          "price": "101.26 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:4309882930776472523,gpcid:8220533115083817324,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "DANISH ENDURANCE Masque de Ski Écrans Magnétiques Interchangeables Antibuée Protection UV",
-          "source": "Amazon.fr - Seller",
-          "price": "78.92 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:1194263257147936529,gpcid:1786356450702299089,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Bollé Masque de ski Bedrock",
-          "source": "Snowleader.ch",
-          "price": "25.90 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:9275885430749183683,gpcid:3510859626291217650,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Salomon Masque de ski Aksium 2.0 S",
-          "source": "galaxus.ch",
-          "price": "65.90 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:10414750869877428295,gpcid:14575915495149328306,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Scott Masque de ski Sphere OTG",
-          "source": "Snowleader.ch",
-          "price": "96.90 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:11297647926489644278,gpcid:1481433524784713695,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Scott Masque de ski Ambit",
-          "source": "Transa.ch",
-          "price": "111.90 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:126748878463062160,gpcid:4243312153875075466,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Masque de ski Oakley Target Line L",
-          "source": "galaxus.ch",
-          "price": "100.21 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:12262077666511715256,gpcid:10229111608302790398,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Masque de ski Scott React",
-          "source": "Hardloop",
-          "price": "181.97 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:1356421127148469318,gpcid:9758152075574090559,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Cairn Genius Otg",
-          "source": "Hardloop",
-          "price": "44.97 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:2666115469570281510,gpcid:14394231532657153462,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Salomon Masque de ski Rio",
-          "source": "Salomon Suisse",
-          "price": "50.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:780527617735047310,gpcid:4869285967201336245,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Atomic Lunettes de ski Junior Four Jr Xs Flash",
-          "source": "galaxus.ch",
-          "price": "54.90 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:12543988312941370145,gpcid:6767923683561591529,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Bliz Flow Masque de ski",
-          "source": "Decathlon.ch",
-          "price": "136.05 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:12441581692678658175,gpcid:13624407356916356380,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Bliz Masque de ski Liner",
-          "source": "Decathlon.ch",
-          "price": "99.20 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:14563158854352540388,gpcid:5628224990126740581,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Salomon Masque de ski Aksium 2.0",
-          "source": "Salomon Suisse",
-          "price": "80.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:2564483981512488682,gpcid:3596752337899010947,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Oakley Masque de ski Mont Scape L",
-          "source": "Glisshop",
-          "price": "165.26 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:15448321659887584003,gpcid:2889544775391839465,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Head Horizon 2.0 Supershape",
-          "source": "galaxus.ch",
-          "price": "55.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:10430586027620885997,gpcid:10602609561241518720,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Aphex Masque de ski Aphex XPR",
-          "source": "Decathlon.ch",
-          "price": "111.50 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:8392402376508551195,gpcid:3098049911156901184,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Oakley Masque de ski O Frame 2.0 Pro XL",
-          "source": "Glisshop",
-          "price": "66.79 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:1525125698328890335,gpcid:2565710450062171796,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Head Masque de ski Contex",
-          "source": "Decathlon.ch",
-          "price": "90.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:133239846158608245,gpcid:16062743725528338663,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Cairn Masque de ski Focus Otg",
-          "source": "galaxus.ch",
-          "price": "112.82 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:1820296928188156935,gpcid:819868543165826187,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Dragon Masque de ski Dr DX3 L OTG",
-          "source": "Decathlon.ch",
-          "price": "83.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:13830371660328723497,gpcid:12977550772758137587,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Aphex masque de ski",
-          "source": "Decathlon.ch",
-          "price": "49.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:2173086065270357412,gpcid:1238228108736589414,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Mascherina da neve con cappuccio unisex Nandn MountainGuard Bianco / Taglia Unica",
-          "source": "Snowshred.com",
-          "price": "38.60 CHF"
-        },
-        {
-          "title": "Aphex Masque de ski",
-          "source": "Decathlon.ch",
-          "price": "99.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:10379833356296532903,gpcid:4328588741028738140,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Bollé - Nevada Small Black Matte Volt Pink - Masque de ski",
-          "source": "Hardloop",
-          "price": "98.90 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:10172269689569580986,gpcid:247534445071876901,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
-        },
-        {
-          "title": "Head Masque de ski Contex Pro 5K",
-          "source": "Factorysportoutlet.ch",
-          "price": "79.00 CHF",
-          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:3632028368791531904,gpcid:548931717397182883,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"POC\", \"produits\": [{\"id\": \"167504\", \"composants\": [{\"requete\": \"POC Obex MIPS\", \"description\": \"Casque de ski POC Obex MIPS\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}, {\"id\": \"167505\", \"composants\": [{\"requete\": \"POC Zonula Clarity\", \"description\": \"Masque de ski POC Zonula Clarity avec verres Partly Sunny Orange\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": \"Deuxième verre Clarity Intense Cloudy Coral fourni\"}]}"
+          }
         }
       ]
     }
   },
-  "f6eaee335362b0e71bdf5355": {
+  "ee0f9eda0d181436be7fe76e": {
+    "resume": "shopping : POC Zonula Clarity",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Poc Masque ski Zonula Clarity",
+          "source": "galaxus.ch",
+          "price": "257.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:15592657446494559504,gpcid:10515133883448330404,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Masque de ski Zonula",
+          "source": "Snowcountry.eu",
+          "price": "143.78 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:15408485342845939987,gpcid:14218863096229671504,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Zonula Clarity Comp +",
+          "source": "Motusport",
+          "price": "160.33 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:1668712976199975435,gpcid:13927466669707588682,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Masque de ski Zonula Clarity Comp",
+          "source": "OtticaSm.com",
+          "price": "241.66 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:3072062225148141380,gpcid:7065788728522465272,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Masque de ski Zonula Race Marco Odermatt Ed",
+          "source": "Ekosport CH",
+          "price": "186.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:8632816300925933001,gpcid:14172948370244300234,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Lentille Zonula/Zonula Race",
+          "source": "xspo ch",
+          "price": "65.01 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:13539705290100158764,gpcid:10745046172775889469,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Lunettes de ski Zonula WF",
+          "source": "bergzeit.ch",
+          "price": "201.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:10587972268131420735,gpcid:1283044184882814915,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Obex Pure + Zonula Set, weiß",
+          "source": "AktivWinter.ch",
+          "price": "269.00 CHF"
+        },
+        {
+          "title": "Lentille de rechange Zonula Clarity Spare Lens",
+          "source": "Snowinn.com",
+          "price": "70.99 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:16879619277292759380,gpcid:1684342980935378535,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Verres de Rechange Zygon",
+          "source": "bike24.de",
+          "price": "31.59 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:2510680773600827781,gpcid:4622230230932358347,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Masque de ski",
+          "source": "xspo ch",
+          "price": "74.31 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:2999461688792773609,gpcid:15696047577149178029,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Opsin Clarity Ski Goggles",
+          "source": "Pipeline Sports Solothurn & Biel-Bienne",
+          "price": "159.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:16437878748581182430,gpcid:5645426802779841624,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Lentille Nexal",
+          "source": "xspo ch",
+          "price": "65.01 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:11377529432634349036,gpcid:5042866186129956675,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Masque de ski Nexal Mid",
+          "source": "OtticaSm.com",
+          "price": "160.33 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:8840170751344861347,gpcid:3816322281959247724,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Masque de ski POC Fovea Photochromic",
+          "source": "Amazon.de",
+          "price": "224.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:5029167309192397716,gpcid:2817603088018325432,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Lentille Nexal Mid Clair",
+          "source": "xspo ch",
+          "price": "65.01 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:7589562164443046041,gpcid:13583674782510680501,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Masque de ski Fovea",
+          "source": "ski-shop.ch",
+          "price": "179.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:3177378140035534077,gpcid:12299809148783907937,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Masque de ski POC Tarsal",
+          "source": "Glisshop",
+          "price": "167.21 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:7696375948242389366,gpcid:19487900347019102,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Masque de ski POC Ciasma",
+          "source": "Glisshop",
+          "price": "278.74 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity&prds=localAnnotatedOfferId:1,catalogid:432903819976014989,gpcid:2367421107169097031,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "a81bb956f780419889be174b": {
     "resume": "ia : jugement même produit",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Marque Smith, alors que le produit est un POC Zonula.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Marque Head, alors que le produit est un POC Zonula.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Marque Aphex, alors que le produit est un POC Zonula.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Marque Wed'ze, alors que le produit est un POC Zonula.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Marque Aphex, alors que le produit est un POC Zonula.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Marque Aphex (modèle Orion), alors que le produit est un POC Zonula.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Marque Dragon, alors que le produit est un POC Zonula.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Marque Julbo (modèle Launcher), alors que le produit est un POC Zonula.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Marque Rossignol, alors que le produit est un POC Zonula.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Marque Bollé (modèle Bedrock), alors que le produit est un POC Zonula.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Marque Salomon (modèle Aksium 2.0 S), alors que le produit est un POC Zonula.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Marque Scott (modèle Sphere OTG), alors que le produit est un POC Zonula.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Marque Scott (modèle Ambit), alors que le produit est un POC Zonula.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Marque Oakley (modèle Target Line L), alors que le produit est un POC Zonula.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Marque Salomon (modèle Rio), alors que le produit est un POC Zonula.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"Marque Atomic, lunettes junior, alors que le produit est un POC Zonula.\"}, {\"index\": 16, \"correspondance\": \"autre\", \"raison\": \"Marque Bliz (modèle Flow), alors que le produit est un POC Zonula.\"}, {\"index\": 17, \"correspondance\": \"autre\", \"raison\": \"Marque Bliz (modèle Liner), alors que le produit est un POC Zonula.\"}, {\"index\": 18, \"correspondance\": \"autre\", \"raison\": \"Marque Salomon (modèle Aksium 2.0), alors que le produit est un POC Zonula.\"}, {\"index\": 19, \"correspondance\": \"autre\", \"raison\": \"Marque Head (modèle Horizon 2.0 Supershape), alors que le produit est un POC Zonula.\"}]}"
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"meme\",\"raison\":\"Même modèle Zonula Clarity ; le titre ne précise pas la couleur des verres, ce qui est un abrègement courant.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"Édition spéciale Marco Odermatt, et la version Race est un autre produit que le Zonula Clarity.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"C'est une lentille de rechange seule, pas un masque complet.\"},{\"index\":3,\"correspondance\":\"proche\",\"raison\":\"Même famille Zonula mais variante WF (wide fit) annoncée en lunettes, avec une largeur de monture différente.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Ensemble incluant un casque Obex Pure, donc un autre produit.\"},{\"index\":5,\"correspondance\":\"autre\",\"raison\":\"Le modèle n'est pas identifié dans le titre, impossible de confirmer qu'il s'agit du Zonula Clarity.\"},{\"index\":6,\"correspondance\":\"autre\",\"raison\":\"Lentille seule pour le modèle Nexal, pas un masque Zonula.\"},{\"index\":7,\"correspondance\":\"autre\",\"raison\":\"Lentille seule pour le modèle Nexal, pas un masque Zonula.\"},{\"index\":8,\"correspondance\":\"autre\",\"raison\":\"Autre modèle de masque (Fovea) et non le Zonula.\"}]}"
           }
         }
       ]

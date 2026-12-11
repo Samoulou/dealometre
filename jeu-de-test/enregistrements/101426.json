@@ -1,1 +1,20 @@
-{}
+{
+  "6dd690276024c72676d26429": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"genre\": \"restaurant\", \"etablissement\": \"Restaurant de l'Hôtel DuPeyrou\", \"requete\": \"Restaurant de l'Hôtel DuPeyrou Neuchâtel site officiel\", \"prestations\": [{\"produit\": \"170412\", \"variante\": \"c9809b15-079b-4fd8-8dad-13395fa6d75a\", \"elements\": [{\"libelle\": \"Menu d'Antan (4 plats)\", \"quantite\": 2, \"unite\": \"personne\", \"valeur\": null}, {\"libelle\": \"Accord mets&vins (3 verres)\", \"quantite\": 2, \"unite\": \"personne\", \"valeur\": null}]}, {\"produit\": \"170412\", \"variante\": \"3b72351f-21c3-48d2-bd4f-cd139b5298bd\", \"elements\": [{\"libelle\": \"Menu d'Antan (4 plats)\", \"quantite\": 2, \"unite\": \"personne\", \"valeur\": null}]}, {\"produit\": \"170413\", \"variante\": \"e8a97a6d-4513-4db6-b755-e2c1f4c5c1cc\", \"elements\": [{\"libelle\": \"Menu Dégustation (6 plats)\", \"quantite\": 2, \"unite\": \"personne\", \"valeur\": null}]}, {\"produit\": \"170413\", \"variante\": \"167e8177-071d-4daa-9928-5f01d5a217d1\", \"elements\": [{\"libelle\": \"Menu Dégustation (6 plats)\", \"quantite\": 2, \"unite\": \"personne\", \"valeur\": null}, {\"libelle\": \"Accord mets&vins (5 verres)\", \"quantite\": 2, \"unite\": \"personne\", \"valeur\": null}]}]}"
+          }
+        }
+      ]
+    }
+  },
+  "7fed99d50c67af1a88d34b78": {
+    "resume": "shopping : Restaurant de l'Hôtel DuPeyrou Neuchâtel site officiel",
+    "reponse": {
+      "shopping": []
+    }
+  }
+}

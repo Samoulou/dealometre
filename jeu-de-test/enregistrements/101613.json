@@ -1,16 +1,4 @@
 {
-  "83bdc3c39b321d78ea3573a1": {
-    "resume": "ia : analyse de l'offre",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"type\": \"marque\", \"marque\": \"Edox\", \"produits\": [{\"id\": \"171581\", \"requete\": \"Edox SkyDiver Date Automatic\", \"description\": \"Edox SkyDiver Date Automatic Limited Edition 42mm\", \"bonus\": \"2e bracelet\"}, {\"id\": \"171582\", \"requete\": \"Edox SkyDiver Date Automatic\", \"description\": \"Edox SkyDiver Date Automatic 38mm\", \"bonus\": null}, {\"id\": \"171583\", \"requete\": \"Edox SkyDiver Gold PVD\", \"description\": \"Edox SkyDiver Date Automatic Gold PVD 38mm\", \"bonus\": null}]}"
-          }
-        }
-      ]
-    }
-  },
   "5872ec43885f3f0843c49758": {
     "resume": "shopping : Edox SkyDiver Date Automatic",
     "reponse": {
@@ -236,30 +224,6 @@
       ]
     }
   },
-  "7535c98e8f6ec5c3ad519461": {
-    "resume": "ia : jugement même produit",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un modèle 38 mm en édition spéciale avec bracelet supplémentaire, donc une taille et une édition différentes du 42 mm Limited Edition.\"}, {\"index\": 1, \"correspondance\": \"proche\", \"raison\": \"Même modèle SkyDiver Date Automatic, mais le titre ne mentionne pas la Limited Edition, donc il s'agit probablement de la version standard.\"}, {\"index\": 2, \"correspondance\": \"proche\", \"raison\": \"Même modèle SkyDiver Date Automatic, mais sans mention de la Limited Edition, avec un doute sur la version proposée.\"}, {\"index\": 3, \"correspondance\": \"meme\", \"raison\": \"Le titre correspond exactement au modèle SkyDiver Date Automatic Limited Edition, la taille n'étant pas précisée.\"}]}"
-          }
-        }
-      ]
-    }
-  },
-  "d31b3973d803100be3f45a1c": {
-    "resume": "ia : jugement même produit",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'une édition spéciale avec bracelet supplémentaire, avec une référence différente du modèle standard.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle SkyDiver Date Automatic, le titre est simplement moins précis sur la taille.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle SkyDiver Date Automatic, le titre est simplement moins précis sur la taille.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'une édition limitée, donc une édition spéciale et non le modèle standard.\"}]}"
-          }
-        }
-      ]
-    }
-  },
   "7f6494fd02bdcfcf50bcab6b": {
     "resume": "shopping : Edox SkyDiver Gold PVD",
     "reponse": {
@@ -400,16 +364,58 @@
       ]
     }
   },
-  "5d03985ee7a0eeee0d92908c": {
+  "4865bd4066281fdccf96ee41": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Edox\", \"produits\": [{\"id\": \"171581\", \"composants\": [{\"requete\": \"Edox SkyDiver Date Automatic\", \"description\": \"Edox SkyDiver Date Automatic Limited Edition 42mm, bleu, réf. 80126 3BUM BUIN\", \"quantite\": 1, \"unite\": \"montre\"}], \"bonus\": \"1 bracelet supplémentaire\"}, {\"id\": \"171582\", \"composants\": [{\"requete\": \"Edox SkyDiver Date Automatic\", \"description\": \"Edox SkyDiver Date Automatic 38mm, cadran rose, réf. 80131 3NM NDRO\", \"quantite\": 1, \"unite\": \"montre\"}], \"bonus\": null}, {\"id\": \"171583\", \"composants\": [{\"requete\": \"Edox SkyDiver Gold PVD\", \"description\": \"Edox SkyDiver Date Automatic Gold PVD 38mm, noir/doré, réf. 80131 37 RNM NI\", \"quantite\": 1, \"unite\": \"montre\"}], \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "60f2cc7bc959f375a32c6ea8": {
     "resume": "ia : jugement même produit",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Même famille SkyDiver Automatic 38mm, mais le titre ne mentionne ni « Date » ni la finition or PVD, et la référence (cadran violet, suffixe VIO) suggère une version différente ; dans le doute, on retient la catégorie la plus prudente.\"}]}"
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un SkyDiver 38 mm avec une autre référence (80131) et une édition spéciale livrée avec un bracelet supplémentaire, donc pas le même modèle que le 42 mm limited edition.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même modèle SkyDiver Date Automatic de Edox, le titre est simplement moins précis (pas de mention de l'édition limitée ni de la taille).\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Même modèle SkyDiver Date Automatic de Edox ; le titre abrégé ne précise ni l'édition limitée ni la taille, ce qui est acceptable.\"}, {\"index\": 3, \"correspondance\": \"meme\", \"raison\": \"Même marque, même modèle et même édition limitée SkyDiver Date Automatic ; seules la taille et la couleur ne sont pas indiquées dans le titre.\"}]}"
           }
         }
       ]
+    }
+  },
+  "893c991a73833391470a64f4": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"autre\",\"raison\":\"Edition spéciale avec bracelet supplémentaire et référence différente (80131-357rnrc-vio), donc pas le même modèle que la référence 80131 3NM NDRO.\"},{\"index\":1,\"correspondance\":\"meme\",\"raison\":\"Même modèle SkyDiver Date Automatic annoncé, sans référence ni couleur précisée, ce qui est un titre moins précis mais compatible.\"},{\"index\":2,\"correspondance\":\"meme\",\"raison\":\"Même modèle SkyDiver Date Automatic annoncé, sans référence ni couleur précisée, ce qui est un titre moins précis mais compatible.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Il s'agit d'une édition limitée, donc une édition spéciale qui ne correspond pas au modèle standard.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "86c7360e193140a0e5590699": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"proche\", \"raison\": \"Même famille de modèle Skydiver Automatic 38 mm avec une référence de base identique (80131), mais le suffixe de référence (357RNRM VIO) indique une variante de cadran violet et non le modèle or PVD noir/doré, et le titre omet « Date » et « Gold PVD ».\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "78f1a6a467b9ab1ec3673c27": {
+    "resume": "shopping : Edox SkyDiver Date Automatic Gold PVD 38mm, noir/doré, réf. 80131 37 RNM NI",
+    "reponse": {
+      "shopping": []
     }
   }
 }
