@@ -14,6 +14,9 @@ export interface LigneJournal {
   nouvelles: number;
   erreurs: { id: string; message: string }[];
   recherchesPrix: number;
+  /** Recherches web et pages lues (D-011) ; absentes avant. */
+  recherchesWeb?: number;
+  pagesLues?: number;
   appelsIa: number;
 }
 

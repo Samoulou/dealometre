@@ -6,5 +6,5 @@ export const SEUIL_VERT = 0.15;
 export const SEUIL_ROUGE = 0.03;
 /** Marchands « même produit » qu'il faut pour une confiance haute. */
 export const MARCHANDS_CONFIANCE_HAUTE = 2;
-/** Produits vérifiés au plus par offre (coût du passage, H-05). */
-export const PRODUITS_PAR_OFFRE = 3;
+/** Produits vérifiés au plus par offre (coût du passage, H-05) ; un article déjà cherché dans l'offre ne coûte rien de plus. */
+export const PRODUITS_PAR_OFFRE = 4;

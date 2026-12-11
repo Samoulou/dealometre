@@ -55,6 +55,9 @@ y figurent déjà via Google Shopping.
 - Toujours avec : prix de l'offre, prix de référence, écart, sources, confiance (haute, moyenne, basse), réserves.
 - Expériences : deux chiffres, « prestation seule » et « forfait complet ». Une fourchette quand le prix varie selon la date.
 - Produit sans équivalent exact : ⚪ ; une version proche vendue moins cher retire le 🟢 si, comparé à elle, l'écart passe sous 15 % (D-009, D-010).
+- Lot, carton, dégustation : la référence est la somme des prix unitaires de chaque article, multipliés par leur quantité ; un article sans prix sûr rend le lot ⚪ (D-011).
+- Prix lu sur une page (producteur, caviste, carte d'un restaurant) : seulement avec la phrase exacte qui le porte, affichée en preuve (D-011).
+- Expérience : la même prestation (même menu, même nombre de plats, même chambre) sur le site officiel ; un crédit compris dans le bon compte à sa valeur faciale. Forfait voyage ou spectacle : ⚪ pour l'instant (D-011).
 - Dans le doute : ⚪. Seuils des couleurs à fixer avec le jeu de test (section 6).
 
 ## 5. Epics
