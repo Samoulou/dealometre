@@ -63,7 +63,7 @@ Commandes : `pnpm test` (Vitest), `pnpm test:e2e` (Playwright à 390 px, constru
 **MVP (D-008) :** le passage tourne dans GitHub Actions (`.github/workflows/passage.yml`, 12 h 30 et 20 h 30) et écrit
 les verdicts en JSON dans `donnees/` ; le site les lit à la construction. Moteur : `src/moteur/`, plan : `docs/plans/mvp.md`.
 
-**Le site est fermé aux moteurs de recherche** (`src/app/robots.ts`, D-005) et n'est pas encore déployé : le projet Vercel reste à créer par Sam.
+**Le site est fermé aux moteurs de recherche** (`src/app/robots.ts`, D-005) et tourne sur `dealometre.vercel.app` (projet Vercel de Sam, redéployé à chaque push sur `main`). Ouvert ou protégé : à trancher par Sam (garde-fou 6).
 
 **Prix du marché (D-006) :** en production, Google Shopping Suisse et recherche web via l'API Serper, derrière une
 interface « source de prix ». L'agent `treg` sert seulement aux agents (jeu de test, essais).
