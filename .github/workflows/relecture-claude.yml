@@ -1,0 +1,87 @@
+# Relecture des PR par Claude (D-039).
+# Inerte tant que le secret CLAUDE_CODE_OAUTH_TOKEN (abonnement Claude de Sam)
+# ou ANTHROPIC_API_KEY (clé payante) n'existe pas : le job passe au vert sans rien faire.
+# - À l'ouverture d'une PR : une relecture en français, postée en commentaire.
+# - Dans un commentaire de PR ou d'issue : « @claude ta question » pour lui parler.
+name: Relecture Claude
+
+on:
+  pull_request:
+    types: [opened, ready_for_review]
+  issue_comment:
+    types: [created]
+  pull_request_review_comment:
+    types: [created]
+
+jobs:
+  relecture:
+    if: github.event_name == 'pull_request' && !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: write
+      id-token: write
+    env:
+      JETON: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      CLE: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - name: Pas de secret, relecture ignorée
+        if: env.JETON == '' && env.CLE == ''
+        run: echo "Ajoute le secret CLAUDE_CODE_OAUTH_TOKEN pour activer la relecture (voir docs/relecture-pr.md)."
+      - uses: actions/checkout@v4
+        if: env.JETON != '' || env.CLE != ''
+        with:
+          fetch-depth: 1
+      - uses: anthropics/claude-code-action@v1
+        if: env.JETON != '' || env.CLE != ''
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: |
+            REPO: ${{ github.repository }}
+            PR: ${{ github.event.pull_request.number }}
+
+            Tu relis cette PR d'EnCave, à contexte vierge. Lis d'abord CLAUDE.md et .claude/rules/.
+            Vérifie : le respect de la référence produit (docs/produit/reference-encave.md),
+            des règles du repo (registres en ajout seulement, faits sourcés, rien qui relève de Sam),
+            les liens cassés, les secrets, et pour du code : bugs, tests d'abord, cloisonnement entre caves.
+            Commence ton commentaire par « Relecture Claude (GitHub) ».
+            Réponds en français, court, lisible sur téléphone : un verdict (OK ou à corriger),
+            puis au plus 5 points, une ligne chacun. Poste-le avec `gh pr comment`.
+          claude_args: |
+            --model claude-sonnet-5-5
+            --max-turns 20
+            --allowedTools "Read,Glob,Grep,Bash(gh pr comment:*),Bash(gh pr diff:*),Bash(gh pr view:*)"
+
+  mention:
+    if: |
+      (github.event_name == 'issue_comment' || github.event_name == 'pull_request_review_comment')
+      && contains(github.event.comment.body, '@claude')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: write
+      id-token: write
+    env:
+      JETON: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      CLE: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - name: Pas de secret, mention ignorée
+        if: env.JETON == '' && env.CLE == ''
+        run: echo "Ajoute le secret CLAUDE_CODE_OAUTH_TOKEN pour activer @claude."
+      - uses: actions/checkout@v4
+        if: env.JETON != '' || env.CLE != ''
+        with:
+          fetch-depth: 1
+      - uses: anthropics/claude-code-action@v1
+        if: env.JETON != '' || env.CLE != ''
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          claude_args: |
+            --model claude-sonnet-5-5
+            --max-turns 20

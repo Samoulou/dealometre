@@ -1,0 +1,30 @@
+# Obsidian : on garde la config partagée, pas l'état local
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+
+
+# Application (Next.js)
+/node_modules
+/.next/
+/out/
+/build
+/coverage
+/test-results/
+/playwright-report/
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+*.pem
+.pnpm-debug.log*
+tests/e2e/.session-*.json
+scripts/demo-video/.montage/
+video-agent/

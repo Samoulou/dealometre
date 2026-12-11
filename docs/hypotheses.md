@@ -1,0 +1,17 @@
+---
+type: registre
+maj: 2026-12-11
+---
+
+# Hypothèses
+
+> Ce qu'on croit vrai, mais qui n'est pas prouvé. Chaque hypothèse a un test.
+> Statuts : à tester · en test · confirmée · infirmée · abandonnée.
+
+| ID | Hypothèse | Comment on la teste | Statut |
+|---|---|---|---|
+| H-01 | Le moteur identifie le bon produit de référence assez souvent pour être utile. | Jeu de test : aucun 🔴 à tort, moins d'un tiers de ⚪ sur les produits de marque. | à tester |
+| H-02 | Une part notable des offres n'est pas une vraie affaire. | 30 jours de verdicts ; publier la part de 🟢. | à tester |
+| H-03 | Des gens s'abonnent à un verdict quotidien gratuit. | Abonnés au canal et à l'e-mail après 30 jours. | à tester |
+| H-04 | Quelqu'un paie pour ce service. | À définir après H-03 ; une alternative gratuite et manuelle existe (Preispirat). | à tester |
+| H-05 | Le passage quotidien coûte moins de 20 $ par mois de données. | `docs/depenses.md` après 30 jours. | à tester |

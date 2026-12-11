@@ -1,0 +1,55 @@
+# Vérifications du code à chaque PR et à chaque merge sur main (D-040, D-044).
+# Tourne dans GitHub Actions : ne consomme aucun déploiement Vercel.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  verifier:
+    name: Types, lint et tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # Un vrai Postgres pour les tests de base et le cloisonnement entre caves (D-040).
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: encave
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL_TEST: postgres://postgres:encave@localhost:5432/postgres
+      DATABASE_URL: postgres://postgres:encave@localhost:5432/encave_e2e
+      ENCAVE_DEMO: oui
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Types
+        run: pnpm typecheck
+      - name: Lint
+        run: pnpm lint
+      - name: Tests
+        run: pnpm test
+      - name: Navigateur pour les parcours
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Base des parcours
+        run: psql postgres://postgres:encave@localhost:5432/postgres -c "create database encave_e2e"
+      - name: Parcours (Playwright, 390 px)
+        run: pnpm test:e2e

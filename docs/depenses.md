@@ -1,0 +1,11 @@
+---
+type: registre
+maj: 2026-12-11
+---
+
+# Journal des dépenses
+
+> Une ligne par série d'appels payants, en ajout seulement. Au-delà de 10 $ cumulés pour une même tâche, il faut l'accord de Sam : il l'écrit dans « Accord de Sam ». L'agent `treg` fait l'addition avant chaque appel.
+
+| Date | Tâche | Outil | Appels | Coût USD | Accord de Sam |
+|---|---|---|---|---|---|
