@@ -65,7 +65,8 @@ export interface Jugement {
 
 export interface Juge {
   analyser(offre: ContenuOffreQoqa, produits: ProduitQoqa[]): Promise<AnalyseOffre>;
-  juger(description: string, resultats: ResultatPrix[]): Promise<Jugement[]>;
+  /** `consigne` : une autre consigne que celle des produits (les chambres d'hôtel, D-013). */
+  juger(description: string, resultats: ResultatPrix[], consigne?: string): Promise<Jugement[]>;
   /** Lit sur des pages le prix des articles ; `etablissement` : seul le site de cet établissement compte. */
   lirePrix?(articles: ArticleAPrixer[], pages: Page[], etablissement: string | null): Promise<PrixLu[]>;
   analyserExperience?(offre: ContenuOffreQoqa): Promise<AnalyseExperience>;
@@ -192,6 +193,14 @@ Exemple : pour « Birkenstock Boston en cuir velours », « Birkenstock Boston S
 Dans le doute, choisis la catégorie la plus prudente. Réponds en JSON seulement :
 {"jugements": [{"index": 0, "correspondance": "meme" | "proche" | "autre", "raison": "<une phrase>"}]}`;
 
+export const CONSIGNE_CHAMBRE = `Tu compares la chambre d'hôtel d'une offre aux chambres du même hôtel vendues par des sites de réservation (Booking, Expedia, Hotels.com…).
+Chaque site nomme les chambres à sa façon : il traduit (« Terrace Room » devient « Terrasse »), abrège (« Chambre, terrasse »), ou ajoute le type de lit. Les résultats sont groupés par site, du moins cher au plus cher.
+Pour chaque chambre, dis si c'est :
+- "meme" : la même catégorie de chambre, même si son nom est traduit ou abrégé. Sur un site, la chambre la moins chère dont le nom reprend le mot distinctif de celle de l'offre (« terrasse », « vue lac »…) est en général la même ;
+- "proche" : une catégorie voisine plus haute (supérieure, deluxe, premium), de même capacité ;
+- "autre" : suite, chambre familiale, logement de plusieurs chambres, capacité différente, ou doute réel.
+Réponds en JSON seulement :
+{"jugements": [{"index": 0, "correspondance": "meme" | "proche" | "autre", "raison": "<une phrase>"}]}`;
 
 export const CONSIGNE_PRIX = `Tu lis des pages web pour trouver le prix d'articles précis, pour un service suisse qui vérifie les offres du jour.
 On te donne une liste d'articles numérotés et des pages numérotées (adresse et texte). Pour chaque article, relève les prix affichés en CHF sur les pages.
@@ -322,10 +331,10 @@ export function jugeOpenRouter(cle: string, modele = MODELE_PAR_DEFAUT, options:
       const contenu = `Offre : ${offre.name}\n\nProduits :\n${produits}\n\nTexte de l'offre (extrait) :\n${offre.content_markdown.slice(0, 3000)}`;
       return validerExperience(await demander(CONSIGNE_EXPERIENCE, contenu), offre);
     },
-    async juger(description, resultats) {
+    async juger(description, resultats, consigne = CONSIGNE_JUGEMENT) {
       if (resultats.length === 0) return [];
       const liste = resultats.map((r, i) => `${i}. ${r.titre} — ${r.marchand} — ${r.prix} CHF`).join("\n");
-      return validerJugements(await demander(CONSIGNE_JUGEMENT, `Produit : ${description}\n\nRésultats :\n${liste}`), resultats.length);
+      return validerJugements(await demander(consigne, `Produit : ${description}\n\nRésultats :\n${liste}`), resultats.length);
     },
   };
 }

@@ -1,11 +1,11 @@
 {
   "score": 50.7,
-  "couleursTrouvees": 5,
-  "couleursAttendues": 15,
+  "couleursTrouvees": 6,
+  "couleursAttendues": 16,
   "fauxRouges": 0,
   "fauxVerts": 8,
   "modele": "anthropic/claude-haiku-5.5",
-  "attendus": "4a49c576356b",
+  "attendus": "4b9d52731fd7",
   "lignes": [
     {
       "offre": "99942",
@@ -371,9 +371,9 @@
       "offre": "101433",
       "produit": "169943",
       "nom": "Six Senses Crans-Montana",
-      "attendu": "blanc",
-      "obtenu": "blanc",
-      "reference": null,
+      "attendu": "jaune",
+      "obtenu": "jaune",
+      "reference": 808.5,
       "points": 1,
       "classe": "juste"
     },

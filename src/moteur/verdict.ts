@@ -1,6 +1,7 @@
 // Verdict d'un produit et d'une offre : fonctions pures, sans IA (plan : docs/plans/mvp.md, étape 4).
 // Seul un « même produit » fait un prix de référence ; les produits proches servent de garde-fou.
 import { societe } from "./marchands.ts";
+import { mediane } from "./hotels.ts";
 import { MARCHANDS_CONFIANCE_HAUTE, SEUIL_ROUGE, SEUIL_VERT } from "./seuils.ts";
 import type { Confiance, Couleur, Preuve, TypeOffre, Verdict } from "./types.ts";
 
@@ -45,7 +46,7 @@ export function verdictComposants(type: TypeOffre, prixQoqa: number | null, part
   if (type === "experience") {
     if (parts.length === 0) return blanc("Expérience : aucune prestation à comparer n'a été reconnue dans l'offre.");
     // Une expérience se compare seulement au site officiel de l'établissement (référence, section 3.1).
-    parts = parts.map((p) => ({ ...p, preuves: p.preuves.filter((x) => x.source === "site" || x.source === "qoqa") }));
+    parts = parts.map((p) => ({ ...p, preuves: p.preuves.filter((x) => x.source === "site" || x.source === "qoqa" || x.source === "hotel") }));
   }
   if (type === "non_comparable") return blanc("Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible.");
   if (prixQoqa === null) return blanc("Le prix QoQa n'est pas public.");
@@ -67,21 +68,35 @@ export function verdictComposants(type: TypeOffre, prixQoqa: number | null, part
     return blanc(`Pas de prix sûr pour : ${manquantes.map((p) => p.description).join(" ; ")}.`);
   }
 
-  const prixUnitaire = (p: PartAPrixer) => Math.min(...memes(p).map((x) => x.prix));
+  // Une nuitée relevée à plusieurs dates (D-013) : la médiane des dates, chacune à son tarif le plus bas. Sinon : le moins cher.
+  const datee = (p: PartAPrixer) => memes(p).every((x) => x.source === "hotel");
+  const prixParDate = (p: PartAPrixer) => {
+    const parDate = new Map<string, number>();
+    for (const x of memes(p)) parDate.set(x.date ?? "", Math.min(parDate.get(x.date ?? "") ?? Infinity, x.prix));
+    return [...parDate.values()];
+  };
+  const prixUnitaire = (p: PartAPrixer) => (datee(p) ? arrondi(mediane(prixParDate(p))) : Math.min(...memes(p).map((x) => x.prix)));
   const reference = arrondi(parts.reduce((s, p) => s + p.quantite * prixUnitaire(p), 0));
   const ecart = (reference - prixQoqa) / reference;
 
   // Confiance haute : deux sociétés vendent la même chose, ou le prix vient du site officiel de l'établissement, cité mot pour mot.
   const sure = (p: PartAPrixer) => marchandsDistincts(memes(p)) >= MARCHANDS_CONFIANCE_HAUTE || memes(p).every((x) => x.source === "site" || x.source === "qoqa");
-  const fragiles = parts.filter((p) => !sure(p));
-  const confiance: Confiance = fragiles.length === 0 ? "haute" : "moyenne";
+  // Un prix d'hôtel dépend de la date choisie : jamais une confiance haute, donc jamais de 🔴 (garde-fou 2).
+  const fragiles = parts.filter((p) => !datee(p) && !sure(p));
+  const confiance: Confiance = fragiles.length === 0 && !parts.some(datee) ? "haute" : "moyenne";
 
   const toutes = parts.flatMap(memes);
   const reserves: string[] = [];
   if (toutes.some((x) => (x.source ?? "shopping") === "shopping")) reserves.push(RESERVE_PORT);
   if (toutes.some((x) => x.source === "web")) reserves.push("Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.");
   if (toutes.some((x) => x.source === "site")) reserves.push("Prix lus sur le site officiel de l'établissement ; boissons et suppléments non compris sauf mention.");
-  if (confiance === "moyenne") {
+  for (const p of parts.filter(datee)) {
+    const prix = prixParDate(p);
+    reserves.push(
+      `Prix de la chambre selon la date : de ${formatChf(Math.min(...prix))} à ${formatChf(Math.max(...prix))} la nuit (${prix.length} dates en semaine, Google Hotels, tarif le plus bas) ; la médiane est retenue.`,
+    );
+  }
+  if (fragiles.length > 0) {
     reserves.push(multi ? `Un seul marchand pour : ${fragiles.map((p) => p.description).join(" ; ")}.` : "Un seul marchand suisse vend ce produit.");
   }
   if (multi) {
@@ -112,6 +127,9 @@ export function verdictComposants(type: TypeOffre, prixQoqa: number | null, part
         reference,
         ecart,
       );
+    }
+    if (parts.some(datee)) {
+      return blanc(`Réservé en direct, le séjour revient à ${formatChf(reference)} (médiane des dates) : pas plus cher que QoQa, mais le prix dépend de la date choisie.`, reference, ecart);
     }
     if (confiance !== "haute") {
       return blanc(

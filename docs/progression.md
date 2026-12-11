@@ -16,6 +16,7 @@ maj: 2026-12-11
 
 - **11.12.2026, deuxième thread (fin) :** D-010 sur la remarque de Sam (Birkenstock Boston 🟡 au lieu de 🟢) : revendeurs écartés, titre abrégé = même produit, requête Google courte, une version proche ne retire le 🟢 que si elle l'annule. Résultat : 6 🟢, 5 🟡, 0 🔴, 22 ⚪ sur 33 offres. **Site en ligne sur dealometre.vercel.app** (projet créé par Sam, redéployé à chaque push sur `main`, fermé aux moteurs).
 - **11.12.2026, thread « Vérifier vins, lots et restaurants » (PR 12, D-011) :** lots et cartons découpés en articles (le carton de 3 bouteilles était comparé au prix d'une seule) ; quand Google Shopping ne trouve pas le même produit, lecture polie de 3 pages de vendeurs suisses et prix relevé par l'IA avec la phrase exacte ; expériences comparées au même menu sur le site officiel, cartes PDF comprises (DuPeyrou : Menu d'Antan 189 CHF contre 2 × 140 CHF, 🟢). Garde-fous : contenance obligatoire pour un vin, prix par caisse plus grande écarté, 🔴 confirmé par un deuxième vendeur. Essai réel : ⚪ de 24 à 15 sur 32 offres. 124 tests.
+- **11.12.2026, thread « Chiffrer le séjour Six Senses » (D-013) :** les hôtels se comparent à la même chambre sur Google Hotels (SerpApi), 4 mercredis de la validité du bon, médiane, petit-déjeuner comme dans le bon, crédit à sa valeur. Six Senses Crans-Montana : 699 CHF contre 808.50 (chambre 548 à 835 CHF + crédit 180), −13.5 %, 🟡. Attendu du jeu de test passé de ⚪ à 🟡 (proposé par `chasseur-bons-plans`, à valider par Sam). En production, il faut la clé SerpApi (plan gratuit) : sans elle, les hôtels restent ⚪.
 
 ## Prochaines actions
 0. Premier passage réel fait le 11.12.2026 (32 offres) : 1 🔴, 7 🟡, 0 🟢, 24 ⚪ (dont 4 expériences et 3 non comparables). Sur les produits de marque, 62 % de ⚪ : H-01 visait moins d'un tiers. Pistes : distinguer « variante » (même modèle, autre finition) de « proche » (autre modèle) pour ne plus retirer un 🟢 à cause d'un modèle inférieur moins cher ; élargir les marchands suisses reconnus ; seuils à recaler quand il y aura une centaine de verdicts.
@@ -27,6 +28,7 @@ maj: 2026-12-11
 4. Plus tard : un RAG n'est pas utile maintenant (pas de base à interroger) ; l'historique des verdicts pourra servir quand il y en aura.
 
 ## À trancher par Sam
+- **Créer un compte SerpApi gratuit et poser la clé** dans les secrets GitHub Actions sous `SERPAPI_API_KEY` (D-013). Sans elle, les hôtels restent ⚪.
 - **dealometre.vercel.app ouvert à qui a le lien, ou protégé ?** (garde-fou 6, question posée le 11.12.)
 - Plus tard : le paquet Serper à 50 $ quand les 2 500 crédits offerts seront épuisés (environ 5 semaines au rythme prévu).
 - Valider les verdicts attendus du jeu de test (`jeu-de-test/attendus.json`, résumé dans la PR du 11.12). Points à trancher : DuPeyrou mis ⚪ (bon non relu) alors que la carte donne −20 à −32 % ; Leki Tyton Zero 🔴 sur un écart de 2,8 %.

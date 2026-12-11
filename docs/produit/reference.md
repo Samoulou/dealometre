@@ -42,7 +42,7 @@ Les lignes se rattachent aux trois méthodes ci-dessus : produits de marque (él
 | Vin | Prix au domaine, par bouteille, port compris | Site du producteur ; sinon cavistes suisses (Flaschenpost, Mövenpick Wein, Gerstl) | Millésime, cuvée créée pour l'offre, 75 cl ou magnum |
 | Spiritueux (whisky, gin, fine) | Meilleur prix caviste suisse | Google Shopping Suisse et cavistes (Flaschenpost, Globus, Mövenpick Wein) ; site de la marque | Âge, 70 cl ou 50 cl, coffret, édition limitée |
 | Alimentaire de producteur | Prix direct, au kilo ou à la portion | Boutique du producteur | Lot exclusif, poids différent |
-| Hôtel, séjour | Prix direct de la même chambre et du même forfait, 3 ou 4 dates | Site officiel de l'hôtel ; Google Hotels pour contrôler, par un service payant ajouté seulement si le jeu de test le justifie (D-006) | Type de chambre, petit-déjeuner, dates exclues, taxe de séjour |
+| Hôtel, séjour | Prix de la même chambre et du même forfait, 4 dates de la validité (médiane) | Google Hotels via SerpApi, tarif le plus bas de la même chambre (D-013) ; site officiel pour les autres prestations | Type de chambre, petit-déjeuner, dates exclues, taxe de séjour |
 | Restaurant, repas | Prix à la carte du même menu | Carte sur le site du restaurant | Menu créé pour l'offre (sans carte : ⚪), boissons |
 | Spa, activité | Prix direct de la même prestation | Site officiel du prestataire | Jours exclus, durée différente |
 
@@ -58,6 +58,7 @@ y figurent déjà via Google Shopping.
 - Lot, carton, dégustation : la référence est la somme des prix unitaires de chaque article, multipliés par leur quantité ; un article sans prix sûr rend le lot ⚪ (D-011).
 - Prix lu sur une page (producteur, caviste, carte d'un restaurant) : seulement avec la phrase exacte qui le porte, affichée en preuve (D-011).
 - Expérience : la même prestation (même menu, même nombre de plats, même chambre) sur le site officiel ; un crédit compris dans le bon compte à sa valeur faciale. Forfait voyage ou spectacle : ⚪ pour l'instant (D-011).
+- Hôtel : la même chambre, petit-déjeuner compris ou non comme dans le bon, relevée sur Google Hotels à 4 mercredis de la validité ; la médiane fait la référence, la fourchette est affichée ; au moins 3 dates ; jamais de 🔴 (D-013).
 - Dans le doute : ⚪. Seuils des couleurs à fixer avec le jeu de test (section 6).
 
 ## 5. Epics

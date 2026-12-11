@@ -117,6 +117,7 @@ const LIBELLE_SOURCE: Record<NonNullable<Preuve["source"]>, string> = {
   web: "page du marchand",
   site: "site officiel",
   qoqa: "valeur indiquée par QoQa",
+  hotel: "Google Hotels, à la date indiquée",
 };
 
 function TablePreuves({ preuves }: { preuves: Preuve[] }) {

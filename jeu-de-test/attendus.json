@@ -307,11 +307,16 @@
       "id": "101433",
       "titre": "Hôtel Six Senses 5 étoiles Supérieur – Crans-Montana Nuitée avec un crédit de CHF 180.– à utiliser au restaurant ou au spa",
       "lien": "https://www.qoqa.ch/fr/offers/101433",
-      "attendu": "blanc",
-      "confiance": "haute",
+      "attendu": "jaune",
+      "confiance": "basse",
       "piege": "date",
-      "raison": "Nuitée d'hôtel : prix selon la date, aucun tarif public équivalent.",
-      "reference": null,
+      "raison": "699 CHF contre 808.50 CHF : médiane de la Terrace Room avec petit-déjeuner sur 4 mercredis (548 à 835 CHF, Google Hotels) plus le crédit de 180 CHF compté à sa valeur. −13.5 %, sous le seuil vert ; sans dépenser le crédit, le bon coûte plus que la chambre en basse saison (D-013).",
+      "reference": {
+        "marchand": "Google Hotels (Booking, Expedia)",
+        "prix": 808.5,
+        "lien": null,
+        "produit": "Terrace Room 2 adultes, petit-déjeuner, médiane 28.4, 16.6, 11.8, 29.9.2027 + crédit 180"
+      },
       "produits": {}
     },
     {

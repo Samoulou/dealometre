@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { calculerScore, cleAppel, estEnRecul, fetchEnregistre, noter, ReponseManquante, type Cassette } from "./jeu-de-test.ts";
+import { calculerScore, cleAppel, estEnRecul, fetchEnregistre, noter, ReponseManquante, sansCle, type Cassette } from "./jeu-de-test.ts";
 import { sourceSerper } from "./serper.ts";
 import type { OffreVerifiee, Verdict } from "./types.ts";
 
@@ -106,9 +106,24 @@ describe("score", () => {
     expect(score.score).toBe(0);
   });
 
+  it("une expérience vérifiée par variante compte pour son produit", () => {
+    const score = calculerScore([{ id: "1", titre: "Hôtel", attendu: "jaune", produits: {} }], { "1": [{ id: "a", nom: "A" }] }, { "1": offre("1", [["a-v1", "jaune"]]) }, 3);
+    expect(score.lignes[0]).toMatchObject({ produit: "a", obtenu: "jaune", classe: "juste" });
+  });
+
   it("un recul se juge sur le score, puis sur les couleurs trouvées", () => {
     expect(estEnRecul({ score: 50, couleursTrouvees: 9 }, { score: 51, couleursTrouvees: 2 })).toBe(true);
     expect(estEnRecul({ score: 51, couleursTrouvees: 3 }, { score: 51, couleursTrouvees: 2 })).toBe(false);
     expect(estEnRecul({ score: 51, couleursTrouvees: 1 }, { score: 51, couleursTrouvees: 2 })).toBe(true);
+  });
+});
+
+describe("clé d'API dans l'adresse (SerpApi, D-013)", () => {
+  it("n'entre pas dans la clé de la cassette", () => {
+    const a = "https://serpapi.com/search.json?engine=google_hotels&q=Six+Senses&api_key=secret1";
+    const b = "https://serpapi.com/search.json?engine=google_hotels&q=Six+Senses&api_key=rejeu";
+    expect(cleAppel(a, "")).toBe(cleAppel(b, ""));
+    expect(sansCle(a)).not.toContain("secret1");
+    expect(sansCle("https://google.serper.dev/shopping")).toBe("https://google.serper.dev/shopping");
   });
 });
