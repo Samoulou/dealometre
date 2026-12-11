@@ -2,8 +2,8 @@
 
 > Écrit par `pnpm jeu-de-test`. Ne pas modifier à la main.
 
-- **Score : 49.3 %** (juste +1, ⚪ au lieu d'une couleur 0, mauvaise couleur −1, 🟢 à tort −2, 🔴 à tort −3)
-- **Couleurs trouvées : 5 sur 16** (produits où l'on attend 🟢 🟡 ou 🔴)
+- **Score : 50.7 %** (juste +1, ⚪ au lieu d'une couleur 0, mauvaise couleur −1, 🟢 à tort −2, 🔴 à tort −3)
+- **Couleurs trouvées : 6 sur 16** (produits où l'on attend 🟢 🟡 ou 🔴)
 - Faux 🔴 : 0 · faux 🟢 : 8
 - Modèle IA : anthropic/claude-haiku-5.5 · produits notés : 67
 
@@ -45,7 +45,7 @@
 | Bed Republic Boxspring N°4 | Lit boxspring N°4 avec 2 matelas Twin co | ⚪ | ⚪ |  | ✅ |
 | Restaurant de l'Hôtel DuPeyrou – Neuchât | Menu d'Antan - bon pour 2 personnes | ⚪ | ⚪ |  | ✅ |
 | Restaurant de l'Hôtel DuPeyrou – Neuchât | Menu Dégustation - bon pour 2 personnes  | ⚪ | ⚪ |  | ✅ |
-| Hôtel Six Senses 5 étoiles Supérieur – C | Six Senses Crans-Montana | 🟡 | ⚪ |  | · |
+| Hôtel Six Senses 5 étoiles Supérieur – C | Six Senses Crans-Montana | 🟡 | 🟡 | 808.5 | ✅ |
 | Grand Prix d'Italie 2027 de F1 à Monza 2 | Grand Prix d'Italie 2027 de F1 à Monza | ⚪ | ⚪ |  | ✅ |
 | TWINNER QoQa Anniversary Special : bon d | QoQa Anniversary Special: Bon de réducti | ⚪ | ⚪ |  | ✅ |
 | Mug Loutre QoQa Le seul et l'unique, à l | Mug Loutre 5dl | ⚪ | ⚪ |  | ✅ |

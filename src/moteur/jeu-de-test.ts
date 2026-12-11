@@ -187,7 +187,9 @@ export function calculerScore(
     }
     for (const [id, nom] of perimetre) {
       const attendu = c.produits[id]?.attendu ?? c.attendu;
-      const verifie = resultats[c.id]?.produits.find((p) => p.id === id);
+      // Une expérience est vérifiée variante par variante (id « produit-variante ») : la première compte pour le produit.
+      const produits = resultats[c.id]?.produits ?? [];
+      const verifie = produits.find((p) => p.id === id) ?? produits.find((p) => p.id.startsWith(`${id}-`));
       const obtenu = verifie?.verdict.couleur ?? "blanc";
       lignes.push({ offre: c.id, produit: id, nom, attendu, obtenu, reference: verifie?.verdict.reference ?? null, ...noter(attendu, obtenu) });
     }

@@ -1,6 +1,6 @@
 {
-  "score": 49.3,
-  "couleursTrouvees": 5,
+  "score": 50.7,
+  "couleursTrouvees": 6,
   "couleursAttendues": 16,
   "fauxRouges": 0,
   "fauxVerts": 8,
@@ -372,10 +372,10 @@
       "produit": "169943",
       "nom": "Six Senses Crans-Montana",
       "attendu": "jaune",
-      "obtenu": "blanc",
-      "reference": null,
-      "points": 0,
-      "classe": "manque"
+      "obtenu": "jaune",
+      "reference": 808.5,
+      "points": 1,
+      "classe": "juste"
     },
     {
       "offre": "101901",
