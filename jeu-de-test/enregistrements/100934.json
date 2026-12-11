@@ -1,0 +1,485 @@
+{
+  "f708ed0dbbe237b37143d291": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Zoofamily\", \"produits\": [{\"id\": \"168788\", \"requete\": \"Zoofamily C1 Zoo Friends\", \"description\": \"Zoofamily Appareil photo C1 Zoo Friends, dès 3 ans\", \"bonus\": null}, {\"id\": \"168789\", \"requete\": \"Zoofamily C5 Urban Zoo\", \"description\": \"Zoofamily Appareil photo C5 Urban Zoo, dès 5 ans\", \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "9d2990c588b37a5288ac81c7": {
+    "resume": "shopping : Zoofamily C1 Zoo Friends",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Kinder-Kamera C1 Zoo Friends Waschbär",
+          "source": "à NaNaNi",
+          "price": "75.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:10572138041238937951,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Appareil photo Zoo Friends",
+          "source": "Orchestra CH",
+          "price": "74.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:12124506515009410665,gpcid:1403894898254501143,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Appareil photo Zoo Friends",
+          "source": "Orchestra CH",
+          "price": "74.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:5983833956266551328,gpcid:10745480630619750203,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Appareil photo Zoo Friends",
+          "source": "Orchestra CH",
+          "price": "74.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:12124506515009410665,gpcid:1403894898254501143,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Appareil photo Zoo Friends",
+          "source": "Geschenkidee",
+          "price": "67.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:6659670944899394254,gpcid:9936711700279992410,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Appareil photo Zoo Friends",
+          "source": "Manor.ch",
+          "price": "74.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:6659670944899394254,gpcid:9936711700279992410,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Zoo friends C1, renard, Zoofamily",
+          "source": "Le Carrousel Jouets S.A.",
+          "price": "67.41 CHF"
+        },
+        {
+          "title": "Zoo friends C1, renard, Zoofamily",
+          "source": "Le Carrousel Jouets S.A.",
+          "price": "67.41 CHF"
+        },
+        {
+          "title": "The Zoofamily Appareil photo Zoo Friends",
+          "source": "Orchestra CH",
+          "price": "74.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:12124506515009410665,gpcid:1403894898254501143,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Kinder-Kamera C1 Zoo Friends Racoon",
+          "source": "Panda Kindermöbel",
+          "price": "74.90 CHF"
+        },
+        {
+          "title": "The Zoofamily Appareil photo Zoo Friends",
+          "source": "Ideecadeau",
+          "price": "59.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:7750097265393421370,gpcid:16640664473350470782,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily digitale Kinderkamera C1 Zoo Friends Raccoon (Waschbär)",
+          "source": "Trouvaille kids & living",
+          "price": "74.90 CHF"
+        },
+        {
+          "title": "Kamera C1 Zoo Friends Zoofamily",
+          "source": "Orchestra CH",
+          "price": "74.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:18039464423794049147,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Appareil photo Zoo Friends",
+          "source": "Geschenkidee",
+          "price": "57.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:12124506515009410665,gpcid:1403894898254501143,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Appareil photo Zoo Friends",
+          "source": "Orchestra CH",
+          "price": "74.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:12124506515009410665,gpcid:1403894898254501143,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Appareil photo C1 Zoo Friends Zoofamily",
+          "source": "Orchestra CH",
+          "price": "74.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:18039464423794049147,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Kinder-Kamera C1 Zoo Friends Deer",
+          "source": "Panda Kindermöbel",
+          "price": "74.90 CHF"
+        },
+        {
+          "title": "Zoo Friends C1 Raton laveur, Appareil photo pour enfants, The Zoofamily",
+          "source": "Ideecadeau",
+          "price": "74.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:10572138041238937951,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily digitale Kinderkamera C1 Zoo Friends Einhorn",
+          "source": "Trouvaille kids & living",
+          "price": "74.90 CHF"
+        },
+        {
+          "title": "The Zoofamily digital children's camera C1 Zoo Friends Penguin",
+          "source": "Trouvaille kids & living",
+          "price": "74.90 CHF"
+        },
+        {
+          "title": "The Zoofamily Zoo Friends C1 Koala Appareil photo pour enfants",
+          "source": "MyLittleRoom",
+          "price": "74.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:10097419074211368843,gpcid:4755345863977492600,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Zoo Friends C1 Waschbär, Kinderkamera, The Zoofamily",
+          "source": "Le Carrousel Jouets S.A.",
+          "price": "67.41 CHF"
+        },
+        {
+          "title": "Zoo friends C1, fleurs lapin, Zoofamily",
+          "source": "Le Carrousel Jouets S.A.",
+          "price": "67.41 CHF"
+        },
+        {
+          "title": "The Zoofamily - Fotocamera per bambini C1 - Zoo Friends - Volpe, Arancione",
+          "source": "Manor.ch",
+          "price": "74.95 CHF"
+        },
+        {
+          "title": "The Zoofamily Zoo Friends C1 Koala Appareil photo pour enfants",
+          "source": "Orchestra CH",
+          "price": "74.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:10097419074211368843,gpcid:4755345863977492600,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "C1 Kids' Camera - Zoo Friends Raccoon",
+          "source": "Stadtlandkind.ch",
+          "price": "75.00 CHF"
+        },
+        {
+          "title": "C1 Kids' Camera - Zoo Friends Unicorn",
+          "source": "Stadtlandkind.ch",
+          "price": "75.00 CHF"
+        },
+        {
+          "title": "Zoo friends C1, fleurs lapin, Zoofamily",
+          "source": "Le Carrousel Jouets S.A.",
+          "price": "67.41 CHF"
+        },
+        {
+          "title": "The Zoofamily Zoo Friends C1 Kinderkamera",
+          "source": "Geschenkkörbe.ch",
+          "price": "73.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:15212740785185385512,gpcid:13212390593061381263,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Appareil photo Zoo Friends",
+          "source": "Geschenkidee",
+          "price": "59.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:7750097265393421370,gpcid:16640664473350470782,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Zoofamily Silikon Hülle für C1 Kinderkamera Giraffe",
+          "source": "Kindermaxx DE",
+          "price": "9.26 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:7496918446852955276,gpcid:18146687058571072724,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "C1 Kids' Camera - Zoo Friends Owl",
+          "source": "Stadtlandkind.ch",
+          "price": "75.00 CHF"
+        },
+        {
+          "title": "C1 Kids' Camera - Zoo Friends: Deer",
+          "source": "Stadtlandkind.ch",
+          "price": "75.00 CHF"
+        },
+        {
+          "title": "The Zoofamily Zoo Friends C1 Kinderkamera",
+          "source": "Kindermaxx DE",
+          "price": "65.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:15212740785185385512,gpcid:13212390593061381263,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Zoofamily Silikon Hülle für C1 Kinderkamera Katze",
+          "source": "Kindermaxx DE",
+          "price": "9.26 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:14710023157193596323,gpcid:1212128293212759578,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily - Fotocamera per bambini C1 - Zoo Friends - Unicorno, Bianco",
+          "source": "Manor.ch",
+          "price": "74.95 CHF"
+        },
+        {
+          "title": "The Zoofamily Zoo Friends C1 Kinderkamera",
+          "source": "Le Carrousel Jouets S.A.",
+          "price": "67.41 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:15212740785185385512,gpcid:13212390593061381263,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "L'appareil photo numérique pour enfants Zoofamily C1 Zoo Friends Cat",
+          "source": "Trouvaille kids & living",
+          "price": "74.90 CHF"
+        },
+        {
+          "title": "The Zoo Family Kids Camera C1 Raccoon – 32 GB included",
+          "source": "MyLittleRoom",
+          "price": "74.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:10572138041238937951,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Zoo Friends C1 Kinderkamera",
+          "source": "Geschenkkörbe.ch",
+          "price": "73.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=C1+Zoofamily+Zoo+Friends&prds=localAnnotatedOfferId:1,catalogid:15212740785185385512,gpcid:13212390593061381263,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "1849ef2f53dd80fd8a99331c": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"meme\",\"raison\":\"Même appareil photo Zoofamily C1 Zoo Friends, seul le visuel animal ou la couleur peut varier.\"},{\"index\":1,\"correspondance\":\"meme\",\"raison\":\"Même appareil photo Zoofamily C1 Zoo Friends chez Manor, au prix quasi identique.\"},{\"index\":2,\"correspondance\":\"meme\",\"raison\":\"Même modèle C1 Zoo Friends Zoofamily, seul le mot « Kamera » est en allemand.\"},{\"index\":3,\"correspondance\":\"meme\",\"raison\":\"Même modèle C1 Zoo Friends Zoofamily, titre simplement reformulé.\"},{\"index\":4,\"correspondance\":\"meme\",\"raison\":\"Même Zoofamily C1 Zoo Friends en italien, variante renard orange : couleur ou motif différent uniquement.\"},{\"index\":5,\"correspondance\":\"meme\",\"raison\":\"Même Zoofamily C1 Zoo Friends, variante koala, la couleur ou le motif peuvent différer.\"},{\"index\":6,\"correspondance\":\"meme\",\"raison\":\"Même C1 Kids' Camera Zoo Friends (variante raton laveur), la marque est omise mais le modèle est identique.\"},{\"index\":7,\"correspondance\":\"meme\",\"raison\":\"Même C1 Kids' Camera Zoo Friends (variante licorne), seul le motif animal diffère.\"},{\"index\":8,\"correspondance\":\"autre\",\"raison\":\"Même C1 Zoo Friends, mais vendeur de paniers cadeaux : risque d'un coffret ou lot non précisé dans le titre.\"},{\"index\":9,\"correspondance\":\"meme\",\"raison\":\"Même C1 Kids' Camera Zoo Friends (variante hibou), seul le motif animal diffère.\"},{\"index\":10,\"correspondance\":\"meme\",\"raison\":\"Même C1 Kids' Camera Zoo Friends (variante cerf), seul le motif animal diffère.\"},{\"index\":11,\"correspondance\":\"meme\",\"raison\":\"Même Zoofamily C1 Zoo Friends en italien, variante licorne blanche : seule la couleur ou le motif diffère.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "922470fac5219a4d7b28d6d7": {
+    "resume": "shopping : Zoofamily C5 Urban Zoo",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "The Zoofamily Appareil photo Urban Zoo",
+          "source": "Le Carrousel Jouets S.A.",
+          "price": "85.41 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Zoofamily+C5+Urban+Zoo&prds=localAnnotatedOfferId:1,catalogid:4799658558381836500,gpcid:556402728019850008,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Appareil photo Urban Zoo",
+          "source": "Orchestra CH",
+          "price": "94.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Zoofamily+C5+Urban+Zoo&prds=localAnnotatedOfferId:1,catalogid:4799658558381836500,gpcid:556402728019850008,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Appareil photo Urban Zoo",
+          "source": "Geschenkidee",
+          "price": "72.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Zoofamily+C5+Urban+Zoo&prds=localAnnotatedOfferId:1,catalogid:4799658558381836500,gpcid:556402728019850008,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Appareil photo Urban Zoo",
+          "source": "Geschenkidee",
+          "price": "94.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Zoofamily+C5+Urban+Zoo&prds=localAnnotatedOfferId:1,catalogid:4799658558381836500,gpcid:556402728019850008,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Appareil photo Urban Zoo",
+          "source": "Geschenkidee",
+          "price": "73.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Zoofamily+C5+Urban+Zoo&prds=localAnnotatedOfferId:1,catalogid:4799658558381836500,gpcid:556402728019850008,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "THE ZOOFAMILY - Kinder-Kamera C5 - Urban Zoo, Bear",
+          "source": "Geschenkkörbe.ch",
+          "price": "93.90 CHF"
+        },
+        {
+          "title": "The Zoofamily Urban Zoo C5 Kinderkamera",
+          "source": "Le Carrousel Jouets S.A.",
+          "price": "85.41 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Zoofamily+C5+Urban+Zoo&prds=localAnnotatedOfferId:1,catalogid:6660876972477466469,gpcid:5259262347022607039,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Urban Zoo C5 - Lion, Zoofamily",
+          "source": "Le Carrousel Jouets S.A.",
+          "price": "85.41 CHF"
+        },
+        {
+          "title": "Urban Zoo C5 - Lion, Zoofamily",
+          "source": "Le Carrousel Jouets S.A.",
+          "price": "85.41 CHF"
+        },
+        {
+          "title": "C5 Kids' Camera - Urban Zoo Unicorn",
+          "source": "Stadtlandkind.ch",
+          "price": "95.00 CHF"
+        },
+        {
+          "title": "C5 Kids' Camera - Urban Zoo Fox",
+          "source": "Stadtlandkind.ch",
+          "price": "95.00 CHF"
+        },
+        {
+          "title": "The Zoofamily Kinder-Kamera C5 Urban Zoo Fox",
+          "source": "Panda Kindermöbel",
+          "price": "94.90 CHF"
+        },
+        {
+          "title": "THE ZOOFAMILY - Kinder-Kamera C5 - Urban Zoo Racoon",
+          "source": "Geschenkkörbe.ch",
+          "price": "93.90 CHF"
+        },
+        {
+          "title": "The Zoofamily Urban Zoo C5 Kinderkamera",
+          "source": "Kindermaxx DE",
+          "price": "83.68 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Zoofamily+C5+Urban+Zoo&prds=localAnnotatedOfferId:1,catalogid:6660876972477466469,gpcid:5259262347022607039,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Urban Zoo C5 - Dino, Zoofamily",
+          "source": "Le Carrousel Jouets S.A.",
+          "price": "85.41 CHF"
+        },
+        {
+          "title": "Urban Zoo C5 - Dino, Zoofamily",
+          "source": "Le Carrousel Jouets S.A.",
+          "price": "85.41 CHF"
+        },
+        {
+          "title": "Urban Zoo C5 - Licorne, Zoofamily",
+          "source": "Le Carrousel Jouets S.A.",
+          "price": "85.41 CHF"
+        },
+        {
+          "title": "Urban Zoo C5 - Licorne, Zoofamily",
+          "source": "Le Carrousel Jouets S.A.",
+          "price": "85.41 CHF"
+        },
+        {
+          "title": "The Zoofamily digital children's camera C5 Urban Zoo Fox",
+          "source": "Trouvaille kids & living",
+          "price": "94.90 CHF"
+        },
+        {
+          "title": "The Zoofamily digitale Kinderkamera C5 Urban Zoo Fuchs",
+          "source": "Trouvaille kids & living",
+          "price": "94.90 CHF"
+        },
+        {
+          "title": "Urban Zoo C5 Dino, Kinderkamera, The Zoofamily",
+          "source": "Le Carrousel Jouets S.A.",
+          "price": "85.41 CHF"
+        },
+        {
+          "title": "Urban Zoo C5 Einhorn, Kinderkamera, The Zoofamily",
+          "source": "Le Carrousel Jouets S.A.",
+          "price": "85.41 CHF"
+        },
+        {
+          "title": "L'appareil photo numérique pour enfants Zoofamily C5 Urban Zoo Unicorn",
+          "source": "Trouvaille kids & living",
+          "price": "94.90 CHF"
+        },
+        {
+          "title": "The Zoofamily digitale Kinderkamera C5 Urban Zoo Koala",
+          "source": "Trouvaille kids & living",
+          "price": "94.90 CHF"
+        },
+        {
+          "title": "L'appareil photo numérique pour enfants Zoofamily C5 Urban Zoo Unicorn",
+          "source": "Trouvaille kids & living",
+          "price": "94.90 CHF"
+        },
+        {
+          "title": "L'appareil photo numérique pour enfants Zoofamily C5 Urban Zoo Unicorn",
+          "source": "Trouvaille kids & living",
+          "price": "94.90 CHF"
+        },
+        {
+          "title": "Kinder-Kamera C5 - Urban Zoo Fuchs",
+          "source": "Stadtlandkind.ch",
+          "price": "95.00 CHF"
+        },
+        {
+          "title": "The Zoofamily Appareil photo Urban Zoo",
+          "source": "Orchestra CH",
+          "price": "94.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Zoofamily+C5+Urban+Zoo&prds=localAnnotatedOfferId:1,catalogid:7952480291228767436,gpcid:8634433484002867956,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily digital children's camera C5 Urban Zoo Unicorn",
+          "source": "Trouvaille kids & living",
+          "price": "94.90 CHF"
+        },
+        {
+          "title": "Kamera V1 Zoo Video Zoofamily",
+          "source": "Mac Baby Kriens",
+          "price": "169.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Zoofamily+C5+Urban+Zoo&prds=localAnnotatedOfferId:1,catalogid:17018346131627694403,gpcid:1346974430706106141,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kamera V1 Zoo Video Zoofamily",
+          "source": "Orchestra CH",
+          "price": "84.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Zoofamily+C5+Urban+Zoo&prds=localAnnotatedOfferId:1,catalogid:17018346131627694403,gpcid:1346974430706106141,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Kamera Tasche Zoo Dino",
+          "source": "Jolene und Marlo",
+          "price": "22.90 CHF"
+        },
+        {
+          "title": "The Zoofamily Jumelles Zoo Eyes",
+          "source": "Beluga Kids",
+          "price": "39.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Zoofamily+C5+Urban+Zoo&prds=localAnnotatedOfferId:1,catalogid:6607975068269819156,gpcid:1496263457715919563,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kamera V1 Zoo Video Zoofamily",
+          "source": "Trouvaille kids & living",
+          "price": "84.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Zoofamily+C5+Urban+Zoo&prds=localAnnotatedOfferId:1,catalogid:17018346131627694403,gpcid:1346974430706106141,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Jumelles Zoo Eyes",
+          "source": "cadeaux24.ch",
+          "price": "37.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Zoofamily+C5+Urban+Zoo&prds=localAnnotatedOfferId:1,catalogid:6607975068269819156,gpcid:1496263457715919563,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Zoofamily Silicone Bear Camera Case",
+          "source": "Trouvaille kids & living",
+          "price": "22.90 CHF"
+        },
+        {
+          "title": "The Zoofamily Jumelles Zoo Eyes",
+          "source": "Geschenkidee",
+          "price": "37.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Zoofamily+C5+Urban+Zoo&prds=localAnnotatedOfferId:1,catalogid:6607975068269819156,gpcid:1496263457715919563,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Zoo Kamera-Tasche – aus Silikon - DINO",
+          "source": "Levian Baby&Kids Concept Store",
+          "price": "22.90 CHF"
+        },
+        {
+          "title": "The Zoofamily Jumelles Zoo Eyes",
+          "source": "Inspiration Tales",
+          "price": "39.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Zoofamily+C5+Urban+Zoo&prds=localAnnotatedOfferId:1,catalogid:6607975068269819156,gpcid:1496263457715919563,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "da42306a09ce1b23aaecfaa4": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même appareil photo Zoofamily C5 Urban Zoo, de la même marque et du même modèle.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Zoofamily C5 Urban Zoo en version ourson : même modèle, seul le motif animalier change.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Zoofamily C5 Urban Zoo en version licorne : même modèle, seul le motif change.\"}, {\"index\": 3, \"correspondance\": \"meme\", \"raison\": \"Zoofamily C5 Urban Zoo en version renard : même modèle, seul le motif change.\"}, {\"index\": 4, \"correspondance\": \"meme\", \"raison\": \"Zoofamily C5 Urban Zoo en version raton laveur : même modèle, seul le motif change.\"}, {\"index\": 5, \"correspondance\": \"meme\", \"raison\": \"Zoofamily C5 Urban Zoo en version renard (titre en allemand) : même modèle, seul le motif change.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Modèle différent (V1, appareil vidéo) et non la C5 Urban Zoo.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de jumelles Zoo Eyes, pas d'un appareil photo.\"}]}"
+          }
+        }
+      ]
+    }
+  }
+}

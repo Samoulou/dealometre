@@ -1,0 +1,728 @@
+{
+  "4f1bc7dce0e87b2124d6f9f8": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Livlig\", \"produits\": [{\"id\": \"170014\", \"requete\": \"Livlig brasero couvercle\", \"description\": \"Livlig brasero avec couvercle, acier inoxydable 304 thermolaqué, double paroi\", \"bonus\": null}, {\"id\": \"170011\", \"requete\": \"Livlig panier à bûches\", \"description\": \"Livlig panier à bûches rond 28 L\", \"bonus\": null}, {\"id\": \"170012\", \"requete\": \"Livlig accessoires cheminée\", \"description\": \"Livlig set d'accessoires pour cheminée : pelle, balayette, tisonnier et support\", \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "01851c6590a66ccf38782a2c": {
+    "resume": "shopping : Livlig brasero couvercle",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Couvercle thermolaqué en noir pour brasero brasonfire 1m",
+          "source": "Amazon.fr - Seller",
+          "price": "157.83 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:1494636556073360523,gpcid:4216190836665553254,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brasonfire Couvercle Brasero Ø 85 cm, Acier Thermolaqué, Barbecue extérieur à Bois et Accessoires, 100% Fabrication Française",
+          "source": "Amazon.fr - Seller",
+          "price": "139.25 CHF"
+        },
+        {
+          "title": "Eldur brasero Couvercle",
+          "source": "galaxus.ch",
+          "price": "165.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:17994016582083942063,gpcid:1218636421891751821,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Couvercle pour brasero Ø 80 cm (acier inoxydable Ø 80 cm)",
+          "source": "Amazon.fr - Seller",
+          "price": "148.54 CHF"
+        },
+        {
+          "title": "Bonfeu Brasero Deckel",
+          "source": "Amazon.fr - Seller",
+          "price": "143.94 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:10168576239323200720,gpcid:2858225029658566536,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Nouvel Couvercle Cover",
+          "source": "hornbach.ch",
+          "price": "179.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:10448648420821014525,gpcid:570634896134082630,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Couvercle de brasero de 75,5 cm de diamètre en acier de 1,5 mm avec poignée | Compatible avec de nombreux braseros de 70 cm, acier de 1,5 mm, poignée",
+          "source": "Amazon.fr - Seller",
+          "price": "59.44 CHF"
+        },
+        {
+          "title": "Couvercle métallique pour brasero D102cm",
+          "source": "meinwarenkorb.ch",
+          "price": "119.00 CHF"
+        },
+        {
+          "title": "Solo Stove Couvercle",
+          "source": "Amazon.fr - Seller",
+          "price": "139.34 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:11104690055693432849,gpcid:16127244157505130040,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Livlig Brasero avec couvercle",
+          "source": "bloomling.ch",
+          "price": "248.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:13015763464345567284,gpcid:11890756376331079204,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Couvercle pour braseros Senja",
+          "source": "Norliva.ch",
+          "price": "89.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:6298794876540586433,gpcid:9065765595321033695,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Couvercle pour brasero noir Ø",
+          "source": "Amazon.fr - Seller",
+          "price": "107.76 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:7919442923640784655,gpcid:690933472989236475,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "BBQ-Toro Brasero",
+          "source": "Amazon.fr - Seller",
+          "price": "92.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:1977339581284969441,gpcid:1324478508280358214,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Masuria Couvercle pour brasero Alpha 400 sans fumée - Fabriqué en UE - En acier inoxydable de qualité supérieure - Protection contre la pluie, la",
+          "source": "Amazon.fr - Seller",
+          "price": "54.81 CHF"
+        },
+        {
+          "title": "Couvercle métallique pour brasero D81,5 cm",
+          "source": "meinwarenkorb.ch",
+          "price": "69.00 CHF"
+        },
+        {
+          "title": "BBQ-Toro Brasero",
+          "source": "Amazon.fr - Seller",
+          "price": "64.98 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:1977339581284969441,gpcid:1324478508280358214,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fiqops Couvercle de brasero, en acier de 1,5 mm avec poignée en acier | Compatible avec les braseros Fiqops en acier de 1,5 mm, poignée en acier",
+          "source": "Amazon.fr - Seller",
+          "price": "59.44 CHF"
+        },
+        {
+          "title": "Couvercle pour braseros Lunda",
+          "source": "Norliva.ch",
+          "price": "79.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:9368429432745536317,gpcid:3496376818772513943,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bonfeu Brasero Deckel",
+          "source": "Amazon.fr - Seller",
+          "price": "106.52 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:10168576239323200720,gpcid:2858225029658566536,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Köhko Design Couvercle & Couverture avec poignée boule avec patine rouille couleur pour tous les bacs à feu Ø 80.5 cm",
+          "source": "Amazon.fr - Seller",
+          "price": "70.59 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:1037876587566139376,gpcid:13196772523655526822,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Feu du Jardin Couvercle pour brasero en métal",
+          "source": "OBI.ch",
+          "price": "139.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:17530783589637446275,gpcid:8885554536935011719,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Couvercle de brasero Skara / Juna",
+          "source": "Norliva.ch",
+          "price": "69.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:10242912369419847853,gpcid:745660306620512179,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mr. Grill Metallabdeckung zu Feuerschale Ø81.5cm",
+          "source": "Frankenspalter.ch",
+          "price": "79.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:17487356598630579474,gpcid:229591161718542360,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mr.Grill Feuerschalen Metallabdeckung zu Feuerschale D102cm",
+          "source": "Frankenspalter.ch",
+          "price": "99.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:1766451292544699978,gpcid:1121950144051937,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Czaja Brasero Feuerschalen-Deckel",
+          "source": "Amazon.fr - Seller",
+          "price": "55.65 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:732934215102301039,gpcid:1787274082020535359,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Buschbeck Couvercle pour brasero Ø",
+          "source": "BAUHAUS Schweiz",
+          "price": "59.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:16865544925874668972,gpcid:289263931910741564,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Buschbeck Couvercle pour brasero Ø",
+          "source": "BAUHAUS Schweiz",
+          "price": "85.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:16865544925874668972,gpcid:289263931910741564,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Feu du Jardin Housse de protection pour brasero",
+          "source": "OBI.ch",
+          "price": "69.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:4925101918874089081,gpcid:16227425010530381637,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Nouvel Couverture",
+          "source": "hornbach.ch",
+          "price": "179.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:9129912543256108809,gpcid:55787455841686890,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Livlig Brasero avec couvercle",
+          "source": "bloomling.ch",
+          "price": "248.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:13015763464345567284,gpcid:11890756376331079204,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Livlig Brasero avec couvercle",
+          "source": "bloomling.ch",
+          "price": "248.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:13015763464345567284,gpcid:11890756376331079204,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "housse de protection Mr.Grill",
+          "source": "Mobitare",
+          "price": "37.20 CHF"
+        },
+        {
+          "title": "Nouvel Couverture",
+          "source": "hornbach.ch",
+          "price": "199.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:9129912543256108809,gpcid:55787455841686890,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mr. Grill Abdeckung zu Feuerschale Ø105 cm, Höhe 95 cm",
+          "source": "galaxus.ch",
+          "price": "35.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+couvercle+brasero&prds=localAnnotatedOfferId:1,catalogid:1869783105706446190,gpcid:6867148643339245839,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "e437c33dd81614ae74016531": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Couvercle d'une autre marque (Eldur), donc un accessoire et non le brasero complet.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Couvercle (Nouvel Cover) vendu seul, c'est un accessoire et non le brasero avec couvercle.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Couvercle métallique seul pour brasero D102cm, sans marque ni modèle Livlig : accessoire.\"}, {\"index\": 3, \"correspondance\": \"meme\", \"raison\": \"Même marque et même produit : brasero Livlig avec couvercle.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Couvercle pour brasero Senja, vendu seul : accessoire d'une autre gamme.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Couvercle métallique seul pour brasero D81,5 cm, sans marque Livlig : accessoire.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Couvercle pour brasero Lunda, vendu seul : accessoire d'une autre gamme.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Couvercle en métal (Feu du Jardin) vendu seul : accessoire d'une autre marque.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Couvercle pour brasero Skara/Juna, vendu seul : accessoire d'une autre gamme.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Couverture métallique Mr. Grill pour feuerschale, vendue seule : accessoire d'une autre marque.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Couverture métallique Mr.Grill D102cm vendue seule : accessoire d'une autre marque.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Couvercle Buschbeck pour brasero, vendu seul : accessoire d'une autre marque.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Couvercle Buschbeck pour brasero, vendu seul : accessoire d'une autre marque.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Housse de protection (Feu du Jardin) : accessoire et non brasero avec couvercle.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Couverture Nouvel vendue seule : accessoire d'une autre marque.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"Couverture Nouvel vendue seule : accessoire d'une autre marque.\"}, {\"index\": 16, \"correspondance\": \"autre\", \"raison\": \"Couverture Mr. Grill Ø105 cm vendue seule : accessoire d'une autre marque.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "0a8035d12b857a2bd95b91a5": {
+    "resume": "shopping : Livlig panier à bûches",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Livlig Panier à bois de Cheminée",
+          "source": "bloomling.ch",
+          "price": "69.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:10468305858782577197,gpcid:4408864435909566329,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Aubry Gaspard Paniers à bûches en poelet gris",
+          "source": "Boisnature'l",
+          "price": "368.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:13263050879855983975,gpcid:7171702748377580262,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Panier à bûches XL en feutre extra épais et pliable pour brûleur à bois d'intérieur avec poignées étendues pour accessoires de cheminée, shopping,",
+          "source": "Amazon.fr - Seller",
+          "price": "15.79 CHF"
+        },
+        {
+          "title": "Relaxdays Panier à bûches",
+          "source": "Amazon.fr",
+          "price": "41.82 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:17021987388020182322,gpcid:5803082813209659164,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays porte-bûches de cheminée porte-revues inox métal moderne bois HxlxP",
+          "source": "home24.ch",
+          "price": "26.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:2236607992721928516,gpcid:1593267989374518696,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Aubry Gaspard Panier à bûches en poelet oval",
+          "source": "Boisnature'l",
+          "price": "160.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:9659765700081496856,gpcid:661199686963257545,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fire Vida Panier à bûches en Fonte, Taille L, Noire",
+          "source": "Amazon.fr - Seller",
+          "price": "47.55 CHF"
+        },
+        {
+          "title": "Livlig Panier à bois de Cheminée",
+          "source": "Livlig",
+          "price": "90.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:10468305858782577197,gpcid:4408864435909566329,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ezilif Panier à bûches pour bois de chauffage, grand XXL, panier à bois de chauffage avec double cuir renforcé, panier à bois de chauffage en feutre",
+          "source": "Amazon.fr - Seller",
+          "price": "32.01 CHF"
+        },
+        {
+          "title": "LMTNNB Panier en bois pour bois de cheminée, 60 L, avec poignées, grand, en feutre extra épais, 45 x 32 x 40 cm",
+          "source": "Amazon.fr - Seller",
+          "price": "17.65 CHF"
+        },
+        {
+          "title": "Aubry Gaspard Panier à bûches en poelet oval",
+          "source": "Amazon.fr - Seller",
+          "price": "81.74 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:9659765700081496856,gpcid:661199686963257545,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Weidebach Cheminée accessoires",
+          "source": "Amazon.fr - Seller",
+          "price": "51.11 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:5629024573883905280,gpcid:15387585552157806485,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Panier pour cheminée",
+          "source": "Landi",
+          "price": "29.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:1269732367772077438,gpcid:10741268151510657392,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Panier bûches",
+          "source": "Amazon.fr",
+          "price": "55.76 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:15765323376467925852,gpcid:11837439872305021629,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Panier à bûches avec double renforcement par rivets, 50 x 32 x 40 cm, 67 L | Panier à bûches pliable avec poche frontale, sac en feutre avec gants,",
+          "source": "Amazon.fr - Seller",
+          "price": "15.79 CHF"
+        },
+        {
+          "title": "Kapaga Panier à bois en métal noir",
+          "source": "Amazon.fr - Seller",
+          "price": "50.65 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:126407714410411813,gpcid:13351550175164702315,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Panier à bûches XXL pour bois de chauffage, panier à bois de chauffage en feutre extra épais, panier à bois de chauffage de 60 l avec double renfort",
+          "source": "Amazon.fr - Seller",
+          "price": "18.51 CHF"
+        },
+        {
+          "title": "Aubry Gaspard Panier à bûches en poelet oval gris",
+          "source": "Boisnature'l",
+          "price": "133.84 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:12886397023086364135,gpcid:12805189116817162896,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Panier à bûches XXL Panier a Bois avec Poignée Renforcée, Panier Rangement, Sac à Bois pour Cheminée Sac en Feutre, Journaux, Jouets, Magazines (55 x",
+          "source": "Amazon.fr - Seller",
+          "price": "18.49 CHF"
+        },
+        {
+          "title": "Cheminée accessoires Chunky Willow Round Log Basket with Liner & Rope Handle",
+          "source": "galaxus.ch",
+          "price": "73.51 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:5913233960437996206,gpcid:6173059451444795714,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Panier à bois",
+          "source": "Amazon.fr",
+          "price": "55.76 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:5409578595582148372,gpcid:13071650272931085845,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ezilif Panier à bois pour cheminée Grand XL, panier à bois avec double renfort en cuir, panier à bois de 60L en feutre, panier à bois avec poche",
+          "source": "Amazon.fr - Seller",
+          "price": "25.49 CHF"
+        },
+        {
+          "title": "Garden Lights Cheminée accessoires",
+          "source": "Amazon.fr - Seller",
+          "price": "67.84 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:16100275389139845280,gpcid:817379601111755959,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Panier bois de cheminée en métal Corbeille pour Rangement de bûches",
+          "source": "fr.relaxdays.ch",
+          "price": "47.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:5378373249982538041,gpcid:8047352235302572292,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lifewit Range Buche Interieur,365,8×58,5×122cm Rangement Bois Interieur Porte Buche Cheminée Exterieur Panier Buche avec Couverture Imperméable Poche",
+          "source": "Amazon.fr - Seller",
+          "price": "132.44 CHF"
+        },
+        {
+          "title": "LOT 2x paniers en bois panier en bois de cheminée en métal 35 cm 40... Kapaga",
+          "source": "Amazon.fr - Seller",
+          "price": "95.72 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:5813022175700305006,gpcid:6395565365852357376,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Idmarket Panier range bûches Demi Lune 40 X 30 X 25 cm En Acier noir",
+          "source": "Amazon.fr - Seller",
+          "price": "12.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:15342506613331704591,gpcid:7884775918192185036,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Panier À Bûches En Jonc Naturel Et Métal Range-bois Moderne Et Robuste Avec Anses Pour Salon Et Cheminée",
+          "source": "Boisnature'l",
+          "price": "89.23 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:12946579038756214692,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Panier à Bois de Chauffage Pliable,Panier à Bûches Extra Large XXL | Panier à Bois de Cheminée avec Poignées Renforcées,Feutre Peut être Utilisé Comme",
+          "source": "Amazon.fr - Seller",
+          "price": "19.51 CHF"
+        },
+        {
+          "title": "Relaxdays Panier à bois pour cheminée",
+          "source": "Profiwerkzeug24.ch",
+          "price": "24.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:17330431753087429442,gpcid:5431285535081345565,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Panier à bûches",
+          "source": "xxxlutz.ch",
+          "price": "56.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:17021987388020182322,gpcid:5803082813209659164,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Garden Lights Cheminée",
+          "source": "Amazon.fr - Seller",
+          "price": "53.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:1491751432875416992,gpcid:14300662925878534682,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Livlig Panier à bois de Cheminée",
+          "source": "Amazon.fr - Seller",
+          "price": "74.26 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:10468305858782577197,gpcid:4408864435909566329,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LZQ Lot de 2 paniers à bûches XXL avec poignées renforcées - Pour bois de cheminée - En feutre - Gris clair",
+          "source": "Amazon.fr - Seller",
+          "price": "24.16 CHF"
+        },
+        {
+          "title": "Kapaga Panier à bois 33 26 cm métal noir thermolaqué",
+          "source": "Amazon.fr - Seller",
+          "price": "50.65 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:11663182815976397358,gpcid:2556939030269261257,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "vidaXL Panier à bois de chauffage",
+          "source": "fr.vidaxl.ch",
+          "price": "88.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:6695381931775998919,gpcid:6678009319553863629,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Aubry Gaspard Panier à bûches en poelet avec anse renforcée",
+          "source": "Amazon.fr - Seller",
+          "price": "80.82 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:9891689093034623672,gpcid:2443108211258025992,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Panier à bûches miel en poelet",
+          "source": "Amazon.fr - Seller",
+          "price": "81.74 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:9692890831024766835,gpcid:711764738264644993,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Aubry Gaspard Panier à bûches en poelet rectangulaire clair",
+          "source": "Boisnature'l",
+          "price": "160.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:6552583064181931181,gpcid:3322187390451795571,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Panier à bois",
+          "source": "fr.relaxdays.ch",
+          "price": "56.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=panier+Livlig+b%C3%BBches+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:1873328924638780155,gpcid:11485451901497011891,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "4ff65981ff5b5395b79630f2": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"proche\",\"raison\":\"Même marque et même type de produit, mais le titre ne précise ni le modèle ni la contenance, donc l'identité exacte n'est pas confirmée.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"Marque Relaxdays, et le titre mentionne un porte-revues : produit différent du panier à bûches Livlig.\"},{\"index\":2,\"correspondance\":\"meme\",\"raison\":\"Même marque Livlig et même titre que le produit recherché, vendu par la marque elle-même.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Panier pour cheminée sans marque indiquée, impossible de confirmer qu'il s'agit du même modèle Livlig.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Autre marque (Chunky Willow) et autre modèle de panier à bûches.\"},{\"index\":5,\"correspondance\":\"autre\",\"raison\":\"Marque Relaxdays, autre modèle de panier en métal, différent du Livlig.\"},{\"index\":6,\"correspondance\":\"autre\",\"raison\":\"Marque Relaxdays, autre modèle de panier à bois, différent du Livlig.\"},{\"index\":7,\"correspondance\":\"autre\",\"raison\":\"Marque Relaxdays, autre modèle de panier à bûches, différent du Livlig.\"},{\"index\":8,\"correspondance\":\"autre\",\"raison\":\"Marque vidaXL, autre produit que le panier à bûches Livlig.\"},{\"index\":9,\"correspondance\":\"autre\",\"raison\":\"Marque Relaxdays, autre modèle de panier à bois, différent du Livlig.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "7b33084f7ab8d3f416474125": {
+    "resume": "shopping : Livlig accessoires cheminée",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Goldman Service Ventilateur axial pour cassette de cheminée",
+          "source": "galaxus.ch",
+          "price": "64.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:16320497929425822528,gpcid:722364698350671045,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Grille de cheminée résistante",
+          "source": "Amazon.fr - Seller",
+          "price": "37.15 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:15590666485994401436,gpcid:1837698297919529728,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "vidaXL Portant de bois chauffage",
+          "source": "galaxus.ch",
+          "price": "48.01 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:7297667033601628875,gpcid:940552787698881477,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Marco Paul Ensemble de support en bois d'allumage et d'allumette, accessoires de cheminée pour la gestion de la cheminée à la maison, ensemble de seau",
+          "source": "Amazon.fr - Seller",
+          "price": "39.92 CHF"
+        },
+        {
+          "title": "Firefix Ventilateur de poêle 2 pales sans courant",
+          "source": "galaxus.ch",
+          "price": "60.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:9824427640383485571,gpcid:7069067406568393056,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Jonction de poêle Jeremias Iso-Line sur Iso-Line Ø 150mm noir",
+          "source": "hornbach.ch",
+          "price": "39.55 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:17741806119294899046,gpcid:2421803293271963859,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sac à bûches Natureo DIXNEUF",
+          "source": "capska.com",
+          "price": "25.66 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:13336228477945390156,gpcid:329881039644067605,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ventilateur fan Axial pour cassette de cheminée insérable haute température de pales métalliques universelles. 92x92x38mm",
+          "source": "galaxus.ch",
+          "price": "69.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:10184047373044849364,gpcid:14011804499585177089,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sendeo Cheminées accessoires vermiculite",
+          "source": "Amazon.fr - Seller",
+          "price": "107.67 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:16126719515557904493,gpcid:2178733483658331950,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Valiant Fun Cheminée",
+          "source": "Amazon.fr - Seller",
+          "price": "29.48 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:1525694134632963967,gpcid:4968592548999113672,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Eurom Ventilateur de cheminée vento swing",
+          "source": "hornbach.ch",
+          "price": "56.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:934807181006299468,gpcid:10983630584230378961,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "FireFix Cheminée accessoires Coude de poêle réglable de 120 mm avec porte de nettoyage",
+          "source": "Amazon.fr",
+          "price": "48.76 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:11535881194949074094,gpcid:2992946903475733254,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Raik Cheminée accessoires Tuyau de poêle 150mm Set",
+          "source": "Amazon.fr - Seller",
+          "price": "66.84 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:13248102313451854510,gpcid:3385275193580387251,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "vidaXL, Cheminée : accessoires, Kaminzubehör",
+          "source": "galaxus.ch",
+          "price": "59.00 CHF"
+        },
+        {
+          "title": "Serviteur pour poêle et cheminée 5 pièces",
+          "source": "Amazon.fr - Seller",
+          "price": "33.99 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:18156598029844299561,gpcid:10264297822413203993,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Porte de cheminée pour Foyer Bois poêle à Bois en Acier Four Visite chaudière Grille de Ventilation Accessoires cheminée Porte de Four Grille de Foyer",
+          "source": "Amazon.fr - Seller",
+          "price": "40.78 CHF"
+        },
+        {
+          "title": "Black Oak Cheminée",
+          "source": "galaxus.ch",
+          "price": "71.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:9033262791246510967,gpcid:8348053717218191985,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "VEVOR Cheminée 3 Pièces en Fer Forgé Noir",
+          "source": "vevor.fr",
+          "price": "33.83 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:13860146432677873153,gpcid:124366117128064651,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Accessoires serviteurs cheminée",
+          "source": "Amazon.fr - Seller",
+          "price": "29.91 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:2290391018501338139,gpcid:3433772556309523483,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays ensemble de cheminée 3 pièces 49 x 50 x 63cm",
+          "source": "home24.ch",
+          "price": "70.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:4328892410233611693,gpcid:13038714219348092403,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Valo Garnitures de cheminée Trondheim",
+          "source": "OBI.ch",
+          "price": "59.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:14870795485054415765,gpcid:7807523083062413506,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Netta Cheminée accessoires",
+          "source": "Amazon.fr - Seller",
+          "price": "39.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:3497698776708190180,gpcid:3551207945172849956,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "EnergieWerk Ost Cheminée",
+          "source": "galaxus.ch",
+          "price": "67.99 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:14498871968398379130,gpcid:7707901505098619755,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pince 50cm noire Dixneuf 101.pince50n",
+          "source": "capska.com",
+          "price": "5.82 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:7960463463044676732,gpcid:17797249777215769533,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kotarbau® Barreau de grille en fonte",
+          "source": "Amazon.fr - Seller",
+          "price": "19.49 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:14426297768654568683,gpcid:955534419612187223,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "CG91- STYLE - SERVITEUR DE CHEMINÉE CRUCCOLINI",
+          "source": "Amazon.fr - Seller",
+          "price": "74.27 CHF"
+        },
+        {
+          "title": "LANUCN Joint Insert Cheminée, joint pour poele a bois avec bande de fin (Φ 6mm x 2.5m)",
+          "source": "Amazon.fr - Seller",
+          "price": "9.28 CHF"
+        },
+        {
+          "title": "Kotarbau® Grille cheminée en fonte ø",
+          "source": "Amazon.fr - Seller",
+          "price": "34.26 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:8128086443993936658,gpcid:16289917051791473272,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Outsunny Serviteur de cheminée cerf Porte bûches range bûches multi accessoires 2 étagères 51L x 33l x 77H cm métal noir or vieilli",
+          "source": "Amazon.fr",
+          "price": "59.36 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:5138182222296110928,gpcid:3121807392950254558,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ferro Cheminée accessoires Protection pour conduit de poêle",
+          "source": "galaxus.ch",
+          "price": "61.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:402779127963752700,gpcid:11770365536232187875,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bauster Set d'ustensiles de cheminée",
+          "source": "galaxus.ch",
+          "price": "59.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:2163674716289403242,gpcid:9399605934121710466,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sendeo Cheminées accessoires vermiculite",
+          "source": "Amazon.fr - Seller",
+          "price": "55.65 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:16126719515557904493,gpcid:2178733483658331950,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Jonction de poêle Jeremias Iso-Line sur Iso-Line Ø150mm gris",
+          "source": "hornbach.ch",
+          "price": "39.55 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:4405951680459889166,gpcid:212923496830892792,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Tomersun Ventilateur de Poêle à Bois Alimenté par la Chaleur - Pour Poêle à Pellets, Cheminée",
+          "source": "Amazon.fr - Seller",
+          "price": "27.19 CHF"
+        },
+        {
+          "title": "PARKANEX Tuyau de poêle à 45° - Diamètre : 130 mm - En acier de 2 mm - Pour poêle à bois, cheminée - Noir",
+          "source": "Amazon.fr - Seller",
+          "price": "23.21 CHF"
+        },
+        {
+          "title": "johgee Panier à pellets, 50 × 25 × 17 cm, Panier à pellets portable pour cheminées et poêles",
+          "source": "Amazon.fr - Seller",
+          "price": "49.23 CHF"
+        },
+        {
+          "title": "ALUM Bûchettes bois d'allumage barbecue cheminée poêle 35 L",
+          "source": "Amazon.fr - Seller",
+          "price": "27.68 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:9085960971465848787,gpcid:9207342754860942529,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ferro Cheminée accessoires Protection pour conduit de poêle",
+          "source": "galaxus.ch",
+          "price": "59.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:402779127963752700,gpcid:11770365536232187875,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Ensemble serviteur de cheminée 4 pièces acier Accessoire Pelle Balai Support tisonnier",
+          "source": "galaxus.ch",
+          "price": "69.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:5823878019732399154,gpcid:5513166576086007933,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brosse Pour Tuyau de Poêle Ø 40 mm de Ramonage et Cheminée Acier 2 Pcs",
+          "source": "Amazon.fr - Seller",
+          "price": "10.21 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=chemin%C3%A9e+Livlig+accessoires&prds=localAnnotatedOfferId:1,catalogid:10445595599003163056,gpcid:796314705159055739,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "6d5454afd5275a7b2547ca1a": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"autre\",\"raison\":\"Ventilateur axial pour cassette de cheminée, pas un set d'accessoires.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"Portant à bois, accessoire de rangement et non un set de pelle, balayette, tisonnier et support.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Ventilateur de poêle, autre type de produit.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Jonction de conduit de poêle, pièce de tuyauterie et non un set d'accessoires.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Ventilateur axial pour cassette de cheminée, autre type de produit.\"},{\"index\":5,\"correspondance\":\"autre\",\"raison\":\"Ventilateur de cheminée, autre type de produit.\"},{\"index\":6,\"correspondance\":\"autre\",\"raison\":\"Titre générique sans modèle ni composition identifiable, impossible de confirmer qu'il s'agit du même produit.\"},{\"index\":7,\"correspondance\":\"autre\",\"raison\":\"Titre générique « Cheminée » sans indication de produit ni de marque correspondante.\"},{\"index\":8,\"correspondance\":\"autre\",\"raison\":\"Marque Relaxdays différente de Livlig et lot de 3 pièces au lieu de 4.\"},{\"index\":9,\"correspondance\":\"autre\",\"raison\":\"Garnitures Valo Trondheim, marque différente de Livlig.\"},{\"index\":10,\"correspondance\":\"autre\",\"raison\":\"Titre générique sans rapport clair avec le set d'accessoires, marque différente.\"},{\"index\":11,\"correspondance\":\"autre\",\"raison\":\"Protection pour conduit de poêle, accessoire d'un autre type et marque différente.\"},{\"index\":12,\"correspondance\":\"autre\",\"raison\":\"Set d'ustensiles de cheminée d'une marque différente (Bauster), donc pas le même modèle.\"},{\"index\":13,\"correspondance\":\"autre\",\"raison\":\"Jonction de poêle Jeremias, pièce de tuyauterie et non un set d'accessoires.\"},{\"index\":14,\"correspondance\":\"autre\",\"raison\":\"Protection pour conduit de poêle Ferro, autre type de produit.\"},{\"index\":15,\"correspondance\":\"autre\",\"raison\":\"Composition similaire (4 pièces : pelle, balai, support tisonnier) mais marque Relaxdays différente de Livlig.\"}]}"
+          }
+        }
+      ]
+    }
+  }
+}

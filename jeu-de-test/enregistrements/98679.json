@@ -1,0 +1,731 @@
+{
+  "631a9cfa42d897a4437dcf8c": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"producteur\", \"marque\": \"Gosset\", \"produits\": [{\"id\": \"160981\", \"requete\": \"Gosset Grande Réserve\", \"description\": \"Gosset Grande Réserve Brut Champagne AOC 75cl\", \"bonus\": null}, {\"id\": \"160982\", \"requete\": \"Gosset Grand Rosé\", \"description\": \"Gosset Grand Rosé Champagne AOC 75cl\", \"bonus\": null}, {\"id\": \"160984\", \"requete\": \"Gosset Grande Réserve Grand Rosé\", \"description\": \"Coffret dégustation Gosset : 1 Grande Réserve Brut + 1 Grand Rosé, 75cl chacun\", \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "2e93e5b1717e6308c39178d5": {
+    "resume": "shopping : Gosset Grande Réserve",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Champagne Gosset Grande Réserve Brut",
+          "source": "neunweine.ch",
+          "price": "115.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve&prds=localAnnotatedOfferId:1,catalogid:16178623667921253321,gpcid:1115704775068839288,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "3 x Gosset : Grande Réserve - Magnum",
+          "source": "Millesima CHF",
+          "price": "264.00 CHF"
+        },
+        {
+          "title": "Champagne Gosset Grande Réserve Brut",
+          "source": "neunweine.ch",
+          "price": "115.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve&prds=localAnnotatedOfferId:1,catalogid:16178623667921253321,gpcid:1115704775068839288,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "1 x Gosset : Grande Réserve - Jeroboam",
+          "source": "Millesima CHD",
+          "price": "275.00 CHF"
+        },
+        {
+          "title": "Champagne Gosset Grande Réserve Brut",
+          "source": "neunweine.ch",
+          "price": "115.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve&prds=localAnnotatedOfferId:1,catalogid:16178623667921253321,gpcid:1115704775068839288,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Champagne Gosset Grande Réserve Brut",
+          "source": "Premium Grands Crus",
+          "price": "35.02 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve&prds=localAnnotatedOfferId:1,catalogid:16178623667921253321,gpcid:1115704775068839288,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gosset Grande Réserve avec étuis - Champagne - Lot de 6 bouteilles de 75 cl",
+          "source": "Amazon.fr - Seller",
+          "price": "242.46 CHF"
+        },
+        {
+          "title": "Gosset Grande Réserve X 6 Express (5 jours ouvrés)",
+          "source": "Cave de France",
+          "price": "268.00 CHF"
+        },
+        {
+          "title": "Gosset Grande Réserve X 6 Express (5 jours ouvrés)",
+          "source": "Cave de France",
+          "price": "267.00 CHF"
+        },
+        {
+          "title": "6 x Gosset : Grande Réserve - Flasche",
+          "source": "Millesima CHD",
+          "price": "230.00 CHF"
+        },
+        {
+          "title": "Gosset Grande Réserve X 6 Économique -10% (12 jours ouvrés)",
+          "source": "Cave de France",
+          "price": "240.00 CHF"
+        },
+        {
+          "title": "Gosset Grande Réserve X 6 Express (5 jours ouvrés)",
+          "source": "Cave de France",
+          "price": "267.00 CHF"
+        },
+        {
+          "title": "3 x Gosset : Grande Réserve - Magnum",
+          "source": "Millesima CHD",
+          "price": "264.00 CHF"
+        },
+        {
+          "title": "Gosset Grande Réserve",
+          "source": "Pépites en Champagne",
+          "price": "39.85 CHF"
+        },
+        {
+          "title": "Gosset Grande Réserve X 6 Économique -10% (12 jours ouvrés)",
+          "source": "Cave de France",
+          "price": "240.00 CHF"
+        },
+        {
+          "title": "12 x Gosset : Grande Réserve - 1/2 Flasche",
+          "source": "Millesima CHD",
+          "price": "297.00 CHF"
+        },
+        {
+          "title": "6 x Gosset : Grande Réserve - Bouteille",
+          "source": "Millesima CHF",
+          "price": "230.00 CHF"
+        },
+        {
+          "title": "Champagne Gosset Grande Réserve Brut",
+          "source": "Berthaudin SA",
+          "price": "53.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve&prds=localAnnotatedOfferId:1,catalogid:16178623667921253321,gpcid:1115704775068839288,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gosset Grande Réserve X 6 Économique -10% (12 jours ouvrés)",
+          "source": "Cave de France",
+          "price": "240.00 CHF"
+        },
+        {
+          "title": "Champagne Gosset Coffret Grande Reserve Brut con 2 Bicchieri e Tappo - Bottiglia da 0,75 L + 2 bicchieri + tappo",
+          "source": "neunweine.ch",
+          "price": "83.57 CHF"
+        },
+        {
+          "title": "Gosset Grande Reserve Champagne",
+          "source": "Glenbotal",
+          "price": "83.39 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve&prds=localAnnotatedOfferId:1,catalogid:8020890068330900589,gpcid:13714642151898619376,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gosset Grande Réserve Sparkling - Maison Louis Latour - Champagne Aoc",
+          "source": "thewineilove.com",
+          "price": "41.06 CHF"
+        },
+        {
+          "title": "Champagne - Gosset Grande Réserve x6 - Champagne AOC",
+          "source": "Amazon.fr - Seller",
+          "price": "244.69 CHF"
+        },
+        {
+          "title": "Gosset Grande Réserve Sparkling - Maison Louis Latour - Champagne Aoc",
+          "source": "thewineilove.com",
+          "price": "41.06 CHF"
+        },
+        {
+          "title": "Gosset Grande Réserve Sparkling - Maison Louis Latour - Champagne Aoc",
+          "source": "thewineilove.com",
+          "price": "41.06 CHF"
+        },
+        {
+          "title": "Gosset Grande Réserve Sparkling - Maison Louis Latour - Champagne Aoc",
+          "source": "thewineilove.com",
+          "price": "41.06 CHF"
+        },
+        {
+          "title": "3 x Champagne Gosset \"Grande Réserve\" Brut MAGNUM",
+          "source": "Vignerons d'Exception",
+          "price": "102.19 CHF"
+        },
+        {
+          "title": "Gosset Grand Réserve Rosé Champagne 1500ml",
+          "source": "McGrocer",
+          "price": "326.88 CHF"
+        },
+        {
+          "title": "12 x Gosset : Grande Réserve - Demi-Bouteille",
+          "source": "Millesima CHF",
+          "price": "297.00 CHF"
+        },
+        {
+          "title": "Gosset Grande Reserve Champagne",
+          "source": "Divine Cellar",
+          "price": "39.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve&prds=localAnnotatedOfferId:1,catalogid:8020890068330900589,gpcid:13714642151898619376,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "6 x Champagne Gosset \"Grande Réserve\" Brut",
+          "source": "Vignerons d'Exception",
+          "price": "39.02 CHF"
+        },
+        {
+          "title": "Gosset Grand Réserve",
+          "source": "Hispavinus.de",
+          "price": "56.99 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve&prds=localAnnotatedOfferId:1,catalogid:17386642485905159796,gpcid:1376357155885693931,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gosset Grand Réserve",
+          "source": "Berthaudin SA",
+          "price": "25.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve&prds=localAnnotatedOfferId:1,catalogid:17386642485905159796,gpcid:1376357155885693931,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gosset Grande Réserve avec étui - Champagne - bouteille 75 cl",
+          "source": "Amazon.fr - Seller",
+          "price": "41.71 CHF"
+        },
+        {
+          "title": "Gosset Grande Réserve Sparkling - Maison Louis Latour - Champagne Aoc",
+          "source": "thewineilove.com",
+          "price": "41.06 CHF"
+        },
+        {
+          "title": "Gosset Grande Réserve",
+          "source": "Cave de France",
+          "price": "50.00 CHF"
+        },
+        {
+          "title": "Half bottle Grande Réserve Sparkling - Champagne Gosset - Champagne Aoc",
+          "source": "thewineilove.com",
+          "price": "29.82 CHF"
+        },
+        {
+          "title": "Half bottle Grande Réserve Sparkling - Champagne Gosset - Champagne Aoc",
+          "source": "thewineilove.com",
+          "price": "29.82 CHF"
+        },
+        {
+          "title": "Half bottle Grande Réserve Sparkling - Champagne Gosset - Champagne Aoc",
+          "source": "thewineilove.com",
+          "price": "29.82 CHF"
+        },
+        {
+          "title": "Half bottle Grande Réserve Sparkling - Champagne Gosset - Champagne Aoc",
+          "source": "thewineilove.com",
+          "price": "29.82 CHF"
+        }
+      ]
+    }
+  },
+  "311372bd80591f1df5d81368": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même champagne Gosset Grande Réserve Brut, même contenance de 75 cl, sans autre élément annoncé.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un coffret cadeau avec deux verres et un bouchon, donc un ensemble accessoirisé et non la simple bouteille du produit.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "eadde3dccea69f7d321818d4": {
+    "resume": "shopping : Gosset Grand Rosé",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Champagne Gosset Grand Rosé Brut",
+          "source": "ullrich.ch",
+          "price": "49.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:570139474544308983,gpcid:9004445321358576827,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Champagne Gosset Grand Rosé",
+          "source": "Berthaudin SA",
+          "price": "47.10 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:12318907294174641463,gpcid:53303797636632325,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "6 x Gosset : Grand Rosé - Bouteille",
+          "source": "Millesima CHF",
+          "price": "317.00 CHF"
+        },
+        {
+          "title": "3 x Gosset : Grand Rosé - Magnum",
+          "source": "Millesima CHF",
+          "price": "381.00 CHF"
+        },
+        {
+          "title": "3 x Gosset : Grand Rosé - Magnum",
+          "source": "Millesima CHF",
+          "price": "376.00 CHF"
+        },
+        {
+          "title": "Champagne Gosset Grand Rosé",
+          "source": "Italian Wine Selection",
+          "price": "95.73 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:12318907294174641463,gpcid:53303797636632325,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gosset Grand Rosé Brut",
+          "source": "Decantalo.ch",
+          "price": "58.64 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:17999688513588900221,gpcid:11850817403579740092,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Champagne Gosset Grand Rosé",
+          "source": "Pépites en Champagne",
+          "price": "57.53 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:12318907294174641463,gpcid:53303797636632325,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "12 x Gosset : Grand Rosé - Demi-Bouteille",
+          "source": "Millesima CHF",
+          "price": "409.00 CHF"
+        },
+        {
+          "title": "Gosset Grand Rosé Brut",
+          "source": "Amazon.it - Seller",
+          "price": "53.16 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:17999688513588900221,gpcid:11850817403579740092,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Champagne Gosset Grand Rosé",
+          "source": "CaskCartel.com",
+          "price": "326.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:12318907294174641463,gpcid:53303797636632325,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Champagne Gosset Grand Rosé",
+          "source": "Glenbotal",
+          "price": "97.89 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:12318907294174641463,gpcid:53303797636632325,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gosset Grand Rosé X 6 Express (5 jours ouvrés)",
+          "source": "Cave de France",
+          "price": "383.00 CHF"
+        },
+        {
+          "title": "Grand Rosé Brut Champagne Gosset, 75 cl, Blau/Weiß",
+          "source": "Barliife.de",
+          "price": "70.59 CHF"
+        },
+        {
+          "title": "Champagne Gosset Grand Rosé Brut",
+          "source": "neunweine.ch",
+          "price": "68.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:570139474544308983,gpcid:9004445321358576827,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gosset Grand Rosé X 6 Express (5 jours ouvrés)",
+          "source": "Cave de France",
+          "price": "384.00 CHF"
+        },
+        {
+          "title": "Gosset Grand Rosé X 6 Express (5 jours ouvrés)",
+          "source": "Cave de France",
+          "price": "383.00 CHF"
+        },
+        {
+          "title": "Gosset Grand Rosé X 6 Économique -10% (12 jours ouvrés)",
+          "source": "Cave de France",
+          "price": "346.00 CHF"
+        },
+        {
+          "title": "Gosset Grand Rosé Brut",
+          "source": "Millesima CHF",
+          "price": "59.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:17999688513588900221,gpcid:11850817403579740092,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gosset Grand Rosé Brut",
+          "source": "Cave de France",
+          "price": "64.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:17999688513588900221,gpcid:11850817403579740092,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "6 x Champagne Gosset \"Grand Rosé\" Brut",
+          "source": "Vignerons d'Exception",
+          "price": "56.70 CHF"
+        },
+        {
+          "title": "3 x Gosset : Grand Rosé - Magnum",
+          "source": "Millesima CHD",
+          "price": "376.00 CHF"
+        },
+        {
+          "title": "3 x Gosset : Grand Rosé - Magnum",
+          "source": "Millesima CHD",
+          "price": "381.00 CHF"
+        },
+        {
+          "title": "6 x Gosset : Grand Rosé - Flasche",
+          "source": "Millesima CHD",
+          "price": "317.00 CHF"
+        },
+        {
+          "title": "Gosset Grand Rosé Brut",
+          "source": "Berthaudin SA",
+          "price": "37.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:17999688513588900221,gpcid:11850817403579740092,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gosset Grand Rosé X 6 Économique -10% (12 jours ouvrés)",
+          "source": "Cave de France",
+          "price": "345.00 CHF"
+        },
+        {
+          "title": "Gosset Grand Rosé X 6 Économique -10% (12 jours ouvrés)",
+          "source": "Cave de France",
+          "price": "345.00 CHF"
+        },
+        {
+          "title": "Gosset Estuche champagne Grand Rosé brut Gosset",
+          "source": "Pépites en Champagne",
+          "price": "58.46 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:3953636666956435732,gpcid:3428269703652130423,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Champagne Gosset Grand Rosé Brut",
+          "source": "neunweine.ch",
+          "price": "68.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:570139474544308983,gpcid:9004445321358576827,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "12 x Gosset : Grand Rosé - 1/2 Flasche",
+          "source": "Millesima CHD",
+          "price": "409.00 CHF"
+        },
+        {
+          "title": "Gosset Grand Réserve Rosé Champagne 1500ml",
+          "source": "McGrocer",
+          "price": "327.03 CHF"
+        },
+        {
+          "title": "Champagne Gosset Grand Rosé Brut NV",
+          "source": "Glenbotal",
+          "price": "93.44 CHF"
+        },
+        {
+          "title": "Christian Gosset | A03 Grand Cru Extra Brut Rose - NV",
+          "source": "CaskCartel.com",
+          "price": "111.59 CHF"
+        },
+        {
+          "title": "Gosset 12 ans de Cave Rosé",
+          "source": "Premium Grands Crus",
+          "price": "102.09 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:5713586765825085236,gpcid:14776024962005919883,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Christian Gosset | A03 Grand Cru Extra Brut Rose (Magnum) - NV",
+          "source": "CaskCartel.com",
+          "price": "515.05 CHF"
+        },
+        {
+          "title": "Gosset 12 Ans de Cave a Minima Rose Champagne",
+          "source": "Italian Wine Selection",
+          "price": "297.42 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:12143540666757285940,gpcid:173800424072942372,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Champagne Gosset 12 Ans de Cave Rosé",
+          "source": "Millesima CHD",
+          "price": "195.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:3872264836208030482,gpcid:17447805392101435697,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gosset Champagne 12 ans de cave a Minima Rosé Brut",
+          "source": "Divine Cellar",
+          "price": "105.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:17890454481668740259,gpcid:13820492814936987080,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gosset Celebris Rosé 2008 Champagne",
+          "source": "Garrafeira Nacional",
+          "price": "181.24 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:12186016567867515958,gpcid:1100323324192434092,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gosset, Celebris Rose 2008 (Wine, Rose, 6x75cl)",
+          "source": "Rue Pinard Worldwide",
+          "price": "753.00 CHF"
+        }
+      ]
+    }
+  },
+  "40783065ab8f85db1b3f7460": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même champagne Gosset Grand Rosé ; le titre ne précise pas le format 75cl, mais le modèle est identique.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même champagne Gosset Grand Rosé Brut ; le format 75cl n'est pas indiqué mais le modèle correspond.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Même champagne Gosset Grand Rosé Brut ; le titre est moins précis sur le format mais nomme le même modèle.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "000d95df588002cfd9059f62": {
+    "resume": "shopping : Gosset Grande Réserve Grand Rosé",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Mouton Cadet Pop Rose Bio",
+          "source": "by Vinello.ch",
+          "price": "12.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:14443670090485532359,gpcid:1637310767708125220,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "L'arpège De Mercuès Rose 2024 - Château De Mercuès - Igp Côtes-du-lot",
+          "source": "thewineilove.com",
+          "price": "14.86 CHF"
+        },
+        {
+          "title": "Karthäuserhof Bruno Rosé",
+          "source": "by Vinello.ch",
+          "price": "27.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:7003356630332233847,gpcid:3199279516508717712,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Maison Gilliard Porte Novembre Ice rosé AOC Valais AOC",
+          "source": "Alloboissons",
+          "price": "114.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:10948768407478698695,gpcid:310544377905297218,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Quoin Rock Rosé",
+          "source": "Kapweine",
+          "price": "10.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:18440187759442461327,gpcid:3525035815244723979,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lot de 3 Teres Vin de Pays du Var Rosé 75cl",
+          "source": "Amazon.fr - Seller",
+          "price": "26.94 CHF"
+        },
+        {
+          "title": "Alsina & Sardà Onom Rosat 2022",
+          "source": "Hispavinus.de",
+          "price": "3.99 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:7470266621415637842,gpcid:749062116121481327,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Le Petit Berticot Rosé 2025",
+          "source": "thewineilove.com",
+          "price": "5.53 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:6570143602187779922,gpcid:779025047954609277,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "6x Rosé Vin de France Rosière - 2025 - Frankreich",
+          "source": "flaschenpost.ch",
+          "price": "47.70 CHF"
+        },
+        {
+          "title": "Château Fonsalade Petit Bonheur IGP pays d'oc",
+          "source": "thewineilove.com",
+          "price": "7.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:12222938077729512653,gpcid:16159188544786221959,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Torres Vina Esmeralda Rosado DO",
+          "source": "by Vinello.ch",
+          "price": "11.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:3684554180768214679,gpcid:673891185406902224,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "III Freunde Rosé trocken Drei Freunde",
+          "source": "ullrich.ch",
+          "price": "14.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:4627621034315484984,gpcid:5220743659685558338,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Naturaplan Bio-Neuchâtel AOC Rosé de Perdrix Domaine Coccinelles – Vin Rosé",
+          "source": "coop.ch",
+          "price": "18.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:16867758668624848704,gpcid:17233443318635566316,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rosé Les Caves du Commandeur 'Secrète' AOP Côtes de Provence",
+          "source": "schuewo.ch",
+          "price": "13.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:14605714590168325172,gpcid:9046366326699289599,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cabernet Rosé Rose 2025 - Le Temps Des Rois - Vin De France",
+          "source": "thewineilove.com",
+          "price": "8.36 CHF"
+        },
+        {
+          "title": "Caladoc Rosé Rose 2025 - Les Vignerons Du Garlaban - Vin De Pays Des Bouches-du-rhône",
+          "source": "thewineilove.com",
+          "price": "6.79 CHF"
+        },
+        {
+          "title": "Offley Rosé Rosé Porto 75cl",
+          "source": "Yum Biltong",
+          "price": "8.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:3840454458050240269,gpcid:11204282016945050788,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "pfister Bottega",
+          "source": "Gecoshop",
+          "price": "2.64 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:4587294760164012839,gpcid:12384522871753407497,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "La Côte AOC Rosé Côte Ā Côte – Vin Rosé",
+          "source": "coop.ch",
+          "price": "12.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:4556638974938810030,gpcid:17018612495669519174,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vin Mousseux La Rosé Jaillance",
+          "source": "coop.ch",
+          "price": "9.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:10330108985819178836,gpcid:15738632774988066476,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Miss Vitis Bal da Madre Rosé 2024",
+          "source": "Uncork Wines - Garrafeira Online",
+          "price": "12.37 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:11699545285978427377,gpcid:17959665160747886516,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Valais AOC Pigalle Rosé Mont d'Or (2025) – Vin Rosé, Suisse (0.75l)",
+          "source": "coop.ch",
+          "price": "19.95 CHF"
+        },
+        {
+          "title": "Guerrieri Rosa dei Venti Marche IGT Rosato 2024 0,75 l",
+          "source": "Vino.com",
+          "price": "15.40 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:9652603785156933724,gpcid:15036947763411638264,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pépites Rose 2025 - La Belle Pierre - Vin De Pays Du Gard",
+          "source": "thewineilove.com",
+          "price": "6.32 CHF"
+        },
+        {
+          "title": "Vin De Pays Rose 2020 - Château Favori - Vin De France",
+          "source": "thewineilove.com",
+          "price": "15.51 CHF"
+        },
+        {
+          "title": "Ruinart Rosé Brut Champagne",
+          "source": "flaschenpost.ch",
+          "price": "52.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:17367562909807734832,gpcid:168136493631921584,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Minuty Prestige",
+          "source": "Divine Cellar",
+          "price": "14.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:12106995398005940467,gpcid:15910199891168922009,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Donnafugata Brut Rosé Vino Spumante Rosé Sicilia DOC",
+          "source": "Italian Wine Selection",
+          "price": "31.58 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:7716255066289686123,gpcid:9699268573208846375,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Domaine Tropez Amour de Tropez Rosé",
+          "source": "Wineswan Club",
+          "price": "11.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:7406855024732627033,gpcid:9619152261704012218,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mademoiselle Sophie Rosé alkoholfrei",
+          "source": "by Vinello.ch",
+          "price": "12.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:4970175931270833158,gpcid:13443423293239610254,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Le Rosé La Cuvée Révolutionnaire",
+          "source": "Sanzalc, cave sans alcool",
+          "price": "13.84 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:15479417593857763115,gpcid:4625393454731866544,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Espumante Quinta Do Poco Lobo Rose Bruto 2022",
+          "source": "Uncork Wines - Garrafeira Online",
+          "price": "17.83 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:43501084166530490,gpcid:3420015757005146549,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Glárima Rosado 2025",
+          "source": "Hispavinus.de",
+          "price": "3.86 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:730330490028535124,gpcid:11928466390758561474,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Veuve Clicquot Champagne Rosé Rich",
+          "source": "Uncork Wines - Garrafeira Online",
+          "price": "92.29 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:7538000273566988043,gpcid:1921819924719591918,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rioja Rosado Luis Alegre",
+          "source": "flaschenpost.ch",
+          "price": "15.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:10254133940304453344,gpcid:16732065855552142020,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Champagne Ruinart Rosé",
+          "source": "la Vinothèque S.A.",
+          "price": "225.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:5953909457151460460,gpcid:913439092105286618,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Naturaplan Demeter Bio Rosé La Côte AOC Morges Libellule – Vin Rosé",
+          "source": "coop.ch",
+          "price": "12.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:7583294887240373372,gpcid:2620697199101667331,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Secco Merlot Rosé",
+          "source": "by Vinello.ch",
+          "price": "9.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:17475490701444957880,gpcid:12426854456085437451,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cibonne Tentations Rosé",
+          "source": "iDealwine",
+          "price": "13.01 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:18049362668671371445,gpcid:8432408743198049775,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Escargot Rose Original Vaud AOC Vin Rosé",
+          "source": "coop.ch",
+          "price": "11.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:14703001803934605902,gpcid:1090071653389604372,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "daf9914e5679be454131c869": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Mouton Cadet Rosé, autre marque et autre produit que le champagne Gosset.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Karthäuserhof Bruno Rosé, autre marque et vin allemand, pas un Gosset.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Rosière, vin de France rosé d'une autre marque, lot de 6 bouteilles.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Torres Viña Esmeralda, autre marque et vin espagnol.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"III Freunde Rosé, autre marque et vin allemand.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Rosé de Perdrix Domaine Coccinelles, autre marque et vin suisse.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Rosé Les Caves du Commandeur, autre marque et vin de Provence.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"La Côte AOC Rosé, autre marque et vin suisse.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Vin mousseux La Rosé Jaillance, autre marque et mousseux non champenois.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Pigalle Rosé Mont d'Or, autre marque et vin suisse.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Ruinart Rosé Brut, champagne d'une autre maison, pas un Gosset.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Mademoiselle Sophie Rosé alcool-free, autre marque et boisson sans alcool.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Rioja Rosado Luis Alegre, autre marque et vin espagnol.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Rosé Libellule Demeter, autre marque et vin suisse bio.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Secco Merlot Rosé, autre marque et vin pétillant non champenois.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"Escargot Rosé Vaud AOC, autre marque et vin suisse.\"}]}"
+          }
+        }
+      ]
+    }
+  }
+}

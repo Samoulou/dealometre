@@ -1,0 +1,247 @@
+{
+  "9c50ac824c46d35edca6ad55": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Woowind\", \"produits\": [{\"id\": \"168732\", \"requete\": \"Woowind Ventus Race\", \"description\": \"Woowind Ventus Race Mini Bike Pump\", \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "84a297e87e6c697e6fd44dcd": {
+    "resume": "shopping : Woowind Ventus Race",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Woowind Mini pompe à vélo Ventus Race",
+          "source": "Conrad.ch",
+          "price": "65.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Woowind+Ventus+Race&prds=localAnnotatedOfferId:1,catalogid:6666632250504225289,gpcid:5843172339880098390,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Woowind Mini pompe à vélo Ventus Race",
+          "source": "galaxus.ch",
+          "price": "71.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Woowind+Ventus+Race&prds=localAnnotatedOfferId:1,catalogid:6666632250504225289,gpcid:5843172339880098390,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "WOOWIND Ventus Race (Grey)",
+          "source": "MediaMarkt Marketplace CH",
+          "price": "69.00 CHF"
+        },
+        {
+          "title": "WOOWIND Ventus Race (Grey)",
+          "source": "MediaMarkt Marketplace CH",
+          "price": "69.00 CHF"
+        },
+        {
+          "title": "Woowind Ventus Race Elektrische Velopumpe 120 PSI 8.27 bar Mini Kompressor 120 g Presta Schrader",
+          "source": "pandaloo.ch",
+          "price": "100.00 CHF"
+        },
+        {
+          "title": "Woowind Mini pompe à vélo Ventus Race",
+          "source": "galaxus.ch",
+          "price": "71.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Woowind+Ventus+Race&prds=localAnnotatedOfferId:1,catalogid:6666632250504225289,gpcid:5843172339880098390,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Woowind, Pompa bici",
+          "source": "galaxus.ch",
+          "price": "71.90 CHF"
+        },
+        {
+          "title": "Fujikura 24 Ventus Shaft",
+          "source": "Tour Spin Golf",
+          "price": "301.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Woowind+Ventus+Race&prds=localAnnotatedOfferId:1,catalogid:9207857539279266006,gpcid:10516987912378293914,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fujikura 24 Ventus Blue Shaft",
+          "source": "Tour Spin Golf",
+          "price": "301.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Woowind+Ventus+Race&prds=localAnnotatedOfferId:1,catalogid:11000842918325731768,gpcid:667697908397005236,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Woowind Pompe a Velo, Gonfleur Electrique, Gonfleur Pneu, 8.3 Bar | Mini Pompe Velo Electrifique, Gonflage Rapide en 50S, Presta & Schrader, pour",
+          "source": "Amazon.fr - Seller",
+          "price": "39.04 CHF"
+        },
+        {
+          "title": "Fujikura Golf Ventus",
+          "source": "Golf Shafts Australia",
+          "price": "308.41 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Woowind+Ventus+Race&prds=localAnnotatedOfferId:1,catalogid:9288198406255008441,gpcid:6600174390501185603,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fujikura Golf Ventus",
+          "source": "Golf Shafts Australia",
+          "price": "308.41 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Woowind+Ventus+Race&prds=localAnnotatedOfferId:1,catalogid:9288198406255008441,gpcid:6600174390501185603,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "FUJIKURA 2024 VENTUS RED WOOD SHAFT 6 - R",
+          "source": "Golf Shafts Australia",
+          "price": "308.41 CHF"
+        },
+        {
+          "title": "Fujikura Golf Ventus Red Shaft",
+          "source": "Golf Shafts Australia",
+          "price": "308.41 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Woowind+Ventus+Race&prds=localAnnotatedOfferId:1,catalogid:16792250860774244126,gpcid:12644658283708073011,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fujikura Golf Ventus Red Shaft",
+          "source": "Golf Shafts Australia",
+          "price": "308.41 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Woowind+Ventus+Race&prds=localAnnotatedOfferId:1,catalogid:16792250860774244126,gpcid:12644658283708073011,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fujikura Golf USA Ventus+ Rivals Shaft",
+          "source": "Golf Shafts Australia",
+          "price": "335.88 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Woowind+Ventus+Race&prds=localAnnotatedOfferId:1,catalogid:16056692906764841905,gpcid:9007777984984358332,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fujikura Ventus Blue Driver Shafts 5r/5s/6r/6s/6x7s/7x Tip&grip Non",
+          "source": "eBay - thegolfmarket",
+          "price": "102.92 CHF"
+        },
+        {
+          "title": "Fujikura Ventus Blue Driver Shafts 5r/5s/6r/6s/6x7s/7x Tip&grip Non",
+          "source": "eBay - thegolfmarket",
+          "price": "102.92 CHF"
+        },
+        {
+          "title": "Fujikura Ventus Blue Driver Shafts 5r/5s/6r/6s/6x7s/7x Tip&grip Non",
+          "source": "eBay - thegolfmarket",
+          "price": "102.92 CHF"
+        },
+        {
+          "title": "Fujikura Ventus Blue Driver Shafts 5r/5s/6r/6s/6x7s/7x Tip&grip Non",
+          "source": "eBay - thegolfmarket",
+          "price": "102.92 CHF"
+        },
+        {
+          "title": "Fujikura Ventus Blue Driver Shafts 5r/5s/6r/6s/6x7s/7x Tip&grip Non",
+          "source": "eBay - thegolfmarket",
+          "price": "102.92 CHF"
+        },
+        {
+          "title": "Fujikura Ventus Blue Driver Shafts 5r/5s/6r/6s/6x7s/7x Tip&grip Non",
+          "source": "eBay - thegolfmarket",
+          "price": "102.92 CHF"
+        },
+        {
+          "title": "Fujikura Ventus Blue Driver Shafts 5r/5s/6r/6s/6x7s/7x Tip&grip Non",
+          "source": "eBay - thegolfmarket",
+          "price": "102.92 CHF"
+        },
+        {
+          "title": "Fujikura Ventus Blue Driver Shafts 5r/5s/6r/6s/6x7s/7x Tip&grip Non",
+          "source": "eBay - thegolfmarket",
+          "price": "102.92 CHF"
+        },
+        {
+          "title": "Fujikura Ventus Blue Driver Shafts 5r/5s/6r/6s/6x7s/7x Tip&grip Non",
+          "source": "eBay - thegolfmarket",
+          "price": "102.92 CHF"
+        },
+        {
+          "title": "Fujikura Ventus Blue Driver Shafts 5r/5s/6r/6s/6x7s/7x Tip&grip Non",
+          "source": "eBay - thegolfmarket",
+          "price": "102.92 CHF"
+        },
+        {
+          "title": "Fujikura Ventus Blue Driver Shafts 5r/5s/6r/6s/6x7s/7x Tip&grip Non",
+          "source": "eBay - thegolfmarket",
+          "price": "102.92 CHF"
+        },
+        {
+          "title": "Fujikura Ventus Blue Driver Shafts 5r/5s/6r/6s/6x7s/7x Tip&grip Non",
+          "source": "eBay - thegolfmarket",
+          "price": "102.92 CHF"
+        },
+        {
+          "title": "Fujikura Ventus Blue Driver Shafts 5r/5s/6r/6s/6x7s/7x Tip&grip Non",
+          "source": "eBay - thegolfmarket",
+          "price": "102.92 CHF"
+        },
+        {
+          "title": "Fujikura Ventus Blue Driver Shafts 5r/5s/6r/6s/6x7s/7x Tip&grip Non",
+          "source": "eBay - thegolfmarket",
+          "price": "102.92 CHF"
+        },
+        {
+          "title": "Fujikura Ventus Blue Driver Shafts 5r/5s/6r/6s/6x7s/7x Tip&grip Non",
+          "source": "eBay - thegolfmarket",
+          "price": "102.92 CHF"
+        },
+        {
+          "title": "Fujikura Ventus Blue Driver Shafts 5r/5s/6r/6s/6x7s/7x Tip&grip Non",
+          "source": "eBay - thegolfmarket",
+          "price": "102.92 CHF"
+        },
+        {
+          "title": "Fujikura Golf Ventus Black Shaft",
+          "source": "Par-Tee Golf",
+          "price": "324.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Woowind+Ventus+Race&prds=localAnnotatedOfferId:1,catalogid:11547923864624848702,gpcid:184273568689142106,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fujikura Golf Ventus Red Shaft",
+          "source": "Golf Shafts Australia",
+          "price": "308.41 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Woowind+Ventus+Race&prds=localAnnotatedOfferId:1,catalogid:16792250860774244126,gpcid:12644658283708073011,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "FUJIKURA 2024 VENTUS BLACK WOOD SHAFT 5 - S",
+          "source": "Golf Shafts Australia",
+          "price": "308.41 CHF"
+        },
+        {
+          "title": "The GolfWorks Ventus Blue VC+ Patriot Flex-60 Grams",
+          "source": "Adore Golf Grips",
+          "price": "327.94 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Woowind+Ventus+Race&prds=localAnnotatedOfferId:1,catalogid:7521834783766030096,gpcid:3972476628982612338,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "FUJIKURA 2024 VENTUS RED WOOD SHAFT 5 - R",
+          "source": "Golf Shafts Australia",
+          "price": "308.41 CHF"
+        },
+        {
+          "title": "Fujikura Golf Ventus TR",
+          "source": "Golf Shafts Australia",
+          "price": "308.41 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Woowind+Ventus+Race&prds=localAnnotatedOfferId:1,catalogid:1105284412876368105,gpcid:12876493272537187375,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "FUJIKURA 2024 VENTUS RED WOOD SHAFT 5 - S",
+          "source": "Golf Shafts Australia",
+          "price": "308.41 CHF"
+        },
+        {
+          "title": "FUJIKURA 2024 VENTUS RED WOOD SHAFT 6 - S",
+          "source": "Golf Shafts Australia",
+          "price": "308.41 CHF"
+        }
+      ]
+    }
+  },
+  "03c0215d974bc0d778922a53": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle, Woowind Ventus Race en mini pompe à vélo.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle, Woowind Ventus Race en mini pompe à vélo.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Même modèle Woowind Ventus Race, mini compresseur électrique pour vélo, avec titre en allemand.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Le titre ne nomme pas le modèle Ventus Race, seulement « Woowind, Pompa bici » : identification impossible, donc doute.\"}]}"
+          }
+        }
+      ]
+    }
+  }
+}

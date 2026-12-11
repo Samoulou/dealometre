@@ -1,0 +1,307 @@
+{
+  "11fe5a6d87cad98d67d13eb7": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"AL-KO\", \"produits\": [{\"id\": \"169900\", \"requete\": \"AL-KO ST 4048\", \"description\": \"AL-KO fraise à neige à batterie ST 4048, batterie 36 V 8.0 Ah et chargeur inclus\", \"bonus\": null}, {\"id\": \"169901\", \"requete\": \"AL-KO 620.4 E III\", \"description\": \"AL-KO fraise à neige à essence 620.4 E III LED, moteur 302 cm³\", \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "3b0b8116aa463e1999e562a9": {
+    "resume": "shopping : AL-KO ST 4048",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "GeoTech Fraise à neige",
+          "source": "galaxus.ch",
+          "price": "2'032.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:13056912966848208840,gpcid:10773043752204489949,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Husqvarna Fraises à neige ST 324",
+          "source": "Carsi24",
+          "price": "3'912.65 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:12764084266356285225,gpcid:17149023612681272482,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "ST 427",
+          "source": "Carsi24",
+          "price": "6'139.63 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:3077722816640572084,gpcid:1056732463656195591,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fraise à neige Fujii SH 913 ML2",
+          "source": "Service Machines Colloud SA",
+          "price": "12'900.00 CHF"
+        },
+        {
+          "title": "Fornorth déneigeuse S6600",
+          "source": "Nordic ProStore",
+          "price": "993.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:4114451451288653657,gpcid:699302628736951673,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Hecht Fraise à neige",
+          "source": "galaxus.ch",
+          "price": "337.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:11780051330759839258,gpcid:5340322871268937433,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fraise à neige sans fil pour Makita - 18 V - 1000 W - Fraise à neige électrique avec roulettes - Largeur de travail : 32 cm - Hauteur de neige",
+          "source": "Amazon.fr - Seller",
+          "price": "203.44 CHF"
+        },
+        {
+          "title": "Husqvarna Fraise à neige ST 124",
+          "source": "Brack",
+          "price": "1'190.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:2971188009839481565,gpcid:625156381591684741,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "FrostiJet Fraise À Neige Électrique | Moteur Puissant | Sans Fil | Dégagement Rapide | Compacte & Légère",
+          "source": "ChoixClasse",
+          "price": "249.89 CHF"
+        },
+        {
+          "title": "Souffleuse à Neige, 2 Paires de Sabots Anti Usure, Anti Rouille, résistants aux Rayures, avec matériel de Montage pour l'extérieur",
+          "source": "Amazon.fr - Seller",
+          "price": "22.10 CHF"
+        },
+        {
+          "title": "Fornorth Déneigeuse S2100",
+          "source": "Nordic ProStore",
+          "price": "519.29 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:15779387033179235356,gpcid:16521344112946722654,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fornorth déneigeuse S5500",
+          "source": "Nordic ProStore",
+          "price": "1'020.94 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:11330134681725926859,gpcid:9905415488832843056,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Neige Thrower/15.0HP 13HP 6.5HP Neige Blower/100cm Souffleur de neige",
+          "source": "Made-in-China.com - fr.made-in-china.com",
+          "price": "1'029.65 CHF"
+        },
+        {
+          "title": "Makita Fraise à neige sn001gz",
+          "source": "galaxus.ch",
+          "price": "376.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:16186517062072185092,gpcid:892692279175890082,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "GeoTech Fraise à neige",
+          "source": "galaxus.ch",
+          "price": "967.89 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:4617142867316946363,gpcid:105746541157409707,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fraise à neige SD 1124 DK3 E Fujii",
+          "source": "Service Machines Colloud SA",
+          "price": "28'900.00 CHF"
+        },
+        {
+          "title": "Alpina Garden Fraise à neige as 56 p",
+          "source": "galaxus.ch",
+          "price": "809.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:11434274639941270629,gpcid:11444658856323520669,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Husqvarna Fraise à neige",
+          "source": "Carsi24",
+          "price": "1'107.02 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:4185088326436131185,gpcid:281999982529083343,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fornorth déneigeuse S6600",
+          "source": "Nordic ProStore",
+          "price": "993.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:4114451451288653657,gpcid:699302628736951673,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "AL-KO Fraise à neige 46 E Snowline",
+          "source": "galaxus.ch",
+          "price": "218.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:11832915678856816297,gpcid:5871153427975112631,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Blackstone Fraise à neige",
+          "source": "galaxus.ch",
+          "price": "3'162.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:8617053537310798235,gpcid:12782174224604409539,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Souffleuse à neige thermique à vitesse réglable | Souffleuse à neige portable | Pour la fonte des allées, l'hiver, la maison, l'extérieur, le garage,",
+          "source": "Amazon.fr - Seller",
+          "price": "31.20 CHF"
+        },
+        {
+          "title": "Machine à Neige 1200W avec Télécommande et Commande Filaire, Jet de Neige de 3M Taille des Flocons Réglable pour Noël Mariages Fêtes Scènes",
+          "source": "Amazon.fr - Seller",
+          "price": "83.60 CHF"
+        },
+        {
+          "title": "Machine à neige | Canon à neige 1500 W Réservoir 5 l 3 modes d'éclairage | Machine à flocons de neige avec télécommande, mode de contrôle DMX512 |",
+          "source": "Amazon.fr - Seller",
+          "price": "166.29 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:9233507850962816630,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fraise à neige électrique Okay 1600 W | Largeur de travail 40 cm | Hauteur de neige max. 18 cm | Éjection jusqu’à 9 m | Goulotte réglable",
+          "source": "Landi",
+          "price": "99.00 CHF"
+        },
+        {
+          "title": "Souffleur de neige portable sans fil pour le nettoyage hivernal résidentiel",
+          "source": "Made-in-China.com - fr.made-in-china.com",
+          "price": "128.71 CHF"
+        },
+        {
+          "title": "Fornorth Pelle à Neige Électrique Sans Fil Large S12",
+          "source": "Nordic ProStore",
+          "price": "157.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:15781831199907193541,gpcid:9011795146588169185,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Hecht 9661 Fraise à neige essence",
+          "source": "galaxus.ch",
+          "price": "1'331.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:9678302444600120083,gpcid:1963391648593132938,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "VEVOR Souffleur À Dos 4 Temps 75,6 Cm³ Nettoyage Feuilles Jardin Pelouse Allée Automnal",
+          "source": "vevor.fr",
+          "price": "185.56 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:17319007895344568011,gpcid:7671535819832464785,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fuxtec Fraise à neige",
+          "source": "galaxus.ch",
+          "price": "599.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:7760223131202210899,gpcid:15238532546207372235,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Blackstone Fraise à neige",
+          "source": "galaxus.ch",
+          "price": "1'912.91 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:10672924681177351083,gpcid:11685417189076016122,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Déneigeuse Électrique avec 2x3,0 Ah Batteries -Pelle à Neige de 30,5cm | 1000W Pelle à Neige sans Fil,Direction réglable à 45°-Distance de Projection",
+          "source": "Amazon.fr - Seller",
+          "price": "161.63 CHF"
+        },
+        {
+          "title": "Souffleuse à Neige Thermique, Souffleuse à Neige Redreeer, Souffleur à Air Chaud à Réglage du Rouleau Portative, Dépoussiéreur de Voiture Portable",
+          "source": "Amazon.fr - Seller",
+          "price": "40.87 CHF"
+        },
+        {
+          "title": "eurosystems Eve Schneefräse mit verstellbarem Kamin 65x54 cm",
+          "source": "galaxus.ch",
+          "price": "1'400.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:2587766290543147955,gpcid:15019913905482567433,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vente chaude de souffleuse à neige à essence, tarière, souffleuse à neige auto-propulsée, rapide, enlèvement de neige en hiver",
+          "source": "Made-in-China.com - fr.made-in-china.com",
+          "price": "1'441.51 CHF"
+        },
+        {
+          "title": "Souffleur de neige à essence pour les tâches de nettoyage extérieur en hiver rigoureux",
+          "source": "Made-in-China.com - fr.made-in-china.com",
+          "price": "223.09 CHF"
+        },
+        {
+          "title": "1500W Machine à neige pour scène",
+          "source": "Made-in-China.com - fr.made-in-china.com",
+          "price": "120.13 CHF"
+        },
+        {
+          "title": "Snow thrower",
+          "source": "Carsi24",
+          "price": "4'561.46 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:2684447793037493802,gpcid:12853746497442448225,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fornorth Pelle à Neige Électrique Sans Fil Large S12",
+          "source": "Nordic ProStore",
+          "price": "157.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:15781831199907193541,gpcid:9011795146588169185,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "GeoTech Fraise à neige",
+          "source": "galaxus.ch",
+          "price": "761.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+ST+4048&prds=localAnnotatedOfferId:1,catalogid:11708007248319764142,gpcid:13758498985008717342,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "8e6dc09c51a42e8d402d5a07": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"autre\",\"raison\":\"Marque GeoTech, différente d'AL-KO, et le titre ne précise ni modèle ni batterie.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"Marque Hecht, différente d'AL-KO.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Marque Husqvarna, modèle ST 124 différent du ST 4048.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Marque Makita, différente d'AL-KO.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Marque GeoTech, différente d'AL-KO, sans précision de modèle ni de batterie.\"},{\"index\":5,\"correspondance\":\"autre\",\"raison\":\"Marque Alpina Garden, différente d'AL-KO.\"},{\"index\":6,\"correspondance\":\"autre\",\"raison\":\"Même marque AL-KO, mais modèle 46 E Snowline, qui est un modèle électrique filaire et non le ST 4048 à batterie.\"},{\"index\":7,\"correspondance\":\"autre\",\"raison\":\"Marque Blackstone, différente d'AL-KO.\"},{\"index\":8,\"correspondance\":\"autre\",\"raison\":\"Marque Okay, différente d'AL-KO, et fraise électrique filaire 1600 W.\"},{\"index\":9,\"correspondance\":\"autre\",\"raison\":\"Marque Hecht, fraise à essence, différente d'AL-KO.\"},{\"index\":10,\"correspondance\":\"autre\",\"raison\":\"Marque Fuxtec, différente d'AL-KO.\"},{\"index\":11,\"correspondance\":\"autre\",\"raison\":\"Marque Blackstone, différente d'AL-KO.\"},{\"index\":12,\"correspondance\":\"autre\",\"raison\":\"Marque eurosystems, différente d'AL-KO, et modèle Eve différent.\"},{\"index\":13,\"correspondance\":\"autre\",\"raison\":\"Marque GeoTech, différente d'AL-KO, sans précision de modèle.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "421110144447f6c1c27ca3dd": {
+    "resume": "shopping : AL-KO 620.4 E III",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Al-Ko Fraise à neige à essence Snow Line 620.4 E III LED",
+          "source": "galaxus.ch",
+          "price": "1'040.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+620.4+E+III&prds=localAnnotatedOfferId:1,catalogid:4918685779450829390,gpcid:9900437796431085814,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Al-Ko Fraise à neige à essence Snow Line 620.4 E III LED",
+          "source": "tutti",
+          "price": "990.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+620.4+E+III&prds=localAnnotatedOfferId:1,catalogid:4918685779450829390,gpcid:9900437796431085814,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Al-Ko Fraise à neige à essence Snow Line 620.4 E III LED",
+          "source": "Brack",
+          "price": "949.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+620.4+E+III&prds=localAnnotatedOfferId:1,catalogid:4918685779450829390,gpcid:9900437796431085814,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Al-Ko Fraise à neige à essence Snow Line 620.4 E III LED",
+          "source": "Jumbo",
+          "price": "1'399.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+620.4+E+III&prds=localAnnotatedOfferId:1,catalogid:4918685779450829390,gpcid:9900437796431085814,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Al-Ko Fraise à neige à essence Snow Line 620.4 E III LED",
+          "source": "Brack",
+          "price": "949.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=AL-KO+620.4+E+III&prds=localAnnotatedOfferId:1,catalogid:4918685779450829390,gpcid:9900437796431085814,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "a83dec9855392c53a55bc0bf": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même marque AL-KO et même modèle 620.4 E III LED (Snow Line) que le produit recherché.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même marque AL-KO et même modèle 620.4 E III LED (Snow Line) que le produit recherché.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Même marque AL-KO et même modèle 620.4 E III LED (Snow Line) que le produit recherché.\"}]}"
+          }
+        }
+      ]
+    }
+  }
+}

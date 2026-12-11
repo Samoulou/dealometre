@@ -1,0 +1,378 @@
+{
+  "82347e715eb58546716b9fcf": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Quiksilver / Roxy\", \"produits\": [{\"id\": \"157404\", \"requete\": \"Quiksilver Smoke Trail\", \"description\": \"Quiksilver Smoke Trail Cord, chemise homme en velours côtelé coton 170 g/m², coupe regular\", \"bonus\": null}, {\"id\": \"157405\", \"requete\": \"Roxy Let It Go\", \"description\": \"Roxy Let It Go Cord, chemise femme en velours côtelé coton 205 g/m², coupe boyfriend\", \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "031231206e8eaaeccf0b7b55": {
+    "resume": "shopping : Quiksilver Smoke Trail",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Quiksilver Smoke Trail Cord Chemise Homme",
+          "source": "Snowleader.ch",
+          "price": "47.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:11106565811379664811,gpcid:5173941040991017759,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Quiksilver Smoke Trail Oxford Chemise Homme vert",
+          "source": "Sarenza.com Suisse",
+          "price": "49.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:7767375040408202205,gpcid:9396094687582579667,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "enfants Quiksilver polaire Venture Polar",
+          "source": "Tablas Surf Shop",
+          "price": "41.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:5287167986990424495,gpcid:1278816875841406852,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Quiksilver Everyday Mix Volley 15 Short de bain Homme",
+          "source": "Hermivo PL",
+          "price": "37.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:9434358471213227018,gpcid:17726665425001423096,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Homme Quiksilver Veste Cold Days",
+          "source": "Tablas Surf Shop",
+          "price": "130.06 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:445687525708184014,gpcid:8889933730948540436,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Quiksilver Men's Motu Polo Shirt",
+          "source": "Tags Weekly",
+          "price": "19.71 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:8716148800095374659,gpcid:13012994827573274489,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Quiksilver Everyday Surfwash Volley Short de bain Homme",
+          "source": "Hart Beach",
+          "price": "41.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:7470445199795448175,gpcid:17953421209385232209,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Quiksilver Mountain Wave Camo Logo Mens Teal Heather T Shirt Size M",
+          "source": "eBay - shirtsandgigglesinc",
+          "price": "11.15 CHF"
+        },
+        {
+          "title": "Quiksilver Short de Bain Homme Re-mix Volley 17nb",
+          "source": "Hermivo PL",
+          "price": "40.13 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:17501042609231894699,gpcid:13375405739144513116,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Quiksilver Lunettes de soleil Homme",
+          "source": "galaxus.ch",
+          "price": "89.01 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:17027591814823082489,gpcid:17465309388634391136,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Homme Quiksilver Veste Sycamore",
+          "source": "sport-bittl.com",
+          "price": "120.77 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:4622256582564000589,gpcid:13872255331667709136,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Quiksilver Fishy Polarized Lunettes de soleil",
+          "source": "Blue Tomato",
+          "price": "129.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:395127174013012874,gpcid:4590040333825278748,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Quiksilver Veste de ski Sycamore Block Homme",
+          "source": "sport-bittl.com",
+          "price": "162.57 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:7276783131242062114,gpcid:17464668316085648103,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Quiksilver Men's Regular Fit Active Performance Heavyweight Jacquard Mesh and Polar Fleece Pullover Hoodie",
+          "source": "Sithimy.com",
+          "price": "46.68 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:3222946911691065405,gpcid:4248976342568084344,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Quiksilver Smoke Trail Cord Chemise Homme",
+          "source": "Sarenza.com Suisse",
+          "price": "72.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Quiksilver+Smoke+Trail&prds=localAnnotatedOfferId:1,catalogid:11106565811379664811,gpcid:5173941040991017759,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "e6406cec0c896840321a1065": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"meme\",\"raison\":\"Même modèle Smoke Trail Cord en chemise homme ; le titre ne précise pas la matière velours côtelé, ce qui reste acceptable.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"C'est le modèle Smoke Trail Oxford, une autre matière (Oxford) et non le velours côtelé Cord.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Il s'agit de lunettes de soleil, pas d'une chemise.\"},{\"index\":3,\"correspondance\":\"meme\",\"raison\":\"Même modèle Smoke Trail Cord en chemise homme, sans précision de matière dans le titre.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "7a8652e6dc17c50bffc1d0e3": {
+    "resume": "shopping : Roxy Let It Go",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "inakustik-Passion For Music",
+          "source": "jpc.de",
+          "price": "27.86 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:2937903494650163911,gpcid:7617333759348121232,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Buxtehude Collection - Dietrich Buxtehude",
+          "source": "Amazon.fr - Seller",
+          "price": "37.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:1550837844171561206,gpcid:8165431544179410865,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Concert a la cour des Habsbourg (CD)",
+          "source": "jpc.de",
+          "price": "18.57 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:10468093017114520754,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Il Mosè - Bernardo Pasquini",
+          "source": "jpc.de",
+          "price": "16.71 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:12816222270153117584,gpcid:3093447277258085888,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lenco LS-470WA",
+          "source": "MediaMarkt Marketplace CH",
+          "price": "407.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:5571280461600287321,gpcid:5317370925342672306,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Chris Rea - Original Album Series (CD)",
+          "source": "cdandlp.com",
+          "price": "18.58 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:8140944371881929385,gpcid:15413635466777958389,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mein Herz Will Fliegen",
+          "source": "Amazon.de",
+          "price": "21.41 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:13017434776226226722,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pbo Pannonisches Blasorchester - Europa Sinfonie 1 - CD",
+          "source": "jpc.de",
+          "price": "18.57 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:5499873167610367784,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Œuvres Pour Duo de Piano - Jeremy Menuhin",
+          "source": "Fnac.ch",
+          "price": "24.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:10518313014480375248,gpcid:10905218345512135706,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gurdjieff / de Harmann Van Veen, Jeroen Brilliant Classics B.V.",
+          "source": "jpc.de",
+          "price": "13.93 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:1600958924717932538,gpcid:17651321002501805779,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cortar Todo - Zu",
+          "source": "Denovali",
+          "price": "15.33 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:13210286954461855013,gpcid:12672178313328528764,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LP de Svartsot - Peregrinus - pour Indifférent - Standard",
+          "source": "EMP-Online.ch",
+          "price": "37.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:6624053783860281832,gpcid:15801338824588268477,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pièces de Clavecin Avec Voix Ou Violon - Jean-joseph Cassanéa de Mondonville",
+          "source": "Fnac.ch",
+          "price": "24.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:1557070385252691507,gpcid:1389021159967061697,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Enregistrements 1953-1957 - Richard Strauss",
+          "source": "Fnac.ch",
+          "price": "20.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:16902178776264482376,gpcid:2447619096702371831,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Costway Clavier Electronique Portable à 61 Touches avec Support et Tabouret Touches Semi-lestées Fonction Audio MIDI Sans Fil Pupitre",
+          "source": "Amazon.fr - Seller",
+          "price": "137.48 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:11333384974870978992,gpcid:1958983116404727947,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Start: Initiation (CD)",
+          "source": "jpc.de",
+          "price": "8.35 CHF"
+        },
+        {
+          "title": "Morricone Ennio - Collected",
+          "source": "Amazon.de",
+          "price": "21.09 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:4624956878615668927,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Various-Klassik Ohne Krise: Romantik Orchestral",
+          "source": "jpc.de",
+          "price": "18.57 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:6101930607417761222,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ortega Chitarra Classica Serie Famiglia r122l",
+          "source": "music world brilon",
+          "price": "175.58 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:5296144945091657045,gpcid:2475370119900334821,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Alfred Music Publications, Documentaires, Alfred/'s Max Drumset : See It * Hear It * Play It, Book & DVD (Anglais, Dave Black, Sandy Feldstein)",
+          "source": "partitions-musicales.net",
+          "price": "19.46 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:13852827964423164238,gpcid:13005744647358544917,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Paiste 900 Series Heavy Crash Cymbale Crash",
+          "source": "Gear4music.ch",
+          "price": "181.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:7919898378610359884,gpcid:10150298019394764261,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fargo - Constellation (CD)",
+          "source": "jpc.de",
+          "price": "11.14 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:15992482759180257848,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Grazie Mille",
+          "source": "Amazon.de",
+          "price": "17.72 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:8210055639995958041,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "As Time Goes By - A New Consort Of Music - Ludi Musici - 1621 - Instrumental Music Of The Early 17th Century",
+          "source": "jpc.de",
+          "price": "16.71 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:1345980777080278356,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Salvador Sobral & Silvia Perez Cruz: Silvia & Salvador (CD)",
+          "source": "Amazon.de",
+          "price": "14.34 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:8364912965843725153,gpcid:7125388791474376955,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lecteur MP3 Lenco CD-200",
+          "source": "My shopstop",
+          "price": "50.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:6429406988142619766,gpcid:13165856636583067765,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Roto Sound rs995ldg",
+          "source": "MusiX",
+          "price": "49.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:114162446763982109,gpcid:5998631117312519845,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Echomania - Dub Syndicate",
+          "source": "Souffle Continu",
+          "price": "29.63 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:17212084900093690311,gpcid:15548212233149501012,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Led Zeppelin III (2014 Reissue)",
+          "source": "Musik Hug Webshop",
+          "price": "39.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:4108996449777214406,gpcid:11616361916030468842,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Source - Kenny Barron",
+          "source": "Amazon.de",
+          "price": "18.56 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:5672246251032287147,gpcid:8211355107680037681,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "MoriMori Lampe Design avec haut-parleur",
+          "source": "Interismo CH",
+          "price": "149.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:9888631815631244666,gpcid:15506142393277733350,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Musikanten Und Volksmusik Vol. 2 Cd Austria Germany Compilation Top",
+          "source": "eBay",
+          "price": "11.15 CHF"
+        },
+        {
+          "title": "Trigon Ensemble: Songs Of Peace And Consolation CD",
+          "source": "jpc.de",
+          "price": "18.57 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:7607675229120707449,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Symphonies Numéros 1 et 2 - Carl Czerny",
+          "source": "Amazon.de",
+          "price": "15.18 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:1872777050634169399,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kalimba Original (Modèles: Bleu)",
+          "source": "Kalimba Sanza",
+          "price": "88.24 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:11188362739545352855,gpcid:15648544759349226286,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cortar Todo - Zu",
+          "source": "Denovali",
+          "price": "15.33 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:13210286954461855013,gpcid:12672178313328528764,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Disney Interactive Studios, Livres spécialisés, the Pirates of the Caribbean : On Stranger Tides : Piano Solo (Anglais, Salle Hans)",
+          "source": "partitions-musicales.net",
+          "price": "23.21 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:556916861288152964,gpcid:6912058639885369911,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pendule à coucou à quartz Maison suisse avec musique",
+          "source": "eBay - isdd-gmbh",
+          "price": "238.27 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:6199452279640072292,gpcid:11436950564306418984,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ln (cd 1996 A-musik Germany) Abstract, Experimental Rare Very Good",
+          "source": "eBay - mostlymedia",
+          "price": "16.26 CHF"
+        },
+        {
+          "title": "Pm - CD",
+          "source": "jpc.de",
+          "price": "13.93 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go&prds=localAnnotatedOfferId:1,catalogid:2589730310115396164,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "b5c88b3d9568e2fd2466c5ec": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un vinyle (LP) de musique, sans rapport avec une chemise en velours côtelé.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'une cymbale de batterie Paiste, sans rapport avec un vêtement.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'une lampe design avec haut-parleur, sans rapport avec un vêtement.\"}]}"
+          }
+        }
+      ]
+    }
+  }
+}

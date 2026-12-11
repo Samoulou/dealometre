@@ -1,0 +1,14 @@
+{
+  "1c83b6185cd7d2535a9b96b8": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"non_comparable\", \"marque\": \"Viven\", \"produits\": []}"
+          }
+        }
+      ]
+    }
+  }
+}

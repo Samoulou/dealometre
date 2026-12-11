@@ -1,0 +1,391 @@
+{
+  "efcd0a0a784a9b04dce560b9": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"producteur\", \"marque\": \"Cascina del Monastero\", \"produits\": [{\"id\": \"171769\", \"requete\": \"Barolo Annunziata 2006\", \"description\": \"Cascina del Monastero Barolo Annunziata 2006, 75cl\", \"bonus\": null}, {\"id\": \"171770\", \"requete\": \"Barolo Annunziata 2005\", \"description\": \"Cascina del Monastero Barolo Annunziata 2005, 75cl\", \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "c2e9d73af6da4387377f45fc": {
+    "resume": "shopping : Barolo Annunziata 2006",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Roberto Voerzio Barolo Rocche dell'Annunziata / Torriglione 2006 – Piemont, Nebbiolo, Rotwein, 75 cl",
+          "source": "Selection Bardoscia",
+          "price": "185.00 CHF"
+        },
+        {
+          "title": "Barolo Audace Riserva DOCG 2006 - Roberto Sarotto",
+          "source": "Vinai del Borgo",
+          "price": "90.00 CHF"
+        },
+        {
+          "title": "Barolo Audace Riserva DOCG 2006 - Roberto Sarotto",
+          "source": "Vinai del Borgo",
+          "price": "90.00 CHF"
+        },
+        {
+          "title": "Barolo Cannubi Boschis 2006 - Luciano Sandrone (CBO, magnum 1.5 L)",
+          "source": "World Web Wines",
+          "price": "378.00 CHF"
+        },
+        {
+          "title": "2006 | Bartolo Mascarello | Barolo Riserva",
+          "source": "CaskCartel.com",
+          "price": "1'201.25 CHF"
+        },
+        {
+          "title": "2006 Prunotto Bussia Barolo tinto",
+          "source": "Garrafeira Nacional",
+          "price": "171.81 CHF"
+        },
+        {
+          "title": "Bartolo Mascarello - Barolo 2006 - Market price 300+ CHF",
+          "source": "Ricardo",
+          "price": "290.00 CHF"
+        },
+        {
+          "title": "Magnum Renato Ratti, Rocche Barolo 2006 - European Best Wine",
+          "source": "European Best Wine",
+          "price": "130.06 CHF"
+        },
+        {
+          "title": "Barolo Rocche Dell'Annunziata",
+          "source": "Bottega Alimentare",
+          "price": "80.00 CHF"
+        },
+        {
+          "title": "2006 | Bartolo Mascarello | Barolo",
+          "source": "CaskCartel.com",
+          "price": "1'716.07 CHF"
+        },
+        {
+          "title": "Barolo DOCG Rocche dell'Annunziata 75 CL - 75 CL / 2021",
+          "source": "Matasci Vini",
+          "price": "85.12 CHF"
+        },
+        {
+          "title": "Roberto Voerzio Barolo DOCG Rocche dell'Annunziata – Vin Rouge",
+          "source": "Superiore.de",
+          "price": "225.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2006&prds=localAnnotatedOfferId:1,catalogid:1056799545247112655,gpcid:1013146021316830244,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Roberto Voerzio Barolo DOCG Rocche dell'Annunziata – Vin Rouge",
+          "source": "Granchâteaux SA",
+          "price": "179.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2006&prds=localAnnotatedOfferId:1,catalogid:1056799545247112655,gpcid:1013146021316830244,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rocche Costamagna / Alessandro Locatelli Barolo Rocche dell'Annunziata",
+          "source": "Baur au Lac Vins",
+          "price": "33.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2006&prds=localAnnotatedOfferId:1,catalogid:14681614956793324755,gpcid:6023488915860412672,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rocche Costamagna / Alessandro Locatelli Barolo Rocche dell'Annunziata",
+          "source": "Baur au Lac Vins",
+          "price": "31.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2006&prds=localAnnotatedOfferId:1,catalogid:14681614956793324755,gpcid:6023488915860412672,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Barolo \"Gran Bussia\" 2006 - Aldo Conterno - Piemont - Italien - 75cl - Red wine",
+          "source": "La passion du vin SA",
+          "price": "750.00 CHF"
+        },
+        {
+          "title": "Barolo Riserva Monfortino G. Conterno 2006 3 lt.",
+          "source": "Enoteca Properzio",
+          "price": "6'484.21 CHF"
+        },
+        {
+          "title": "Renato Corino Rocche dell’Annunziata Barolo",
+          "source": "flaschenpost.ch",
+          "price": "67.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2006&prds=localAnnotatedOfferId:1,catalogid:13791076092682254439,gpcid:11727714654380051404,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Barolo Riserva Rocche dell'Annunziata 2019",
+          "source": "Italian Wine Selection",
+          "price": "221.09 CHF"
+        },
+        {
+          "title": "Barolo Riserva Monfortino G. Conterno 2006 1.5 lt.",
+          "source": "Enoteca Properzio",
+          "price": "3'706.59 CHF"
+        },
+        {
+          "title": "Roberto Voerzio Barolo DOCG Rocche dell'Annunziata – Vin Rouge",
+          "source": "Vino.com",
+          "price": "267.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2006&prds=localAnnotatedOfferId:1,catalogid:1056799545247112655,gpcid:1013146021316830244,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Aurelio Settimo Barolo Rocche Dell'Annunziata 2011",
+          "source": "Glenbotal",
+          "price": "143.43 CHF"
+        }
+      ]
+    }
+  },
+  "df9da534d4ffb7d0af5beef2": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"autre\",\"raison\":\"Il s'agit d'un Barolo d'un autre producteur (Renato Corino, Rocche dell'Annunziata) : seul le lieu-dit Annunziata est commun, pas la marque ni le domaine.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "62cff8b2ceb81d3b28aa892d": {
+    "resume": "shopping : Barolo Annunziata 2005",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Provveditore Morellino Di Scansano",
+          "source": "Decantalo.ch",
+          "price": "13.15 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:12634304079935985652,gpcid:614531804086925237,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Madeira Vintners Madeira Vintners Medium Dry",
+          "source": "Portugal Vineyards",
+          "price": "10.10 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:14975608395444485397,gpcid:9209754876165147138,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pipa Rosa Reserva Siria Branco 2024",
+          "source": "Portugal Vineyards",
+          "price": "5.72 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:11529680540509861625,gpcid:13039758578998009675,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Monthélie 1er Cru Les Duresses",
+          "source": "iDealwine",
+          "price": "69.71 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:14167576880340128830,gpcid:6565648378021462629,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vin des Cyclades Octave Sous le Végétal",
+          "source": "iDealwine",
+          "price": "19.52 CHF"
+        },
+        {
+          "title": "Coffret - Les Grands Vins De France Red - Flakon - Vin De France",
+          "source": "thewineilove.com",
+          "price": "54.84 CHF"
+        },
+        {
+          "title": "Mc Red 2023 - Domaine Marie Et Vincent Tricot - Vin De France",
+          "source": "thewineilove.com",
+          "price": "23.58 CHF"
+        },
+        {
+          "title": "Cool Baby Lamont White 2024 - Vignobles Lamont - Vin de Pays de L'atlantique",
+          "source": "thewineilove.com",
+          "price": "9.29 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:11912428976021896767,gpcid:16304373018395519497,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Château de Fieuzal",
+          "source": "iDealwine",
+          "price": "49.26 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:17683802652422324732,gpcid:642570162097055957,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Dom Bella Tinto",
+          "source": "1001 Vinhos",
+          "price": "21.04 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:6351564787157124494,gpcid:4175131305458023032,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cuentaviñas Septeno 2023",
+          "source": "Decantalo.ch",
+          "price": "82.99 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:17486799241454247905,gpcid:10046474957828550271,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Carnasciale Il Caberlot Toscana IGT Rosso 2019 Magnum 1,5 l",
+          "source": "Piemont Express",
+          "price": "220.74 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:1121096515089527475,gpcid:2342895157627189143,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Legend Vintage Vins Doux Naturels Rivesaltes",
+          "source": "Gérard Bertrand",
+          "price": "226.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:12467140593343599233,gpcid:11810221567903755838,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "L'épanouie Rouge Domaine Des Coutures",
+          "source": "Wineswan Club",
+          "price": "8.52 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:14973371646600178350,gpcid:1508798107528932536,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Séric Cabernet Franc VdF Château Clos Séric - 2022 - Bordeaux, France",
+          "source": "flaschenpost.ch",
+          "price": "21.95 CHF"
+        },
+        {
+          "title": "Domaine Matthias Planchon Sancerre Les Herses",
+          "source": "Le Caveau de Bacchus",
+          "price": "49.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:2576348421885795767,gpcid:95296642868671302,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pieropan Ruberpan Valpolicella Superiore DOC Bio",
+          "source": "Yum Biltong",
+          "price": "25.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:17646062194569223917,gpcid:8333267988019412729,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vin de France Léon & Séraphin Matthieu Dumarcher 2024",
+          "source": "iDealwine",
+          "price": "12.08 CHF"
+        },
+        {
+          "title": "Cuvee Evidence Sauvignon White 2025 La Belle Pierre",
+          "source": "thewineilove.com",
+          "price": "6.97 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:5671128513526715258,gpcid:2313763329098711539,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vin de France Matthieu Dumarcher 2022",
+          "source": "iDealwine",
+          "price": "14.87 CHF"
+        },
+        {
+          "title": "Brunello di Montalcino Riserva DOCG 2015 - Biondi-Santi",
+          "source": "Tannico.ch",
+          "price": "509.00 CHF"
+        },
+        {
+          "title": "Chateau Moutinot Bordeaux Saint Estephe Rouge 2023",
+          "source": "XtraWine",
+          "price": "16.00 CHF"
+        },
+        {
+          "title": "Chacun Son Role Red 2022 - La Ferme Du Cade - Vin De France",
+          "source": "thewineilove.com",
+          "price": "13.57 CHF"
+        },
+        {
+          "title": "Basa1t Wein im Stein",
+          "source": "neunweine.ch",
+          "price": "71.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:16307657704638372311,gpcid:439013059664469661,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sauvignon Quarz 2024 (600 cl), Terlan, Vin blanc, Sauvignon Blanc",
+          "source": "Casa del Vino SA",
+          "price": "745.00 CHF"
+        },
+        {
+          "title": "Anforti Paolo Conterno",
+          "source": "flaschenpost.ch",
+          "price": "19.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:15772045223163433662,gpcid:13008189360527679564,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mondo Vin rouge Ronco dei Ciliegi Rosso Ticino DOC – 75 cl",
+          "source": "SwissGrapes",
+          "price": "89.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:4026937969468660771,gpcid:2641876768677890222,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lou Dilun Rouge 2021, Clos des B - Vin Bio et Nature",
+          "source": "Culinaries",
+          "price": "37.48 CHF"
+        },
+        {
+          "title": "Syrah Cayenne Domaine de Castelnau",
+          "source": "by Vinello.ch",
+          "price": "7.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:2319854701845225916,gpcid:16361276536866232670,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poliziano Nobile di Montepulciano DOCG 2023 (BIO) MAGNUM",
+          "source": "Superiore.de",
+          "price": "38.27 CHF"
+        },
+        {
+          "title": "Et Mon Vin... Tu L'aimes Mon Vin ? Cuvée Margaux Chatelier",
+          "source": "thewineilove.com",
+          "price": "12.08 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:13622717060586988426,gpcid:9896115955250499534,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vin 1992 CHÂTEAU DU TERTRE 1992, idée cadeau 34 ans. Vin anniversaire",
+          "source": "SoDivin.fr",
+          "price": "112.30 CHF"
+        },
+        {
+          "title": "Anjou Le Clos des Mailles Pierre Ménard 2023",
+          "source": "iDealwine",
+          "price": "25.10 CHF"
+        },
+        {
+          "title": "Bastianich Vespa Bianco",
+          "source": "coop.ch",
+          "price": "36.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:4634855550929418139,gpcid:679773685840785706,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rüdesheimer Kirchenpfad Riesling Kabinett feinherb",
+          "source": "by Vinello.ch",
+          "price": "12.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:16088121530528975011,gpcid:2976610647545508753,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Alvaro Palacios Finca Dofi",
+          "source": "Millesima CHF",
+          "price": "79.40 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:14274989014616081766,gpcid:3676869691669617264,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Devant Le Mas AOC Domaine des Schistes - 2017 - Midi - Languedoc-Roussillon, France",
+          "source": "flaschenpost.ch",
+          "price": "25.95 CHF"
+        },
+        {
+          "title": "Aria White 2024 - Louis Perot L'ostal Levant - Vin De France",
+          "source": "thewineilove.com",
+          "price": "26.81 CHF"
+        },
+        {
+          "title": "Porto Barao de Vilar Special Reserve Ruby",
+          "source": "Iportwine.com",
+          "price": "10.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Barolo+Annunziata+2005&prds=localAnnotatedOfferId:1,catalogid:6567686478466168727,gpcid:695932842030269037,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Recit[s] Chap.ii White 2023 - Sebastien M. Vins - Vin De Table",
+          "source": "thewineilove.com",
+          "price": "23.24 CHF"
+        }
+      ]
+    }
+  },
+  "015342d22295bf50f2854e09": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [\n{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Morellino di Scansano, un autre vin d'une autre appellation et d'un autre producteur.\"},\n{\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Cuentaviñas Septeno, un vin espagnol d'un autre producteur, sans rapport avec le Barolo.\"},\n{\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Cabernet Franc de Bordeaux, un autre cépage et une autre région.\"},\n{\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Brunello di Montalcino Riserva de Biondi-Santi, un autre vin et une autre appellation, 2015.\"},\n{\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Basa1t, un vin en pot en pierre d'un autre producteur, sans rapport avec le Barolo.\"},\n{\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Titre « Anforti Paolo Conterno » qui ne nomme ni Cascina del Monastero ni Annunziata ; millésime et référence non identifiables.\"},\n{\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Syrah Cayenne de Domaine de Castelnau, un autre cépage et une autre région.\"},\n{\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Bastianich Vespa Bianco, un vin blanc d'un autre producteur.\"},\n{\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Riesling Kabinett allemand, un autre cépage et une autre région.\"},\n{\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Devant Le Mas, un vin du Languedoc d'un autre producteur, 2017.\"}\n]}"
+          }
+        }
+      ]
+    }
+  }
+}

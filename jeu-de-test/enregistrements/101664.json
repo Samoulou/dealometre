@@ -1,0 +1,718 @@
+{
+  "1d12d681c4f8944f1f24a790": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Geomag\", \"produits\": [{\"id\": \"171964\", \"requete\": \"Geomag Magicube 3Shapes Animals\", \"description\": \"Geomag Magicube 3Shapes Animals, 9 pièces magnétiques (cubes, triangles, quarts de cercle)\", \"bonus\": null}, {\"id\": \"171965\", \"requete\": \"Geomag Magicube 3Shapes Starter\", \"description\": \"Geomag Magicube 3Shapes Starter Set, 6 pièces magnétiques (cubes, triangles, quarts de cercle)\", \"bonus\": null}, {\"id\": \"171966\", \"requete\": \"Geomag Magicube Blocks Stacking\", \"description\": \"Geomag Magicube Blocks Stacking, 6 demi-sphères magnétiques\", \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "d5fd5a4733b9168a42c6948b": {
+    "resume": "shopping : Geomag Magicube 3Shapes Animals",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Stickle Bricks Big Builder construction Set",
+          "source": "Amazon.fr",
+          "price": "37.17 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:6676750732877738671,gpcid:3285992399551724432,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "besrey Kit de Construction Cabane Enfant Intérieure, 133 Pièces, dès 5 Ans | 89 Tiges Qui Brillent dans Le Noir et 44 Boules, Fort Building Kit Vert",
+          "source": "Amazon.fr - Seller",
+          "price": "49.25 CHF"
+        },
+        {
+          "title": "Sao Miguel Kit 1:54 Mamoli Mamoli 21721",
+          "source": "Hobbydirekt Modellbau",
+          "price": "257.39 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:18178862819909931797,gpcid:10037694125308259717,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Miniland Art de la mosaïque",
+          "source": "Amazon.fr",
+          "price": "26.09 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:7525437570029456752,gpcid:2540809007244107841,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sluban Bausteine Girls Dream Serie Lieferwagen",
+          "source": "eBay - le.roi.du.discount",
+          "price": "12.92 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:4632932002909408818,gpcid:6588243075488907992,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "60254 LEGO City Le transport du bateau de course",
+          "source": "galaxus.ch",
+          "price": "166.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:11652652045872470906,gpcid:18399516860334950224,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO 11216 Les grand-mères avec Bingo et Bluey",
+          "source": "Brack",
+          "price": "11.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:11114112723577951973,gpcid:16457705853273621270,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Roden de Havilland DH-4a",
+          "source": "eBay",
+          "price": "17.98 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:3272726675188997190,gpcid:17027080596555483314,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Italeri Boutique Accessoires",
+          "source": "Easy Miniatures",
+          "price": "25.36 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:13407712073201558101,gpcid:4723628740142962467,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Haba Terra Kids Kit de construction technique",
+          "source": "galaxus.ch",
+          "price": "26.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:18358955199950697644,gpcid:340357074659809153,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kit de construction 3D en bois",
+          "source": "galaxus.ch",
+          "price": "214.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:932350584280440656,gpcid:12143257945521619685,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Moto de course",
+          "source": "MégaCréa",
+          "price": "8.92 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:16306285657570842268,gpcid:1351424859322707413,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mould King Vaisseau de transport T-Rex fans de dinosaures",
+          "source": "Brack",
+          "price": "22.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:2473229256149645931,gpcid:4373310428591105980,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fischertechnik Statics",
+          "source": "reichelt.com",
+          "price": "40.23 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:17635132099260424350,gpcid:5027987302941465746,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO Super Mario World 71438",
+          "source": "galaxus.ch",
+          "price": "122.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:18337350200743808236,gpcid:5288898997657156443,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO 43024 Casque d’Ayrton Senna",
+          "source": "Brack",
+          "price": "67.30 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:6862070555978624260,gpcid:3044724487338422030,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO Star Wars R2 D2",
+          "source": "eBay - collectorstore10",
+          "price": "477.66 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:6604445395680034147,gpcid:15683085494953928402,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO Le camping-car d’aventures",
+          "source": "The Party Boutique",
+          "price": "44.21 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:843837285613751147,gpcid:11615319239353608648,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO fleurs de lotus 40647",
+          "source": "eBay - themonstermerchants",
+          "price": "11.08 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:9246936943678758995,gpcid:15150617772398310742,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO City Le camion de pompiers de l'aéroport",
+          "source": "eBay - henk_fr",
+          "price": "41.83 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:10590479063494654977,gpcid:229323516838500475,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lego Creator Le spectacle aérien",
+          "source": "eBay - katoman123",
+          "price": "57.21 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:10638508572075815626,gpcid:577600093725357443,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bombardier Lancaster",
+          "source": "The Coast Office",
+          "price": "18.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:18207965191250316248,gpcid:11411539889660455024,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO 30645 Bonhomme de neige",
+          "source": "eBay - coli-brick",
+          "price": "6.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:10543907873593740485,gpcid:12559609253341651582,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kit STEM 2-en-1 pour Enfants 3+, 218 Pièces Circuit & Voiture à Construire | 20+ Expériences, 19 Modèles Voiture 3D, Apprentissage DIY Physique &",
+          "source": "Amazon.fr - Seller",
+          "price": "55.76 CHF"
+        },
+        {
+          "title": "21058 LEGO Architecture La grande pyramide de Gizeh",
+          "source": "Amazon.fr - Seller",
+          "price": "162.32 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:15987045811182729874,gpcid:3235591272083966874,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "71850 LEGO Ninjago Lloyd contre la toupie du monstre de la Terre",
+          "source": "galaxus.ch",
+          "price": "8.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:8748122497615025878,gpcid:3433702095089559337,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "21259 LEGO Minecraft Le voyage du bateau pirate",
+          "source": "Amazon.fr - Seller",
+          "price": "23.24 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:6132792249957237858,gpcid:968663941379616596,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "TEIFOC Kit de construction en argile",
+          "source": "Amazon.fr - Seller",
+          "price": "60.32 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:611299228395412225,gpcid:12746580659775698193,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ravensburger GraviTrax Pro Helix",
+          "source": "Brack",
+          "price": "13.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:4574994297610791622,gpcid:4399834384400096696,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Astronomy Museum Building Set, 14000+ PCS Royal Construction Kit Museum, MOC Architecture in European Style, Compatible with Iego Architecture",
+          "source": "Amazon.de - Amazon.de-Seller",
+          "price": "241.47 CHF"
+        },
+        {
+          "title": "Navette spatiale",
+          "source": "The Coast Office",
+          "price": "10.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:6446979969690939720,gpcid:8487223443439913573,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO Sonic 76991 L’avion Tornado et l'atelier de Tails",
+          "source": "eBay - filip76600",
+          "price": "67.78 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:1014816973986194970,gpcid:16063651495568177845,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sets de jeux de construction YUDOXN COZY",
+          "source": "Amazon.fr - Seller",
+          "price": "30.01 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:11205981474014566653,gpcid:4671903269767800543,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO 71786 La créature Dragon de glace de Zane",
+          "source": "eBay - morti_marin",
+          "price": "87.93 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:3654593663139491182,gpcid:15443648991570793396,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Magneverse Construction Magnétique Enfant 200 Pièces - Thème Aventure en Forêt Crépusculaire - 36 Types de Magnetic Blocks, Jeu de Construction",
+          "source": "Amazon.fr - Seller",
+          "price": "37.17 CHF"
+        },
+        {
+          "title": "LEGO 21263 La mine des Badlands",
+          "source": "Ricardo",
+          "price": "59.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:1984447786574659152,gpcid:175318929592732601,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "4M Kit de fabrication mobile Système solaire",
+          "source": "Equascience",
+          "price": "15.79 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:3482132639302354835,gpcid:7306354231978114900,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO attaque du dragon de feu 71753 Ninjago",
+          "source": "Amazon.fr - Seller",
+          "price": "92.02 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:16909414234664877308,gpcid:11179269100071374640,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Trefl Brick Trick",
+          "source": "galaxus.ch",
+          "price": "32.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Animals&prds=localAnnotatedOfferId:1,catalogid:12157353902236074096,gpcid:5883840094479023916,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bloc de Construction rétro Classique, 405 Pièces Kit de Construction de Briques de Caméra Numérique, Cadeau de pour Ados et Adultes, Non Compatible",
+          "source": "Amazon.fr - Seller",
+          "price": "18.58 CHF"
+        }
+      ]
+    }
+  },
+  "5c593f6eeecd1d6564aa1830": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"LEGO City, autre marque et autre type de jouet que les cubes magnétiques Geomag.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Set LEGO 11216, autre marque et autre type de produit.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Kit de construction Haba en bois, autre marque et autre concept (pas de pièces magnétiques).\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Kit de construction 3D en bois, marque non indiquée et pas de pièces magnétiques Geomag.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Vaisseau T-Rex Mould King, autre marque et autre type de produit.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"LEGO Super Mario World, autre marque et autre thème.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"LEGO 43024 casque d'Ayrton Senna, autre marque et autre produit.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"LEGO Ninjago, autre marque et autre type de jouet.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Ravensburger GraviTrax, système de billes à rails, autre marque et autre concept.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Trefl Brick Trick, jeu de construction non magnétique, autre marque et autre produit.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "f0ae65c8a28ebe85808be35a": {
+    "resume": "shopping : Geomag Magicube 3Shapes Starter",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Geomag Magicube Construction d'une histoire 3 petits cochons",
+          "source": "galaxus.ch",
+          "price": "31.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:5250361071917649308,gpcid:11747528100528325701,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bundle Geomag Magicube 3",
+          "source": "Geomagworld",
+          "price": "48.31 CHF"
+        },
+        {
+          "title": "Geomag Magicube Construction d'une histoire 3 petits cochons",
+          "source": "galaxus.ch",
+          "price": "31.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:5250361071917649308,gpcid:11747528100528325701,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bundle Geomag Magicube 3",
+          "source": "Geomagworld",
+          "price": "48.31 CHF"
+        },
+        {
+          "title": "Geomag MagiCube 3 Shapes Recycled Starter Set 6 pièces",
+          "source": "galaxus.ch",
+          "price": "24.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:5460647015343294435,gpcid:6387947527615616588,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Maths Building",
+          "source": "McGrocer",
+          "price": "71.58 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:2489111795544310577,gpcid:1298198091870403172,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube 3 Shapes Recycled Starter Set 6 pièces",
+          "source": "Amazon.it",
+          "price": "15.79 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:5460647015343294435,gpcid:6387947527615616588,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag cubes",
+          "source": "McGrocer",
+          "price": "71.58 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:6569283598170667656,gpcid:6910520380902304873,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magic Cube Building Blocks 56pc",
+          "source": "eBay",
+          "price": "38.53 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:18262921938718133357,gpcid:14757692924889531589,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Invento Geomag Magicube Shapes Starter.6.507005",
+          "source": "galaxus.ch",
+          "price": "17.50 CHF"
+        },
+        {
+          "title": "Geomag Magicube 4 Formes 32 pièces",
+          "source": "galaxus.ch",
+          "price": "59.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:2689204449078942973,gpcid:16568139766190988825,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Savanna Animals",
+          "source": "Geomagworld",
+          "price": "11.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:2762420848158066529,gpcid:1451414961059079308,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Green Shapes Wheels",
+          "source": "Geomagworld",
+          "price": "48.31 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:7667391293954709354,gpcid:6977708019356067884,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Invento Geomag Magicube Shapes Starter.6.507005",
+          "source": "galaxus.ch",
+          "price": "17.50 CHF"
+        },
+        {
+          "title": "Invento Geomag Magicube Shapes Starter.6.507005",
+          "source": "galaxus.ch",
+          "price": "17.50 CHF"
+        },
+        {
+          "title": "Geomag Magicube 4 Formes 32 pièces",
+          "source": "Geomagworld",
+          "price": "56.67 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:2689204449078942973,gpcid:16568139766190988825,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag GM245",
+          "source": "galaxus.ch",
+          "price": "75.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:5416848942237283074,gpcid:62951459171906013,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube",
+          "source": "galaxus.ch",
+          "price": "38.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:7121283577272019102,gpcid:3495153718211698331,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Magnetische Bouwblokken Mijn Eerste Wiskunde Set",
+          "source": "galaxus.ch",
+          "price": "32.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:15371370181335844370,gpcid:3309952557619147602,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Recycled Mijn Eerste 100 Woorden Set",
+          "source": "McGrocer",
+          "price": "92.04 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:13899213050777693969,gpcid:6693770293967390420,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Green Shapes Wheels",
+          "source": "Geomagworld",
+          "price": "32.51 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:7667391293954709354,gpcid:6977708019356067884,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Magnetic Shapes Maths Builder Magnetic Building Set 61 Pieces",
+          "source": "McGrocer",
+          "price": "92.04 CHF"
+        },
+        {
+          "title": "Geomag Classic Green",
+          "source": "McGrocer",
+          "price": "112.52 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:12353036606419865921,gpcid:4520721749361525879,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube 4 Formes 32 pièces",
+          "source": "Geomagworld",
+          "price": "56.67 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:2689204449078942973,gpcid:16568139766190988825,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Kit de Démarrage 6 Pièces",
+          "source": "Geomagworld",
+          "price": "15.79 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:2317659716451726294,gpcid:8306311729291530117,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube 3 Shapes Recycled Starter Set 6 pièces",
+          "source": "galaxus.ch",
+          "price": "24.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:5460647015343294435,gpcid:6387947527615616588,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Kit de Démarrage 6 Pièces",
+          "source": "Geomagworld",
+          "price": "15.79 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:2317659716451726294,gpcid:8306311729291530117,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube 3 Shapes Recycled Starter Set 6 pièces",
+          "source": "galaxus.ch",
+          "price": "24.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:5460647015343294435,gpcid:6387947527615616588,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube 3 Shapes Recycled Starter Set 6 pièces",
+          "source": "galaxus.ch",
+          "price": "24.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:5460647015343294435,gpcid:6387947527615616588,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Kit de Démarrage 6 Pièces",
+          "source": "CeDe.ch",
+          "price": "30.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:2317659716451726294,gpcid:8306311729291530117,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Kit de Démarrage 6 Pièces",
+          "source": "Geomagworld",
+          "price": "15.79 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Starter+Magicube+3Shapes&prds=localAnnotatedOfferId:1,catalogid:2317659716451726294,gpcid:8306311729291530117,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "65a6ff5e442b9782f63a64cf": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un autre coffret (construction « 3 petits cochons »), pas du Starter Set 3Shapes.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Même coffret de 6 pièces, mais en version recyclée : la matière annoncée diffère.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Geomag Magicube Shapes Starter, 6 pièces, avec la référence Geomag ; le titre est légèrement abrégé mais désigne le même produit.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Autre coffret (4 formes, 32 pièces), contenance différente.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Référence GM245 non identifiable comme le Starter Set 6 pièces ; doute, catégorie prudente.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Titre générique sans nombre de pièces ni mention du Starter Set : impossible de confirmer le même modèle.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Coffret mathématiques différent (« Mijn Eerste Wiskunde Set »), autre produit.\"}, {\"index\": 7, \"correspondance\": \"meme\", \"raison\": \"Magicube Kit de Démarrage 6 pièces : « kit de démarrage » correspond au Starter Set, même nombre de pièces.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "a22e68da8c72a75fe434a1f6": {
+    "resume": "shopping : Geomag Magicube Blocks Stacking",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Stickle Bricks Big Builder construction Set",
+          "source": "Amazon.fr",
+          "price": "37.15 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:6676750732877738671,gpcid:3285992399551724432,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "besrey Kit de Construction Cabane Enfant Intérieure, 133 Pièces, dès 5 Ans | 89 Tiges Qui Brillent dans Le Noir et 44 Boules, Fort Building Kit Vert",
+          "source": "Amazon.fr - Seller",
+          "price": "49.23 CHF"
+        },
+        {
+          "title": "Sao Miguel Kit 1:54 Mamoli Mamoli 21721",
+          "source": "Hobbydirekt Modellbau",
+          "price": "257.26 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:18178862819909931797,gpcid:10037694125308259717,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Miniland Art de la mosaïque",
+          "source": "Amazon.fr",
+          "price": "26.08 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:7525437570029456752,gpcid:2540809007244107841,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sluban Bausteine Girls Dream Serie Lieferwagen",
+          "source": "eBay - le.roi.du.discount",
+          "price": "12.91 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:4632932002909408818,gpcid:6588243075488907992,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Moto de course",
+          "source": "MégaCréa",
+          "price": "8.92 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:16306285657570842268,gpcid:1351424859322707413,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Puzzle 3D en Bois Maquette Mécanique Kit de Construction Jeu de Bille Orbitale Kits de Bricolage Modèles",
+          "source": "Amazon.fr - Seller",
+          "price": "23.21 CHF"
+        },
+        {
+          "title": "LEGO Disney Maléfique en dragon 43240",
+          "source": "caverne-des-jouets.com",
+          "price": "62.19 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:15736491723925770916,gpcid:11137156557843214702,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO Pokémon 72160 Arcanin",
+          "source": "brickshop.eu",
+          "price": "61.41 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:8976484885084634047,gpcid:9920199216228468555,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "teifoc Maison historique",
+          "source": "Amazon.fr - Seller",
+          "price": "82.68 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:5591005512857901823,gpcid:3976805229878674003,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kit de construction 3D en bois",
+          "source": "galaxus.ch",
+          "price": "214.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:932350584280440656,gpcid:12143257945521619685,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lego Juniors Fire Valise Lego",
+          "source": "eBay - teddynie1997",
+          "price": "13.93 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:6124225442640287869,gpcid:5655310366684851080,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Carrera 20021104 Accessoire",
+          "source": "Amazon.fr",
+          "price": "19.88 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:12546404425690623118,gpcid:7121914571927261946,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Clementoni Construction Challenge",
+          "source": "galaxus.ch",
+          "price": "71.99 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:4987082481526662033,gpcid:1368360643488695767,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO droïde de sécurité Star Wars K-2SO 75434",
+          "source": "LDLC Suisse",
+          "price": "62.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:14937982578138552569,gpcid:1614887340770181050,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cuteefun Kit Puzzle 3D en Bois Camion Citerne, 22.2×10×7cm [307 Pcs] | Maquette à Construire pour Adultes et Ados, Objet Décoratif pour Étagères,",
+          "source": "Amazon.fr - Seller",
+          "price": "21.36 CHF"
+        },
+        {
+          "title": "LEGO Andrea 42639",
+          "source": "Amazon.fr - Seller",
+          "price": "398.53 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:10996859082974585107,gpcid:3342325810971367270,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO Le camping-car d’aventures",
+          "source": "The Party Boutique",
+          "price": "44.19 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:843837285613751147,gpcid:11615319239353608648,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO fleurs de lotus 40647",
+          "source": "eBay - themonstermerchants",
+          "price": "11.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:9246936943678758995,gpcid:15150617772398310742,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO City Le camion de pompiers de l'aéroport",
+          "source": "eBay - henk_fr",
+          "price": "41.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:10590479063494654977,gpcid:229323516838500475,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "170 pièces jeu construction STEM 0.99 inches x 1 inch x 0.98 inches",
+          "source": "Amazon.fr - Seller",
+          "price": "33.43 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:14510381239956676167,gpcid:3696723249537038273,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bombardier Lancaster",
+          "source": "The Coast Office",
+          "price": "18.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:18207965191250316248,gpcid:11411539889660455024,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Simba A&F 3D Modell Tyrannosaurus",
+          "source": "Simba Toys",
+          "price": "2.78 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:1178976806738354159,gpcid:15607977740922888208,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Eichhorn Modèle construction Pompiers",
+          "source": "Eichhorn Holzspielzeug",
+          "price": "27.86 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:2359679267389025772,gpcid:6359928995957328648,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO Jeu de construction routière 6187",
+          "source": "eBay - atticalone",
+          "price": "54.81 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:6347098299094519760,gpcid:4515630646937110062,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "71850 LEGO Ninjago Lloyd contre la toupie du monstre de la Terre",
+          "source": "galaxus.ch",
+          "price": "8.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:8748122497615025878,gpcid:3433702095089559337,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lego Creator Le spectacle aérien",
+          "source": "eBay - katoman123",
+          "price": "57.18 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:10638508572075815626,gpcid:577600093725357443,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "MOONTOY Jeux Construction pour Enfant 4 5 6 7 8 9 10 Ans Garcon,10 Modèles Bloc de Construction Créatif,185 Pièces Jouets STEM Jeu de Construction",
+          "source": "Amazon.fr - Seller",
+          "price": "30.88 CHF"
+        },
+        {
+          "title": "LEGO Skateboarders de la ville 30568",
+          "source": "eBay - naturaborealis",
+          "price": "6.04 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:12417442985370354624,gpcid:1100990757242155091,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kit de Construction de Maison Style Rue Japonaise, 923 Pièces TaiyakiLaden Collection MOC Creative Animals Architecture, Jeu de Construction Modulaire",
+          "source": "Amazon.fr - Seller",
+          "price": "25.07 CHF"
+        },
+        {
+          "title": "teifoc tei 4210",
+          "source": "Amazon.fr - Seller",
+          "price": "51.08 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:17737978368465026121,gpcid:2749864394362406695,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geniteen Maison Bloc De Construction Ensemble Café Construction Décor À La Maison Vue sur La Rue Maison Architecture Jouets (Caserne de Pompiers)",
+          "source": "Amazon.fr - Seller",
+          "price": "53.87 CHF"
+        },
+        {
+          "title": "LEGO City 60367 - Avion de ligne",
+          "source": "caverne-des-jouets.com",
+          "price": "86.02 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:7427502752625205041,gpcid:678559863760512802,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO 71786 La créature Dragon de glace de Zane",
+          "source": "eBay - morti_marin",
+          "price": "87.89 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:3654593663139491182,gpcid:15443648991570793396,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Magneverse Construction Magnétique Enfant 200 Pièces - Thème Aventure en Forêt Crépusculaire - 36 Types de Magnetic Blocks, Jeu de Construction",
+          "source": "Amazon.fr - Seller",
+          "price": "37.15 CHF"
+        },
+        {
+          "title": "LEGO 71809 Egalt le Maître Dragon",
+          "source": "eBay - dinkyskill",
+          "price": "66.89 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:2517455086310795368,gpcid:3394189228785314790,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "4M Kit de fabrication mobile Système solaire",
+          "source": "Equascience",
+          "price": "15.78 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:3482132639302354835,gpcid:7306354231978114900,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LEGO attaque du dragon de feu 71753 Ninjago",
+          "source": "Amazon.fr - Seller",
+          "price": "91.97 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:16909414234664877308,gpcid:11179269100071374640,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Trefl Brick Trick",
+          "source": "galaxus.ch",
+          "price": "32.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:12157353902236074096,gpcid:5883840094479023916,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "YILETKC Technik Ensemble de Construction de Vélos, 242 Pièces Vélo de Bricolage Briques de Construction, 1:6 Vélo de Montagne Jouets de Modèle Cadeaux",
+          "source": "Amazon.fr - Seller",
+          "price": "24.14 CHF"
+        }
+      ]
+    }
+  },
+  "ffa8b8eb239371d86ca5bac7": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Kit de construction 3D en bois sans marque identifiable, impossible de confirmer qu'il s'agit du même produit Geomag.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Marque Clementoni, jeu de construction différent des billes magnétiques Geomag Magicube.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"LEGO Star Wars K-2SO, figurine de construction sans rapport avec les demi-sphères magnétiques Geomag.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"LEGO Ninjago avec toupie, jeu de construction différent, sans aimants ni demi-sphères.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Marque Trefl, jeu de briques différent du produit Geomag Magicube.\"}]}"
+          }
+        }
+      ]
+    }
+  }
+}

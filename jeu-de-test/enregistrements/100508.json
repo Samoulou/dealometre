@@ -1,0 +1,249 @@
+{
+  "e9baccb757f16958135e9015": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Don Papa\", \"produits\": [{\"id\": \"167047\", \"requete\": \"Don Papa Gayuma\", \"description\": \"Don Papa Gayuma rhum 70 cl\", \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "b6aaab298263023d5c28f0dc": {
+    "resume": "shopping : Don Papa Gayuma",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Don Papa Gayuma",
+          "source": "Master of Malt",
+          "price": "50.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma&prds=localAnnotatedOfferId:1,catalogid:5932563413592332472,gpcid:840927268370122465,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Don Papa Gayuma 2024 Edition | 700ML",
+          "source": "CaskCartel.com",
+          "price": "257.52 CHF"
+        },
+        {
+          "title": "Don Papa Gayuma",
+          "source": "Amazon.it - Seller",
+          "price": "65.06 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma&prds=localAnnotatedOfferId:1,catalogid:5932563413592332472,gpcid:840927268370122465,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Don Papa Gayuma Islay Cask",
+          "source": "Glenbotal",
+          "price": "62.29 CHF"
+        },
+        {
+          "title": "Don Papa Gayuma",
+          "source": "Amazon.it",
+          "price": "53.91 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma&prds=localAnnotatedOfferId:1,catalogid:5932563413592332472,gpcid:840927268370122465,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Don Papa Gayuma",
+          "source": "Glenbotal",
+          "price": "7.79 CHF"
+        },
+        {
+          "title": "Don Papa Gayuma",
+          "source": "Glenbotal",
+          "price": "85.65 CHF"
+        },
+        {
+          "title": "Don Papa Gayuma",
+          "source": "Drinks.ch",
+          "price": "66.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma&prds=localAnnotatedOfferId:1,catalogid:5932563413592332472,gpcid:840927268370122465,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Don Papa Gayuma",
+          "source": "Manor.ch",
+          "price": "89.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma&prds=localAnnotatedOfferId:1,catalogid:5932563413592332472,gpcid:840927268370122465,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Don Papa Gayuma",
+          "source": "Glenbotal",
+          "price": "80.09 CHF"
+        },
+        {
+          "title": "Don Papa Gayuma",
+          "source": "Glenbotal",
+          "price": "176.86 CHF"
+        },
+        {
+          "title": "Sample 60ml Don Papa - Gayuma",
+          "source": "ExcellenceRhum",
+          "price": "9.76 CHF"
+        },
+        {
+          "title": "Sample 60ml Don Papa - Gayuma",
+          "source": "ExcellenceRhum",
+          "price": "9.76 CHF"
+        },
+        {
+          "title": "Rhum Don Papa Gayuma Cl.70 Con Astuccio",
+          "source": "Amazon.it - Seller",
+          "price": "68.78 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma&prds=localAnnotatedOfferId:1,catalogid:8596100647952980085,gpcid:3856954387536630036,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Don Papa Gayuma Islay Barrel Finish",
+          "source": "Glenbotal",
+          "price": "75.64 CHF"
+        },
+        {
+          "title": "Rum Don Papa Gayuma, Don Papa, 70 cl, Rum",
+          "source": "Zweifel Weine & Getränke",
+          "price": "74.00 CHF"
+        },
+        {
+          "title": "Don Papa Gayuma Islay Barrel Finish",
+          "source": "Glenbotal",
+          "price": "121.25 CHF"
+        },
+        {
+          "title": "Rum Don Papa Gayuma, Don Papa, 70 cl, Rum",
+          "source": "pepillo.ch",
+          "price": "74.00 CHF"
+        },
+        {
+          "title": "Don Papa, Gayuma Rum NV (70cl) (Spirit, 6x70cl)",
+          "source": "Rue Pinard Worldwide",
+          "price": "492.68 CHF"
+        },
+        {
+          "title": "Don Papa Rum «Stormy Papa Geschenkset» 40 % vol, 70 cl",
+          "source": "okeetee.ch",
+          "price": "75.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma&prds=localAnnotatedOfferId:1,catalogid:18218389072413305350,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rye Cask Don Papa",
+          "source": "Amazon.it - Seller",
+          "price": "79.49 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma&prds=localAnnotatedOfferId:1,catalogid:6356845440090917581,gpcid:13708827759400934579,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sample 60ml Don Papa - Rye Cask",
+          "source": "ExcellenceRhum",
+          "price": "9.76 CHF"
+        },
+        {
+          "title": "Don Papa Rhum",
+          "source": "Bottega Alcolica",
+          "price": "52.84 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma&prds=localAnnotatedOfferId:1,catalogid:13342686792020401342,gpcid:13727699058597161382,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Don Papa Rhum",
+          "source": "Bottega Alcolica",
+          "price": "52.84 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma&prds=localAnnotatedOfferId:1,catalogid:13342686792020401342,gpcid:13727699058597161382,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Don Papa Rhum + cachaça",
+          "source": "Schnapsdealer.ch",
+          "price": "37.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma&prds=localAnnotatedOfferId:1,catalogid:16065519108969899549,gpcid:11156276386407064715,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Don Papa 7 Years Old Quincentennial Edition Port Cask Finish",
+          "source": "Spiritory",
+          "price": "1'773.38 CHF"
+        },
+        {
+          "title": "VINADDICT Coffret Cadeau Rhums Don Papa Baroko et Gayuma, 2 Bouteilles de 70cl, 40% Vol.",
+          "source": "Amazon.fr - Seller",
+          "price": "138.49 CHF"
+        },
+        {
+          "title": "Don Papa Rum X 6",
+          "source": "Cave de France",
+          "price": "231.00 CHF"
+        },
+        {
+          "title": "Don Papa Rhum + cachaça",
+          "source": "galaxus.ch",
+          "price": "279.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma&prds=localAnnotatedOfferId:1,catalogid:4189285162594246550,gpcid:12004003938715738158,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rum Don Papa Baroko",
+          "source": "Garrafeira Nacional",
+          "price": "46.43 CHF"
+        },
+        {
+          "title": "Rum Don Papa X 6",
+          "source": "Cave de France",
+          "price": "231.00 CHF"
+        },
+        {
+          "title": "Don Papa Rhum + cachaça Eternal Spring In Sugarlandia + GB 40% Vol. 0,7l",
+          "source": "trinkgenuss.ch",
+          "price": "58.10 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma&prds=localAnnotatedOfferId:1,catalogid:14255337336690466461,gpcid:2918974675847697390,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Acheter Don Papa Baroko - Rhum Suisse",
+          "source": "bringts.ch",
+          "price": "53.20 CHF"
+        },
+        {
+          "title": "Sample 60ml Don Papa - Rye Cask",
+          "source": "ExcellenceRhum",
+          "price": "11.71 CHF"
+        },
+        {
+          "title": "Baroko Don Papa",
+          "source": "Scoma - Scotch Malt Whisky",
+          "price": "31.59 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma&prds=localAnnotatedOfferId:1,catalogid:14643666335724644032,gpcid:7459396895650231526,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Don Papa Masskara",
+          "source": "Scoma - Scotch Malt Whisky",
+          "price": "28.72 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma&prds=localAnnotatedOfferId:1,catalogid:17655382681061304412,gpcid:2771316135035230149,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sample 60ml Don Papa - Port Quincentennial 2025 Release",
+          "source": "ExcellenceRhum",
+          "price": "12.39 CHF"
+        },
+        {
+          "title": "Philippinen – Rum Don Papa + Spielkarten 40% 700 ml Set - Sklep Impuls Piwo Czeskie i Kraftowe",
+          "source": "Sklep Impuls - Piwo Czeskie i Kraftowe",
+          "price": "48.86 CHF"
+        },
+        {
+          "title": "Don Papa Rye Cask",
+          "source": "ExcellenceRhum",
+          "price": "79.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma&prds=localAnnotatedOfferId:1,catalogid:8619229468375885715,gpcid:7241963118061809870,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Coffret Rhums VINADDICT Don Papa 7ans - Bumbu. 2x70cl.",
+          "source": "Amazon.fr - Seller",
+          "price": "127.24 CHF"
+        }
+      ]
+    }
+  },
+  "927fdc17f5505deb9b1988e5": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Don Papa Gayuma ; le titre ne précise pas la contenance, ce qui est acceptable.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Don Papa Gayuma, sans mention de contenance.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Don Papa Gayuma, 70 cl, rhum : correspondance exacte.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Coffret cadeau « Stormy Papa » : il s'agit d'un autre produit, pas du Gayuma.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Le titre annonce « Don Papa Rhum + cachaça », sans Gayuma, et laisse douter d'un autre produit ou d'un lot.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Même libellé « Don Papa Rhum + cachaça » sans Gayuma, avec un prix très différent : doute sur le produit.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de l'édition « Eternal Spring In Sugarlandia », une autre expression de Don Papa.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Don Papa Baroko est une autre expression de la gamme, pas le Gayuma.\"}]}"
+          }
+        }
+      ]
+    }
+  }
+}

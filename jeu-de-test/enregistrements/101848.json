@@ -1,0 +1,267 @@
+{
+  "bbae79f80311c830894d8aeb": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\":\"producteur\",\"marque\":\"Axel Pauly\",\"produits\":[{\"id\":\"171678\",\"requete\":\"Pauly Tres Naris 2025\",\"description\":\"Weingut Axel Pauly Tres Naris Riesling trocken 2025, Moselle, 100% Riesling\",\"bonus\":null},{\"id\":\"171679\",\"requete\":\"Pauly Bärlay GG 2024\",\"description\":\"Weingut Axel Pauly Bärlay GG Riesling trocken 2024, Grand Cru Bärlay, Moselle, 100% Riesling\",\"bonus\":null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "66d8262d6221997ce943f0a1": {
+    "resume": "shopping : Pauly Tres Naris 2025",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Les Psy - Tome 18 - Tout baigne !",
+          "source": "Amazon.fr",
+          "price": "12.03 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:13015470198595348671,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ice Age chronicle of the earth - Tome 2",
+          "source": "Amazon.fr",
+          "price": "17.60 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:18409545764021158983,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Jean sans terre - Frédérique Lachaud - broché",
+          "source": "Amazon.fr",
+          "price": "23.13 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:8760981405500920183,gpcid:17593955420940815572,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Comment tout a commencé",
+          "source": "Gallmeister",
+          "price": "9.66 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:14040557325314009197,gpcid:7448623896216721915,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Les magnifiques métiers de l'artisanat T.1 : magnifiques métiers de l'artisanat",
+          "source": "La Bourse aux Livres",
+          "price": "3.24 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:7639629915044193227,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Jouez à fond vos points forts - Decitre",
+          "source": "La Bourse aux Livres",
+          "price": "5.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:89992897370036534,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Comme des étoiles – Franca Henriette Coray",
+          "source": "BLFStore",
+          "price": "18.49 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:6931643664835745494,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Le New York Des Paresseuses - Ebook",
+          "source": "ChouetteCoop",
+          "price": "0.93 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:167142649934003923,gpcid:435117084058029933,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Après la neige",
+          "source": "Amazon.fr",
+          "price": "20.44 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:14576667242312068702,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Les Reflets du monde - Et travailler Et vivre",
+          "source": "Amazon.fr",
+          "price": "24.11 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:12531820308202805139,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Grisette la Petite Souris au secours de ses amis",
+          "source": "Amazon.fr",
+          "price": "5.53 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:3383797803085300767,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Les accords mets et vins : à la portée de tous",
+          "source": "La Bourse aux Livres",
+          "price": "6.60 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:16683412210262782424,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Les petites mains du grand magasin - Kvarnström-Jones, Ruth",
+          "source": "Amazon.de",
+          "price": "20.40 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:138581687731975248,gpcid:14084292615293899335,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Le coeur en braille - Pascal Ruter - Poche",
+          "source": "La Bourse aux Livres",
+          "price": "5.41 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:1777516082233029954,gpcid:16657474890496955247,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Le Premier Hippo sur la lune - David Walliams - Poche",
+          "source": "La Bourse aux Livres",
+          "price": "4.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:815458600205905119,gpcid:7256649361776651173,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "L'encyclopédie de la Terre",
+          "source": "La Bourse aux Livres",
+          "price": "17.65 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:4515101137972290915,gpcid:4112038133136958359,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Eloge spirituel de la rencontre de Pierre-Alain Lejeune",
+          "source": "La Bourse aux Livres",
+          "price": "5.32 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:12087879111771496517,gpcid:3977534404993245774,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "La Confession d'un enfant du siècle - Alfred de Musset - broché",
+          "source": "La Bourse aux Livres",
+          "price": "2.74 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:4194580343562103611,gpcid:5974442898668974497,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Les Contemplations - Victor Hugo | Œuvre complète: Livre 1 à 6 | Pauca meae - Melancholia | Édition illustrée | 351 pages Format 15,24 cm x 22,86",
+          "source": "Amazon.fr",
+          "price": "13.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:11276241219844313243,gpcid:17240673242958897760,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "la Fabrique des pandémies - Préserver la biodiversité, un impératif pour la santé planétaire - Marie-Monique Robin - Poche",
+          "source": "La Bourse aux Livres",
+          "price": "4.97 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:121570790430252172,gpcid:14193629289219258152,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Je Rends Mon Cheval Heureux - Ebook",
+          "source": "ChouetteCoop",
+          "price": "3.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:12837131284260875130,gpcid:3742178833698316003,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "A Toi qui n'es pas encore né(e)",
+          "source": "ChouetteCoop",
+          "price": "3.71 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:1665208142734233676,gpcid:5048985442393504001,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "La 6e. Tout pour réussir son année - Charlotte Grossetête - broché",
+          "source": "La Bourse aux Livres",
+          "price": "2.74 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:15191150941706030727,gpcid:10588336508305702588,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Trois - Corinne Desarzens - broché",
+          "source": "Amazon.de",
+          "price": "16.93 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:14243298784843013959,gpcid:7073976221421557447,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Les Frères Hayes - Tome 2 : Too Wrong",
+          "source": "Amazon.fr",
+          "price": "18.53 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:9187134019880859134,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brèves de copies de bac - Collectif",
+          "source": "ChouetteCoop",
+          "price": "1.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:9677929022413298802,gpcid:16832418663094314009,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Tombent les rois - Julien-François Zbinden - broché",
+          "source": "ChouetteCoop",
+          "price": "2.78 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:11014713028151410177,gpcid:2547166583830666518,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Le sergent dans la neige - Mario Rigoni Stern - Poche",
+          "source": "Gallmeister",
+          "price": "20.44 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:17796281005315642951,gpcid:3669749968275173302,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Quand la peur de perdre l'autre... me le fait perdre ! ou Comment les comportements toxiques poussent à la rupture",
+          "source": "La Bourse aux Livres",
+          "price": "14.17 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:5080582579465783930,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "A quoi tu joues, Ayumu ?! Tome 7",
+          "source": "La Bourse aux Livres",
+          "price": "6.35 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:15288829885509509763,gpcid:11649702661267669094,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Contes de Perrault",
+          "source": "ChouetteCoop",
+          "price": "2.96 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:9788221566752517337,gpcid:4958937527267849903,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Là où le bonheur se respire - Sophie Tal Men - broché",
+          "source": "momox-shop.fr",
+          "price": "4.19 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:3406303548829872303,gpcid:6740590584540497014,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Karen Swan Natale sotto la neve di Copenaghen",
+          "source": "Amazon.it",
+          "price": "11.38 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:8964983514009297970,gpcid:1464073297733032345,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Chats contre Chiens: Cadeau homme et femme · Livre humour pour amoureux des Chats et des chiens · Idéal pour anniversaire · 42 matchs pour trancher",
+          "source": "Amazon.fr",
+          "price": "13.93 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:10949748597035237717,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Les princes de Sambalpur - Mukherjee",
+          "source": "La Bourse aux Livres",
+          "price": "6.55 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:9090916603545988738,gpcid:16753027408231998190,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Géographie Term L-ES-S 2016 - Manuel de l'élève - Eric Janin",
+          "source": "ChouetteCoop",
+          "price": "1.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:12236844474902203523,gpcid:14231216572387383453,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "La Vie à fil tendu - Charpak",
+          "source": "ChouetteCoop",
+          "price": "1.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:5179881772949995141,gpcid:2387099404436945484,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Les Rougon-Macquart. Vol. 8. Une page d'amour - Zola",
+          "source": "Amazon.fr",
+          "price": "5.39 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:10869760661937745024,gpcid:10091362604397143537,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ces questions que tout le monde se pose - Ankaoua, Maud",
+          "source": "Amazon.fr - Seller",
+          "price": "14.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:17014544453217970495,gpcid:3006093513793198324,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Le Grand Nulle Part de James Ellroy",
+          "source": "ChouetteCoop",
+          "price": "5.04 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pauly+Tres+Naris+2025&prds=localAnnotatedOfferId:1,catalogid:17118517622251256170,gpcid:17929119051558872164,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "ba41a6369a98f05f57a8766d": {
+    "resume": "shopping : Pauly Bärlay GG 2024",
+    "reponse": {
+      "shopping": []
+    }
+  }
+}

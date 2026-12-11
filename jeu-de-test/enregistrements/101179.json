@@ -1,0 +1,518 @@
+{
+  "e0db6dd7a9074337c344eb3f": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Leki\", \"produits\": [{\"id\": \"169167\", \"requete\": \"Leki Hevon Zero\", \"description\": \"Leki Gant de ski Hevon Zero\", \"bonus\": null}, {\"id\": \"169168\", \"requete\": \"Leki Hevon Zero Mitt\", \"description\": \"Leki Moufle de ski Hevon Zero Mitt\", \"bonus\": null}, {\"id\": \"169169\", \"requete\": \"Leki Tyton Zero\", \"description\": \"Leki Gant de ski Tyton Zero\", \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "317ed523c013c3f63a371be4": {
+    "resume": "shopping : Leki Hevon Zero",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Guidetti Bâtons de randonnée",
+          "source": "Glisshop",
+          "price": "55.65 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:8250854508494397421,gpcid:2497147833667536930,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Les batons d'Alain Bâtons de ski de randonnée",
+          "source": "Snowleader.ch",
+          "price": "120.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:5351392686402778153,gpcid:4037139572323709011,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Bâtons Sherpa FX Carbon Strong",
+          "source": "galaxus.ch",
+          "price": "158.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:9150910269130865989,gpcid:5421186306443488640,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Tsl outdoor Trail A4 Cork Cross",
+          "source": "galaxus.ch",
+          "price": "112.13 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:8041698234029404547,gpcid:3743463554757457655,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Black Diamond Distance Carbon Z FKT",
+          "source": "Glisshop",
+          "price": "129.96 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:11879703049843883676,gpcid:17873402053070682448,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bâton de Marche Pliable de Randonnée 1 Pièces Aluminium Noir Antichoc Alpinisme",
+          "source": "Amazon.fr - Seller",
+          "price": "17.64 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:16394453027452587605,gpcid:12972067456362351300,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "La Sportiva Bâtons Trail Speed Carbon",
+          "source": "galaxus.ch",
+          "price": "140.56 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:16992802874608021254,gpcid:4711779454757780059,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Black Diamond Trail Vista Shock Trek Poles",
+          "source": "Alltricks",
+          "price": "116.11 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:4768644546177359145,gpcid:11206846431952027530,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mammut Taiss Poles Bâtons randonnée",
+          "source": "galaxus.ch",
+          "price": "172.43 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:10280773351594485959,gpcid:17816603519015762824,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Bâtons Khumbu Pro FX.One TA",
+          "source": "bergzeit.ch",
+          "price": "93.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:17400487600849714916,gpcid:14365569686055849902,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Les batons d'Alain Bâtons de ski de randonnée",
+          "source": "Snowleader.ch",
+          "price": "120.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:15986013759988658175,gpcid:361882932636220856,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bâton de Trekking Pliable en Aluminium Rouge",
+          "source": "Bivouacamp",
+          "price": "25.07 CHF"
+        },
+        {
+          "title": "TSL Outdoor Bâtons Trail Carbon Cork Spike",
+          "source": "galaxus.ch",
+          "price": "132.79 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:17671777099903638558,gpcid:2818754725126533083,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Tsl outdoor PP Jack V2 Bâton randonnée",
+          "source": "AlpinStore",
+          "price": "16.70 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:6159085310761543887,gpcid:4468648772672792452,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lacal Bâtons de randonnée",
+          "source": "mgaffaires.com",
+          "price": "59.78 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:6566904471689387414,gpcid:2269010472949105494,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Camp Bâtons de randonnée Laser ADJ",
+          "source": "Glisshop",
+          "price": "66.79 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:7355543994200442488,gpcid:4170050274079144756,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Black Diamond Bâtons de ski Expedition 3P",
+          "source": "Bächli Bergsport",
+          "price": "115.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:16262932297144148405,gpcid:18440855047993737106,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Legend Series Micro",
+          "source": "galaxus.ch",
+          "price": "107.96 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:13903007161403062490,gpcid:14639956979954006522,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Black Diamond Bâtons de Trekking Trail",
+          "source": "Amazon.fr - Seller",
+          "price": "77.94 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:4932275220813167586,gpcid:12750354985899359570,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bâton De Randonnée Pliable Carbone | Les Baroudeurs, Gris / S (103-120cm) - Utilisateurs 1m50–1m70 / 2 Bâtons (Paire Complète)",
+          "source": "Les Baroudeurs",
+          "price": "111.25 CHF"
+        },
+        {
+          "title": "Leki Instructor Lite Bâtons",
+          "source": "galaxus.ch",
+          "price": "101.21 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:16081794391229652229,gpcid:4496203003306327128,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Black Diamond Distance Carbon Z FKT",
+          "source": "Aventure Nordique",
+          "price": "161.64 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:11879703049843883676,gpcid:17873402053070682448,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mountain King Bâtons de trail en carbone \"Skyrunner Ultra\" MountainKing",
+          "source": "galaxus.ch",
+          "price": "132.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:11187929759678957750,gpcid:17500426114950431509,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Manor Sport ACTIVE TREKKING POLE",
+          "source": "Manor.ch",
+          "price": "39.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:261318810482080170,gpcid:2079693519938213245,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bâtons trail running pliables carbone 3 brins",
+          "source": "galaxus.ch",
+          "price": "119.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:2384866345842443896,gpcid:13494565397088811592,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Black Diamond Distance Carbon",
+          "source": "Alltricks",
+          "price": "106.82 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:993132821401578659,gpcid:1832337251170214288,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Steinwood, Bâtons de randonnée, (115 - 135 cm)",
+          "source": "galaxus.ch",
+          "price": "96.20 CHF"
+        },
+        {
+          "title": "Salewa Pedroc Carbonium",
+          "source": "galaxus.ch",
+          "price": "99.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:11389345796504668623,gpcid:15040510838920127719,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "TSL outdoor, Bâtons de randonnée, (125 cm)",
+          "source": "galaxus.ch",
+          "price": "77.46 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:15800212662470010049,gpcid:3454579966182200637,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bâton de Marche Rétractable Rouge",
+          "source": "Bivouacamp",
+          "price": "17.64 CHF"
+        },
+        {
+          "title": "Bâtons de trekking Bâtons de marche Bâtons tactiques en aluminium améliorés",
+          "source": "Amazon.fr - Seller",
+          "price": "46.44 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:8584175090854144539,gpcid:1152987691089188254,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bâtons CMP Bern",
+          "source": "Decathlon.ch",
+          "price": "55.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:11944712952136527248,gpcid:9040279088872401950,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Cressida",
+          "source": "galaxus.ch",
+          "price": "108.21 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:17970216999889205641,gpcid:3007728895680440877,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Makalu Lite",
+          "source": "Amazon.fr - Seller",
+          "price": "92.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:16768304376823689541,gpcid:2479744303100253500,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bâtons de ski de randonnée Lacal Flask Stick",
+          "source": "Glisshop",
+          "price": "66.79 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:4760290501651177612,gpcid:6733781447107660855,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Newfeel Bâton marche nordique nw p500",
+          "source": "galaxus.ch",
+          "price": "59.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:14348239328021927299,gpcid:310149797019754216,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Elementerre Bâtons de randonnée",
+          "source": "Decathlon.ch",
+          "price": "39.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:8402566733872376887,gpcid:17427770365807824148,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Tsl outdoor Tour Alu Compact 3 Cross",
+          "source": "Alltricks",
+          "price": "69.66 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:9230816220136938249,gpcid:1650526324226106329,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Grivel Trail 3 Bâtons randonnée",
+          "source": "galaxus.ch",
+          "price": "84.83 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:15915650089833482564,gpcid:6741039718057702361,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Millet Bâtons de randonnée Ubic Carbon",
+          "source": "Snowleader.ch",
+          "price": "83.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:12947671357014566038,gpcid:15443139582857488855,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "fe02eb508efce5fd9c13c0a1": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de ski de randonnée, pas de gants de ski.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons Leki Sherpa, pas de gants de ski.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de trail, pas de gants de ski.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de trail La Sportiva, pas de gants de ski.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de randonnée Mammut, pas de gants de ski.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons Leki Khumbu, pas de gants de ski.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de trail TSL, pas de gants de ski.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de ski Black Diamond, pas de gants de ski.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons Leki Legend Series, pas de gants de ski.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons Leki Instructor Lite, pas de gants de ski.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de trail en carbone, pas de gants de ski.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un bâton de trekking Manor Sport, pas de gants de ski.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de trail running pliables, pas de gants de ski.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de randonnée Steinwood, pas de gants de ski.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons Salewa Pedroc, pas de gants de ski.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de randonnée TSL Outdoor, pas de gants de ski.\"}, {\"index\": 16, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons CMP Bern, pas de gants de ski.\"}, {\"index\": 17, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons Leki Cressida, pas de gants de ski.\"}, {\"index\": 18, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de marche nordique Newfeel, pas de gants de ski.\"}, {\"index\": 19, \"correspondance\": \"autre\", \"raison\": \"Il s'agit de bâtons de randonnée Elementerre, pas de gants de ski.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "b283a0960e1474bdfe495a92": {
+    "resume": "shopping : Leki Hevon Zero Mitt",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Leki Gants Hevon Zero",
+          "source": "Amazon.it - Seller",
+          "price": "76.83 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Mitt+Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:16036087220862993460,gpcid:2122026861518822499,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Gants Hevon Pro Zero",
+          "source": "bergzeit.ch",
+          "price": "79.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Mitt+Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:18132224420665377156,gpcid:13566059181107141722,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Gants Hevon Zero",
+          "source": "Zubi",
+          "price": "89.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Mitt+Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:4659603992044386761,gpcid:11747357891597649303,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Guanti Invernali Leki Hevon Zero Mitt 655876601100",
+          "source": "Motusport",
+          "price": "64.75 CHF"
+        },
+        {
+          "title": "Leki Hevon Zero Mitt Winterhandschuhe 655876601100",
+          "source": "Motusport",
+          "price": "64.75 CHF"
+        },
+        {
+          "title": "Leki Gants Hevon Zero",
+          "source": "Warehouse One - Sports & Style",
+          "price": "78.87 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Mitt+Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:17133949895160260403,gpcid:1523628547434033642,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Gants Hevon Zero",
+          "source": "Warehouse One - Sports & Style",
+          "price": "78.87 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Mitt+Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:16742918574304147639,gpcid:10630744830134191283,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Hevon Zero Winter Gloves 55876302100",
+          "source": "Motusport",
+          "price": "64.75 CHF"
+        },
+        {
+          "title": "Leki Gants Tyton Zero",
+          "source": "Zubi",
+          "price": "89.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Mitt+Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:16433301340794412784,gpcid:17404198436876002763,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Tyton Zero",
+          "source": "Zubi",
+          "price": "89.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Mitt+Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:14934794337277095147,gpcid:17091576720464967457,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Hevon 3D Mitt",
+          "source": "4camping.ch",
+          "price": "67.06 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Mitt+Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:5310231230985572970,gpcid:12851337144516843195,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Gants Hevon Prime 3D",
+          "source": "Sportsprofi.com",
+          "price": "81.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Mitt+Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:17170076806697138711,gpcid:2361687109846991011,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "homme Leki Gants Hevon Thermo 3d",
+          "source": "Simple Bike Store",
+          "price": "81.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Mitt+Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:4525763192881985654,gpcid:7397741644941162236,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Gants WCR Venom GS 3D",
+          "source": "Sportsprofi.com",
+          "price": "147.05 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Mitt+Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:11416371245881254709,gpcid:16135089837103340980,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki WCR Venom 3D Junior noir",
+          "source": "Sport Ski Willy",
+          "price": "127.99 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Mitt+Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:226738958518267423,gpcid:6218064696602313410,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "36604f08ad21a72964ca3986": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Ce sont des gants et non une moufle, et la variante « Pro » est un autre modèle de la gamme Hevon.\"}, {\"index\": 1, \"correspondance\": \"proche\", \"raison\": \"C'est une moufle de la même gamme Hevon, mais la variante 3D n'est pas le modèle Zero, ce qui reste une différence acceptable pour un acheteur.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "cfa56754a48848157f901098": {
+    "resume": "shopping : Leki Tyton Zero",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Leki Gants Tyton Zero",
+          "source": "Bergfreunde.ch",
+          "price": "68.02 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:15747362978122307906,gpcid:17404198436876002763,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Gants Tyton Zero",
+          "source": "Zubi",
+          "price": "89.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:15747362978122307906,gpcid:17404198436876002763,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Gants Tyton Zero",
+          "source": "Zubi",
+          "price": "89.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:15747362978122307906,gpcid:17404198436876002763,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Gants Tyton Zero",
+          "source": "Zubi",
+          "price": "89.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:15747362978122307906,gpcid:17404198436876002763,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Gants Tyton Zero",
+          "source": "Zubi",
+          "price": "89.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:15747362978122307906,gpcid:17404198436876002763,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Gants Tyton Zero",
+          "source": "glisshop.de",
+          "price": "62.58 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:1475088109182478053,gpcid:7404120965639596373,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Guanti Invernali Leki Tyton Zero 656865702070",
+          "source": "Motusport",
+          "price": "64.78 CHF"
+        },
+        {
+          "title": "Leki Gants Tyton Zero",
+          "source": "Glisshop",
+          "price": "63.11 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:1475088109182478053,gpcid:7404120965639596373,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Tyton Zero Winterhandschuhe 656865702070",
+          "source": "Motusport",
+          "price": "64.78 CHF"
+        },
+        {
+          "title": "Leki Gants Tyton Zero",
+          "source": "Bergfreunde.ch",
+          "price": "68.02 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:1475088109182478053,gpcid:7404120965639596373,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Tyton Zero",
+          "source": "Bergfreunde.ch",
+          "price": "68.02 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:17348028871297250634,gpcid:17091576720464967457,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Tyton Zero",
+          "source": "Zubi",
+          "price": "89.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:17348028871297250634,gpcid:17091576720464967457,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Tyton Zero",
+          "source": "bergzeit.ch",
+          "price": "61.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:17348028871297250634,gpcid:17091576720464967457,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Gants Tyton Zero",
+          "source": "bergzeit.ch",
+          "price": "61.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:1475088109182478053,gpcid:7404120965639596373,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Tyton Zero",
+          "source": "galaxus.ch",
+          "price": "64.40 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:17348028871297250634,gpcid:17091576720464967457,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leki Gants Tyton Zero",
+          "source": "glisshop.de",
+          "price": "62.58 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:15747362978122307906,gpcid:17404198436876002763,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gants de ski Leki Tyton Pro TR",
+          "source": "Zubi",
+          "price": "129.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:17842846577862653213,gpcid:8691964272272387118,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gants de ski Leki Tyton Pro TR",
+          "source": "Zubi",
+          "price": "129.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:17842846577862653213,gpcid:8691964272272387118,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gants de ski Leki Tyton Pro TR",
+          "source": "Sport Conrad",
+          "price": "111.49 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:17842846577862653213,gpcid:8691964272272387118,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gants de ski Leki Tyton Pro TR",
+          "source": "pierentopproducts.ch",
+          "price": "129.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:17842846577862653213,gpcid:8691964272272387118,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gants de ski Leki Tyton Pro TR",
+          "source": "Sport Conrad",
+          "price": "111.49 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:17842846577862653213,gpcid:8691964272272387118,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "58d412e269b75606f67da354": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Tyton Zero, seul le mot « gants » est ajouté au titre.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Tyton Zero, le titre ne précise pas le type de produit mais nomme le bon modèle.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Tyton Zero, le titre est simplement plus court.\"}, {\"index\": 3, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Tyton Zero, avec le mot « gants » dans le titre.\"}, {\"index\": 4, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Tyton Zero, le titre est abrégé mais désigne le même produit.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Il s'agit du modèle Tyton Pro TR, une gamme différente de la Tyton Zero, à un prix nettement plus élevé.\"}]}"
+          }
+        }
+      ]
+    }
+  }
+}

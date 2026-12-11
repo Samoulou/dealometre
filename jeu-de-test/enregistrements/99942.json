@@ -1,0 +1,278 @@
+{
+  "4a80b57d6f43e8c36b920c96": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Birkenstock\", \"produits\": [{\"id\": \"165288\", \"requete\": \"Birkenstock Boston\", \"description\": \"Birkenstock Boston en cuir velours, largeur étroite, unisexe\", \"bonus\": null}, {\"id\": \"165289\", \"requete\": \"Birkenstock Boston\", \"description\": \"Birkenstock Boston en cuir velours, largeur normale, unisexe\", \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "74757818c809aae7bff6fa3a": {
+    "resume": "shopping : Birkenstock Boston",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Scholl Mules et sabots NOELLE COLLECTION",
+          "source": "Sarenza.com Suisse",
+          "price": "94.47 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:2057162496377214345,gpcid:12512990147080777054,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Steve Madden Astro Mules, Femme, Taille: 38, Blush - Chaussures",
+          "source": "Sarenza.com Suisse",
+          "price": "62.97 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:4996702952742480074,gpcid:3457622478550744438,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Afs-schuhe Sabots 'Clogs Damen cafe Veloursleder Femme",
+          "source": "Amazon.fr - Seller",
+          "price": "63.12 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:16117046794957293812,gpcid:16173572105276163329,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Jifenkla Mules et Sabots Homme Femme | Liège Boucle Réglable Semelles Chaussures de Jardin Confortable d'Intérieur Extérieur 35-45",
+          "source": "Amazon.fr - Seller",
+          "price": "27.86 CHF"
+        },
+        {
+          "title": "CityComfort Sabots Femme Chaussures de Jardin Mules à Enfiler avec Bride Chaussures Femme Été Motif Tie Dye",
+          "source": "Amazon.fr - Seller",
+          "price": "12.62 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:14366688502786832134,gpcid:11839049026414036616,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "1774 Birkenstock Femme Mules Boston Pony Like Fur Exq 1774",
+          "source": "Mytheresa",
+          "price": "430.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:17487133815516195659,gpcid:10401118752300705367,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sabots EVA à Boucle Femme",
+          "source": "Le Coin du Chausson",
+          "price": "39.94 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:9152658250964603490,gpcid:8969187933366100039,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Homme Aigle Taden 2",
+          "source": "Amazon.fr",
+          "price": "34.37 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:7858098678011125540,gpcid:17153379918413488390,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ara Femmes Sandales",
+          "source": "Sarenza.com Suisse",
+          "price": "99.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:12491207236129077136,gpcid:17351329865958931849,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sabots Femme Confort Anatomique en Suédine – Mules Semelle Liège Antidérapante, Chaussures Légères Intérieur Extérieur",
+          "source": "Amazon.fr - Seller",
+          "price": "23.13 CHF"
+        },
+        {
+          "title": "Amazon Essentials Aewm38369 Sabots confortablesFemme",
+          "source": "Amazon.fr",
+          "price": "26.48 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:2649200092518068257,gpcid:7022458650743783008,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "HAFLINGER Travel-Classic, Sabots Homme 36 EU Blau",
+          "source": "Amazon.fr - Seller",
+          "price": "83.51 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:6866614830331508866,gpcid:1255849183181377704,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sabots Femmes Cuir",
+          "source": "Ghigocalzature SAS",
+          "price": "313.06 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:10657098744450974451,gpcid:17181530266361989839,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Reef Femme Cushion Bondi 2 Bar Sandales",
+          "source": "Sarenza.com Suisse",
+          "price": "83.96 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:3221630243357089355,gpcid:9918376627784742245,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Jonak Mules et sabots Femme WIN",
+          "source": "Sarenza.com Suisse",
+          "price": "127.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:15377679091929422312,gpcid:13059176205452344993,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Michael Kors ERIN FLAT Mules Femme",
+          "source": "Sarenza.com Suisse",
+          "price": "138.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:4219582466319902567,gpcid:8940586800984866659,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Jifenkla Mules et Sabots Homme Femme | Liège Boucle Réglable Semelles Chaussures de Jardin Confortable d'Intérieur Extérieur 35-45",
+          "source": "Amazon.fr - Seller",
+          "price": "27.86 CHF"
+        },
+        {
+          "title": "Sabots femmes Scholl MONIQUE",
+          "source": "Sarenza.com Suisse",
+          "price": "99.72 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:11197430561078972809,gpcid:420896163235860474,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Jifenkla Mules et Sabots Homme Femme | Liège Boucle Réglable Semelles Chaussures de Jardin Confortable d'Intérieur Extérieur 35-45",
+          "source": "Amazon.fr - Seller",
+          "price": "27.86 CHF"
+        },
+        {
+          "title": "Scholl Femmes Chaussons",
+          "source": "Scholl Shoes",
+          "price": "111.48 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:4780642893004270047,gpcid:18305318807662826188,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Birkenstock Femme Gizeh",
+          "source": "Sarenza.com Suisse",
+          "price": "93.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:14756258569497135924,gpcid:3980763708014666786,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Dolce&Gabbana Mules en cuir à logo Femme",
+          "source": "Dolce&Gabbana",
+          "price": "575.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:1018272513993197746,gpcid:14249597151313369760,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Jifenkla Mules et Sabots Homme Femme | Liège Boucle Réglable Semelles Chaussures de Jardin Confortable d'Intérieur Extérieur 35-45",
+          "source": "Amazon.fr - Seller",
+          "price": "27.86 CHF"
+        },
+        {
+          "title": "Femme El Naturalista Sandales N1847 Beige",
+          "source": "Sarenza.com Suisse",
+          "price": "110.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:15193097423833060267,gpcid:10742483732301841693,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Scholl Mules et sabots Femme MANGO COMFORT",
+          "source": "Sarenza.com Suisse",
+          "price": "83.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:6669347738299087447,gpcid:3011972475806398796,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "MADE BY Mules et sabots Mule Thsmula Femme Noir Synthétique Taille 36",
+          "source": "Sarenza.com Suisse",
+          "price": "36.50 CHF"
+        },
+        {
+          "title": "Buffalo Femmes Sandales Eve Sol",
+          "source": "Sarenza.com Suisse",
+          "price": "83.87 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:6981548164595021855,gpcid:7199759138570297851,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rohde - Sabots (femme)",
+          "source": "Amazon.fr",
+          "price": "46.31 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:6166849845808050223,gpcid:79346124715701281,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fitflop - Sabots à talons en nubuck Cush - Noir - Femme - 41 (EU) - Cuir - Showroomprivé",
+          "source": "Amazon.fr",
+          "price": "61.31 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:2008266613111181889,gpcid:4639226263265775803,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rohde Chaussons Homme",
+          "source": "Amazon.fr",
+          "price": "46.40 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:11453168503247287381,gpcid:14898195500737222268,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Hommes Isotoner Everywear Taille 96927 mules op everywear",
+          "source": "Amazon.fr - Seller",
+          "price": "18.57 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:6502446224726085622,gpcid:12042342501647871111,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "West Style Mules pour femmes en cuir nubuck",
+          "source": "VEDIA",
+          "price": "29.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:14773673234210673747,gpcid:153409140864385906,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sabots en bois pour femme en cuir",
+          "source": "Amazon.fr - Seller",
+          "price": "33.43 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:2009767203011490989,gpcid:1825880603092191047,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Jifenkla Mules et Sabots Homme Femme | Liège Boucle Réglable Semelles Chaussures de Jardin Confortable d'Intérieur Extérieur 35-45",
+          "source": "Amazon.fr - Seller",
+          "price": "27.86 CHF"
+        },
+        {
+          "title": "Rohde Hommes Chaussons",
+          "source": "Amazon.fr",
+          "price": "42.43 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:2434502967440481174,gpcid:2152341874813985528,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "femmes Sandales Colors Of California",
+          "source": "Sarenza.com Suisse",
+          "price": "76.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:345890771500996633,gpcid:2505613819915976616,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Colors of California Mules Femme",
+          "source": "Sarenza.com Suisse",
+          "price": "72.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:7846109044117141271,gpcid:3599351178000365077,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "REIS Sabots & Mules Unisexe Blanc 37 EU",
+          "source": "Amazon.fr",
+          "price": "14.23 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:14627051007630189922,gpcid:5535339740134575939,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "UIN Men's Mules Slipper Loafers Lightweight Comfort Mules Walking Casual Clogs Household Slip Ons Art Painted Travel Shoes The Mark",
+          "source": "UIN Footwear",
+          "price": "155.52 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:10064428290482671249,gpcid:2402458500368477062,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Scholl Mules et sabots BALI BUCKLE COMFORT",
+          "source": "Sarenza.com Suisse",
+          "price": "93.42 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston+*+*+*+*&prds=localAnnotatedOfferId:1,catalogid:12060804865938217297,gpcid:1910510234854594588,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "796204c1bacb866a7096d71f": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Marque Scholl, pas Birkenstock : ce n'est pas le même modèle Boston.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Marque Steve Madden, modèle Astro différent de la Birkenstock Boston.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Marque Ara, sandales, ne correspond pas au modèle Boston.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Marque Reef, modèle Bondi différent de la Birkenstock Boston.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Marque Jonak, modèle WIN différent de la Birkenstock Boston.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Marque Michael Kors, modèle Erin différent de la Birkenstock Boston.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Marque Scholl, modèle Monique : ce n'est pas la Birkenstock Boston.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Même marque Birkenstock mais modèle Gizeh (tong), pas le modèle Boston.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Marque El Naturalista, sandales N1847, ne correspond pas au modèle Boston.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Marque Scholl, modèle Mango Comfort : ce n'est pas la Birkenstock Boston.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Marque MADE BY, modèle Thsmula, ne correspond pas au modèle Boston.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Marque Buffalo, sandales Eve Sol, ne correspond pas au modèle Boston.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Marque Colors of California, sandales, ne correspond pas au modèle Boston.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Marque Colors of California, ne correspond pas au modèle Boston.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Marque Scholl, modèle Bali Buckle : ce n'est pas la Birkenstock Boston.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "b35aac73ac839f879b2fcfe5": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Scholl) et modèle différent (Noelle), ce n'est pas une Birkenstock Boston.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Steve Madden) et modèle différent (Astro Mules).\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Ara) et type de produit différent (sandale).\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Reef) et type de produit différent (sandale).\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Jonak) et modèle différent (WIN).\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Michael Kors) et modèle différent (Erin Flat).\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Scholl) et modèle différent (Monique).\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Même marque Birkenstock mais modèle différent (Gizeh, sandale) au lieu du Boston.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Autre marque (El Naturalista) et type de produit différent (sandale).\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Scholl) et modèle différent (Mango Comfort).\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Autre marque (MADE BY) et modèle différent (Thsmula), en synthétique.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Buffalo) et type de produit différent (sandale).\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Colors of California) et type de produit différent (sandale).\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Colors of California) et modèle différent (mule).\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Scholl) et modèle différent (Bali Buckle Comfort).\"}]}"
+          }
+        }
+      ]
+    }
+  }
+}

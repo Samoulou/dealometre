@@ -1,0 +1,733 @@
+{
+  "b404de2726e2101b0831a1d4": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Pierre Cardin\", \"produits\": [{\"id\": \"165570\", \"requete\": \"Pierre Cardin Calais 501\", \"description\": \"Tapis Pierre Cardin Calais 501\", \"bonus\": null}, {\"id\": \"165571\", \"requete\": \"Pierre Cardin Calais 503\", \"description\": \"Tapis Pierre Cardin Calais 503\", \"bonus\": null}, {\"id\": \"165572\", \"requete\": \"Pierre Cardin Chalet 703\", \"description\": \"Tapis Pierre Cardin Chalet 703\", \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "a82e9a6622473bd5e2979f58": {
+    "resume": "shopping : Pierre Cardin Calais 501",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Rukka Femmes Pippa pantalon soft shell",
+          "source": "angela-bruderer.ch",
+          "price": "79.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:2588044267737471529,gpcid:10040432259905907730,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "COS Femme Pantalon Barrel Ceinturé En Lin",
+          "source": "COS",
+          "price": "145.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:15644157206043857559,gpcid:5322153729489469064,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "CLINIC DRESS Gastro Pantalon Homme médical",
+          "source": "clinicdress.ch",
+          "price": "68.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:14433734253816047844,gpcid:8378825528483706088,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Somlys Pantalon Homme Softshell Newtek",
+          "source": "Champgrand",
+          "price": "120.78 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:11420622451372850312,gpcid:11913495004674087014,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pantalon asymétrique punk noir avec détails en maille",
+          "source": "hardnheavy.store",
+          "price": "91.04 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:3049543142896080932,gpcid:2299555825508075554,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Dondup Trousers Blue",
+          "source": "Mascheroni Store",
+          "price": "223.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:13724865864999569829,gpcid:824904754303867262,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cecil Femme 7/8 Wide Legs Pantalon",
+          "source": "cecil.ch",
+          "price": "60.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:8662893958595084708,gpcid:114683339883867518,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gimaguas Jean Charlie bleu marine",
+          "source": "ssense.com",
+          "price": "120.83 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:11695549586927562611,gpcid:2210325038500082947,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Men's Monvic GRILLO",
+          "source": "Monvic",
+          "price": "157.08 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:6546461461415653545,gpcid:2525583649432916249,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Weekend Max Mara Ottico Pantalon classique Femme",
+          "source": "The Mint Company",
+          "price": "176.13 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:11985390520524155353,gpcid:7179289664898824432,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pantalon Regatta Highton Homme II",
+          "source": "Decathlon.ch",
+          "price": "54.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:11718560980961201644,gpcid:1069169393896448890,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vero Moda Femmes Pantalon",
+          "source": "galaxus.ch",
+          "price": "29.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:10451181282087746623,gpcid:2782808186769890015,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pantalon sweat light e.s.trail taille",
+          "source": "Strauss CH",
+          "price": "49.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:15258067281061317159,gpcid:17525207989089500854,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "BOSS Chino Homme",
+          "source": "The Mint Company",
+          "price": "97.31 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:8452941325164612429,gpcid:14115245526486968574,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pantalon large Nao",
+          "source": "Kelly Shop",
+          "price": "269.54 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:11759188878967249656,gpcid:16189955260789186772,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pantalon à taille élast. e.s.t:aktik light ripstop taille",
+          "source": "Strauss CH",
+          "price": "84.89 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:1217871984558907875,gpcid:621203468598577618,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Haggar Hommes Pantalon Classico Velluto a Coste Stretch",
+          "source": "Amazon.fr - Seller",
+          "price": "53.21 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:14954492088659480257,gpcid:7547466384120011358,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Black Diamond Homme Pantalon Motive",
+          "source": "Bächli Bergsport",
+          "price": "99.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:3875486188079599926,gpcid:1167266735500462981,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Damart Perfect FIT Straight Waist Pantalon classique Femme",
+          "source": "Amazon.fr - Seller",
+          "price": "65.05 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:2221340961198516632,gpcid:2987587155576568518,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Femme Garcia Pantalon H50110",
+          "source": "The Village Outlet",
+          "price": "13.94 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:3980656682830848322,gpcid:4211397652981674630,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Yvonne Marie Pantalon à enfiler avec poches zippées",
+          "source": "Yvonne Marie",
+          "price": "41.87 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:7945440380793891759,gpcid:2244033455328511446,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "adidas Pantalon French Terry Essentials Feel Cozy Homme",
+          "source": "adidas.ch",
+          "price": "55.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:6040664648543436176,gpcid:16649381370128014547,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "ROSS CAMP Pantalon de Jogging Femme Coton Pantalon de Sport Long",
+          "source": "Amazon.fr - Seller",
+          "price": "17.65 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:8185018159059855881,gpcid:17378837165906151976,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Panzeri Pantalon de Survêtement Panzeri Bleu/blanc",
+          "source": "Amazon.fr - Seller",
+          "price": "54.84 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:3604715274005417893,gpcid:10591201879552269309,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "PANTALON CHARLES",
+          "source": "Mare di Latte",
+          "price": "237.01 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:6971818005619429291,gpcid:1368394226486126933,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Dope Con W Pantalon de Snowboard Femme",
+          "source": "dopesnow.com",
+          "price": "136.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:15474005656207615668,gpcid:474681736131269256,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rock Experience Femmes outdoor",
+          "source": "Decathlon.ch",
+          "price": "68.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:14771115221027952834,gpcid:16021344717906077072,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "da donna Pantalon Fluide Femme Style Africain",
+          "source": "Afro Élégance",
+          "price": "27.87 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:1664994711709421434,gpcid:16100798927462777205,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "PANTALON 5 POCHES ARCHIE RE-HASH",
+          "source": "Fulham",
+          "price": "184.36 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:4635490970668507745,gpcid:4444083197020669342,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Projob Pantalon de travail 6537 Pantalon de travail STRETCH EN ISO 20471 CLASSE 1 COUPE MODERNE",
+          "source": "galaxus.ch",
+          "price": "117.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:15059394495795030744,gpcid:15973345008854674591,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "CLINIC DRESS Pantalon médical Stretch Femme",
+          "source": "clinicdress.ch",
+          "price": "54.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:5555954689635235472,gpcid:2233403511881149155,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Des Petits Hauts Jean Louisette",
+          "source": "The Village Outlet",
+          "price": "97.59 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:15015501984076873256,gpcid:15201516010626979272,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "PANTALON ANGELA",
+          "source": "Mare di Latte",
+          "price": "102.24 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:15874474357654088963,gpcid:12769099699088838704,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "EMPORIO ARMANI Jean skinny en denim coupe slim à cinq poches",
+          "source": "The Mint Company",
+          "price": "269.54 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:16175964445755013997,gpcid:1218079370237415411,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "A10 Pantalon de travail",
+          "source": "Amazon.fr - Seller",
+          "price": "62.64 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:11669661182511764998,gpcid:3319618245235358270,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pantalon Giorgio chino coupe slim",
+          "source": "GARBO",
+          "price": "82.72 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:8567286139884696621,gpcid:3667529284431054775,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Patagonia Women's Wide-Leg Corduroy Pants",
+          "source": "Hardloop",
+          "price": "129.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:9029989692935132627,gpcid:8928762651802543790,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Femme Le Temps des cerises",
+          "source": "Le Temps des Cerises",
+          "price": "111.52 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:3791481820050908502,gpcid:2387398335498176993,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pantalon Papillon Femme Tara Jarmon",
+          "source": "The Village Outlet",
+          "price": "165.44 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:997455185623553814,gpcid:14163617442158039586,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Dime Pantalón Relaxed Denim Stone Washed",
+          "source": "12 Pulgadas",
+          "price": "148.71 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=501+Cardin+Pierre+Calais&prds=localAnnotatedOfferId:1,catalogid:14827512025688191483,gpcid:12703912490553638809,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "d673610cd6262226b43d20dd": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Pantalon de vêtement, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Pantalon médical, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Pantalon femme, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Pantalon de randonnée Regatta, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Pantalon Vero Moda, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Pantalon de sport e.s.trail, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Pantalon e.s.t:aktik, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Pantalon de montagne Black Diamond, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Pantalon de survêtement adidas, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Pantalon outdoor Rock Experience, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Pantalon de travail Projob, alors que le produit est un tapis Pierre Cardin Calais 501.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Pantalon médical femme, alors que le produit est un tapis Pierre Cardin Calais 501.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "6034de6fe34a4fdf828bb1d6": {
+    "resume": "shopping : Pierre Cardin Calais 503",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Tapis Design haut de gamme « Calais 503 »",
+          "source": "Asli‘s Home Collection",
+          "price": "314.92 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:16463079746945628437,gpcid:3210416685197157168,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Homme Pierre Cardin Calais Chino Light Weight Tapered Fit",
+          "source": "jeans.ch",
+          "price": "129.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:2899947854263261442,gpcid:1907802940835802926,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Manteau Manteau à double boutonnage",
+          "source": "Manor.ch",
+          "price": "379.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:11424505154068030514,gpcid:8426373006953639508,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Manteau Manteau à un rang de boutons",
+          "source": "Manor.ch",
+          "price": "339.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:7889722294057958065,gpcid:5962835362436775560,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Hommes Colmar Chino Tapered Fit",
+          "source": "galaxus.ch",
+          "price": "79.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:12603341030711569637,gpcid:3981781397325190272,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Blouson Bomber Homme",
+          "source": "Manor.ch",
+          "price": "109.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:6426487688074204535,gpcid:2182828408934287803,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Lyon Jeans Homme Tapered Fit Light Weight –",
+          "source": "Hemden.ch",
+          "price": "139.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:13807724895327248366,gpcid:4327226261674766030,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Jeans Homme",
+          "source": "Amazon.fr - Seller",
+          "price": "92.89 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:16312105623656708436,gpcid:17465366242632283348,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Regular Fit Manteau noir, Unicolore",
+          "source": "Hemden.ch",
+          "price": "374.90 CHF"
+        },
+        {
+          "title": "Pierre Cardin Canal St Martin ccm.0503 Montre pour femme",
+          "source": "WatchYourWatch.eu",
+          "price": "67.32 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:6462384401793809157,gpcid:16176479635642358830,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Silver Men Watches",
+          "source": "i-watch",
+          "price": "79.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:2763147162940538503,gpcid:5158136578945517999,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Herren Hose Antibes",
+          "source": "eBay - markenstore.deutschland",
+          "price": "59.88 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:17143281933743667657,gpcid:2771608293730695560,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Montre",
+          "source": "Ormoda.com",
+          "price": "84.54 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:12894845680033041858,gpcid:7694513265873500869,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin CMA.0008",
+          "source": "WatchYourWatch.eu",
+          "price": "98.64 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:7243190524759521187,gpcid:9390056117934733863,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Women Pierre Cardin Watches",
+          "source": "i-watch",
+          "price": "43.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:13545653678412829775,gpcid:2148556851390724119,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin P.C. 8930",
+          "source": "OtticaSm.com",
+          "price": "84.54 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:11731582748821317405,gpcid:1881174001139814925,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Mens Regular Fit Slim Chino Trousers W40 L31 Brown",
+          "source": "eBay - messina-hembry",
+          "price": "7.04 CHF"
+        },
+        {
+          "title": "Pierre Cardin Gold Women Watches",
+          "source": "i-watch",
+          "price": "86.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:7116100677161490844,gpcid:9153355613269648083,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Mens Quartz Stainless Steel Silver Tone Watch Pc2433ww",
+          "source": "eBay",
+          "price": "102.10 CHF"
+        },
+        {
+          "title": "Pierre Cardin MOD. CPI-2508",
+          "source": "Designer Shades Direct",
+          "price": "118.60 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:16441723074004335029,gpcid:11689547290303449241,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin P.C. 8517",
+          "source": "OtticaSm.com",
+          "price": "67.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:4557605775297342995,gpcid:1190401837671733937,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Montre MOD. cpi.2003",
+          "source": "Ormoda.com",
+          "price": "66.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:7853210675443084989,gpcid:5066239352809264827,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Mens Straight Chino Trousers W36 L32 Blue Cotton | Vintage Clothing",
+          "source": "Messina Hembry",
+          "price": "16.68 CHF"
+        },
+        {
+          "title": "Pierre Cardin Dress Shirt White Long Sleeve Size-m 32/33 (i7",
+          "source": "eBay",
+          "price": "12.87 CHF"
+        },
+        {
+          "title": "Pierre Cardin Femmes P.C. 8553/S Lunettes de soleil 56mm",
+          "source": "QuiVedo",
+          "price": "84.54 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:17936891185331988519,gpcid:5198856584287599996,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Bonne Stride cbn.3023 Mens Watch",
+          "source": "i-watch",
+          "price": "65.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:11196725012468995618,gpcid:17882223006593808475,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin P.C. 8530",
+          "source": "OtticaSm.com",
+          "price": "60.38 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:17258113365410766870,gpcid:17242056012711108085,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Montre Pigalle Plissée cpi.2000",
+          "source": "Ormoda.com",
+          "price": "66.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:6819135927278328082,gpcid:17370537594228567678,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin P.C. 8932",
+          "source": "Ottica IT",
+          "price": "76.92 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:10537303864364248921,gpcid:940715106357792830,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "1 Unit Pierre Cardin Havana Eyeglass Frame 53-15-140 177",
+          "source": "eBay",
+          "price": "122.70 CHF"
+        },
+        {
+          "title": "Femme Pierre Cardin P.C. 8534/CS",
+          "source": "OtticaSm.com",
+          "price": "76.73 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:12530152656690109211,gpcid:5823864662730953827,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin P.C. 8533",
+          "source": "QuiVedo",
+          "price": "60.38 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:16064882761397684474,gpcid:3972530329458047538,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin P.C. 8913",
+          "source": "Ирис Оптика онлайн",
+          "price": "65.96 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:8802645121222194442,gpcid:7130417041488454496,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin P.C. 8433",
+          "source": "eBay - cyberhut",
+          "price": "37.73 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:1989328773875906364,gpcid:14218242760843656181,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin Montre MOD. ccm.0505",
+          "source": "WatchYourWatch.eu",
+          "price": "75.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:9431359283140917400,gpcid:10945267232892376862,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin P.C. 8557",
+          "source": "QuiVedo",
+          "price": "62.24 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:2660645187758491888,gpcid:5119661705549689887,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin P.C. 8934",
+          "source": "Ottica IT",
+          "price": "84.54 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:1174433588775741666,gpcid:9384917232389094726,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "2 Units Pierre Cardin Pc 8433 Kge Havana Eyeglasses Rx 53-15-140 Mm",
+          "source": "eBay",
+          "price": "128.70 CHF"
+        },
+        {
+          "title": "Pierre Cardin P.C. 8827",
+          "source": "Ottica IT",
+          "price": "84.54 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:7330330075227192708,gpcid:3349610509041770814,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pierre Cardin P.C. 8434",
+          "source": "eBay",
+          "price": "122.70 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Calais+503&prds=localAnnotatedOfferId:1,catalogid:8166927793530515157,gpcid:9199481985329742509,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "d5cdbb548c72e64a4861913e": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Pantalon chino homme de la gamme Calais, alors que le produit recherché est un tapis.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Manteau pour homme, sans rapport avec un tapis.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Manteau pour homme, sans rapport avec un tapis.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Pantalon chino de la gamme Colmar, pas un tapis.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Blouson bomber pour homme, pas un tapis.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Jean de la gamme Lyon, pas un tapis.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Manteau pour homme, pas un tapis.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "0a41134a456bf483b238bf73": {
+    "resume": "shopping : Pierre Cardin Chalet 703",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Msa Advantage 1000 Part 817588 Gas Mask Canisters - Expiration 10/06 -",
+          "source": "eBay",
+          "price": "11.98 CHF"
+        },
+        {
+          "title": "Vintage gold button with a moon face, metal on a shank, SET for Coats, Jackets, Dresses (23mm)",
+          "source": "Etsy - TextileLibrary",
+          "price": "6.05 CHF"
+        },
+        {
+          "title": "Wholesale Seashell Pillow Chopstick Rest 100 pcs",
+          "source": "tonkinhandicraft.co",
+          "price": "274.70 CHF"
+        },
+        {
+          "title": "Gem Micromatic Razor Blades Small Box Of 5 Count-new Old Stock",
+          "source": "eBay - e-poriumltdsales",
+          "price": "8.54 CHF"
+        },
+        {
+          "title": "Mercedes A-Class W176 Bumper Spoiler Front (AMG) | GKL 342585",
+          "source": "Alman Parça Deposu",
+          "price": "46.04 CHF"
+        },
+        {
+          "title": "Rolex 18kt TT Gold Large Ring Size 67 (On Order)",
+          "source": "Ray's Jewellery",
+          "price": "1'673.00 CHF"
+        },
+        {
+          "title": "Rms Titanic \"on Board\" Stationery, Fold To Make 4 Writing Pages- 5",
+          "source": "eBay",
+          "price": "7.62 CHF"
+        },
+        {
+          "title": "Carburetor Fit For Toro 6.5 6.75 7.0 7.25 Hp 190cc Bs 22\" Recycle",
+          "source": "eBay",
+          "price": "6.93 CHF"
+        },
+        {
+          "title": "Miami Marlins Genuine Merchandise Mlb Team Tx3 Cool Polo Shirt Men's",
+          "source": "eBay - chairman32",
+          "price": "18.23 CHF"
+        },
+        {
+          "title": "$47 Calvin Klein Underwear Men Blue Nb1360 Microfiber Boxer Brief",
+          "source": "eBay - truehabit",
+          "price": "3.60 CHF"
+        },
+        {
+          "title": "Mattel, Barbie, Doll, Bent Arms, Short Blue Dress, Big Earrings, Blonde Hair, Vintage, Collectible, ~ 240106-WH 672",
+          "source": "Etsy - ThePinkRoom",
+          "price": "11.73 CHF"
+        },
+        {
+          "title": "BMW X5 F15 N47 Air Filter | MOTOCAR 4300 144",
+          "source": "Alman Parça Deposu",
+          "price": "33.51 CHF"
+        },
+        {
+          "title": "Fashionable PVC raincoat blue crystal clear - in stock M",
+          "source": "Plastikwäsche zum Verlieben",
+          "price": "27.84 CHF"
+        },
+        {
+          "title": "Square Plastic End Caps For Tubing Blanking Plugs Inserts Furniture",
+          "source": "eBay - superiorsell2014",
+          "price": "3.74 CHF"
+        },
+        {
+          "title": "1:6 Scale Dragon Action Figure Military Suspenders Belts Kits",
+          "source": "eBay - giftofangel",
+          "price": "1.71 CHF"
+        },
+        {
+          "title": "300AFS Replacement Filter | Fits AFS300 Housing ALMiG",
+          "source": "Ultramax Systems",
+          "price": "128.44 CHF"
+        },
+        {
+          "title": "Soosootoys Hero Lawyer 1/6 Scale Toys Sst013 Hot Collectible 12′′",
+          "source": "eBay - amoonqin",
+          "price": "429.21 CHF"
+        },
+        {
+          "title": "BMW 6 Series F13 Coupe Control Arm Upper Right | AYD 94-10170",
+          "source": "Alman Parça Deposu",
+          "price": "47.00 CHF"
+        },
+        {
+          "title": "navy mens tie with ice cream quirky design by Frederick Thomas",
+          "source": "Etsy - FrederickThomas",
+          "price": "28.85 CHF"
+        },
+        {
+          "title": "Brodie Countryfare Ancient Tartan Button Closure Tartan Tote Bag | Scottish Kilt",
+          "source": "Scottish Kilt",
+          "price": "41.21 CHF"
+        },
+        {
+          "title": "BioPoly Stone Fairfield Inn & Suites Key Card",
+          "source": "RFIDCard.com",
+          "price": "81.55 CHF"
+        },
+        {
+          "title": "Motor City Metal Jackets Nahl Blue Practice Hockey Jersey Size Men's",
+          "source": "eBay - chairman32",
+          "price": "17.16 CHF"
+        },
+        {
+          "title": "NFC Card NXP NTAG 215 NFC Type 2",
+          "source": "RFIDCard.com",
+          "price": "45.50 CHF"
+        },
+        {
+          "title": "NXP MIFARE Classic EV1 1K (S50) RFID Card ISO14443-A CR80",
+          "source": "RFIDCard.com",
+          "price": "506.48 CHF"
+        },
+        {
+          "title": "In Stock Pokemon Chinese All Eevee Card Sleeve Set Sealed From 2024",
+          "source": "eBay",
+          "price": "21.46 CHF"
+        },
+        {
+          "title": "1990-s Washington Proof Quarter, Graded Pf70uc By Ngc Registry Quality",
+          "source": "eBay",
+          "price": "34.54 CHF"
+        },
+        {
+          "title": "Old Stock Vintage Adjustable 18\" Cello End Pins - Make An Offer",
+          "source": "eBay",
+          "price": "32.62 CHF"
+        },
+        {
+          "title": "Customized products",
+          "source": "Dyisland",
+          "price": "806.93 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Pierre+Cardin+Chalet+703&prds=localAnnotatedOfferId:1,catalogid:4426178485482953568,gpcid:4047043683075981616,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Toyota Altezza SXE10 Lexus IS300 IS200 Front Bumper Fog Lamps Left Right | Genuine OEM | LED | Warm White | Chrome | HB4 (9006) | Clear",
+          "source": "eBay - jamazon77",
+          "price": "165.60 CHF"
+        },
+        {
+          "title": "PAL 【Lui's】 Sheer Velour Bustier Set Pullover",
+          "source": "fas-bee.com",
+          "price": "86.70 CHF"
+        },
+        {
+          "title": "Card - Happy Easter 9",
+          "source": "Buntfleck",
+          "price": "6.00 CHF"
+        },
+        {
+          "title": "9060255 Replacement Filter | Fits FHO-460A-PRE Housing Pneutech",
+          "source": "Ultramax Systems",
+          "price": "307.35 CHF"
+        },
+        {
+          "title": "Angry Bird - Red Angry Bird Ceramic Children's Bowl & Plate Set, Rovio",
+          "source": "eBay - 1uniqueboutique",
+          "price": "25.71 CHF"
+        },
+        {
+          "title": "In Stock Newage Na H53z Michael Omega Transforms Battle Damaged",
+          "source": "eBay",
+          "price": "200.66 CHF"
+        },
+        {
+          "title": "Smith Weathered Tartan Wallet | Scottish Kilt",
+          "source": "Scottish Kilt",
+          "price": "46.36 CHF"
+        },
+        {
+          "title": "In Stock Pokémon 2025 Chinese Exclusive Original Partner Display Gift",
+          "source": "eBay",
+          "price": "54.43 CHF"
+        },
+        {
+          "title": "Personalized Bamboo Straw Set of 200 pcs",
+          "source": "tonkinhandicraft.co",
+          "price": "309.04 CHF"
+        },
+        {
+          "title": "Vero Beach Florida Tropical Paradise Travel Poster Roger Broders Art",
+          "source": "eBay - ricodog45",
+          "price": "30.47 CHF"
+        },
+        {
+          "title": "Down Jacket Repair Patch Kit - Mountain Range - 3 Patches per Kit",
+          "source": "Down Jacket Repair UK",
+          "price": "12.74 CHF"
+        },
+        {
+          "title": "Evinrude 5012363 Fuel Water Separator Filter (1 Filter) Supersedes",
+          "source": "eBay",
+          "price": "23.09 CHF"
+        }
+      ]
+    }
+  }
+}

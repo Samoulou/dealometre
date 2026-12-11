@@ -1,0 +1,327 @@
+{
+  "9f71e429d6a61fc0ac6078aa": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Liliflo\", \"produits\": [{\"id\": \"172115\", \"requete\": \"Liliflo Giorgia acier\", \"description\": \"Liliflo Giorgia boucles d'oreilles acier inoxydable\", \"bonus\": null}, {\"id\": \"172116\", \"requete\": \"Liliflo Giorgia acier doré\", \"description\": \"Liliflo Giorgia boucles d'oreilles acier doré\", \"bonus\": null}, {\"id\": \"172117\", \"requete\": \"Liliflo Giorgia acier rosé\", \"description\": \"Liliflo Giorgia boucles d'oreilles acier rosé\", \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "d9707e06f8aad8d7e6dbd4ea": {
+    "resume": "shopping : Liliflo Giorgia acier",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Liliflo Bijoux modulables Swiss made Boucles d'oreilles Giorgia",
+          "source": "Liliflo",
+          "price": "160.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+acier&prds=localAnnotatedOfferId:1,catalogid:15499991470071489230,gpcid:402540649163784432,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Boucles d'oreilles Giorgia - Lapis Lazuli",
+          "source": "Liliflo",
+          "price": "290.00 CHF"
+        },
+        {
+          "title": "Boucles d'oreilles Giorgia - Hématite",
+          "source": "Liliflo",
+          "price": "290.00 CHF"
+        }
+      ]
+    }
+  },
+  "8eac341eda6108808205f0a0": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Giorgia, le titre ne précise pas la matière mais n'indique aucune différence de produit.\"}, {\"index\": 1, \"correspondance\": \"proche\", \"raison\": \"Même modèle Giorgia, mais en version pierre lapis lazuli dont le prix (290 CHF) suggère une matière différente de l'acier inoxydable.\"}, {\"index\": 2, \"correspondance\": \"proche\", \"raison\": \"Même modèle Giorgia, mais en version hématite à 290 CHF, ce qui laisse penser à une matière différente de l'acier inoxydable.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "85916ec971c334b5f774e5de": {
+    "resume": "shopping : Liliflo Giorgia acier doré",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Liliflo Bijoux modulables Swiss made Boucles d'oreilles Giorgia",
+          "source": "Liliflo",
+          "price": "160.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+acier+dor%C3%A9&prds=localAnnotatedOfferId:1,catalogid:15499991470071489230,gpcid:402540649163784432,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "dd3a6a85e0170c6f2d4d1ff7": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même marque (Liliflo) et même modèle (Giorgia boucles d'oreilles) ; le titre ne précise pas l'acier doré, mais il nomme bien le même modèle, ce qui suffit pour « meme ».\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "c624b49acfb89682d16f7478": {
+    "resume": "shopping : Liliflo Giorgia acier rosé",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Kiepenkerl Tournesol Gummy Bear",
+          "source": "OBI.ch",
+          "price": "3.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:6960952054074280155,gpcid:11458467802707853368,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lot Coreopsis Grandiflora Presto",
+          "source": "Amazon.fr - Seller",
+          "price": "13.93 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:11871760346552317570,gpcid:543703574158597858,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Zollinger Bio Graines",
+          "source": "galaxus.ch",
+          "price": "5.45 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:101175906145367595,gpcid:12276980437121275274,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Set de culture 7 fleurs comestibles",
+          "source": "Amazon.fr - Seller",
+          "price": "22.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:6033383588018520796,gpcid:15373898047461643208,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Plant in a Box",
+          "source": "Amazon.fr - Seller",
+          "price": "13.93 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:16425673307076753944,gpcid:10840727033586834218,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Graines de Mauve Royale",
+          "source": "Amazon.fr - Seller",
+          "price": "3.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:7228877950075260434,gpcid:15250006486238010502,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Maelsa FLEURS ANNUELLES EN MELANGE SAUVAGES - annuelles et vivaces sachet de 2 grammes semences",
+          "source": "Amazon.fr - Seller",
+          "price": "4.63 CHF"
+        },
+        {
+          "title": "Graines de fleurs champêtres Papillons",
+          "source": "Maison Empereur",
+          "price": "3.09 CHF"
+        },
+        {
+          "title": "Graines de fleurs Hosta Coleus Plantas pour un beau jardin rouge paquet de 100 graines",
+          "source": "Amazon.fr - Seller",
+          "price": "13.93 CHF"
+        },
+        {
+          "title": "Select Romantic Feeling",
+          "source": "galaxus.ch",
+          "price": "6.55 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:9369653365876779152,gpcid:4348581580223537524,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "FloraSelf Nepeta 'Walker's Low",
+          "source": "Amazon.fr - Seller",
+          "price": "13.93 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:3457241157533235697,gpcid:425467385653525967,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kiepenkerl Semences de marguerite en mélange Mille beautés 100 plantes",
+          "source": "galaxus.ch",
+          "price": "3.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:472790200322555007,gpcid:5951510951108359827,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bulbes Allium Giganteum Rustique 5 Bulbes de Fleurs DUTCH BULBS EXCLUSIVE PLANTS FROM HOLLAND",
+          "source": "Amazon.fr - Seller",
+          "price": "17.60 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:3411287470386498177,gpcid:4133645173018484934,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Achillea Millefolium Aromatiques l Enveloppe Semences 5 Pièces Super Solde. l'ortolano. Graines et bulbes. 8006127001694",
+          "source": "Amazon.fr - Seller",
+          "price": "5.56 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:14839128047721935683,gpcid:15237014104306635448,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rose trémière 'rosea ' le sachet de 70 Graines",
+          "source": "Promesse de fleurs Suisse FR",
+          "price": "3.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:7266106339697340825,gpcid:4684990883724697209,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Herbe à Maggi livèche FloraSelf graines fixées semences de fines herbes",
+          "source": "hornbach.ch",
+          "price": "2.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:16896225807177225971,gpcid:18243496770656349700,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lot de 100 graines de Fleurs sauvages en mélange - annuelles et vivaces - 7370",
+          "source": "Amazon.fr - Seller",
+          "price": "3.70 CHF"
+        },
+        {
+          "title": "Lot Tillandsia Plantes aériennes",
+          "source": "Amazon.fr - Seller",
+          "price": "14.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:6513222605374981158,gpcid:2546012166452513694,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mélange de fleurs sauvages Prairies Humides pour m?",
+          "source": "Promesse de fleurs Suisse FR",
+          "price": "32.05 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:17896305207964852887,gpcid:12362344449380120800,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cultivea Mini Kit Prêt à Pousser Fleurs Comestibles",
+          "source": "Amazon.fr - Seller",
+          "price": "16.68 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:17328599678723500962,gpcid:1584548603267265088,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Resetea Kit de culture de Fleurs mellifères – Sauvons les abeilles",
+          "source": "Amazon.fr",
+          "price": "9.39 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:12584457847228190382,gpcid:2047431741220455722,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Samen Mauser Mélange de laitues coupées Mesclun",
+          "source": "galaxus.ch",
+          "price": "7.15 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:10152611541717001413,gpcid:3885864522075795914,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Graines De Fleurs De Bougainvilliers Fraîches À Planter, Couleurs Mélangées Paquet De 100 Graines",
+          "source": "Amazon.fr - Seller",
+          "price": "13.93 CHF"
+        },
+        {
+          "title": "MAELSA GRAINES EN SACHET POUR POTAGER ET JARDIN - FLEURS - SEMENCES DE FLEURS DIVERS VARIETES AU CHOIX (FLEURS ANNUELLE EN MELANGE)",
+          "source": "Amazon.fr - Seller",
+          "price": "4.63 CHF"
+        },
+        {
+          "title": "Kiepenkerl Toit Végétal & Pelouses Sèches",
+          "source": "saemereien.ch",
+          "price": "4.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:7756069367166786671,gpcid:13670890078389983233,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Piment Carolina Reaper 10 graines",
+          "source": "Amazon.fr - Seller",
+          "price": "5.57 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:9827527615346510296,gpcid:10884905267617078562,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Narcisse Poetic Actaea",
+          "source": "galaxus.ch",
+          "price": "23.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:6844021934066155821,gpcid:6929803829974661389,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Zollinger Bio Graines",
+          "source": "galaxus.ch",
+          "price": "5.45 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:17037242878814118540,gpcid:10849414973828970861,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bougainvillier mini thaï plante fleurie",
+          "source": "Amazon.fr - Seller",
+          "price": "55.69 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:12000170587448591973,gpcid:17315842702747394760,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "ARBORIX Aspérule Blue Surprise",
+          "source": "Amazon.fr - Seller",
+          "price": "5.47 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:17524411820623593357,gpcid:1615437138931127855,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Wisteria floribunda 'rosea' Glycine rose",
+          "source": "Amazon.fr - Seller",
+          "price": "22.29 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:11789291098073522331,gpcid:2837332677034068533,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Naturkraftwerk Assortiment de Graines de Fleurs \"Happy Flowers",
+          "source": "galaxus.ch",
+          "price": "17.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:15944786973724143657,gpcid:4811780161708581614,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Westringia fruticosa plante fleurie",
+          "source": "Amazon.fr - Seller",
+          "price": "60.34 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:15658777052135810079,gpcid:4893791708011573680,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "GardenersDream Anthurium Plante Tropicale Rose À Offrir",
+          "source": "Amazon.fr - Seller",
+          "price": "21.32 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:200552187022475084,gpcid:14417514619310104229,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Samen Mauser Blumenkohl Grando",
+          "source": "galaxus.ch",
+          "price": "7.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:2307792151340005153,gpcid:10697092343740722592,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Select Œillet de poète",
+          "source": "galaxus.ch",
+          "price": "4.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:10445779927501121293,gpcid:14250723555266647213,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "SELECT Immortelles en mélange 'Rustica",
+          "source": "galaxus.ch",
+          "price": "5.05 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:8579142987805945252,gpcid:14841403065907697740,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kiepenkerl mélange de Fleurs \"Campagne Américaine",
+          "source": "bloomling.ch",
+          "price": "2.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:4595142867066311566,gpcid:1109329975868274735,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Feel Green Ecocube Étoile de Noël",
+          "source": "galaxus.ch",
+          "price": "14.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:12748225915332939111,gpcid:14903386592523151218,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Wisteria floribunda 'alba' Glycine Blanche",
+          "source": "Amazon.fr - Seller",
+          "price": "22.29 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=acier+ros%C3%A9+Liliflo+Giorgia&prds=localAnnotatedOfferId:1,catalogid:9491742238253554590,gpcid:2524357547786282697,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "a89b8c60e974f00d6e67dbfa": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Graines de tournesol, pas des boucles d'oreilles.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Graines bio, pas des boucles d'oreilles.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Produit de graines ou de fleurs, sans rapport avec des bijoux.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Semences de marguerite, sans rapport avec des boucles d'oreilles.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Graines de rose trémière, sans rapport avec des bijoux.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Graines d'herbe aromatique, sans rapport avec des bijoux.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Mélange de graines de fleurs sauvages, sans rapport avec des bijoux.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Mélange de graines de laitues, sans rapport avec des bijoux.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Mélange de graines pour toit végétal, sans rapport avec des bijoux.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Bulbe ou plante de narcisse, sans rapport avec des bijoux.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Assortiment de graines de fleurs, sans rapport avec des bijoux.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Graines de chou-fleur, sans rapport avec des bijoux.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Graines d'œillet, sans rapport avec des bijoux.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Mélange de graines d'immortelles, sans rapport avec des bijoux.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Mélange de graines de fleurs, sans rapport avec des bijoux.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"Écocube de graines pour étoile de Noël, sans rapport avec des bijoux.\"}]}"
+          }
+        }
+      ]
+    }
+  }
+}

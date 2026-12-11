@@ -1,0 +1,247 @@
+{
+  "8a1efc617c9e7c43cebc4c78": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"POC\", \"produits\": [{\"id\": \"167506\", \"requete\": \"POC Spine VPD Air\", \"description\": \"POC Spine VPD Air Vest homme\", \"bonus\": null}, {\"id\": \"167507\", \"requete\": \"POC Spine VPD Air\", \"description\": \"POC Spine VPD Air Vest femme\", \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "0d99623e49403777e2b93033": {
+    "resume": "shopping : POC Spine VPD Air",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Alpinestars Nucleon KR-Cell",
+          "source": "Motorcycle Soul",
+          "price": "100.29 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:8987882949817369291,gpcid:16543894617031559920,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Alpinestars A-Motion Plasma Gilet de protection",
+          "source": "kunstform BMX Shop",
+          "price": "141.16 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:16230407784516931226,gpcid:18157040526727774370,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Alpinestars Nucleon KR-2",
+          "source": "Motorcycle Soul",
+          "price": "133.73 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:16905900613195758288,gpcid:8287929421220886082,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "ION ARCON HD dorsale VTT",
+          "source": "Alltricks",
+          "price": "117.04 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:297297849653568839,gpcid:5384189034314094937,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "IXS Protection Dorsale Honeycomb L2 Noir S",
+          "source": "motoblouz.com",
+          "price": "33.40 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:11870510057717387960,gpcid:9272740354736607843,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Dorsale Alpinestars Nucleon KR-CELLi",
+          "source": "Motorcycle Soul",
+          "price": "50.13 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:17687541929179692986,gpcid:15146045227396665647,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Held Viper Air Protection dorsale",
+          "source": "motoblouz.com",
+          "price": "37.11 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:18159422512690931562,gpcid:4141432282370693171,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "SteelSpine – La Coque Dorsale Moto Qui Protège Quand Ça Compte Vraiment, L",
+          "source": "Le Pratique du Motard",
+          "price": "64.93 CHF"
+        },
+        {
+          "title": "Veste de Moto Respirant Homme ou Femme Armure avec Protection Dorsale pour Blouson Motard Scooter VTT Enduro (Noir Rouge, L)",
+          "source": "Amazon.fr - Seller",
+          "price": "39.94 CHF"
+        },
+        {
+          "title": "Baymate Unisexe Veste Moto Équipement De Protection De Course Veste avec Protection Dorsale GenouillèRe Respirante Gilet de Moto",
+          "source": "Amazon.fr - Seller",
+          "price": "58.52 CHF"
+        },
+        {
+          "title": "Zandona Protection Dorsale Shield Evo X9",
+          "source": "motoblouz.com",
+          "price": "91.88 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:1715808088524240804,gpcid:7516409634679149499,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leatt Protection dorsale Reaflex stealth",
+          "source": "OutletMoto.eu",
+          "price": "108.69 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:12718714161787820265,gpcid:16973610973265123510,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Zandona Protection Dorsale Shield Evo X9",
+          "source": "motoblouz.com",
+          "price": "91.88 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:1715808088524240804,gpcid:7516409634679149499,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Protection dorsale pour taille",
+          "source": "SPO moto scooter",
+          "price": "17.64 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:1379987451498370307,gpcid:3865779272861487760,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "protection dorsale John Doe Large niveau 1",
+          "source": "Motorcycle Soul",
+          "price": "29.42 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:4245622549918570572,gpcid:7247404461288208465,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leatt ReaFlex Stealth Veste de protection",
+          "source": "Motorcycle Soul",
+          "price": "252.67 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:7398127896638852746,gpcid:11166423368669150793,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Protection dorsale Clover Protection",
+          "source": "Clover Protection",
+          "price": "130.06 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:6565169786959056494,gpcid:13768989019561648297,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Protection dorsale Revit SEE+ ergonomique réglable 3 - Protection dorsale",
+          "source": "Motorcycle Soul",
+          "price": "133.76 CHF"
+        },
+        {
+          "title": "Protection dorsale rxr r2o noir",
+          "source": "Alltricks",
+          "price": "54.81 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:13050175310590001786,gpcid:5813176100908214159,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Protections Moto Certifiées Amovibles Haute Sécurité Unisexe Adulte, (5 Paquet) 1×Protection Dorsale(CE-1) 2×Protection d'épaule (CE-2) et 2×",
+          "source": "Amazon.fr - Seller",
+          "price": "37.15 CHF"
+        },
+        {
+          "title": "Protection dorsale Mitsou pour Deux Roues Mitsou Taille Neuf",
+          "source": "SPO moto scooter",
+          "price": "33.43 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:10596366686315067297,gpcid:506761148855972781,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Protections Moto Certifiées Amovibles Haute Sécurité Unisexe Adulte, (5 Paquet) 1×Protection Dorsale(CE-1) 2×Protection d'épaule (CE-2) et 2×",
+          "source": "Amazon.fr - Seller",
+          "price": "18.57 CHF"
+        },
+        {
+          "title": "Gilet de protection de moto - Gilet de course avec protection dorsale et poitrine - Gilet de protection pour motocross avec protection de la colonne",
+          "source": "Amazon.fr - Seller",
+          "price": "45.51 CHF"
+        },
+        {
+          "title": "Alpinestars Nucleon KR-2",
+          "source": "Motorcycle Soul",
+          "price": "133.73 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:16905900613195758288,gpcid:8287929421220886082,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Protection dorsale Mitsou pour Deux Roues Mitsou Taille Neuf",
+          "source": "SPO moto scooter",
+          "price": "33.43 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:10596366686315067297,gpcid:506761148855972781,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Veste de Moto Respirant Homme ou Femme Armure avec Protection Dorsale pour Blouson Motard Scooter VTT Enduro (Noir, 4XL)",
+          "source": "Amazon.fr - Seller",
+          "price": "39.94 CHF"
+        },
+        {
+          "title": "Baymate Unisexe Veste Moto Équipement De Protection De Course Veste avec Protection Dorsale GenouillèRe Respirante Gilet de Moto",
+          "source": "Amazon.fr - Seller",
+          "price": "55.73 CHF"
+        },
+        {
+          "title": "ACAGALA Gilet d'armure de moto - Protection dorsale - Pour le cyclisme, le patinage, le ski, le motocross",
+          "source": "Amazon.fr - Seller",
+          "price": "57.77 CHF"
+        },
+        {
+          "title": "Alpinestars Nucleon KR-1 Cell",
+          "source": "Motorcycle Soul",
+          "price": "158.82 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:16386336625132736327,gpcid:9289860797287895169,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Dorsale Alpinestars Nucleon KR-CELLi",
+          "source": "Motorcycle Soul",
+          "price": "50.13 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:17687541929179692986,gpcid:15146045227396665647,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Protection dorsale Mitsou pour Deux Roues Mitsou Taille Neuf",
+          "source": "SPO moto scooter",
+          "price": "33.43 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:10596366686315067297,gpcid:506761148855972781,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Dainese Pro-Armor G2 2.0",
+          "source": "Motoshopping.com",
+          "price": "78.96 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:10986340766340990274,gpcid:9944437526595436656,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Spidi Warrior, Protection dorsale femme , taille: XS",
+          "source": "Motorcycle Soul",
+          "price": "123.47 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:7577014435979130697,gpcid:553098458301120090,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Gilet de protection dorsale pour moto avec protection de la colonne vertébrale, avec ceinture de taille réglable, pour course, équitation, ski,",
+          "source": "Amazon.fr - Seller",
+          "price": "34.55 CHF"
+        },
+        {
+          "title": "Alpinestars Nucleon KR-Cell",
+          "source": "motoblouz.com",
+          "price": "100.24 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:17542485628479268140,gpcid:9751220911861720905,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Baymate Unisexe Veste Moto Équipement De Protection De Course Veste avec Protection Dorsale GenouillèRe Respirante Gilet de Moto",
+          "source": "Amazon.fr - Seller",
+          "price": "58.52 CHF"
+        },
+        {
+          "title": "KEMIMOTO Protection Dorsale Moto CE, Support Détachable pour Colonne Vertébrale, Protection Dorsale Respirante avec Coussinets ESA pour Adultes",
+          "source": "Amazon.fr - Seller",
+          "price": "65.02 CHF"
+        },
+        {
+          "title": "Riderbag Dorsale Moto CE Niveau 2 – Protection Dorsale",
+          "source": "Riderbag Reflective Bike Backpacks",
+          "price": "43.59 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:16784880698348894351,gpcid:301568575262786653,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Protection dorsale pour taille",
+          "source": "SPO moto scooter",
+          "price": "17.64 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Spine+VPD+Air&prds=localAnnotatedOfferId:1,catalogid:1379987451498370307,gpcid:3865779272861487760,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Protection dorsale moto taille universelle homme femme gilet de protection pour moto, ski, snowboard",
+          "source": "Amazon.fr - Seller",
+          "price": "38.08 CHF"
+        }
+      ]
+    }
+  }
+}

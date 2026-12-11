@@ -1,0 +1,526 @@
+{
+  "06c54f720392eb398d4e8fb8": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"POC\", \"produits\": [{\"id\": \"167504\", \"requete\": \"POC Obex MIPS\", \"description\": \"Casque de ski POC Obex MIPS\", \"bonus\": null}, {\"id\": \"167505\", \"requete\": \"POC Zonula\", \"description\": \"Masque de ski POC Zonula\", \"bonus\": \"2e verre Clarity Intense Cloudy Coral\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "f1ac4b0ec602fb1bb85ab7c5": {
+    "resume": "shopping : POC Obex MIPS",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Casque de ski POC Obex MIPS",
+          "source": "POC",
+          "price": "249.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:1487559854892087512,gpcid:968075247774833425,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Casque de ski POC Obex MIPS",
+          "source": "xspo ch",
+          "price": "167.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:1487559854892087512,gpcid:968075247774833425,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Casque de ski Obex Contour Communication By JBL",
+          "source": "POC",
+          "price": "409.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:8494069536249313008,gpcid:6535595224926220167,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Obex WF MIPS Casque",
+          "source": "QuiVedo",
+          "price": "146.39 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:18346568311284017077,gpcid:9408354363903551893,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Obex WF MIPS Casque",
+          "source": "helme-und-brillen.ch",
+          "price": "210.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:18346568311284017077,gpcid:9408354363903551893,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Casque de ski POC Obex MIPS",
+          "source": "Transa.ch",
+          "price": "189.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:1487559854892087512,gpcid:968075247774833425,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc - Pack Helm Obex Bc Mips Uranium Black Matt - XL-XXL + Opsin - Helm",
+          "source": "glisshop.de",
+          "price": "358.36 CHF"
+        },
+        {
+          "title": "Poc Obex WF MIPS Casque",
+          "source": "POC",
+          "price": "249.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:18346568311284017077,gpcid:9408354363903551893,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Casque de ski POC Obex MIPS",
+          "source": "Simple Bike Store",
+          "price": "161.31 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:1487559854892087512,gpcid:968075247774833425,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Obex WF MIPS Casque",
+          "source": "POC",
+          "price": "249.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:18346568311284017077,gpcid:9408354363903551893,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Casque de ski POC Obex MIPS",
+          "source": "Snowcountry.eu",
+          "price": "131.27 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:1487559854892087512,gpcid:968075247774833425,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Obex WF MIPS Casque",
+          "source": "Ottica IT",
+          "price": "146.39 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:18346568311284017077,gpcid:9408354363903551893,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Obex Mips Uranium Black Matt",
+          "source": "Pipeline Sports Solothurn & Biel-Bienne",
+          "price": "249.90 CHF"
+        },
+        {
+          "title": "Casque POC Obex BC Mips",
+          "source": "Warehouse One - Sports & Style",
+          "price": "250.86 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:12935264008780384381,gpcid:11018120875405846250,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Casque POC Obex BC Mips",
+          "source": "Glisshop",
+          "price": "366.94 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:12935264008780384381,gpcid:11018120875405846250,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Casque de ski Obex Contour Communication By JBL",
+          "source": "xspo ch",
+          "price": "278.79 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:8494069536249313008,gpcid:6535595224926220167,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Casque POC Obex BC Mips",
+          "source": "Warehouse One - Sports & Style",
+          "price": "250.86 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:12935264008780384381,gpcid:11018120875405846250,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Casque Obex Visor",
+          "source": "Simple Bike Store",
+          "price": "215.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:14450410033884219168,gpcid:562105456502415669,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Casque de ski Obex Contour Communication By JBL",
+          "source": "xspo ch",
+          "price": "278.79 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:8494069536249313008,gpcid:6535595224926220167,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Casque de ski Obex Contour Communication By JBL",
+          "source": "Ottica IT",
+          "price": "243.98 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:8494069536249313008,gpcid:6535595224926220167,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Casque de ski Obex Connect",
+          "source": "xspo ch",
+          "price": "436.79 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:66359352925445937,gpcid:10192887290201242817,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Casque POC Obex Pure",
+          "source": "Ottica IT",
+          "price": "104.56 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:14318175530002764689,gpcid:15809870242554548200,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Casque POC Obex BC Mips",
+          "source": "xspo ch",
+          "price": "167.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:12935264008780384381,gpcid:11018120875405846250,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc - Obex Mips Uranium Black Matt + Skibrillen - Helm",
+          "source": "glisshop.de",
+          "price": "265.26 CHF"
+        },
+        {
+          "title": "Casque POC Obex Pure",
+          "source": "QuiVedo",
+          "price": "104.56 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:14318175530002764689,gpcid:15809870242554548200,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Casque POC Obex BC Mips",
+          "source": "Glisshop",
+          "price": "250.86 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:12935264008780384381,gpcid:11018120875405846250,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Casque de ski Obex Connect",
+          "source": "POC",
+          "price": "629.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:66359352925445937,gpcid:10192887290201242817,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Casque Obex Visor",
+          "source": "Sport Conrad",
+          "price": "234.17 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:14450410033884219168,gpcid:562105456502415669,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Casque Obex Visor",
+          "source": "Sport Conrad",
+          "price": "234.17 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:14450410033884219168,gpcid:562105456502415669,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Obex Contour Casque",
+          "source": "POC",
+          "price": "199.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:14133559206598836088,gpcid:14090534575640446980,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Casque Obex Visor",
+          "source": "Botëghes Lagazoi DE",
+          "price": "259.32 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:14450410033884219168,gpcid:562105456502415669,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Obex Visor Ski Helmet 10119",
+          "source": "Motusport",
+          "price": "195.18 CHF"
+        },
+        {
+          "title": "POC Casque de ski Obex Connect",
+          "source": "Outside Sports NZ",
+          "price": "362.65 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:66359352925445937,gpcid:10192887290201242817,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Casque Obex BC MIPS Hedvig Wessel Ed",
+          "source": "Snowcountry.eu",
+          "price": "155.54 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:18056252627157802678,gpcid:6100495975078068094,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Obex Bc Mips Ski Helmet 10114",
+          "source": "Motusport",
+          "price": "188.21 CHF"
+        },
+        {
+          "title": "Poc Casque Obex Visor",
+          "source": "xspo ch",
+          "price": "223.02 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:14450410033884219168,gpcid:562105456502415669,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Casque de ski Obex Connect",
+          "source": "POC",
+          "price": "629.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:66359352925445937,gpcid:10192887290201242817,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poc Casque de ski POCito Obex MIPS",
+          "source": "The Epic Shop.ch",
+          "price": "149.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:4398860020796108419,gpcid:13974311085985415575,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Casque POC Obex Pure",
+          "source": "POC",
+          "price": "179.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:14318175530002764689,gpcid:15809870242554548200,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "POC Casque Obex BC MIPS Hedvig Wessel Ed",
+          "source": "Snowcountry.fr",
+          "price": "155.54 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+MIPS+Obex&prds=localAnnotatedOfferId:1,catalogid:18056252627157802678,gpcid:6100495975078068094,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "e8d1515c4ecf1c0267bdc0ac": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même produit : Casque de ski POC Obex MIPS, même modèle et même version MIPS.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même produit : Casque de ski POC Obex MIPS chez un autre marchand.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Variante Obex Contour avec communication JBL, qui est un autre modèle.\"}, {\"index\": 3, \"correspondance\": \"meme\", \"raison\": \"Obex WF MIPS : version à calotte plus large du même modèle, la largeur pouvant différer.\"}, {\"index\": 4, \"correspondance\": \"meme\", \"raison\": \"Même produit : Casque de ski POC Obex MIPS chez Transa.\"}, {\"index\": 5, \"correspondance\": \"meme\", \"raison\": \"Obex WF MIPS : version wide fit du même modèle, la largeur pouvant différer.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Variante Obex Contour Communication By JBL, avec système audio intégré, donc un autre modèle.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Variante Obex Connect avec communication intégrée, qui est un autre modèle.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Obex BC MIPS désigne la version communication/Bluetooth, qui n'est pas le même modèle.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Variante Obex Connect avec communication intégrée, qui est un autre modèle.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Obex Contour est un autre modèle, sans mention du MIPS.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Obex Visor est une variante avec visière, qui est un autre modèle.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"POCito Obex MIPS est la version enfant, qui est un autre produit.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Obex Pure est un autre modèle, sans MIPS.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "a0b653dc2489ff02edce1b0e": {
+    "resume": "shopping : POC Zonula",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Smith Masque de ski Tribute",
+          "source": "galaxus.ch",
+          "price": "45.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:10878752532555065632,gpcid:15313190640312272512,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Head Masque de ski Contex Pro 5K",
+          "source": "Hardloop",
+          "price": "82.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:3632028368791531904,gpcid:548931717397182883,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Head, Masque de ski",
+          "source": "galaxus.ch",
+          "price": "45.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:7837919874530844825,gpcid:10865486633840159970,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Aphex Masque de ski Aphex Xpr",
+          "source": "Decathlon.ch",
+          "price": "131.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:17698942375602887449,gpcid:2437113926992739582,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bollé - Nevada Black Matte Sunrise - Masque de ski",
+          "source": "Hardloop",
+          "price": "79.92 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:2023080575102947874,gpcid:247534445071876901,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Wed'ze Wedze Masque de ski",
+          "source": "Decathlon.ch",
+          "price": "49.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:4369611940505281475,gpcid:4309009381472229348,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Masque de ski POC Vitrea Mid",
+          "source": "Glisshop",
+          "price": "232.15 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:13281186321438526516,gpcid:4045203130507698227,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Aphex Masque de ski",
+          "source": "Decathlon.ch",
+          "price": "98.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:2091574320900980844,gpcid:3389906450300500352,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Aphex Masque de ski Aphex Orion",
+          "source": "Decathlon.ch",
+          "price": "97.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:12475237498417631788,gpcid:3993847377837776735,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Masques de ski et Snowboard OTG Siroko GX Ampezzo",
+          "source": "Siroko Snow",
+          "price": "54.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:18096640181800578578,gpcid:16228520835712819198,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Dragon masque de ski",
+          "source": "Decathlon.ch",
+          "price": "82.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:9857591469121050737,gpcid:7270133386656240359,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Oakley Masque de ski Mont Scape M",
+          "source": "Hardloop",
+          "price": "190.40 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:17997536713606110759,gpcid:15841736433261585960,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Julbo Launcher",
+          "source": "Decathlon.ch",
+          "price": "276.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:4540758880899056096,gpcid:2193846112834265925,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rossignol Masque de ski",
+          "source": "galaxus.ch",
+          "price": "64.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:4028881956110414685,gpcid:2642345254607154755,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Red Bull Spect Rush Lunettes de ski",
+          "source": "Amazon.fr - Seller",
+          "price": "101.26 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:4309882930776472523,gpcid:8220533115083817324,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "DANISH ENDURANCE Masque de Ski Écrans Magnétiques Interchangeables Antibuée Protection UV",
+          "source": "Amazon.fr - Seller",
+          "price": "78.92 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:1194263257147936529,gpcid:1786356450702299089,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bollé Masque de ski Bedrock",
+          "source": "Snowleader.ch",
+          "price": "25.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:9275885430749183683,gpcid:3510859626291217650,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Salomon Masque de ski Aksium 2.0 S",
+          "source": "galaxus.ch",
+          "price": "65.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:10414750869877428295,gpcid:14575915495149328306,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Scott Masque de ski Sphere OTG",
+          "source": "Snowleader.ch",
+          "price": "96.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:11297647926489644278,gpcid:1481433524784713695,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Scott Masque de ski Ambit",
+          "source": "Transa.ch",
+          "price": "111.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:126748878463062160,gpcid:4243312153875075466,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Masque de ski Oakley Target Line L",
+          "source": "galaxus.ch",
+          "price": "100.21 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:12262077666511715256,gpcid:10229111608302790398,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Masque de ski Scott React",
+          "source": "Hardloop",
+          "price": "181.97 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:1356421127148469318,gpcid:9758152075574090559,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cairn Genius Otg",
+          "source": "Hardloop",
+          "price": "44.97 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:2666115469570281510,gpcid:14394231532657153462,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Salomon Masque de ski Rio",
+          "source": "Salomon Suisse",
+          "price": "50.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:780527617735047310,gpcid:4869285967201336245,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Atomic Lunettes de ski Junior Four Jr Xs Flash",
+          "source": "galaxus.ch",
+          "price": "54.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:12543988312941370145,gpcid:6767923683561591529,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bliz Flow Masque de ski",
+          "source": "Decathlon.ch",
+          "price": "136.05 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:12441581692678658175,gpcid:13624407356916356380,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bliz Masque de ski Liner",
+          "source": "Decathlon.ch",
+          "price": "99.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:14563158854352540388,gpcid:5628224990126740581,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Salomon Masque de ski Aksium 2.0",
+          "source": "Salomon Suisse",
+          "price": "80.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:2564483981512488682,gpcid:3596752337899010947,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Oakley Masque de ski Mont Scape L",
+          "source": "Glisshop",
+          "price": "165.26 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:15448321659887584003,gpcid:2889544775391839465,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Head Horizon 2.0 Supershape",
+          "source": "galaxus.ch",
+          "price": "55.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:10430586027620885997,gpcid:10602609561241518720,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Aphex Masque de ski Aphex XPR",
+          "source": "Decathlon.ch",
+          "price": "111.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:8392402376508551195,gpcid:3098049911156901184,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Oakley Masque de ski O Frame 2.0 Pro XL",
+          "source": "Glisshop",
+          "price": "66.79 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:1525125698328890335,gpcid:2565710450062171796,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Head Masque de ski Contex",
+          "source": "Decathlon.ch",
+          "price": "90.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:133239846158608245,gpcid:16062743725528338663,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cairn Masque de ski Focus Otg",
+          "source": "galaxus.ch",
+          "price": "112.82 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:1820296928188156935,gpcid:819868543165826187,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Dragon Masque de ski Dr DX3 L OTG",
+          "source": "Decathlon.ch",
+          "price": "83.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:13830371660328723497,gpcid:12977550772758137587,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Aphex masque de ski",
+          "source": "Decathlon.ch",
+          "price": "49.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:2173086065270357412,gpcid:1238228108736589414,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mascherina da neve con cappuccio unisex Nandn MountainGuard Bianco / Taglia Unica",
+          "source": "Snowshred.com",
+          "price": "38.60 CHF"
+        },
+        {
+          "title": "Aphex Masque de ski",
+          "source": "Decathlon.ch",
+          "price": "99.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:10379833356296532903,gpcid:4328588741028738140,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bollé - Nevada Small Black Matte Volt Pink - Masque de ski",
+          "source": "Hardloop",
+          "price": "98.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:10172269689569580986,gpcid:247534445071876901,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Head Masque de ski Contex Pro 5K",
+          "source": "Factorysportoutlet.ch",
+          "price": "79.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=POC+Zonula&prds=localAnnotatedOfferId:1,catalogid:3632028368791531904,gpcid:548931717397182883,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "f6eaee335362b0e71bdf5355": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Marque Smith, alors que le produit est un POC Zonula.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Marque Head, alors que le produit est un POC Zonula.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Marque Aphex, alors que le produit est un POC Zonula.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Marque Wed'ze, alors que le produit est un POC Zonula.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Marque Aphex, alors que le produit est un POC Zonula.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Marque Aphex (modèle Orion), alors que le produit est un POC Zonula.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Marque Dragon, alors que le produit est un POC Zonula.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Marque Julbo (modèle Launcher), alors que le produit est un POC Zonula.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Marque Rossignol, alors que le produit est un POC Zonula.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Marque Bollé (modèle Bedrock), alors que le produit est un POC Zonula.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Marque Salomon (modèle Aksium 2.0 S), alors que le produit est un POC Zonula.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Marque Scott (modèle Sphere OTG), alors que le produit est un POC Zonula.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Marque Scott (modèle Ambit), alors que le produit est un POC Zonula.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Marque Oakley (modèle Target Line L), alors que le produit est un POC Zonula.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Marque Salomon (modèle Rio), alors que le produit est un POC Zonula.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"Marque Atomic, lunettes junior, alors que le produit est un POC Zonula.\"}, {\"index\": 16, \"correspondance\": \"autre\", \"raison\": \"Marque Bliz (modèle Flow), alors que le produit est un POC Zonula.\"}, {\"index\": 17, \"correspondance\": \"autre\", \"raison\": \"Marque Bliz (modèle Liner), alors que le produit est un POC Zonula.\"}, {\"index\": 18, \"correspondance\": \"autre\", \"raison\": \"Marque Salomon (modèle Aksium 2.0), alors que le produit est un POC Zonula.\"}, {\"index\": 19, \"correspondance\": \"autre\", \"raison\": \"Marque Head (modèle Horizon 2.0 Supershape), alors que le produit est un POC Zonula.\"}]}"
+          }
+        }
+      ]
+    }
+  }
+}
