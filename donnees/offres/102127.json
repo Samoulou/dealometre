@@ -1,0 +1,60 @@
+{
+  "id": "102127",
+  "titre": "À tue-tête! Les nouvelles bières de Julien – Suisse",
+  "univers": "Bière, NoLo & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/102127",
+  "prixMin": 39,
+  "prixMax": 189,
+  "debut": "2026-12-09T12:00:00.000+01:00",
+  "fin": "2026-12-11T12:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "172787",
+      "nom": "Découverte",
+      "prixQoqa": 39,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Recherche de prix impossible pendant le passage : https://google.serper.dev/shopping : HTTP 403"
+        ]
+      }
+    },
+    {
+      "id": "172788",
+      "nom": "Cuvées botaniques ",
+      "prixQoqa": 39,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Recherche de prix impossible pendant le passage : https://google.serper.dev/shopping : HTTP 403"
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Recherche de prix impossible pendant le passage : https://google.serper.dev/shopping : HTTP 403"
+    ]
+  },
+  "releveLe": "2026-12-11T10:35:49.371Z"
+}

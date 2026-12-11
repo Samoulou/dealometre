@@ -1,0 +1,60 @@
+{
+  "id": "97435",
+  "titre": "Quiksilver / Roxy Chemises en velours côtelé",
+  "univers": "Mode",
+  "lien": "https://www.qoqa.ch/fr/offers/97435",
+  "prixMin": 49.9,
+  "prixMax": 49.9,
+  "debut": "2026-12-10T20:00:00.000+01:00",
+  "fin": "2026-12-12T20:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "157404",
+      "nom": "Chemise Smoke Trail Cord – Homme",
+      "prixQoqa": 49.9,
+      "prixBarreQoqa": 69,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Recherche de prix impossible pendant le passage : https://google.serper.dev/shopping : HTTP 403"
+        ]
+      }
+    },
+    {
+      "id": "157405",
+      "nom": "Chemise Let It Go Cord – Femme",
+      "prixQoqa": 49.9,
+      "prixBarreQoqa": 75,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Recherche de prix impossible pendant le passage : https://google.serper.dev/shopping : HTTP 403"
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Recherche de prix impossible pendant le passage : https://google.serper.dev/shopping : HTTP 403"
+    ]
+  },
+  "releveLe": "2026-12-11T10:35:49.371Z"
+}

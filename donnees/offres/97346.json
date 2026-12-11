@@ -1,0 +1,78 @@
+{
+  "id": "97346",
+  "titre": "Groupe Agust Café en grains, moulu moka et dosettes",
+  "univers": "Cuisine",
+  "lien": "https://www.qoqa.ch/fr/offers/97346",
+  "prixMin": 42.9,
+  "prixMax": 129.9,
+  "debut": "2026-12-10T12:00:00.000+01:00",
+  "fin": "2026-12-11T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "159323",
+      "nom": "Café en grains, 5x250g",
+      "prixQoqa": 46.9,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Recherche de prix impossible pendant le passage : https://google.serper.dev/shopping : HTTP 403"
+        ]
+      }
+    },
+    {
+      "id": "159331",
+      "nom": "Café en poudre 8x250g",
+      "prixQoqa": 54.9,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Recherche de prix impossible pendant le passage : https://google.serper.dev/shopping : HTTP 403"
+        ]
+      }
+    },
+    {
+      "id": "164727",
+      "nom": "Les Intenses en grains",
+      "prixQoqa": 66.9,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Recherche de prix impossible pendant le passage : https://google.serper.dev/shopping : HTTP 403"
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 9,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Recherche de prix impossible pendant le passage : https://google.serper.dev/shopping : HTTP 403"
+    ]
+  },
+  "releveLe": "2026-12-11T10:35:49.371Z"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "102104",
+  "titre": "Weingut Obrecht - Graubünden Grands Pinot Noirs : Monolith & Trocla Nera",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/102104",
+  "prixMin": 92,
+  "prixMax": 720,
+  "debut": "2026-12-10T12:00:00.000+01:00",
+  "fin": "2026-12-12T12:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "172481",
+      "nom": "Trocla Nera 2024 75cl",
+      "prixQoqa": 96,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Recherche de prix impossible pendant le passage : https://google.serper.dev/shopping : HTTP 403"
+        ]
+      }
+    },
+    {
+      "id": "172482",
+      "nom": "Monolith 2024 75cl",
+      "prixQoqa": 120,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Recherche de prix impossible pendant le passage : https://google.serper.dev/shopping : HTTP 403"
+        ]
+      }
+    },
+    {
+      "id": "172484",
+      "nom": " Monolith 2024 150cl",
+      "prixQoqa": 120,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Recherche de prix impossible pendant le passage : https://google.serper.dev/shopping : HTTP 403"
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 1,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Recherche de prix impossible pendant le passage : https://google.serper.dev/shopping : HTTP 403"
+    ]
+  },
+  "releveLe": "2026-12-11T10:35:49.371Z"
+}
