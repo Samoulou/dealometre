@@ -14,10 +14,21 @@
       "nom": "Fleurs à semer",
       "prixQoqa": 19.9,
       "prixBarreQoqa": null,
-      "requete": "Diaïwaïe fleurs des champs",
+      "variante": "J'irai où tu iras",
+      "requete": "Diaïwaïe fleurs à semer",
       "bonus": null,
       "preuves": [],
-      "ecartes": 40,
+      "ecartes": 43,
+      "composants": [
+        {
+          "description": "Kit à semer Diaïwaïe fleurs des champs, boîte métal illustrée, 2 pastilles de terre compactée, sachet de graines, notice",
+          "quantite": 1,
+          "unite": "boîte",
+          "requete": "Diaïwaïe fleurs à semer",
+          "preuves": [],
+          "ecartes": 43
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
@@ -33,10 +44,21 @@
       "nom": "Trèfles à semer",
       "prixQoqa": 19.9,
       "prixBarreQoqa": null,
-      "requete": "Diaïwaïe trèfles",
+      "variante": "Cultive ton bonheur",
+      "requete": "Diaïwaïe trèfles à semer",
       "bonus": null,
       "preuves": [],
-      "ecartes": 21,
+      "ecartes": 13,
+      "composants": [
+        {
+          "description": "Kit à semer Diaïwaïe trèfles, boîte métal illustrée, 2 pastilles de terre compactée, sachet de graines, notice",
+          "quantite": 1,
+          "unite": "boîte",
+          "requete": "Diaïwaïe trèfles à semer",
+          "preuves": [],
+          "ecartes": 13
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
@@ -52,16 +74,28 @@
       "nom": "Graines à semer - DE",
       "prixQoqa": 19.9,
       "prixBarreQoqa": null,
-      "requete": null,
+      "variante": "Trèfle - Lass deine Träume wachsen",
+      "requete": "Diaïwaïe trèfles à semer",
+      "bonus": null,
       "preuves": [],
-      "ecartes": 0,
+      "ecartes": 13,
+      "composants": [
+        {
+          "description": "Kit à semer Diaïwaïe trèfles, boîte métal illustrée, 2 pastilles de terre compactée, sachet de graines, notice",
+          "quantite": 1,
+          "unite": "boîte",
+          "requete": "Diaïwaïe trèfles à semer",
+          "preuves": [],
+          "ecartes": 13
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+          "Aucun marchand suisse sérieux ne vend ce produit."
         ]
       }
     }
@@ -76,5 +110,5 @@
       "Aucun marchand suisse sérieux ne vend ce produit."
     ]
   },
-  "releveLe": "2026-12-11T11:36:56.301Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

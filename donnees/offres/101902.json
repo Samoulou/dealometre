@@ -7,23 +7,47 @@
   "prixMax": 83,
   "debut": "2026-12-11T12:00:00.000+01:00",
   "fin": "2026-12-13T12:15:00.000+01:00",
-  "type": "non_comparable",
+  "type": "producteur",
   "produits": [
     {
       "id": "171816",
       "nom": "Découverte",
       "prixQoqa": 26.9,
       "prixBarreQoqa": null,
+      "variante": "6x33cl",
       "requete": null,
+      "bonus": null,
       "preuves": [],
-      "ecartes": 0,
+      "ecartes": 41,
+      "composants": [
+        {
+          "description": "Viven bière belge 33cl, assortiment Découverte",
+          "quantite": 6,
+          "unite": "bouteille",
+          "requete": "Viven bière belge",
+          "preuves": [
+            {
+              "titre": "VIVEN NADA IPA, sans alcool",
+              "marchand": "leshoplebelge.ch",
+              "prix": 4.2,
+              "lien": "https://www.leshoplebelge.ch/etiquette-produit/brasserie-viven/",
+              "correspondance": "proche",
+              "raison": "Même brasserie et contenance de 33 cl, mais il s'agit d'une seule bière sans alcool, et non de l'assortiment Découverte.",
+              "source": "web",
+              "citation": "VIVEN NADA IPA, sans alcool 33 CL – 0.3% Alc. CHF 4.20",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 41
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+          "Pas de prix sûr pour : Viven bière belge 33cl, assortiment Découverte."
         ]
       }
     },
@@ -32,34 +56,70 @@
       "nom": "Classiques belges",
       "prixQoqa": 26,
       "prixBarreQoqa": null,
+      "variante": "6x33cl",
       "requete": null,
+      "bonus": null,
       "preuves": [],
-      "ecartes": 0,
+      "ecartes": 24,
+      "composants": [
+        {
+          "description": "Viven bière belge classique 33cl",
+          "quantite": 6,
+          "unite": "bouteille",
+          "requete": "Viven bière belge",
+          "preuves": [],
+          "ecartes": 24
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+          "Pas de prix sûr pour : Viven bière belge classique 33cl."
         ]
       }
     },
     {
       "id": "171818",
-      "nom": "Bières maltées ",
+      "nom": "Bières maltées",
       "prixQoqa": 28,
       "prixBarreQoqa": null,
+      "variante": "6x33cl",
       "requete": null,
+      "bonus": null,
       "preuves": [],
-      "ecartes": 0,
+      "ecartes": 40,
+      "composants": [
+        {
+          "description": "Viven bière maltée 33cl",
+          "quantite": 6,
+          "unite": "bouteille",
+          "requete": "Viven bière maltée",
+          "preuves": [
+            {
+              "titre": "VIVEN NADA IPA, sans alcool",
+              "marchand": "leshoplebelge.ch",
+              "prix": 4.2,
+              "lien": "https://www.leshoplebelge.ch/etiquette-produit/brasserie-viven/",
+              "correspondance": "proche",
+              "raison": "Même brasserie et même contenance (33 cl), mais il s'agit d'une IPA sans alcool (0.3%) et non d'une bière maltée.",
+              "source": "web",
+              "citation": "CHF 4.20 Ajouter au panier",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 40
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+          "Pas de prix sûr pour : Viven bière maltée 33cl."
         ]
       }
     }
@@ -71,8 +131,8 @@
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+      "Pas de prix sûr pour : Viven bière belge 33cl, assortiment Découverte."
     ]
   },
-  "releveLe": "2026-12-11T11:22:18.139Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

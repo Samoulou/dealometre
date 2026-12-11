@@ -10,51 +10,193 @@
   "type": "experience",
   "produits": [
     {
-      "id": "170412",
+      "id": "170412-c9809b15-079b-4fd8-8dad-13395fa6d75a",
       "nom": "Menu d'Antan - bon pour 2 personnes",
-      "prixQoqa": 189,
-      "prixBarreQoqa": 280,
+      "prixQoqa": 285,
+      "prixBarreQoqa": 380,
+      "variante": "Menu avec accord",
       "requete": null,
       "preuves": [],
       "ecartes": 0,
+      "composants": [
+        {
+          "description": "Menu d'Antan (4 plats)",
+          "quantite": 2,
+          "unite": "personne",
+          "requete": "Restaurant de l'Hôtel DuPeyrou Neuchâtel site officiel",
+          "preuves": [
+            {
+              "titre": "MENU D'ANTAN",
+              "marchand": "dupeyrou.ch",
+              "prix": 140,
+              "lien": "https://dupeyrou.ch/media/carte-fr-2026-12.pdf",
+              "correspondance": "meme",
+              "raison": "Même nom de menu sur la carte PDF de l'établissement, prix par personne ; le prix est écrit en lettres.",
+              "source": "site",
+              "citation": "Cent quarante francs"
+            }
+          ],
+          "ecartes": 0
+        },
+        {
+          "description": "Accord mets&vins (3 verres)",
+          "quantite": 2,
+          "unite": "personne",
+          "requete": "Restaurant de l'Hôtel DuPeyrou Neuchâtel site officiel",
+          "preuves": [],
+          "ecartes": 0
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Expérience : la méthode de comparaison des séjours et prestations n'est pas encore en service."
+          "Pas de prix sûr pour : Accord mets&vins (3 verres)."
         ]
       }
     },
     {
-      "id": "170413",
-      "nom": "Menu Dégustation - bon pour 2 personnes ",
-      "prixQoqa": 269,
-      "prixBarreQoqa": 338,
+      "id": "170412-3b72351f-21c3-48d2-bd4f-cd139b5298bd",
+      "nom": "Menu d'Antan - bon pour 2 personnes",
+      "prixQoqa": 189,
+      "prixBarreQoqa": 280,
+      "variante": "Menu uniquement",
       "requete": null,
       "preuves": [],
       "ecartes": 0,
+      "composants": [
+        {
+          "description": "Menu d'Antan (4 plats)",
+          "quantite": 2,
+          "unite": "personne",
+          "requete": "Restaurant de l'Hôtel DuPeyrou Neuchâtel site officiel",
+          "preuves": [
+            {
+              "titre": "MENU D'ANTAN",
+              "marchand": "dupeyrou.ch",
+              "prix": 140,
+              "lien": "https://dupeyrou.ch/media/carte-fr-2026-12.pdf",
+              "correspondance": "meme",
+              "raison": "Même nom de menu sur la carte PDF de l'établissement, prix par personne ; le prix est écrit en lettres.",
+              "source": "site",
+              "citation": "Cent quarante francs"
+            }
+          ],
+          "ecartes": 0
+        }
+      ],
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 280,
+        "ecart": 0.325,
+        "reserves": [
+          "Prix lus sur le site officiel de l'établissement ; boissons et suppléments non compris sauf mention.",
+          "Référence : 2 × 140.00 CHF (Menu d'Antan (4 plats))."
+        ]
+      }
+    },
+    {
+      "id": "170413-e8a97a6d-4513-4db6-b755-e2c1f4c5c1cc",
+      "nom": "Menu Dégustation - bon pour 2 personnes",
+      "prixQoqa": 269,
+      "prixBarreQoqa": 338,
+      "variante": "Menu uniquement",
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "composants": [
+        {
+          "description": "Menu Dégustation (6 plats)",
+          "quantite": 2,
+          "unite": "personne",
+          "requete": "Restaurant de l'Hôtel DuPeyrou Neuchâtel site officiel",
+          "preuves": [
+            {
+              "titre": "Menu dégustation",
+              "marchand": "dupeyrou.ch",
+              "prix": 169,
+              "lien": "https://dupeyrou.ch/le-restaurant/la-carte/",
+              "correspondance": "meme",
+              "raison": "Même nom de menu, 6 plats et fromages annoncés sur la page de la carte, prix par personne.",
+              "source": "site",
+              "citation": "Menu dégustation 169 CHF 6 plats et fromages, aux saveurs et couleurs de saison."
+            }
+          ],
+          "ecartes": 0
+        }
+      ],
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 338,
+        "ecart": 0.20414201183431951,
+        "reserves": [
+          "Prix lus sur le site officiel de l'établissement ; boissons et suppléments non compris sauf mention.",
+          "Référence : 2 × 169.00 CHF (Menu Dégustation (6 plats))."
+        ]
+      }
+    },
+    {
+      "id": "170413-167e8177-071d-4daa-9928-5f01d5a217d1",
+      "nom": "Menu Dégustation - bon pour 2 personnes",
+      "prixQoqa": 369,
+      "prixBarreQoqa": 478,
+      "variante": "Menu avec accord",
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "composants": [
+        {
+          "description": "Menu Dégustation (6 plats)",
+          "quantite": 2,
+          "unite": "personne",
+          "requete": "Restaurant de l'Hôtel DuPeyrou Neuchâtel site officiel",
+          "preuves": [
+            {
+              "titre": "Menu dégustation",
+              "marchand": "dupeyrou.ch",
+              "prix": 169,
+              "lien": "https://dupeyrou.ch/le-restaurant/la-carte/",
+              "correspondance": "meme",
+              "raison": "Même nom de menu, 6 plats et fromages annoncés sur la page de la carte, prix par personne.",
+              "source": "site",
+              "citation": "Menu dégustation 169 CHF 6 plats et fromages, aux saveurs et couleurs de saison."
+            }
+          ],
+          "ecartes": 0
+        },
+        {
+          "description": "Accord mets&vins (5 verres)",
+          "quantite": 2,
+          "unite": "personne",
+          "requete": "Restaurant de l'Hôtel DuPeyrou Neuchâtel site officiel",
+          "preuves": [],
+          "ecartes": 0
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Expérience : la méthode de comparaison des séjours et prestations n'est pas encore en service."
+          "Pas de prix sûr pour : Accord mets&vins (5 verres)."
         ]
       }
     }
   ],
   "produitsNonVerifies": 0,
   "verdict": {
-    "couleur": "blanc",
-    "confiance": null,
+    "couleur": "vert",
+    "confiance": "haute",
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Expérience : la méthode de comparaison des séjours et prestations n'est pas encore en service."
+      "2 produit(s) de l'offre invérifiable(s)."
     ]
   },
-  "releveLe": "2026-12-11T11:22:18.139Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

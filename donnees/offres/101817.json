@@ -7,24 +7,35 @@
   "prixMax": 249,
   "debut": "2026-12-11T12:00:00.000+01:00",
   "fin": "2026-12-11T20:15:00.000+01:00",
-  "type": "producteur",
+  "type": "marque",
   "produits": [
     {
       "id": "171399",
-      "nom": " Chianti Classico Riserva DOCG 2020",
+      "nom": "Chianti Classico Riserva DOCG 2020",
       "prixQoqa": 69,
       "prixBarreQoqa": null,
-      "requete": "Cacchiano Chianti Classico Riserva 2020",
+      "variante": "3 bouteilles",
+      "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 29,
+      "ecartes": 41,
+      "composants": [
+        {
+          "description": "Castello di Cacchiano Chianti Classico Riserva DOCG 2020, bouteille 75 cl",
+          "quantite": 3,
+          "unite": "bouteilles",
+          "requete": "Cacchiano Chianti Classico Riserva",
+          "preuves": [],
+          "ecartes": 41
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Pas de prix sûr pour : Castello di Cacchiano Chianti Classico Riserva DOCG 2020, bouteille 75 cl."
         ]
       }
     }
@@ -36,8 +47,8 @@
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Aucun marchand suisse sérieux ne vend ce produit."
+      "Pas de prix sûr pour : Castello di Cacchiano Chianti Classico Riserva DOCG 2020, bouteille 75 cl."
     ]
   },
-  "releveLe": "2026-12-11T11:36:56.301Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

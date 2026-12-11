@@ -14,17 +14,53 @@
       "nom": "Tapis Calais 501",
       "prixQoqa": 59.9,
       "prixBarreQoqa": null,
+      "variante": "Couleur: Beige - Dimensions tapis (cm): 80x150cm",
       "requete": "Pierre Cardin Calais 501",
       "bonus": null,
-      "preuves": [],
-      "ecartes": 23,
+      "preuves": [
+        {
+          "titre": "Tapis design de haute qualité \"Calais 501\", beige",
+          "marchand": "bloomingloft.ch",
+          "prix": 111.2,
+          "lien": "https://bloomingloft.ch/fr/products/hochwertiger-designer-teppich-calais-501-beige",
+          "correspondance": "meme",
+          "raison": "Même tapis Pierre Cardin Calais 501 beige, affiché dans la taille 80 x 150 cm, au prix de vente (prix habituel barré de 139.00 CHF ignoré).",
+          "source": "web",
+          "citation": "Prix ​​de vente 111.20 CHF",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 42,
+      "composants": [
+        {
+          "description": "Tapis Pierre Cardin Calais 501, 80x150 cm, beige",
+          "quantite": 1,
+          "unite": "tapis",
+          "requete": "Pierre Cardin Calais 501",
+          "preuves": [
+            {
+              "titre": "Tapis design de haute qualité \"Calais 501\", beige",
+              "marchand": "bloomingloft.ch",
+              "prix": 111.2,
+              "lien": "https://bloomingloft.ch/fr/products/hochwertiger-designer-teppich-calais-501-beige",
+              "correspondance": "meme",
+              "raison": "Même tapis Pierre Cardin Calais 501 beige, affiché dans la taille 80 x 150 cm, au prix de vente (prix habituel barré de 139.00 CHF ignoré).",
+              "source": "web",
+              "citation": "Prix ​​de vente 111.20 CHF",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 42
+        }
+      ],
       "verdict": {
-        "couleur": "blanc",
-        "confiance": null,
-        "reference": null,
-        "ecart": null,
+        "couleur": "vert",
+        "confiance": "moyenne",
+        "reference": 111.2,
+        "ecart": 0.4613309352517986,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Un seul marchand suisse vend ce produit."
         ]
       }
     },
@@ -33,10 +69,21 @@
       "nom": "Tapis Calais 503",
       "prixQoqa": 59.9,
       "prixBarreQoqa": null,
+      "variante": "Couleur: Argent - Dimensions tapis (cm): 80x150cm",
       "requete": "Pierre Cardin Calais 503",
       "bonus": null,
       "preuves": [],
-      "ecartes": 40,
+      "ecartes": 42,
+      "composants": [
+        {
+          "description": "Tapis Pierre Cardin Calais 503, 80x150 cm, argent",
+          "quantite": 1,
+          "unite": "tapis",
+          "requete": "Pierre Cardin Calais 503",
+          "preuves": [],
+          "ecartes": 42
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
@@ -52,10 +99,51 @@
       "nom": "Tapis Chalet 703",
       "prixQoqa": 69.9,
       "prixBarreQoqa": null,
+      "variante": "Couleur: Beige/Argent - Dimensions tapis (cm): 80x150cm",
       "requete": "Pierre Cardin Chalet 703",
       "bonus": null,
       "preuves": [],
-      "ecartes": 40,
+      "ecartes": 23,
+      "composants": [
+        {
+          "description": "Tapis Pierre Cardin Chalet 703, 80x150 cm, beige/argent",
+          "quantite": 1,
+          "unite": "tapis",
+          "requete": "Pierre Cardin Chalet 703",
+          "preuves": [],
+          "ecartes": 23
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "165573",
+      "nom": "Tapis Chalet 704",
+      "prixQoqa": 69.9,
+      "prixBarreQoqa": null,
+      "variante": "Couleur: Beige/Argent - Dimensions tapis (cm): 80x150cm",
+      "requete": "Pierre Cardin Chalet 704",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 2,
+      "composants": [
+        {
+          "description": "Tapis Pierre Cardin Chalet 704, 80x150 cm, beige/argent",
+          "quantite": 1,
+          "unite": "tapis",
+          "requete": "Pierre Cardin Chalet 704",
+          "preuves": [],
+          "ecartes": 2
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
@@ -67,15 +155,15 @@
       }
     }
   ],
-  "produitsNonVerifies": 19,
+  "produitsNonVerifies": 18,
   "verdict": {
-    "couleur": "blanc",
-    "confiance": null,
+    "couleur": "vert",
+    "confiance": "moyenne",
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Aucun marchand suisse sérieux ne vend ce produit."
+      "3 produit(s) de l'offre invérifiable(s)."
     ]
   },
-  "releveLe": "2026-12-11T11:36:56.301Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

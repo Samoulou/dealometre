@@ -14,17 +14,40 @@
       "nom": "Le Blanc",
       "prixQoqa": 89,
       "prixBarreQoqa": 102,
-      "requete": "French Bloom Le Blanc",
+      "variante": "3 bouteilles",
+      "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 40,
+      "ecartes": 42,
+      "composants": [
+        {
+          "description": "French Bloom Le Blanc, effervescent sans alcool 0.0%, Limoux, bio, 75 cl",
+          "quantite": 3,
+          "unite": "bouteilles",
+          "requete": "French Bloom Le Blanc",
+          "preuves": [
+            {
+              "titre": "French Bloom : Le Blanc",
+              "marchand": "fr.millesima.ch",
+              "prix": 28.9,
+              "lien": "https://fr.millesima.ch/producteur-french-bloom.html",
+              "correspondance": "meme",
+              "raison": "Même cuvée French Bloom Le Blanc en 75 cl, vendue à l'unité au prix de 28.90 CHF par bouteille.",
+              "source": "web",
+              "citation": "1 Bouteille (75cL) - 28.90 CHF",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 42
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
-        "reference": null,
-        "ecart": null,
+        "reference": 86.7,
+        "ecart": -0.026528258362168364,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Trouvé à 86.70 CHF au total, mais avec un seul marchand pour une partie : pas assez de sources pour conclure."
         ]
       }
     },
@@ -33,17 +56,51 @@
       "nom": "Le Rosé",
       "prixQoqa": 94,
       "prixBarreQoqa": 111,
-      "requete": "French Bloom Le Rosé",
+      "variante": "3 bouteilles",
+      "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 40,
+      "ecartes": 41,
+      "composants": [
+        {
+          "description": "French Bloom Le Rosé, effervescent sans alcool 0.0%, Limoux, bio, 75 cl",
+          "quantite": 3,
+          "unite": "bouteilles",
+          "requete": "French Bloom Le Rosé",
+          "preuves": [
+            {
+              "titre": "French Bloom Le Rosé Organic French Bubbly sans Alcool 75cl",
+              "marchand": "drinks.ch",
+              "prix": 30.9,
+              "lien": "https://www.drinks.ch/fr/french-bloom-le-rose-organic-french-bubbly-sans-alcool-75cl.html",
+              "correspondance": "meme",
+              "raison": "Même produit (French Bloom Le Rosé sans alcool, 75 cl, bio) avec un prix affiché par bouteille ; la page indique toutefois « Rupture de stock ».",
+              "source": "web",
+              "citation": "CHF 30.90 Incl. TVA plus Frais de livraison",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "French Bloom rosé sans alcool AOC-AOP Champagne Bio - 75 cl",
+              "marchand": "amstein.ch",
+              "prix": 37.64,
+              "lien": "https://www.amstein.ch/fr/Vins/French-Bloom-rose-sans-alcool--AOC-AOP-Champagne-Bio.html?srsltid=AY6E9623FSyw5QM7s25oUbOk8x6nXE8DjhNixhrABOp0WckYM1BXYPOB",
+              "correspondance": "meme",
+              "raison": "Même produit (French Bloom rosé sans alcool, 75 cl, bio) avec un prix par bouteille de 37.64 CHF, soit 50.19 CHF le litre.",
+              "source": "web",
+              "citation": "CHF 37.64 CHF 50.19 /Litre",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 41
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
-        "reference": null,
-        "ecart": null,
+        "reference": 92.7,
+        "ecart": -0.014023732470334381,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Trouvé à 92.70 CHF chez un seul vendeur ; les autres sont plus chers que QoQa : à confirmer avant de conclure."
         ]
       }
     },
@@ -52,17 +109,71 @@
       "nom": "Mix Duo",
       "prixQoqa": 64,
       "prixBarreQoqa": 71,
-      "requete": "French Bloom Le Blanc Le Rosé",
+      "variante": "2 bouteilles: 1 de chaque",
+      "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 40,
+      "ecartes": 83,
+      "composants": [
+        {
+          "description": "French Bloom Le Blanc, effervescent sans alcool 0.0%, Limoux, bio, 75 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "French Bloom Le Blanc",
+          "preuves": [
+            {
+              "titre": "French Bloom : Le Blanc",
+              "marchand": "fr.millesima.ch",
+              "prix": 28.9,
+              "lien": "https://fr.millesima.ch/producteur-french-bloom.html",
+              "correspondance": "meme",
+              "raison": "Même cuvée French Bloom Le Blanc en 75 cl, vendue à l'unité au prix de 28.90 CHF par bouteille.",
+              "source": "web",
+              "citation": "1 Bouteille (75cL) - 28.90 CHF",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 42
+        },
+        {
+          "description": "French Bloom Le Rosé, effervescent sans alcool 0.0%, Limoux, bio, 75 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "French Bloom Le Rosé",
+          "preuves": [
+            {
+              "titre": "French Bloom Le Rosé Organic French Bubbly sans Alcool 75cl",
+              "marchand": "drinks.ch",
+              "prix": 30.9,
+              "lien": "https://www.drinks.ch/fr/french-bloom-le-rose-organic-french-bubbly-sans-alcool-75cl.html",
+              "correspondance": "meme",
+              "raison": "Même produit (French Bloom Le Rosé sans alcool, 75 cl, bio) avec un prix affiché par bouteille ; la page indique toutefois « Rupture de stock ».",
+              "source": "web",
+              "citation": "CHF 30.90 Incl. TVA plus Frais de livraison",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "French Bloom rosé sans alcool AOC-AOP Champagne Bio - 75 cl",
+              "marchand": "amstein.ch",
+              "prix": 37.64,
+              "lien": "https://www.amstein.ch/fr/Vins/French-Bloom-rose-sans-alcool--AOC-AOP-Champagne-Bio.html?srsltid=AY6E9623FSyw5QM7s25oUbOk8x6nXE8DjhNixhrABOp0WckYM1BXYPOB",
+              "correspondance": "meme",
+              "raison": "Même produit (French Bloom rosé sans alcool, 75 cl, bio) avec un prix par bouteille de 37.64 CHF, soit 50.19 CHF le litre.",
+              "source": "web",
+              "citation": "CHF 37.64 CHF 50.19 /Litre",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 41
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
-        "reference": null,
-        "ecart": null,
+        "reference": 59.8,
+        "ecart": -0.07023411371237463,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Trouvé à 59.80 CHF au total, mais avec un seul marchand pour une partie : pas assez de sources pour conclure."
         ]
       }
     }
@@ -71,11 +182,11 @@
   "verdict": {
     "couleur": "blanc",
     "confiance": null,
-    "reference": null,
-    "ecart": null,
+    "reference": 86.7,
+    "ecart": -0.026528258362168364,
     "reserves": [
-      "Aucun marchand suisse sérieux ne vend ce produit."
+      "Trouvé à 86.70 CHF au total, mais avec un seul marchand pour une partie : pas assez de sources pour conclure."
     ]
   },
-  "releveLe": "2026-12-11T11:22:18.139Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

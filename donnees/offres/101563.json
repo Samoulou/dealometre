@@ -7,23 +7,35 @@
   "prixMax": 124,
   "debut": "2026-12-09T20:00:00.000+01:00",
   "fin": "2026-12-11T20:15:00.000+01:00",
-  "type": "marque",
+  "type": "producteur",
   "produits": [
     {
       "id": "170531",
       "nom": "Coffret de soins Théobroma Lucky Star n°1",
       "prixQoqa": 94,
       "prixBarreQoqa": 112,
-      "requete": null,
+      "variante": "Coffret de soins Théobroma Lucky Star n°1",
+      "requete": "Théobroma Lucky Star n°1",
+      "bonus": null,
       "preuves": [],
-      "ecartes": 0,
+      "ecartes": 41,
+      "composants": [
+        {
+          "description": "Coffret de soins Théobroma Lucky Star n°1",
+          "quantite": 1,
+          "unite": "coffret",
+          "requete": "Théobroma Lucky Star n°1",
+          "preuves": [],
+          "ecartes": 41
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+          "Aucun marchand suisse sérieux ne vend ce produit."
         ]
       }
     },
@@ -32,16 +44,28 @@
       "nom": "Coffret de soins Théobroma Lucky Star n°2",
       "prixQoqa": 79,
       "prixBarreQoqa": 99,
-      "requete": null,
+      "variante": "Coffret de soins Théobroma Lucky Star n°2",
+      "requete": "Théobroma Lucky Star n°2",
+      "bonus": null,
       "preuves": [],
-      "ecartes": 0,
+      "ecartes": 43,
+      "composants": [
+        {
+          "description": "Coffret de soins Théobroma Lucky Star n°2",
+          "quantite": 1,
+          "unite": "coffret",
+          "requete": "Théobroma Lucky Star n°2",
+          "preuves": [],
+          "ecartes": 43
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+          "Aucun marchand suisse sérieux ne vend ce produit."
         ]
       }
     },
@@ -50,10 +74,51 @@
       "nom": "Coffret de soins Théobroma Rituel Complet Jour & Nuit + Lait corps 150ml Offert",
       "prixQoqa": 124,
       "prixBarreQoqa": 145,
-      "requete": "Théobroma Rituel Complet",
+      "variante": "Coffret de soins Théobroma Rituel Complet Jour & Nuit",
+      "requete": "Théobroma Rituel Complet Jour Nuit",
       "bonus": "Lait Corps 150 ml offert",
       "preuves": [],
-      "ecartes": 11,
+      "ecartes": 43,
+      "composants": [
+        {
+          "description": "Coffret de soins Théobroma Rituel Complet Jour & Nuit",
+          "quantite": 1,
+          "unite": "coffret",
+          "requete": "Théobroma Rituel Complet Jour Nuit",
+          "preuves": [],
+          "ecartes": 43
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "170525",
+      "nom": "Coffret de soins Théobroma Trio Cacao Nourrissant",
+      "prixQoqa": 49.9,
+      "prixBarreQoqa": 61,
+      "variante": "Coffret de soins Théobroma Trio Cacao Nourrissant",
+      "requete": "Théobroma Trio Cacao Nourrissant",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 41,
+      "composants": [
+        {
+          "description": "Coffret de soins Théobroma Trio Cacao Nourrissant",
+          "quantite": 1,
+          "unite": "coffret",
+          "requete": "Théobroma Trio Cacao Nourrissant",
+          "preuves": [],
+          "ecartes": 41
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
@@ -65,15 +130,15 @@
       }
     }
   ],
-  "produitsNonVerifies": 7,
+  "produitsNonVerifies": 6,
   "verdict": {
     "couleur": "blanc",
     "confiance": null,
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+      "Aucun marchand suisse sérieux ne vend ce produit."
     ]
   },
-  "releveLe": "2026-12-11T11:36:56.301Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

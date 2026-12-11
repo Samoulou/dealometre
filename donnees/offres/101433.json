@@ -10,20 +10,58 @@
   "type": "experience",
   "produits": [
     {
-      "id": "169943",
+      "id": "169943-f396e941-1b11-4930-a5d0-944e82a71796",
       "nom": "Six Senses Crans-Montana",
       "prixQoqa": 699,
       "prixBarreQoqa": 900,
+      "variante": "Bon pour un séjour 1 nuit pour 2 personnes",
       "requete": null,
       "preuves": [],
       "ecartes": 0,
+      "composants": [
+        {
+          "description": "Chambre Terrace Room, 1 nuit",
+          "quantite": 1,
+          "unite": "nuit",
+          "requete": "Six Senses Crans-Montana site officiel hôtel Crans-Montana",
+          "preuves": [],
+          "ecartes": 0
+        },
+        {
+          "description": "Petit-déjeuner buffet au restaurant principal",
+          "quantite": 2,
+          "unite": "personne",
+          "requete": "Six Senses Crans-Montana site officiel hôtel Crans-Montana",
+          "preuves": [],
+          "ecartes": 0
+        },
+        {
+          "description": "Crédit à utiliser au restaurant ou au spa",
+          "quantite": 1,
+          "unite": "forfait",
+          "requete": null,
+          "preuves": [
+            {
+              "titre": "Valeur indiquée dans l'offre",
+              "marchand": "QoQa",
+              "prix": 180,
+              "lien": null,
+              "correspondance": "meme",
+              "raison": "Crédit ou bon en francs compris dans l'offre, compté à sa valeur.",
+              "source": "qoqa"
+            }
+          ],
+          "ecartes": 0
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Expérience : la méthode de comparaison des séjours et prestations n'est pas encore en service."
+          "Pas de prix sûr pour : Chambre Terrace Room, 1 nuit ; Petit-déjeuner buffet au restaurant principal.",
+          "Le prix d'une nuitée dépend de la date : le site officiel n'affiche pas de tarif fixe lisible."
         ]
       }
     }
@@ -35,8 +73,9 @@
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Expérience : la méthode de comparaison des séjours et prestations n'est pas encore en service."
+      "Pas de prix sûr pour : Chambre Terrace Room, 1 nuit ; Petit-déjeuner buffet au restaurant principal.",
+      "Le prix d'une nuitée dépend de la date : le site officiel n'affiche pas de tarif fixe lisible."
     ]
   },
-  "releveLe": "2026-12-11T11:22:18.139Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

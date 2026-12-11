@@ -14,17 +14,28 @@
       "nom": "Tres Naris Riesling trocken 2025",
       "prixQoqa": 42,
       "prixBarreQoqa": null,
-      "requete": "Axel Pauly Tres Naris Riesling trocken 2025",
+      "variante": "3 bouteilles",
+      "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 1,
+      "ecartes": 40,
+      "composants": [
+        {
+          "description": "Weingut Axel Pauly Tres Naris Riesling trocken 2025",
+          "quantite": 3,
+          "unite": "bouteilles",
+          "requete": "Pauly Tres Naris Riesling",
+          "preuves": [],
+          "ecartes": 40
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Pas de prix sûr pour : Weingut Axel Pauly Tres Naris Riesling trocken 2025."
         ]
       }
     },
@@ -33,17 +44,28 @@
       "nom": "Bärlay GG Riesling trocken 2024",
       "prixQoqa": 85,
       "prixBarreQoqa": null,
-      "requete": "Axel Pauly Bärlay GG Riesling trocken 2024",
+      "variante": "3 bouteilles",
+      "requete": null,
       "bonus": null,
       "preuves": [],
       "ecartes": 40,
+      "composants": [
+        {
+          "description": "Weingut Axel Pauly Bärlay GG Riesling trocken 2024",
+          "quantite": 3,
+          "unite": "bouteilles",
+          "requete": "Pauly Bärlay GG Riesling",
+          "preuves": [],
+          "ecartes": 40
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Pas de prix sûr pour : Weingut Axel Pauly Bärlay GG Riesling trocken 2024."
         ]
       }
     },
@@ -52,16 +74,36 @@
       "nom": "Dégustation",
       "prixQoqa": 42,
       "prixBarreQoqa": null,
+      "variante": "2 bouteilles: 1 de chaque",
       "requete": null,
+      "bonus": null,
       "preuves": [],
-      "ecartes": 0,
+      "ecartes": 80,
+      "composants": [
+        {
+          "description": "Weingut Axel Pauly Tres Naris Riesling trocken 2025",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Pauly Tres Naris Riesling",
+          "preuves": [],
+          "ecartes": 40
+        },
+        {
+          "description": "Weingut Axel Pauly Bärlay GG Riesling trocken 2024",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Pauly Bärlay GG Riesling",
+          "preuves": [],
+          "ecartes": 40
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+          "Pas de prix sûr pour : Weingut Axel Pauly Tres Naris Riesling trocken 2025 ; Weingut Axel Pauly Bärlay GG Riesling trocken 2024."
         ]
       }
     }
@@ -73,8 +115,8 @@
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Aucun marchand suisse sérieux ne vend ce produit."
+      "Pas de prix sûr pour : Weingut Axel Pauly Tres Naris Riesling trocken 2025."
     ]
   },
-  "releveLe": "2026-12-11T11:22:18.139Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

@@ -14,17 +14,90 @@
       "nom": "Veste de ski Last Tracks III – Homme",
       "prixQoqa": 139.9,
       "prixBarreQoqa": 225,
-      "requete": "Columbia Last Tracks III veste de ski homme",
+      "variante": "Couleur: Black - Tailles universelles: S",
+      "requete": "Columbia Last Tracks III",
       "bonus": null,
-      "preuves": [],
-      "ecartes": 40,
+      "preuves": [
+        {
+          "titre": "Columbia Veste Last Tracks III Homme",
+          "marchand": "Manor.ch",
+          "prix": 240,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Columbia+Last+Tracks+III&prds=localAnnotatedOfferId:1,catalogid:11875623723120532129,gpcid:906021397468007417,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même veste Columbia Last Tracks III pour homme, le titre ne précise que le modèle et le genre.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Columbia Veste Last Tracks III Homme",
+          "marchand": "Columbia Sportswear - Switzerland",
+          "prix": 240,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Columbia+Last+Tracks+III&prds=localAnnotatedOfferId:1,catalogid:9690663594974374455,gpcid:8771066577066869702,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même veste Columbia Last Tracks III pour homme, chez le fabricant.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Columbia Veste de Ski Imperméable Columbia Last Tracks III Homme",
+          "marchand": "Columbia Sportswear - Switzerland",
+          "prix": 255,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Columbia+Last+Tracks+III&prds=localAnnotatedOfferId:1,catalogid:1773399756277377398,gpcid:17787773067305434533,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même veste de ski Last Tracks III pour homme, le titre ajoute seulement la description imperméable.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 16,
+      "composants": [
+        {
+          "description": "Columbia Last Tracks III veste de ski homme",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Columbia Last Tracks III",
+          "preuves": [
+            {
+              "titre": "Columbia Veste Last Tracks III Homme",
+              "marchand": "Manor.ch",
+              "prix": 240,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Columbia+Last+Tracks+III&prds=localAnnotatedOfferId:1,catalogid:11875623723120532129,gpcid:906021397468007417,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même veste Columbia Last Tracks III pour homme, le titre ne précise que le modèle et le genre.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Columbia Veste Last Tracks III Homme",
+              "marchand": "Columbia Sportswear - Switzerland",
+              "prix": 240,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Columbia+Last+Tracks+III&prds=localAnnotatedOfferId:1,catalogid:9690663594974374455,gpcid:8771066577066869702,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même veste Columbia Last Tracks III pour homme, chez le fabricant.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Columbia Veste de Ski Imperméable Columbia Last Tracks III Homme",
+              "marchand": "Columbia Sportswear - Switzerland",
+              "prix": 255,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Columbia+Last+Tracks+III&prds=localAnnotatedOfferId:1,catalogid:1773399756277377398,gpcid:17787773067305434533,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même veste de ski Last Tracks III pour homme, le titre ajoute seulement la description imperméable.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 16
+        }
+      ],
       "verdict": {
-        "couleur": "blanc",
-        "confiance": null,
-        "reference": null,
-        "ecart": null,
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 240,
+        "ecart": 0.4170833333333333,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
         ]
       }
     },
@@ -33,27 +106,52 @@
       "nom": "Veste de ski Snowy Summit – Femme",
       "prixQoqa": 139.9,
       "prixBarreQoqa": 220,
-      "requete": "Columbia Snowy Summit veste de ski femme",
+      "variante": "Couleur: Rainy Day/Phoenix Blue Cross Dye - Tailles universelles: XS",
+      "requete": "Columbia Snowy Summit",
       "bonus": null,
       "preuves": [
         {
-          "titre": "Columbia Veste Snowy Summit Femme",
-          "marchand": "Columbia Sportswear - Switzerland",
+          "titre": "Columbia Snowy Summit Insulated Jacket - Veste ski femme",
+          "marchand": "fr.hardloop.ch",
           "prix": 220,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Columbia+Snowy+Summit+veste+de+ski+femme&prds=localAnnotatedOfferId:1,catalogid:6938629373004229075,gpcid:1917727763202219889,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
+          "lien": "https://fr.hardloop.ch/produit/86470-columbia-snowy-summit-insulated-jacket-veste-ski-femme",
           "correspondance": "meme",
-          "raison": "Même modèle Snowy Summit, version femme, chez le fabricant."
+          "raison": "Même produit Columbia Snowy Summit Insulated Jacket, affiché comme prix actuel, mais la page indique que le produit n'est plus disponible.",
+          "source": "web",
+          "citation": "Prix actuel CHF 220,00",
+          "unitesPrix": 1
         }
       ],
-      "ecartes": 25,
+      "ecartes": 42,
+      "composants": [
+        {
+          "description": "Columbia Snowy Summit veste de ski femme",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Columbia Snowy Summit",
+          "preuves": [
+            {
+              "titre": "Columbia Snowy Summit Insulated Jacket - Veste ski femme",
+              "marchand": "fr.hardloop.ch",
+              "prix": 220,
+              "lien": "https://fr.hardloop.ch/produit/86470-columbia-snowy-summit-insulated-jacket-veste-ski-femme",
+              "correspondance": "meme",
+              "raison": "Même produit Columbia Snowy Summit Insulated Jacket, affiché comme prix actuel, mais la page indique que le produit n'est plus disponible.",
+              "source": "web",
+              "citation": "Prix actuel CHF 220,00",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 42
+        }
+      ],
       "verdict": {
         "couleur": "vert",
         "confiance": "moyenne",
         "reference": 220,
         "ecart": 0.3640909090909091,
         "reserves": [
-          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
           "Un seul marchand suisse vend ce produit."
         ]
       }
@@ -63,49 +161,138 @@
       "nom": "Pantalon de ski Shafer Canyon II – Homme",
       "prixQoqa": 89.9,
       "prixBarreQoqa": 155,
-      "requete": "Columbia Shafer Canyon II pantalon de ski homme",
+      "variante": "Couleur: Black - Tailles universelles: S",
+      "requete": "Columbia Shafer Canyon II",
       "bonus": null,
       "preuves": [
         {
-          "titre": "Pantalon de ski Shafer Canyon II Homme Columbia",
-          "marchand": "Snowleader.ch",
-          "prix": 154.9,
-          "lien": "https://www.google.com/search?ibp=oshop&q=homme+pantalon+ski+Columbia+Canyon+II+de+Shafer&prds=localAnnotatedOfferId:1,catalogid:11109979872885892489,gpcid:7513804495858764482,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
+          "titre": "Columbia Shafer Canyon II Pant - Pantalon ski homme",
+          "marchand": "fr.hardloop.ch",
+          "prix": 155,
+          "lien": "https://fr.hardloop.ch/produit/86480-columbia-shafer-canyon-ii-pant-pantalon-ski-homme",
           "correspondance": "meme",
-          "raison": "Même modèle Shafer Canyon II, version homme, chez un marchand suisse."
-        },
-        {
-          "titre": "Pantalon de ski Shafer Canyon II Homme Columbia",
-          "marchand": "Columbia Sportswear - Switzerland",
-          "prix": 165,
-          "lien": "https://www.google.com/search?ibp=oshop&q=homme+pantalon+ski+Columbia+Canyon+II+de+Shafer&prds=localAnnotatedOfferId:1,catalogid:11109979872885892489,gpcid:7513804495858764482,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "meme",
-          "raison": "Même modèle Shafer Canyon II homme, vendu directement par Columbia Sportswear Suisse."
+          "raison": "Même pantalon Columbia Shafer Canyon II homme, prix par article, mais la fiche indique que le produit n'est plus disponible.",
+          "source": "web",
+          "citation": "Prix actuel CHF 155,00 TVA et douane inclus",
+          "unitesPrix": 1
         }
       ],
-      "ecartes": 9,
+      "ecartes": 42,
+      "composants": [
+        {
+          "description": "Columbia Shafer Canyon II pantalon de ski homme",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Columbia Shafer Canyon II",
+          "preuves": [
+            {
+              "titre": "Columbia Shafer Canyon II Pant - Pantalon ski homme",
+              "marchand": "fr.hardloop.ch",
+              "prix": 155,
+              "lien": "https://fr.hardloop.ch/produit/86480-columbia-shafer-canyon-ii-pant-pantalon-ski-homme",
+              "correspondance": "meme",
+              "raison": "Même pantalon Columbia Shafer Canyon II homme, prix par article, mais la fiche indique que le produit n'est plus disponible.",
+              "source": "web",
+              "citation": "Prix actuel CHF 155,00 TVA et douane inclus",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 42
+        }
+      ],
       "verdict": {
         "couleur": "vert",
-        "confiance": "haute",
-        "reference": 154.9,
-        "ecart": 0.41962556488056807,
+        "confiance": "moyenne",
+        "reference": 155,
+        "ecart": 0.42,
         "reserves": [
-          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "169962",
+      "nom": "Pantalon de ski Shafer Canyon II – Femme",
+      "prixQoqa": 89.9,
+      "prixBarreQoqa": 139,
+      "variante": "Couleur: Black - Tailles universelles: XS",
+      "requete": "Columbia Shafer Canyon II",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Columbia Pantalon de ski Femme imperméable Shafer Canyon",
+          "marchand": "galaxus.ch",
+          "prix": 96.16,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Columbia+Shafer+Canyon+II&prds=localAnnotatedOfferId:1,catalogid:12555190866768709385,gpcid:8556005727027540570,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Pantalon de ski femme Shafer Canyon sans mention du « II », donc possiblement une génération précédente.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Columbia Pantalon de ski Imperméable Shafer Canyon II Femme",
+          "marchand": "Columbia Sportswear - Switzerland",
+          "prix": 155,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Columbia+Shafer+Canyon+II&prds=localAnnotatedOfferId:1,catalogid:5885561984535801280,gpcid:15194582204594464384,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Shafer Canyon II, pantalon de ski imperméable pour femme, chez la marque elle-même.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 11,
+      "composants": [
+        {
+          "description": "Columbia Shafer Canyon II pantalon de ski femme",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Columbia Shafer Canyon II",
+          "preuves": [
+            {
+              "titre": "Columbia Pantalon de ski Femme imperméable Shafer Canyon",
+              "marchand": "galaxus.ch",
+              "prix": 96.16,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Columbia+Shafer+Canyon+II&prds=localAnnotatedOfferId:1,catalogid:12555190866768709385,gpcid:8556005727027540570,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Pantalon de ski femme Shafer Canyon sans mention du « II », donc possiblement une génération précédente.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Columbia Pantalon de ski Imperméable Shafer Canyon II Femme",
+              "marchand": "Columbia Sportswear - Switzerland",
+              "prix": 155,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Columbia+Shafer+Canyon+II&prds=localAnnotatedOfferId:1,catalogid:5885561984535801280,gpcid:15194582204594464384,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Shafer Canyon II, pantalon de ski imperméable pour femme, chez la marque elle-même.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 11
+        }
+      ],
+      "verdict": {
+        "couleur": "jaune",
+        "confiance": "moyenne",
+        "reference": 155,
+        "ecart": 0.42,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit.",
+          "Une version proche est vendue 96.16 CHF chez galaxus.ch."
         ]
       }
     }
   ],
-  "produitsNonVerifies": 1,
+  "produitsNonVerifies": 0,
   "verdict": {
     "couleur": "vert",
     "confiance": "moyenne",
     "reference": null,
     "ecart": null,
-    "reserves": [
-      "1 produit(s) de l'offre invérifiable(s)."
-    ]
+    "reserves": []
   },
-  "releveLe": "2026-12-11T11:22:18.139Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

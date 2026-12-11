@@ -11,33 +11,87 @@
   "produits": [
     {
       "id": "172871",
-      "nom": " Black Art Propheta 19 yo 70cl",
+      "nom": "Black Art Propheta 19 yo 70cl",
       "prixQoqa": 184,
       "prixBarreQoqa": null,
+      "variante": "1 bouteille",
       "requete": "Bruichladdich Black Art Propheta",
       "bonus": null,
-      "preuves": [],
-      "ecartes": 40,
+      "preuves": [
+        {
+          "titre": "Bruichladdich Whisky Black Art Propheta 2026",
+          "marchand": "galaxus.ch",
+          "prix": 246,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:3777901321145025247,gpcid:16323338600102664355,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même nom Propheta de la série Black Art, mais le titre indique « 2026 » au lieu de l'âge 19 ans, ce qui peut désigner une autre édition ou un autre lot.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Bruichladdich 19 y.o. Black Art Edition Propheta - Limited Edition",
+          "marchand": "bringts.ch",
+          "prix": 253.75,
+          "lien": "https://www.bringts.ch/products/bruichladdich-19-y-o-black-art-edition-propheta-limited-edition?srsltid=AY6E962Q95clPPlEG7B7D2tUYI6m2B7YOJiolCKMpFPI6OyrBnfmP7zX",
+          "correspondance": "meme",
+          "raison": "Même whisky, même expression Black Art Propheta 19 ans, 70 cl, prix d'une bouteille.",
+          "source": "web",
+          "citation": "253.75 CHF Inkl. MwSt. & Versandkostenfrei",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 39,
+      "composants": [
+        {
+          "description": "Bruichladdich Black Art Propheta 19 ans, Islay Single Malt Scotch Whisky, 70 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Bruichladdich Black Art Propheta",
+          "preuves": [
+            {
+              "titre": "Bruichladdich Whisky Black Art Propheta 2026",
+              "marchand": "galaxus.ch",
+              "prix": 246,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:3777901321145025247,gpcid:16323338600102664355,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même nom Propheta de la série Black Art, mais le titre indique « 2026 » au lieu de l'âge 19 ans, ce qui peut désigner une autre édition ou un autre lot.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Bruichladdich 19 y.o. Black Art Edition Propheta - Limited Edition",
+              "marchand": "bringts.ch",
+              "prix": 253.75,
+              "lien": "https://www.bringts.ch/products/bruichladdich-19-y-o-black-art-edition-propheta-limited-edition?srsltid=AY6E962Q95clPPlEG7B7D2tUYI6m2B7YOJiolCKMpFPI6OyrBnfmP7zX",
+              "correspondance": "meme",
+              "raison": "Même whisky, même expression Black Art Propheta 19 ans, 70 cl, prix d'une bouteille.",
+              "source": "web",
+              "citation": "253.75 CHF Inkl. MwSt. & Versandkostenfrei",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 39
+        }
+      ],
       "verdict": {
-        "couleur": "blanc",
-        "confiance": null,
-        "reference": null,
-        "ecart": null,
+        "couleur": "vert",
+        "confiance": "moyenne",
+        "reference": 253.75,
+        "ecart": 0.2748768472906404,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Un seul marchand suisse vend ce produit."
         ]
       }
     }
   ],
   "produitsNonVerifies": 0,
   "verdict": {
-    "couleur": "blanc",
-    "confiance": null,
+    "couleur": "vert",
+    "confiance": "moyenne",
     "reference": null,
     "ecart": null,
-    "reserves": [
-      "Aucun marchand suisse sérieux ne vend ce produit."
-    ]
+    "reserves": []
   },
-  "releveLe": "2026-12-11T11:36:56.301Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

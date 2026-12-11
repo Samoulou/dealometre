@@ -73,5 +73,15 @@
     "erreurs": [],
     "recherchesPrix": 2,
     "appelsIa": 3
+  },
+  {
+    "le": "2026-12-11T13:26:12.902Z",
+    "enCours": 33,
+    "nouvelles": 33,
+    "erreurs": [],
+    "recherchesPrix": 77,
+    "recherchesWeb": 65,
+    "pagesLues": 126,
+    "appelsIa": 155
   }
 ]

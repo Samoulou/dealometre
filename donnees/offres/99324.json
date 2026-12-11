@@ -11,57 +11,77 @@
   "produits": [
     {
       "id": "169181",
-      "nom": "Coffret théière & thés ",
+      "nom": "Coffret théière & thés",
       "prixQoqa": 34.9,
       "prixBarreQoqa": 37.1,
-      "requete": "Creano fleurs de thé",
-      "bonus": "théière en verre 500 ml",
+      "variante": "Coffret théière & thés - Blanc/Noir/Vert",
+      "requete": "Creano coffret théière thé",
+      "bonus": null,
       "preuves": [
         {
-          "titre": "Creano Coffret fleurs de thé noir/thé Blanc",
-          "marchand": "Manor.ch",
-          "prix": 17.9,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleurs+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:13728011735421249129,gpcid:12946603632194754204,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "proche",
-          "raison": "Même coffret Creano de fleurs de thé, mais le titre ne mentionne que noir et blanc, donc l'assortiment est probablement différent."
-        },
-        {
-          "titre": "Fleurs de thé Blanc noir et vert dans une boîte magnétique Creano",
-          "marchand": "galaxus.ch",
-          "prix": 24.05,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleurs+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:6754595022764398333,gpcid:13821824845606076990,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "meme",
-          "raison": "Fleurs de thé blanc, noir et vert dans une boîte magnétique Creano, soit exactement le produit recherché."
-        },
-        {
-          "titre": "Creano thé en fleurs thé vert – 6 fleurs de thé – Boîte magnétique",
-          "marchand": "Manor.ch",
-          "prix": 25.95,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleurs+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:8212581508595467271,gpcid:13844516994482482970,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "proche",
-          "raison": "Même marque, 6 fleurs et boîte magnétique, mais uniquement en thé vert au lieu de l'assortiment noir, blanc et vert."
-        },
-        {
-          "titre": "Creano Coffret cadeau fleurs de thé noir/thé Blanc",
+          "titre": "Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
           "marchand": "cadeaux24.ch",
           "prix": 32.9,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleurs+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:3872874396285175334,gpcid:9127693191746493336,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
+          "lien": "https://www.cadeaux24.ch/produit/coffret-cadeau-fleurs-de-the-creano-the-noir-the-blanc-avec-theiere-en-verre-117132?id=117132",
           "correspondance": "proche",
-          "raison": "Même coffret cadeau Creano, mais le titre ne mentionne que noir et blanc, donc l'assortiment est probablement différent."
+          "raison": "Même coffret et même théière en verre, mais la page ne mentionne ni le thé vert, ni les 6 fleurs, ni les 500 ml.",
+          "source": "web",
+          "citation": "CHF 32.90 Prix hors Conditions de livraison",
+          "unitesPrix": 1
+        },
+        {
+          "titre": "Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
+          "marchand": "manor.ch",
+          "prix": 34.15,
+          "lien": "https://www.manor.ch/fr/shop/maison-voyage/salle-a-manger/vaisselle/pichets-et-pots/c/living-dining-room-crockery-jugs-and-pots?toast=product:redirect-to-category&toastTranslated=true&toastType=warning",
+          "correspondance": "proche",
+          "raison": "Même coffret et même théière en verre, mais la liste ne mentionne ni le thé vert, ni les 6 fleurs, ni les 500 ml.",
+          "source": "web",
+          "citation": "CHF 34.15 empty (0)",
+          "unitesPrix": 1
         }
       ],
-      "ecartes": 36,
+      "ecartes": 41,
+      "composants": [
+        {
+          "description": "Creano coffret théière en verre 500 ml avec 6 fleurs de thé (noir, blanc et vert)",
+          "quantite": 1,
+          "unite": "coffret",
+          "requete": "Creano coffret théière thé",
+          "preuves": [
+            {
+              "titre": "Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
+              "marchand": "cadeaux24.ch",
+              "prix": 32.9,
+              "lien": "https://www.cadeaux24.ch/produit/coffret-cadeau-fleurs-de-the-creano-the-noir-the-blanc-avec-theiere-en-verre-117132?id=117132",
+              "correspondance": "proche",
+              "raison": "Même coffret et même théière en verre, mais la page ne mentionne ni le thé vert, ni les 6 fleurs, ni les 500 ml.",
+              "source": "web",
+              "citation": "CHF 32.90 Prix hors Conditions de livraison",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
+              "marchand": "manor.ch",
+              "prix": 34.15,
+              "lien": "https://www.manor.ch/fr/shop/maison-voyage/salle-a-manger/vaisselle/pichets-et-pots/c/living-dining-room-crockery-jugs-and-pots?toast=product:redirect-to-category&toastTranslated=true&toastType=warning",
+              "correspondance": "proche",
+              "raison": "Même coffret et même théière en verre, mais la liste ne mentionne ni le thé vert, ni les 6 fleurs, ni les 500 ml.",
+              "source": "web",
+              "citation": "CHF 34.15 empty (0)",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 41
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
-        "reference": 24.05,
-        "ecart": -0.45114345114345106,
+        "reference": null,
+        "ecart": null,
         "reserves": [
-          "Trouvé à 24.05 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
         ]
       }
     },
@@ -70,10 +90,21 @@
       "nom": "Creano BIO- Coffret Sélection",
       "prixQoqa": 39.9,
       "prixBarreQoqa": 49.9,
-      "requete": "Creano thés bio",
+      "variante": "Coffret de 72 sachets",
+      "requete": "Creano thés bio coffret",
       "bonus": null,
       "preuves": [],
-      "ecartes": 40,
+      "ecartes": 41,
+      "composants": [
+        {
+          "description": "Creano coffret de 72 sachets de thés et infusions bio (24 mélanges, 3 de chaque)",
+          "quantite": 1,
+          "unite": "coffret",
+          "requete": "Creano thés bio coffret",
+          "preuves": [],
+          "ecartes": 41
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
@@ -86,33 +117,86 @@
     },
     {
       "id": "169176",
-      "nom": "Coffret 12 thés ",
+      "nom": "Coffret 12 thés",
       "prixQoqa": 32.9,
       "prixBarreQoqa": 38.9,
-      "requete": "Creano fleurs de thé",
+      "variante": "Coffret 12 thés - 3 saveurs",
+      "requete": "Creano coffret 12 thés",
       "bonus": null,
-      "preuves": [],
-      "ecartes": 40,
+      "preuves": [
+        {
+          "titre": "Creano Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
+          "marchand": "manor.ch",
+          "prix": 34.15,
+          "lien": "https://www.manor.ch/fr/p/mp-d30065c1-tproduct?srsltid=AY6E963e_64nY4YIk2kRiFvf1rZum2gI7LKwGqP3ZQ1PZB1XtxZPAT7I",
+          "correspondance": "proche",
+          "raison": "Même marque et même type de coffret, mais la page ne propose que 3 fleurs de thé noir et 3 de thé blanc (6 au total), sans thé vert, alors que l'article en demande 12.",
+          "source": "web",
+          "citation": "CHF 34.15 Creano, Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 41,
+      "composants": [
+        {
+          "description": "Creano coffret de 12 fleurs de thé (noir, blanc et vert)",
+          "quantite": 1,
+          "unite": "coffret",
+          "requete": "Creano coffret 12 thés",
+          "preuves": [
+            {
+              "titre": "Creano Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
+              "marchand": "manor.ch",
+              "prix": 34.15,
+              "lien": "https://www.manor.ch/fr/p/mp-d30065c1-tproduct?srsltid=AY6E963e_64nY4YIk2kRiFvf1rZum2gI7LKwGqP3ZQ1PZB1XtxZPAT7I",
+              "correspondance": "proche",
+              "raison": "Même marque et même type de coffret, mais la page ne propose que 3 fleurs de thé noir et 3 de thé blanc (6 au total), sans thé vert, alors que l'article en demande 12.",
+              "source": "web",
+              "citation": "CHF 34.15 Creano, Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 41
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        ]
+      }
+    },
+    {
+      "id": "169180",
+      "nom": "Coffret 18 thés ",
+      "prixQoqa": 39.9,
+      "prixBarreQoqa": 45.7,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Produit non reconnu par l'analyse de l'offre : pas de recherche de prix."
         ]
       }
     }
   ],
-  "produitsNonVerifies": 1,
+  "produitsNonVerifies": 0,
   "verdict": {
     "couleur": "blanc",
     "confiance": null,
-    "reference": 24.05,
-    "ecart": -0.45114345114345106,
+    "reference": null,
+    "ecart": null,
     "reserves": [
-      "Trouvé à 24.05 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
+      "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
     ]
   },
-  "releveLe": "2026-12-11T11:36:56.301Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

@@ -14,10 +14,21 @@
       "nom": "Magicube 3Shapes Animals - 9pcs",
       "prixQoqa": 23.9,
       "prixBarreQoqa": null,
-      "requete": "Magicube 3Shapes Animals",
+      "variante": "Magicube 3Shapes Animals - 9pcs",
+      "requete": "Geomag Magicube 3Shapes Animals",
       "bonus": null,
       "preuves": [],
-      "ecartes": 40,
+      "ecartes": 42,
+      "composants": [
+        {
+          "description": "Geomag Magicube 3Shapes Animals, 9 pièces magnétiques",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Geomag Magicube 3Shapes Animals",
+          "preuves": [],
+          "ecartes": 42
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
@@ -33,10 +44,21 @@
       "nom": "Magicube 3Shapes Starter Set - 6pcs",
       "prixQoqa": 16.9,
       "prixBarreQoqa": null,
-      "requete": "Magicube 3Shapes Starter Set",
+      "variante": "Magicube 3Shapes Starter Set - 6pcs",
+      "requete": "Geomag Magicube 3Shapes Starter Set",
       "bonus": null,
       "preuves": [],
-      "ecartes": 0,
+      "ecartes": 43,
+      "composants": [
+        {
+          "description": "Geomag Magicube 3Shapes Starter Set, 6 pièces magnétiques",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Geomag Magicube 3Shapes Starter Set",
+          "preuves": [],
+          "ecartes": 43
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
@@ -52,10 +74,51 @@
       "nom": "Magicube Blocks Stacking - 6pcs",
       "prixQoqa": 12.9,
       "prixBarreQoqa": null,
-      "requete": "Magicube Blocks Stacking",
+      "variante": "Magicube Blocks Stacking - 6pcs",
+      "requete": "Geomag Magicube Blocks Stacking",
       "bonus": null,
       "preuves": [],
-      "ecartes": 40,
+      "ecartes": 42,
+      "composants": [
+        {
+          "description": "Geomag Magicube Blocks Stacking, 6 demi-sphères magnétiques",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Geomag Magicube Blocks Stacking",
+          "preuves": [],
+          "ecartes": 42
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "171967",
+      "nom": "Magicube Blocks Crystal - 24pcs",
+      "prixQoqa": 39.9,
+      "prixBarreQoqa": null,
+      "variante": "Magicube Blocks Crystal - 24pcs",
+      "requete": "Geomag Magicube Blocks Crystal",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 42,
+      "composants": [
+        {
+          "description": "Geomag Magicube Blocks Crystal, 24 pièces magnétiques",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Geomag Magicube Blocks Crystal",
+          "preuves": [],
+          "ecartes": 42
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
@@ -67,7 +130,7 @@
       }
     }
   ],
-  "produitsNonVerifies": 20,
+  "produitsNonVerifies": 19,
   "verdict": {
     "couleur": "blanc",
     "confiance": null,
@@ -77,5 +140,5 @@
       "Aucun marchand suisse sérieux ne vend ce produit."
     ]
   },
-  "releveLe": "2026-12-11T11:36:56.301Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

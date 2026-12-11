@@ -14,54 +14,74 @@
       "nom": "Sabots Boston en cuir velours, largeur étroite – Unisexe",
       "prixQoqa": 119,
       "prixBarreQoqa": 180,
+      "variante": "Couleur: Dark Tea - Pointure: 36",
       "requete": "Birkenstock Boston",
       "bonus": null,
       "preuves": [
         {
-          "titre": "Birkenstock Femme Boston Sabots",
-          "marchand": "BIRKENSTOCK",
-          "prix": 185,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston&prds=localAnnotatedOfferId:1,catalogid:1878904228484736935,gpcid:2605493248237030508,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": true,
+          "titre": "Birkenstock Regular - Mules - dark tea",
+          "marchand": "fr.zalando.ch",
+          "prix": 153,
+          "lien": "https://fr.zalando.ch/birkenstock-boston-leve-unisex-mules-dark-tea-bi115i03g-o11.html",
           "correspondance": "proche",
-          "raison": "Même modèle Boston en sabots, mais libellé « Femme » alors que le produit recherché est unisexe."
+          "raison": "Même modèle et même coloris dark tea, mais la page indique une largeur classique (Regular) et non étroite (Narrow) comme demandé ; matière annoncée en daim et non en cuir velours.",
+          "source": "web",
+          "citation": "10% de réduction CHF 153.00 CHF 170.00 TVA incluse",
+          "unitesPrix": 1
         },
         {
-          "titre": "Birkenstock Boston",
-          "marchand": "galaxus.ch",
-          "prix": 191,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston&prds=localAnnotatedOfferId:1,catalogid:14414433793250151858,gpcid:160233718685666592,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "meme",
-          "raison": "Même modèle Boston, titre abrégé sans précision de matière."
-        },
-        {
-          "titre": "Birkenstock Boston Soft Footbed-Suede Taupe EU 35",
-          "marchand": "Hypedstuff CH",
-          "prix": 199.9,
-          "lien": null,
-          "officiel": false,
+          "titre": "Narrow - Mules - dark tea",
+          "marchand": "fr.zalando.ch",
+          "prix": 170,
+          "lien": "https://fr.zalando.ch/birkenstock-boston-leve-unisex-mules-dark-tea-bi115i03g-o11.html",
           "correspondance": "proche",
-          "raison": "Même modèle Boston en daim (velours), mais avec un footbed « Soft Footbed », variante de construction."
-        },
-        {
-          "titre": "Birkenstock Boston",
-          "marchand": "Hypedstuff CH",
-          "prix": 259.9,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston&prds=localAnnotatedOfferId:1,catalogid:1497026037923708143,gpcid:8510488761031195684,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "meme",
-          "raison": "Même modèle Boston, matière non précisée dans le titre, ce qui est une formulation abrégée."
+          "raison": "Largeur étroite et coloris dark tea correspondent, mais le titre ne mentionne pas le modèle Boston ni la matière cuir velours, donc l'identité du modèle n'est pas confirmée.",
+          "source": "web",
+          "citation": "Narrow - Mules - dark tea CHF 170.00 Meilleure note",
+          "unitesPrix": 1
         }
       ],
-      "ecartes": 36,
+      "ecartes": 40,
+      "composants": [
+        {
+          "description": "Birkenstock Boston cuir velours, largeur étroite, coloris Dark Tea, pointure 36",
+          "quantite": 1,
+          "unite": "paire",
+          "requete": "Birkenstock Boston",
+          "preuves": [
+            {
+              "titre": "Birkenstock Regular - Mules - dark tea",
+              "marchand": "fr.zalando.ch",
+              "prix": 153,
+              "lien": "https://fr.zalando.ch/birkenstock-boston-leve-unisex-mules-dark-tea-bi115i03g-o11.html",
+              "correspondance": "proche",
+              "raison": "Même modèle et même coloris dark tea, mais la page indique une largeur classique (Regular) et non étroite (Narrow) comme demandé ; matière annoncée en daim et non en cuir velours.",
+              "source": "web",
+              "citation": "10% de réduction CHF 153.00 CHF 170.00 TVA incluse",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Narrow - Mules - dark tea",
+              "marchand": "fr.zalando.ch",
+              "prix": 170,
+              "lien": "https://fr.zalando.ch/birkenstock-boston-leve-unisex-mules-dark-tea-bi115i03g-o11.html",
+              "correspondance": "proche",
+              "raison": "Largeur étroite et coloris dark tea correspondent, mais le titre ne mentionne pas le modèle Boston ni la matière cuir velours, donc l'identité du modèle n'est pas confirmée.",
+              "source": "web",
+              "citation": "Narrow - Mules - dark tea CHF 170.00 Meilleure note",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 40
+        }
+      ],
       "verdict": {
-        "couleur": "vert",
-        "confiance": "haute",
-        "reference": 191,
-        "ecart": 0.3769633507853403,
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
         "reserves": [
-          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
         ]
       }
     },
@@ -70,30 +90,65 @@
       "nom": "Sabots Boston en cuir velours, largeur normale – Unisexe",
       "prixQoqa": 129,
       "prixBarreQoqa": 195,
+      "variante": "Couleur: Black - Pointure: 41",
       "requete": "Birkenstock Boston",
       "bonus": null,
-      "preuves": [],
-      "ecartes": 40,
+      "preuves": [
+        {
+          "titre": "BIRKENSTOCK Boston VL N Sabots",
+          "marchand": "manor.ch",
+          "prix": 179,
+          "lien": "https://www.manor.ch/fr/p/mp-aef26c35-tproduct?srsltid=AY6E960TaE45VevFeq6__CAi8tS9ZUml1VEwa7U6yDmcx61EVJwvdvMS",
+          "correspondance": "proche",
+          "raison": "Même modèle Boston et même pointure 41, mais coloris cognac au lieu de noir, et matière daim au lieu de cuir velours.",
+          "source": "web",
+          "citation": "CHF 179.00 BIRKENSTOCK Boston VL N Sabots Couleur : Cognac",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 42,
+      "composants": [
+        {
+          "description": "Birkenstock Boston cuir velours, largeur normale, coloris Black, pointure 41",
+          "quantite": 1,
+          "unite": "paire",
+          "requete": "Birkenstock Boston",
+          "preuves": [
+            {
+              "titre": "BIRKENSTOCK Boston VL N Sabots",
+              "marchand": "manor.ch",
+              "prix": 179,
+              "lien": "https://www.manor.ch/fr/p/mp-aef26c35-tproduct?srsltid=AY6E960TaE45VevFeq6__CAi8tS9ZUml1VEwa7U6yDmcx61EVJwvdvMS",
+              "correspondance": "proche",
+              "raison": "Même modèle Boston et même pointure 41, mais coloris cognac au lieu de noir, et matière daim au lieu de cuir velours.",
+              "source": "web",
+              "citation": "CHF 179.00 BIRKENSTOCK Boston VL N Sabots Couleur : Cognac",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 42
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
         ]
       }
     }
   ],
   "produitsNonVerifies": 0,
   "verdict": {
-    "couleur": "vert",
-    "confiance": "haute",
+    "couleur": "blanc",
+    "confiance": null,
     "reference": null,
     "ecart": null,
     "reserves": [
-      "1 produit(s) de l'offre invérifiable(s)."
+      "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
     ]
   },
-  "releveLe": "2026-12-11T11:42:48.457Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

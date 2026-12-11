@@ -14,17 +14,28 @@
       "nom": "Domaine de la Grand'Cour 2024 75cl",
       "prixQoqa": 89,
       "prixBarreQoqa": null,
-      "requete": "Jean-Louis Dutraive Clos de la Grand'Cour Fleurie 2024",
+      "variante": "3 bouteilles",
+      "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 6,
+      "ecartes": 40,
+      "composants": [
+        {
+          "description": "Domaine de la Grand'Cour Clos de la Grand'Cour Fleurie 2024, 75 cl",
+          "quantite": 3,
+          "unite": "bouteilles",
+          "requete": "Clos de la Grand'Cour Fleurie",
+          "preuves": [],
+          "ecartes": 40
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Pas de prix sûr pour : Domaine de la Grand'Cour Clos de la Grand'Cour Fleurie 2024, 75 cl."
         ]
       }
     },
@@ -33,17 +44,28 @@
       "nom": "Lieu dit Vuril 2024 75cl",
       "prixQoqa": 89,
       "prixBarreQoqa": null,
-      "requete": "Jean-Louis Dutraive Vuril Brouilly 2024",
+      "variante": "3 bouteilles",
+      "requete": null,
       "bonus": null,
       "preuves": [],
       "ecartes": 40,
+      "composants": [
+        {
+          "description": "Jean-Louis Dutraive Brouilly Lieu-dit Vuril 2024, 75 cl",
+          "quantite": 3,
+          "unite": "bouteilles",
+          "requete": "Dutraive Brouilly Vuril",
+          "preuves": [],
+          "ecartes": 40
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Pas de prix sûr pour : Jean-Louis Dutraive Brouilly Lieu-dit Vuril 2024, 75 cl."
         ]
       }
     },
@@ -52,30 +74,87 @@
       "nom": "Tous Ensemble 2024 75cl",
       "prixQoqa": 95,
       "prixBarreQoqa": null,
-      "requete": "Jean-Louis Dutraive Tous Ensemble 2024",
+      "variante": "3 bouteilles",
+      "requete": null,
       "bonus": null,
       "preuves": [],
       "ecartes": 0,
+      "composants": [
+        {
+          "description": "Domaine de la Grand'Cour Tous Ensemble 2024, 75 cl",
+          "quantite": 3,
+          "unite": "bouteilles",
+          "requete": "Dutraive Tous Ensemble",
+          "preuves": [],
+          "ecartes": 0
+        }
+      ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Pas de prix sûr pour : Domaine de la Grand'Cour Tous Ensemble 2024, 75 cl."
+        ]
+      }
+    },
+    {
+      "id": "173573",
+      "nom": "Dégustation 75cl",
+      "prixQoqa": 91,
+      "prixBarreQoqa": null,
+      "variante": "3 bouteilles: 1 de chaque",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 80,
+      "composants": [
+        {
+          "description": "Domaine de la Grand'Cour Clos de la Grand'Cour Fleurie 2024, 75 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Clos de la Grand'Cour Fleurie",
+          "preuves": [],
+          "ecartes": 40
+        },
+        {
+          "description": "Jean-Louis Dutraive Brouilly Lieu-dit Vuril 2024, 75 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Dutraive Brouilly Vuril",
+          "preuves": [],
+          "ecartes": 40
+        },
+        {
+          "description": "Domaine de la Grand'Cour Tous Ensemble 2024, 75 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Dutraive Tous Ensemble",
+          "preuves": [],
+          "ecartes": 0
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Domaine de la Grand'Cour Clos de la Grand'Cour Fleurie 2024, 75 cl ; Jean-Louis Dutraive Brouilly Lieu-dit Vuril 2024, 75 cl ; Domaine de la Grand'Cour Tous Ensemble 2024, 75 cl."
         ]
       }
     }
   ],
-  "produitsNonVerifies": 1,
+  "produitsNonVerifies": 0,
   "verdict": {
     "couleur": "blanc",
     "confiance": null,
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Aucun marchand suisse sérieux ne vend ce produit."
+      "Pas de prix sûr pour : Domaine de la Grand'Cour Clos de la Grand'Cour Fleurie 2024, 75 cl."
     ]
   },
-  "releveLe": "2026-12-11T11:22:18.139Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

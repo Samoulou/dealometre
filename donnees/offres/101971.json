@@ -62,9 +62,27 @@
           "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
         ]
       }
+    },
+    {
+      "id": "172657",
+      "nom": "Set de 5 petits bols",
+      "prixQoqa": 48.9,
+      "prixBarreQoqa": 60,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
     }
   ],
-  "produitsNonVerifies": 7,
+  "produitsNonVerifies": 6,
   "verdict": {
     "couleur": "blanc",
     "confiance": null,
@@ -74,5 +92,5 @@
       "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
     ]
   },
-  "releveLe": "2026-12-11T11:22:18.139Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

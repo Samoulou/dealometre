@@ -14,30 +14,85 @@
       "nom": "Gayuma",
       "prixQoqa": 59,
       "prixBarreQoqa": null,
+      "variante": "1 bouteille",
       "requete": "Don Papa Gayuma",
       "bonus": null,
-      "preuves": [],
-      "ecartes": 40,
+      "preuves": [
+        {
+          "titre": "Don Papa Gayuma Rum Based Spirit Drink 40° 70cl",
+          "marchand": "bottlebutler.ch",
+          "prix": 73.9,
+          "lien": "https://www.bottlebutler.ch/de/don-papa-gayuma-rum-based-spirit-drink-400-70cl/103771/",
+          "correspondance": "meme",
+          "raison": "Même produit Don Papa Gayuma 70 cl à 40 % vol., vendu à la bouteille.",
+          "source": "web",
+          "citation": "Flasche CHF 73.90 1 x 70cl",
+          "unitesPrix": 1
+        },
+        {
+          "titre": "Don Papa Gayuma Rum Based Spirit Drink 40° 70cl",
+          "marchand": "ullrich.ch",
+          "prix": 74.9,
+          "lien": "https://ullrich.ch/fr/don-papa-gayuma-rum-based-spirit-drink-400-70cl/103771/",
+          "correspondance": "meme",
+          "raison": "Même produit Don Papa Gayuma 70 cl à 40 % vol., vendu à la bouteille.",
+          "source": "web",
+          "citation": "Bouteille CHF 74.90 1 x 70cl",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 41,
+      "composants": [
+        {
+          "description": "Don Papa Rum Gayuma, 70 cl, 40 % vol.",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Don Papa Gayuma",
+          "preuves": [
+            {
+              "titre": "Don Papa Gayuma Rum Based Spirit Drink 40° 70cl",
+              "marchand": "bottlebutler.ch",
+              "prix": 73.9,
+              "lien": "https://www.bottlebutler.ch/de/don-papa-gayuma-rum-based-spirit-drink-400-70cl/103771/",
+              "correspondance": "meme",
+              "raison": "Même produit Don Papa Gayuma 70 cl à 40 % vol., vendu à la bouteille.",
+              "source": "web",
+              "citation": "Flasche CHF 73.90 1 x 70cl",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Don Papa Gayuma Rum Based Spirit Drink 40° 70cl",
+              "marchand": "ullrich.ch",
+              "prix": 74.9,
+              "lien": "https://ullrich.ch/fr/don-papa-gayuma-rum-based-spirit-drink-400-70cl/103771/",
+              "correspondance": "meme",
+              "raison": "Même produit Don Papa Gayuma 70 cl à 40 % vol., vendu à la bouteille.",
+              "source": "web",
+              "citation": "Bouteille CHF 74.90 1 x 70cl",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 41
+        }
+      ],
       "verdict": {
-        "couleur": "blanc",
-        "confiance": null,
-        "reference": null,
-        "ecart": null,
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 73.9,
+        "ecart": 0.20162381596752374,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte."
         ]
       }
     }
   ],
   "produitsNonVerifies": 0,
   "verdict": {
-    "couleur": "blanc",
-    "confiance": null,
+    "couleur": "vert",
+    "confiance": "haute",
     "reference": null,
     "ecart": null,
-    "reserves": [
-      "Aucun marchand suisse sérieux ne vend ce produit."
-    ]
+    "reserves": []
   },
-  "releveLe": "2026-12-11T11:36:56.301Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }

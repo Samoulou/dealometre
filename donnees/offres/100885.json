@@ -23,7 +23,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Expérience : la méthode de comparaison des séjours et prestations n'est pas encore en service."
+          "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
         ]
       }
     }
@@ -35,8 +35,8 @@
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Expérience : la méthode de comparaison des séjours et prestations n'est pas encore en service."
+      "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
     ]
   },
-  "releveLe": "2026-12-11T11:22:18.139Z"
+  "releveLe": "2026-12-11T13:26:12.902Z"
 }
