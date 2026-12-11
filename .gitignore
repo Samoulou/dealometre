@@ -25,6 +25,3 @@ next-env.d.ts
 .vercel
 *.pem
 .pnpm-debug.log*
-tests/e2e/.session-*.json
-scripts/demo-video/.montage/
-video-agent/

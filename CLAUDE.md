@@ -41,7 +41,7 @@ Tout est décrit dans `docs/produit/reference.md`, la seule référence du produ
 - `codeur` — développe une étape, tests d'abord.
 - `verificateur` — relit à contexte vierge et rend un verdict avant chaque merge.
 - `treg` — données payantes via Treg, au meilleur prix, plafond de 10 $ par tâche.
-- À créer au premier thread : `chasseur-bons-plans`, qui relit les verdicts comme un acheteur méfiant.
+- `chasseur-bons-plans` — relit les verdicts comme un acheteur méfiant : même produit, vrai prix, preuve vérifiable.
 
 **Développer un epic :** `planificateur` → `codeur` → `verificateur` → PR, merge.
 Le jeu de test des verdicts (`docs/produit/reference.md`, section 6) doit passer avant tout merge qui touche le moteur.
@@ -52,22 +52,22 @@ Le jeu de test des verdicts (`docs/produit/reference.md`, section 6) doit passer
 - Skills tiers : `grilling` pour passer un plan au crible, `humanizer` contre les tics d'écriture IA.
 - Plugin `ponytail`, chargé par `.claude/settings.json` : la solution la plus courte qui marche.
 
-## Pile technique (reprise d'EnCave, à confirmer par décision au premier thread)
-Une application Next.js en TypeScript sur Vercel (Francfort), Postgres chez Neon, Vercel Cron pour le
-passage quotidien, Brevo pour l'e-mail du matin, OpenRouter pour l'IA de l'application.
-Next.js 16 diffère de ce que tu connais : lis `AGENTS.md` avant d'écrire du code.
+## Pile technique (D-004)
+Une application Next.js 16 en TypeScript, prévue sur Vercel à Francfort. Ajoutés au premier besoin, pas avant :
+Postgres chez Neon avec Drizzle, Vercel Cron pour le passage quotidien, Brevo pour l'e-mail du matin,
+OpenRouter pour l'IA de l'application. Next.js 16 diffère de ce que tu connais : lis `AGENTS.md` avant d'écrire du code.
+
+Commandes : `pnpm test` (Vitest), `pnpm test:e2e` (Playwright à 390 px, construit l'application), `pnpm lint`, `pnpm typecheck`.
+
+**Le site est fermé aux moteurs de recherche** (`src/app/robots.ts`, D-005) et n'est pas encore déployé : le projet Vercel reste à créer par Sam.
 
 **Point ouvert :** les prix du marché. L'agent `treg` passe par le compte Claude de Sam et ne peut pas
-servir l'application en production. Le premier thread tranche comment l'application obtient ses prix.
-
-## À adapter au premier thread
-Les fichiers copiés d'EnCave (`.claude/agents/`, `.claude/rules/`, `.github/workflows/`, skills)
-citent encore EnCave et les caves. Remplace ces mentions, sans changer la méthode.
+servir l'application en production. À trancher avant E2 (voir `docs/progression.md`).
 
 ## Outils
 - **Claude Project dédié** : le poste de pilotage. Un thread = un sujet = une branche = une PR.
   Instructions : `docs/instructions-projet.md`.
-- **GitHub** : ce repo, privé, seule source de vérité. Jamais de force-push sur `main`.
+- **GitHub** : repo privé `Samoulou/dealometre`, seule source de vérité. Jamais de force-push sur `main`. Le verdict du `verificateur` est posté sur la PR (`.claude/rules/git.md`).
 - **Treg** : via l'agent `treg` ; au-delà de 10 $ cumulés sur une tâche, demande à Sam.
 
 ## Économie de tokens

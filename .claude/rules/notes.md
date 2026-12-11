@@ -1,7 +1,6 @@
 ---
 paths:
   - "docs/**/*.md"
-  - "caves/**/*.md"
 ---
 
 # Écrire dans le second cerveau (notes du repo)
