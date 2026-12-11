@@ -16,6 +16,7 @@ maj: 2026-12-11
 
 ## Prochaines actions
 0. Premier passage réel fait le 11.12.2026 (32 offres) : 1 🔴, 7 🟡, 0 🟢, 24 ⚪ (dont 4 expériences et 3 non comparables). Sur les produits de marque, 62 % de ⚪ : H-01 visait moins d'un tiers. Pistes : distinguer « variante » (même modèle, autre finition) de « proche » (autre modèle) pour ne plus retirer un 🟢 à cause d'un modèle inférieur moins cher ; élargir les marchands suisses reconnus ; seuils à recaler quand il y aura une centaine de verdicts.
+   Fait le 11.12 (D-010, après la remarque de Sam sur les Birkenstock Boston) : titre abrégé = même produit, autre matière ou autre type = « autre », revendeurs écartés, verdicts recalculés. Reste : élargir les marchands suisses, recaler les seuils.
    Suivis notés par le vérificateur : variantes de contenance dans une même offre, verdict jamais recalculé, mesure du coût réel (H-05), push du bot si `main` devient protégée.
 1. Constituer le jeu de test (référence, section 6) : une trentaine d'offres passées avec le verdict attendu, relues par `chasseur-bons-plans`, validées par Sam.
 2. E1 « Collecte ».

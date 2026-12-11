@@ -8,7 +8,7 @@ describe("marchands retenus", () => {
     (nom) => expect(statutMarchand(nom)).toBe("suisse"),
   );
 
-  it.each(["Ricardo", "tutti", "anibis", "eBay - vendeur-0", "ricardo.ch"])("%s est une occasion", (nom) =>
+  it.each(["Ricardo", "tutti", "anibis", "eBay - vendeur-0", "ricardo.ch", "Resell-lausanne.ch", "Seconde main Genève"])("%s est une occasion", (nom) =>
     expect(statutMarchand(nom)).toBe("occasion"),
   );
 
