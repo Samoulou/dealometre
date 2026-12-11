@@ -103,10 +103,8 @@ export function interetLien(url: string, texte: string): number {
 /**
  * Lit le site officiel d'un établissement : la page trouvée, l'accueil, puis les liens les plus utiles
  * (cartes, menus, tarifs), du même site seulement, au plus `budget` pages.
- */
-/**
- * `trouvees` : les autres pages du même site que Google a renvoyées (une page de réservation, par exemple) :
- * elles passent avant les liens découverts en lisant.
+ * `trouvees` : les autres pages du même site renvoyées par la recherche ; au plus 2 pages utiles
+ * (réservation, tarifs) sont lues en plus du budget.
  */
 export async function explorerSite(depart: string, lecteur: Lecteur, budget = 6, trouvees: string[] = []): Promise<Page[]> {
   const h = hote(depart);
