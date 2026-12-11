@@ -8,6 +8,16 @@ on:
     - cron: "30 11 * * *"
     - cron: "30 19 * * *"
   workflow_dispatch:
+    inputs:
+      recalcul:
+        description: "Offres à revérifier : « tout », ou des numéros séparés par des virgules"
+        required: false
+        default: ""
+      essai:
+        description: "Essai : rien n'est enregistré sur main, les verdicts sont joints au job"
+        type: boolean
+        required: false
+        default: false
 
 concurrency:
   group: passage
@@ -25,6 +35,7 @@ jobs:
       SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
       MODELE_IA: ${{ vars.MODELE_IA }}
+      RECALCUL: ${{ inputs.recalcul }}
     steps:
       - name: Clés présentes ?
         id: cles
@@ -46,11 +57,20 @@ jobs:
           cache: pnpm
       - if: steps.cles.outputs.ok == 'true'
         run: pnpm install --frozen-lockfile
+      - name: Lecteur de PDF (cartes des restaurants)
+        if: steps.cles.outputs.ok == 'true'
+        run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
       - name: Passage
         if: steps.cles.outputs.ok == 'true'
         run: pnpm passage
+      - name: Joindre les verdicts de l'essai
+        if: steps.cles.outputs.ok == 'true' && inputs.essai
+        uses: actions/upload-artifact@v4
+        with:
+          name: verdicts-essai
+          path: donnees
       - name: Enregistrer les verdicts
-        if: steps.cles.outputs.ok == 'true'
+        if: steps.cles.outputs.ok == 'true' && !inputs.essai && github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

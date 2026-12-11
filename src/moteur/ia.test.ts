@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
 import gants from "./__fixtures__/qoqa-offre-101179.json";
-import { extraireJson, validerAnalyse, validerJugements } from "./ia";
-import type { ProduitQoqa } from "./types";
+import dupeyrou from "./__fixtures__/qoqa-offre-101426.json";
+import { citationValide, extraireJson, quantiteVariante, validerAnalyse, validerExperience, validerJugements, validerPrixLus, varianteComparee } from "./ia";
+import type { Page } from "./lecteur";
+import type { ContenuOffreQoqa, ProduitQoqa } from "./types";
 
 const produits = gants.products as ProduitQoqa[];
 
@@ -41,5 +43,97 @@ describe("lecture des réponses de l'IA", () => {
       { index: 0, correspondance: "meme", raison: "" },
       { index: 1, correspondance: "autre", raison: "" },
     ]);
+  });
+});
+
+describe("lots et quantités (D-011)", () => {
+  it("lit la quantité d'une variante", () => {
+    expect(quantiteVariante("3 bouteilles")).toBe(3);
+    expect(quantiteVariante("2 bouteille")).toBe(2);
+    expect(quantiteVariante("Lot de 4")).toBe(4);
+    expect(quantiteVariante("6 x 75 cl")).toBe(6);
+    expect(quantiteVariante("1 magnum")).toBeNull();
+    expect(quantiteVariante("Taille M")).toBeNull();
+    expect(quantiteVariante(null)).toBeNull();
+  });
+
+  it("lit les composants d'un lot", () => {
+    const a = validerAnalyse(
+      { type: "producteur", produits: [{ id: produits[0].id, composants: [{ requete: "Obrecht Trocla Nera", description: "Trocla Nera 2024 75 cl", quantite: 1, unite: "bouteille" }, { requete: "Obrecht Monolith", description: "Monolith 2024 75 cl", quantite: 1 }] }] },
+      produits,
+    );
+    expect(a.produits[0].composants).toEqual([
+      { requete: "Obrecht Trocla Nera", description: "Trocla Nera 2024 75 cl", quantite: 1, unite: "bouteille" },
+      { requete: "Obrecht Monolith", description: "Monolith 2024 75 cl", quantite: 1, unite: null },
+    ]);
+  });
+
+  it("écarte un produit dont un composant est sans requête : un lot à moitié décrit fausserait la somme", () => {
+    const a = validerAnalyse({ type: "producteur", produits: [{ id: produits[0].id, composants: [{ requete: "A", description: "A" }, { description: "B" }] }] }, produits);
+    expect(a.produits).toEqual([]);
+  });
+
+  it("garde-fou : « 3 bouteilles » n'est jamais comparé au prix d'une seule", () => {
+    const variante = { id: "v", name: "3 bouteilles", price: 96, regular_price: null, stock_status: "available" };
+    const a = validerAnalyse({ type: "producteur", produits: [{ id: produits[0].id, requete: "Obrecht Trocla Nera", description: "Trocla Nera 2024" }] }, produits, { [produits[0].id]: variante });
+    expect(a.produits[0].composants[0].quantite).toBe(3);
+  });
+
+  it("compare la variante la moins chère encore en vente", () => {
+    const p = { ...produits[0], variants: [
+      { id: "a", name: "1", price: 40, regular_price: null, stock_status: "sold_out" },
+      { id: "b", name: "3 bouteilles", price: 96, regular_price: null, stock_status: "available" },
+      { id: "c", name: "6 bouteilles", price: 192, regular_price: null, stock_status: "available" },
+    ] } as ProduitQoqa;
+    expect(varianteComparee(p)?.id).toBe("b");
+  });
+});
+
+describe("prix lus sur une page (D-011)", () => {
+  const page: Page = { url: "https://dupeyrou.ch/carte.pdf", texte: "MENU D'ANTAN\nMignardises\nCent quarante francs\nMenu dégustation\n169\nCHF", liens: [] };
+
+  it("la citation doit figurer mot pour mot sur la page et porter le prix", () => {
+    expect(citationValide("Cent quarante francs", 140, page)).toBe(true);
+    expect(citationValide("Menu dégustation 169", 169, page)).toBe(true);
+    expect(citationValide("Menu dégustation 169", 159, page)).toBe(false);
+    expect(citationValide("Menu d'Antan 120 CHF", 120, page)).toBe(false);
+  });
+
+  it("écarte un prix sans citation exacte, hors liste, ou absurde", () => {
+    const lus = validerPrixLus(
+      { prix: [
+        { article: 0, page: 0, titre: "Menu d'Antan", prix: 140, unites: 1, correspondance: "meme", citation: "Cent quarante francs" },
+        { article: 0, page: 0, prix: 120, citation: "inventé 120" },
+        { article: 3, page: 0, prix: 169, citation: "169" },
+        { article: 1, page: 2, prix: 169, citation: "169" },
+        { article: 1, page: 0, prix: -5, citation: "169" },
+      ] },
+      2,
+      [page],
+    );
+    expect(lus).toEqual([{ article: 0, page: 0, titre: "Menu d'Antan", prix: 140, unites: 1, correspondance: "meme", raison: "", citation: "Cent quarante francs" }]);
+  });
+});
+
+describe("analyse d'une expérience (D-011)", () => {
+  const offre = dupeyrou as ContenuOffreQoqa;
+  const antan = offre.products[0];
+
+  it("garde les prestations des variantes connues, avec leurs éléments", () => {
+    const ex = validerExperience(
+      { genre: "restaurant", etablissement: "Restaurant de l'Hôtel DuPeyrou", requete: "DuPeyrou Neuchâtel", prestations: [
+        { produit: antan.id, variante: antan.variants[1].id, elements: [{ libelle: "Menu d'Antan", quantite: 2, unite: "personne", valeur: null }] },
+        { produit: antan.id, variante: "inconnue", elements: [{ libelle: "x", quantite: 1 }] },
+        { produit: antan.id, variante: antan.variants[1].id, elements: [{ libelle: "doublon", quantite: 1 }] },
+      ] },
+      offre,
+    );
+    expect(ex.genre).toBe("restaurant");
+    expect(ex.prestations).toEqual([{ produit: antan.id, variante: antan.variants[1].id, elements: [{ libelle: "Menu d'Antan", quantite: 2, unite: "personne", valeur: null }] }]);
+  });
+
+  it("un forfait de voyage ou un concert n'a pas de prestation à comparer", () => {
+    const ex = validerExperience({ genre: "autre", prestations: [{ produit: antan.id, variante: antan.variants[1].id, elements: [{ libelle: "x", quantite: 1 }] }] }, offre);
+    expect(ex.prestations).toEqual([]);
   });
 });
