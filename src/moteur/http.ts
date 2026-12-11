@@ -17,7 +17,7 @@ export interface OptionsHttp {
 /** Erreur d'accès (clé refusée) : inutile de continuer le passage. */
 export class ErreurAcces extends Error {}
 
-/** GET JSON, avec une seule reprise après un 429. */
+/** Requête JSON, avec une seule reprise après un 429 ou une erreur 5xx. */
 export async function lireJson<T>(url: string, options: OptionsHttp & { init?: RequestInit } = {}): Promise<T> {
   const f = options.fetch ?? fetch;
   const dormir = options.dormir ?? attendre;
@@ -32,9 +32,14 @@ export async function lireJson<T>(url: string, options: OptionsHttp & { init?: R
       await dormir(Math.min(Number.isFinite(delai) ? delai : 60, 300) * 1000);
       continue;
     }
+    if (reponse.status >= 500 && essai === 0) {
+      // Panne passagère du fournisseur (vue en 504 chez Serper) : une seule reprise.
+      await dormir(3000);
+      continue;
+    }
     if (reponse.status === 401 || reponse.status === 403) throw new ErreurAcces(`${url} : accès refusé (HTTP ${reponse.status}), clé à vérifier`);
     if (!reponse.ok) throw new Error(`${url} : HTTP ${reponse.status}`);
     return (await reponse.json()) as T;
   }
-  throw new Error(`${url} : trop de requêtes, abandon`);
+  throw new Error(`${url} : échec après une reprise`);
 }
