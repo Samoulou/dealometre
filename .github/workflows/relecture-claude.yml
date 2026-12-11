@@ -1,4 +1,4 @@
-# Relecture des PR par Claude (D-039).
+# Relecture des PR par Claude (reprise d'EnCave, D-003).
 # Inerte tant que le secret CLAUDE_CODE_OAUTH_TOKEN (abonnement Claude de Sam)
 # ou ANTHROPIC_API_KEY (clé payante) n'existe pas : le job passe au vert sans rien faire.
 # - À l'ouverture d'une PR : une relecture en français, postée en commentaire.
@@ -43,10 +43,10 @@ jobs:
             REPO: ${{ github.repository }}
             PR: ${{ github.event.pull_request.number }}
 
-            Tu relis cette PR d'EnCave, à contexte vierge. Lis d'abord CLAUDE.md et .claude/rules/.
-            Vérifie : le respect de la référence produit (docs/produit/reference-encave.md),
+            Tu relis cette PR de Dealomètre, à contexte vierge. Lis d'abord CLAUDE.md et .claude/rules/.
+            Vérifie : le respect de la référence produit (docs/produit/reference.md),
             des règles du repo (registres en ajout seulement, faits sourcés, rien qui relève de Sam),
-            les liens cassés, les secrets, et pour du code : bugs, tests d'abord, cloisonnement entre caves.
+            les liens cassés, les secrets, et pour du code : bugs, tests d'abord, verdict toujours avec preuves, rien de recopié du site source.
             Commence ton commentaire par « Relecture Claude (GitHub) ».
             Réponds en français, court, lisible sur téléphone : un verdict (OK ou à corriger),
             puis au plus 5 points, une ligne chacun. Poste-le avec `gh pr comment`.

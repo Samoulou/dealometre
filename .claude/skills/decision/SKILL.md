@@ -5,10 +5,10 @@ description: Enregistre une décision (prise par un agent ou par Sam) dans docs/
 
 # Enregistrer une décision
 
-Rappel (D-012) : les agents tranchent tout, sauf la vision et les garde-fous, les dépenses de plus de 10 $ et les actions externes au nom de Sam. Ce registre est ce que Sam relit pour comprendre et challenger.
+Rappel (`.claude/rules/autonomie.md`) : les agents tranchent tout, sauf la vision et les garde-fous, les dépenses de plus de 10 $, les actions externes au nom de Sam et les mises en ligne publiques. Ce registre est ce que Sam relit pour comprendre et challenger.
 
 ## Étapes
-1. **Vérifie qui peut trancher.** Si la décision touche la vision, un garde-fou, une dépense de plus de 10 $ ou une action externe au nom de Sam : ne l'enregistre pas comme active, prépare-la et demande à Sam. Sinon, tranche toi-même.
+1. **Vérifie qui peut trancher.** Si la décision touche la vision, un garde-fou, une dépense de plus de 10 $, une action externe au nom de Sam ou une mise en ligne publique : ne l'enregistre pas comme active, prépare-la et demande à Sam. Sinon, tranche toi-même.
 2. **Lis `docs/decisions.md`** et trouve le prochain identifiant libre (D-001, D-002…).
 3. **Gère les contradictions** avec les décisions actives :
    - si la nouvelle décision en remplace une ancienne prise par un agent, change le statut de l'ancienne en « Remplacée par D-xxx » ;
