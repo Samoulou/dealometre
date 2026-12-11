@@ -1,0 +1,43 @@
+{
+  "id": "100508",
+  "titre": "Don Papa Rum Gayuma",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/100508",
+  "prixMin": 59,
+  "prixMax": 165,
+  "debut": "2026-12-10T12:00:00.000+01:00",
+  "fin": "2026-12-12T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "167047",
+      "nom": "Gayuma",
+      "prixQoqa": 59,
+      "prixBarreQoqa": null,
+      "requete": "Don Papa Gayuma",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-11T11:36:56.301Z"
+}

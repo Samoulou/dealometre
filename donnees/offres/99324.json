@@ -1,0 +1,118 @@
+{
+  "id": "99324",
+  "titre": "Creano Coffret de thés ou infusions, avec ou sans théière",
+  "univers": "Cuisine",
+  "lien": "https://www.qoqa.ch/fr/offers/99324",
+  "prixMin": 32.9,
+  "prixMax": 39.9,
+  "debut": "2026-12-11T12:00:00.000+01:00",
+  "fin": "2026-12-13T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "169181",
+      "nom": "Coffret théière & thés ",
+      "prixQoqa": 34.9,
+      "prixBarreQoqa": 37.1,
+      "requete": "Creano fleurs de thé",
+      "bonus": "théière en verre 500 ml",
+      "preuves": [
+        {
+          "titre": "Creano Coffret fleurs de thé noir/thé Blanc",
+          "marchand": "Manor.ch",
+          "prix": 17.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleurs+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:13728011735421249129,gpcid:12946603632194754204,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même coffret Creano de fleurs de thé, mais le titre ne mentionne que noir et blanc, donc l'assortiment est probablement différent."
+        },
+        {
+          "titre": "Fleurs de thé Blanc noir et vert dans une boîte magnétique Creano",
+          "marchand": "galaxus.ch",
+          "prix": 24.05,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleurs+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:6754595022764398333,gpcid:13821824845606076990,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Fleurs de thé blanc, noir et vert dans une boîte magnétique Creano, soit exactement le produit recherché."
+        },
+        {
+          "titre": "Creano thé en fleurs thé vert – 6 fleurs de thé – Boîte magnétique",
+          "marchand": "Manor.ch",
+          "prix": 25.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleurs+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:8212581508595467271,gpcid:13844516994482482970,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même marque, 6 fleurs et boîte magnétique, mais uniquement en thé vert au lieu de l'assortiment noir, blanc et vert."
+        },
+        {
+          "titre": "Creano Coffret cadeau fleurs de thé noir/thé Blanc",
+          "marchand": "cadeaux24.ch",
+          "prix": 32.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleurs+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:3872874396285175334,gpcid:9127693191746493336,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même coffret cadeau Creano, mais le titre ne mentionne que noir et blanc, donc l'assortiment est probablement différent."
+        }
+      ],
+      "ecartes": 36,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 24.05,
+        "ecart": -0.45114345114345106,
+        "reserves": [
+          "Trouvé à 24.05 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
+        ]
+      }
+    },
+    {
+      "id": "169184",
+      "nom": "Creano BIO- Coffret Sélection",
+      "prixQoqa": 39.9,
+      "prixBarreQoqa": 49.9,
+      "requete": "Creano thés bio",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "169176",
+      "nom": "Coffret 12 thés ",
+      "prixQoqa": 32.9,
+      "prixBarreQoqa": 38.9,
+      "requete": "Creano fleurs de thé",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 1,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 24.05,
+    "ecart": -0.45114345114345106,
+    "reserves": [
+      "Trouvé à 24.05 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
+    ]
+  },
+  "releveLe": "2026-12-11T11:36:56.301Z"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "101817",
+  "titre": "Castello di Cacchiano Chianti Classico Riserva 2020 jusqu'à 94/100",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/101817",
+  "prixMin": 69,
+  "prixMax": 249,
+  "debut": "2026-12-11T12:00:00.000+01:00",
+  "fin": "2026-12-11T20:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "171399",
+      "nom": " Chianti Classico Riserva DOCG 2020",
+      "prixQoqa": 69,
+      "prixBarreQoqa": null,
+      "requete": "Cacchiano Chianti Classico Riserva 2020",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 29,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-11T11:36:56.301Z"
+}

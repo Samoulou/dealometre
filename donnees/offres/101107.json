@@ -1,0 +1,69 @@
+{
+  "id": "101107",
+  "titre": "Woowind Mini pompe à vélo Ventus Race",
+  "univers": "Sport",
+  "lien": "https://www.qoqa.ch/fr/offers/101107",
+  "prixMin": 49.9,
+  "prixMax": 49.9,
+  "debut": "2026-12-11T12:00:00.000+01:00",
+  "fin": "2026-12-13T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "168732",
+      "nom": "WooWind",
+      "prixQoqa": 49.9,
+      "prixBarreQoqa": 69,
+      "requete": "WooWind Ventus Race",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Woowind Mini pompe à vélo Ventus Race",
+          "marchand": "Conrad.ch",
+          "prix": 65.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=WooWind+Ventus+Race&prds=localAnnotatedOfferId:1,catalogid:6666632250504225289,gpcid:5843172339880098390,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même marque et même modèle Ventus Race, mini pompe à vélo, titre en français."
+        },
+        {
+          "titre": "Woowind Mini pompe à vélo Ventus Race",
+          "marchand": "galaxus.ch",
+          "prix": 71.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=WooWind+Ventus+Race&prds=localAnnotatedOfferId:1,catalogid:6666632250504225289,gpcid:5843172339880098390,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même marque et même modèle Ventus Race, mini pompe à vélo."
+        },
+        {
+          "titre": "Woowind Ventus Race Elektrische Velopumpe 120 PSI 8.27 bar Mini Kompressor 120 g Presta Schrader",
+          "marchand": "pandaloo.ch",
+          "prix": 100,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Ventus Race, mini compresseur électrique de 120 PSI ; le titre mentionne des caractéristiques supplémentaires mais le modèle est identique."
+        }
+      ],
+      "ecartes": 37,
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 65.95,
+        "ecart": 0.24336618650492803,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "vert",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": []
+  },
+  "releveLe": "2026-12-11T11:36:56.301Z"
+}

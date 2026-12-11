@@ -1,0 +1,157 @@
+{
+  "id": "101799",
+  "titre": "Roborock Sélection de robots aspirateurs",
+  "univers": "Tech & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/101799",
+  "prixMin": 333,
+  "prixMax": 699,
+  "debut": "2026-12-10T20:00:00.000+01:00",
+  "fin": "2026-12-13T20:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "171503",
+      "nom": "Aspirateur robot – Saros 20 Sonic Complete",
+      "prixQoqa": 699,
+      "prixBarreQoqa": 1114.4,
+      "requete": "Roborock Saros 20 Sonic",
+      "bonus": "Lot de 3 sacs à poussière et 10 flacons de liquide nettoyant pour sols (200 ml)",
+      "preuves": [
+        {
+          "titre": "Roborock Saros 20 Sonic Aspirateur Robot",
+          "marchand": "galaxus.ch",
+          "prix": 649,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+Saros+20+Sonic&prds=localAnnotatedOfferId:1,catalogid:12152311478554609919,gpcid:4961296622004014758,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Roborock Saros 20 Sonic ; le titre omet « Complete »."
+        },
+        {
+          "titre": "Roborock Saros 20 Sonic Aspirateur Robot",
+          "marchand": "Interdiscount",
+          "prix": 649.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+Saros+20+Sonic&prds=localAnnotatedOfferId:1,catalogid:12152311478554609919,gpcid:4961296622004014758,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Roborock Saros 20 Sonic ; le titre omet « Complete », ce qui reste acceptable."
+        }
+      ],
+      "ecartes": 38,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 649,
+        "ecart": -0.07704160246533127,
+        "reserves": [
+          "Trouvé dès 649.00 CHF ailleurs, mais QoQa ajoute : Lot de 3 sacs à poussière et 10 flacons de liquide nettoyant pour sols (200 ml). Sans la valeur de ces extras, pas de conclusion."
+        ]
+      }
+    },
+    {
+      "id": "171504",
+      "nom": "Aspirateur robot - Saros 20X",
+      "prixQoqa": 659,
+      "prixBarreQoqa": 1114.4,
+      "requete": "Roborock Saros 20X",
+      "bonus": "Lot de 3 sacs à poussière et 10 flacons de liquide nettoyant pour sols (200 ml)",
+      "preuves": [
+        {
+          "titre": "aspirateur Robot Roborock Saros 20X",
+          "marchand": "galaxus.ch",
+          "prix": 699,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+Saros+20X&prds=localAnnotatedOfferId:1,catalogid:7875555030318850688,gpcid:1224299114623742079,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Roborock Saros 20X, aspirateur robot laveur, sans différence annoncée."
+        },
+        {
+          "titre": "aspirateur Robot Roborock Saros 20X",
+          "marchand": "Interdiscount",
+          "prix": 699.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+Saros+20X&prds=localAnnotatedOfferId:1,catalogid:7875555030318850688,gpcid:1224299114623742079,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Roborock Saros 20X chez un autre marchand."
+        },
+        {
+          "titre": "aspirateur Robot Roborock Saros 20X",
+          "marchand": "Fust",
+          "prix": 1099,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+Saros+20X&prds=localAnnotatedOfferId:1,catalogid:7875555030318850688,gpcid:1224299114623742079,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Roborock Saros 20X ; seul le prix diffère."
+        }
+      ],
+      "ecartes": 19,
+      "verdict": {
+        "couleur": "jaune",
+        "confiance": "haute",
+        "reference": 699,
+        "ecart": 0.05722460658082976,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "QoQa inclut en plus : Lot de 3 sacs à poussière et 10 flacons de liquide nettoyant pour sols (200 ml)."
+        ]
+      }
+    },
+    {
+      "id": "171505",
+      "nom": "Aspirateur robot – Qrevo 2 ProX",
+      "prixQoqa": 333,
+      "prixBarreQoqa": 564.4,
+      "requete": "Roborock Qrevo 2 ProX",
+      "bonus": "Lot de 3 sacs à poussière et 10 flacons de liquide nettoyant pour sols (200 ml)",
+      "preuves": [
+        {
+          "titre": "aspirateur Robot Roborock Qrevo 2 ProX",
+          "marchand": "galaxus.ch",
+          "prix": 299,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+Qrevo+2+ProX&prds=localAnnotatedOfferId:1,catalogid:8476958061933047394,gpcid:3760701363399100004,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même produit, le Roborock Qrevo 2 ProX, chez galaxus.ch."
+        },
+        {
+          "titre": "aspirateur Robot Roborock Qrevo 2 ProX",
+          "marchand": "Interdiscount",
+          "prix": 299.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+Qrevo+2+ProX&prds=localAnnotatedOfferId:1,catalogid:8476958061933047394,gpcid:3760701363399100004,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même produit, le Roborock Qrevo 2 ProX, chez Interdiscount."
+        },
+        {
+          "titre": "aspirateur Robot Roborock Qrevo 2 ProX",
+          "marchand": "Fust",
+          "prix": 479,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+Qrevo+2+ProX&prds=localAnnotatedOfferId:1,catalogid:8476958061933047394,gpcid:3760701363399100004,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même produit, le Roborock Qrevo 2 ProX, chez Fust, à un prix différent."
+        }
+      ],
+      "ecartes": 37,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 299,
+        "ecart": -0.11371237458193979,
+        "reserves": [
+          "Trouvé dès 299.00 CHF ailleurs, mais QoQa ajoute : Lot de 3 sacs à poussière et 10 flacons de liquide nettoyant pour sols (200 ml). Sans la valeur de ces extras, pas de conclusion."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "jaune",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "2 produit(s) de l'offre invérifiable(s)."
+    ]
+  },
+  "releveLe": "2026-12-11T11:36:56.301Z"
+}

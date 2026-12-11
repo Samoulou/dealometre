@@ -1,0 +1,81 @@
+{
+  "id": "100005",
+  "titre": "Lalee Tapis Pierre Cardin",
+  "univers": "Maison",
+  "lien": "https://www.qoqa.ch/fr/offers/100005",
+  "prixMin": 59.9,
+  "prixMax": 699,
+  "debut": "2026-12-11T12:00:00.000+01:00",
+  "fin": "2026-12-13T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "165570",
+      "nom": "Tapis Calais 501",
+      "prixQoqa": 59.9,
+      "prixBarreQoqa": null,
+      "requete": "Pierre Cardin Calais 501",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 23,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "165571",
+      "nom": "Tapis Calais 503",
+      "prixQoqa": 59.9,
+      "prixBarreQoqa": null,
+      "requete": "Pierre Cardin Calais 503",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "165572",
+      "nom": "Tapis Chalet 703",
+      "prixQoqa": 69.9,
+      "prixBarreQoqa": null,
+      "requete": "Pierre Cardin Chalet 703",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 19,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-11T11:36:56.301Z"
+}

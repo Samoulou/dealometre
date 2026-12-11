@@ -57,5 +57,13 @@
     ],
     "recherchesPrix": 62,
     "appelsIa": 80
+  },
+  {
+    "le": "2026-12-11T11:36:56.301Z",
+    "enCours": 33,
+    "nouvelles": 12,
+    "erreurs": [],
+    "recherchesPrix": 24,
+    "appelsIa": 31
   }
 ]

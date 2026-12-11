@@ -1,0 +1,81 @@
+{
+  "id": "101664",
+  "titre": "Geomag Jeux de constructions magnétiques pour stimuler la créativité",
+  "univers": "Enfants",
+  "lien": "https://www.qoqa.ch/fr/offers/101664",
+  "prixMin": 12.9,
+  "prixMax": 79.9,
+  "debut": "2026-12-11T12:00:00.000+01:00",
+  "fin": "2026-12-13T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "171964",
+      "nom": "Magicube 3Shapes Animals - 9pcs",
+      "prixQoqa": 23.9,
+      "prixBarreQoqa": null,
+      "requete": "Magicube 3Shapes Animals",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "171965",
+      "nom": "Magicube 3Shapes Starter Set - 6pcs",
+      "prixQoqa": 16.9,
+      "prixBarreQoqa": null,
+      "requete": "Magicube 3Shapes Starter Set",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "171966",
+      "nom": "Magicube Blocks Stacking - 6pcs",
+      "prixQoqa": 12.9,
+      "prixBarreQoqa": null,
+      "requete": "Magicube Blocks Stacking",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 20,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-11T11:36:56.301Z"
+}
