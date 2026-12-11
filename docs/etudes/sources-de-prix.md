@@ -21,6 +21,8 @@ de sa catégorie (référence produit, section 3), depuis une fonction Vercel, s
 | toppreise.ch (lecture directe) | Très bonne | — | Écarté : pas d'API publique, et le site bloque les IP de centres de données ; insister serait contourner un blocage (garde-fou 5) |
 | Treg en production | Oui (même Serper derrière) | Même prix | Écarté : passe par le compte de Sam, un intermédiaire de plus |
 
+Sources consultées le 11.12.2026 : [serper.dev](https://serper.dev/) (crédits et paquets), [tarifs DataForSEO Google Shopping](https://dataforseo.com/pricing/merchant/google-shopping-api), catalogue Treg (crédits Serper par recherche Shopping). Le paquet Serper à 50 $ dépasse 10 $ : il demandera l'accord de Sam, une fois les crédits offerts épuisés.
+
 ## Le test du 11.12.2026
 Recherche « Sony WH-1000XM5 », Suisse, en français (un appel via Treg, 0,002 $) :
 40 résultats ; les marchands neufs (Sony Store, digitec, MediaMarkt) affichent 199 CHF, Fust 229.95 CHF,
