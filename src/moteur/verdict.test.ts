@@ -60,6 +60,13 @@ describe("verdict d'un produit", () => {
     expect(v.reserves.join(" ")).toMatch(/159\.00 CHF chez galaxus\.ch/);
   });
 
+  it("le seul prix de la boutique officielle ne donne pas de vert", () => {
+    const v = verdictProduit("marque", 119, [{ ...preuve("BIRKENSTOCK", 185), officiel: true }]);
+    expect(v.couleur).toBe("jaune");
+    expect(v.reserves.join(" ")).toMatch(/prix public/);
+    expect(verdictProduit("marque", 119, [{ ...preuve("BIRKENSTOCK", 185), officiel: true }, preuve("Zalando.ch", 179)]).couleur).toBe("vert");
+  });
+
   it("des accessoires offerts par QoQa empêchent le rouge et sont signalés", () => {
     const rouge = verdictProduit("marque", 333, [preuve("galaxus.ch", 299), preuve("Interdiscount", 299.95)], "3 sacs et 10 flacons");
     expect(rouge.couleur).toBe("blanc");

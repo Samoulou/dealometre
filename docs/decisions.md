@@ -59,7 +59,7 @@ maj: 2026-12-11
 **Statut :** active
 
 ## D-009 · 11.12.2026 · Seul le « même produit » fait un verdict
-**Décision :** après le premier passage réel, le prix de référence ne vient que d'un marchand qui vend le même produit. Un produit « proche » (autre version, contenance, lot) ne donne plus de verdict à lui seul : ⚪. S'il est vendu moins cher que la référence, il retire le 🟢 (au mieux 🟡, avec le prix en réserve). Les accessoires offerts par QoQa sont signalés et empêchent le 🔴. La boutique officielle de la marque compte comme marchand suisse (D-007). Les annonces en double sont fusionnées. Les seuils (15 % et 3 %) ne bougent pas : trop peu de verdicts pour les recaler.
+**Décision :** après le premier passage réel, le prix de référence ne vient que d'un marchand qui vend le même produit. Un produit « proche » (autre version, contenance, lot) ne donne plus de verdict à lui seul : ⚪. S'il est vendu moins cher que la référence, il retire le 🟢 (au mieux 🟡, avec le prix en réserve). Les accessoires offerts par QoQa sont signalés et empêchent le 🔴. La boutique officielle de la marque compte comme marchand suisse (D-007), mais son seul prix public ne donne pas de 🟢. Les annonces en double sont fusionnées. Les seuils (15 % et 3 %) ne bougent pas : trop peu de verdicts pour les recaler.
 **Pourquoi :** sur 31 offres, deux 🟢 reposaient sur une version plus chère alors qu'une version proche était vendue presque au prix de QoQa (masque POC Zonula : 🟢 à 42 % au lieu d'environ 6 %), et des 🟡 « confiance basse » comparaient des produits différents (montre Edox). Garde-fou 2. Remplace la phrase « comparaison au plus proche, confiance basse » de la référence produit, section 4.
 **Décidé par :** agent
 **Statut :** active

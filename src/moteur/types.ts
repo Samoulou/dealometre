@@ -56,6 +56,8 @@ export interface ResultatPrix {
 export interface Preuve extends ResultatPrix {
   correspondance: Correspondance;
   raison: string;
+  /** Boutique officielle de la marque : son prix public, souvent au-dessus du marché. */
+  officiel?: boolean;
 }
 
 export interface Verdict {

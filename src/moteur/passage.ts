@@ -1,7 +1,7 @@
 // Le passage : collecte, prix de référence, verdict (plan : docs/plans/mvp.md).
 import { ErreurAcces } from "./http.ts";
 import type { Juge } from "./ia.ts";
-import { estRetenu } from "./marchands.ts";
+import { estRetenu, statutMarchand } from "./marchands.ts";
 import type { SourcePrix } from "./serper.ts";
 import { PRODUITS_PAR_OFFRE } from "./seuils.ts";
 import type { ContenuOffreQoqa, OffreQoqa, OffreVerifiee, Preuve, ProduitQoqa, ProduitVerifie, TypeOffre } from "./types.ts";
@@ -69,6 +69,7 @@ export async function verifierOffre(offre: ContenuOffreQoqa, outils: Outils, mai
         const suspect = j.correspondance === "meme" && prix !== null && r.prix < prix * PRIX_SUSPECT;
         preuves.push({
           ...r,
+          officiel: statutMarchand(r.marchand) !== "suisse",
           correspondance: suspect ? "proche" : j.correspondance,
           raison: suspect ? `Prix très inférieur à celui de QoQa : à vérifier. ${j.raison}` : j.raison,
         });
