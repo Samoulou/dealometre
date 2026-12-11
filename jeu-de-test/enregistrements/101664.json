@@ -1,0 +1,873 @@
+{
+  "e30e8f118f7700be2c174c76": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Geomag\", \"produits\": [{\"id\": \"171964\", \"composants\": [{\"requete\": \"Geomag 3Shapes Animals\", \"description\": \"Geomag Magicube 3Shapes Animals, 9 pièces magnétiques\", \"quantite\": 1, \"unite\": \"jeu\"}], \"bonus\": null}, {\"id\": \"171965\", \"composants\": [{\"requete\": \"Geomag 3Shapes Starter Set\", \"description\": \"Geomag Magicube 3Shapes Starter Set, 6 pièces magnétiques\", \"quantite\": 1, \"unite\": \"jeu\"}], \"bonus\": null}, {\"id\": \"171966\", \"composants\": [{\"requete\": \"Geomag Blocks Stacking\", \"description\": \"Geomag Magicube Blocks Stacking, 6 demi-sphères magnétiques\", \"quantite\": 1, \"unite\": \"jeu\"}], \"bonus\": null}, {\"id\": \"171967\", \"composants\": [{\"requete\": \"Geomag Blocks Crystal\", \"description\": \"Geomag Magicube Blocks Crystal, 24 pièces magnétiques\", \"quantite\": 1, \"unite\": \"jeu\"}], \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "47c090a1bb00c1a6ea3c35dd": {
+    "resume": "shopping : Geomag 3Shapes Animals",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Geomag Magicube Animaux 9 pièces",
+          "source": "galaxus.ch",
+          "price": "19.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:2636787889439663733,gpcid:10574710785836968213,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Animaux 9 pièces",
+          "source": "galaxus.ch",
+          "price": "19.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:2636787889439663733,gpcid:10574710785836968213,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube Animaux de l'océan",
+          "source": "galaxus.ch",
+          "price": "14.40 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:14057146576059688842,gpcid:1595281845207666206,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Amis des animaux",
+          "source": "buchmann.ch",
+          "price": "14.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:13873841520380063715,gpcid:1553821781668643211,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Personnes Animaux",
+          "source": "galaxus.ch",
+          "price": "12.30 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:16464779792150368967,gpcid:7749851330633098936,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube Animaux",
+          "source": "Amazon.it",
+          "price": "23.24 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:13566231250565744607,gpcid:3629410606131023626,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube Animaux de l'océan",
+          "source": "galaxus.ch",
+          "price": "14.40 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:14057146576059688842,gpcid:1595281845207666206,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Construction d'une histoire 3 petits cochons",
+          "source": "galaxus.ch",
+          "price": "31.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:5250361071917649308,gpcid:11747528100528325701,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube Animaux",
+          "source": "galaxus.ch",
+          "price": "54.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:13566231250565744607,gpcid:3629410606131023626,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Construction d'une histoire 3 petits cochons",
+          "source": "galaxus.ch",
+          "price": "31.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:5250361071917649308,gpcid:11747528100528325701,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube Animaux",
+          "source": "galaxus.ch",
+          "price": "54.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:13566231250565744607,gpcid:3629410606131023626,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Animaux 9 pièces",
+          "source": "galaxus.ch",
+          "price": "19.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:2636787889439663733,gpcid:10574710785836968213,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Animaux 9 pièces",
+          "source": "eBay DE",
+          "price": "29.59 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:2636787889439663733,gpcid:10574710785836968213,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Construction d'une histoire 3 petits cochons",
+          "source": "galaxus.ch",
+          "price": "31.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:5250361071917649308,gpcid:11747528100528325701,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Construction d'une histoire 3 petits cochons",
+          "source": "galaxus.ch",
+          "price": "31.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:5250361071917649308,gpcid:11747528100528325701,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube Animaux de l'océan",
+          "source": "Manor.ch",
+          "price": "22.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:14057146576059688842,gpcid:1595281845207666206,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube Animaux de l'océan",
+          "source": "galaxus.ch",
+          "price": "14.40 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:14057146576059688842,gpcid:1595281845207666206,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube Animaux",
+          "source": "Geomagworld",
+          "price": "15.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:13566231250565744607,gpcid:3629410606131023626,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube Animaux",
+          "source": "galaxus.ch",
+          "price": "54.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:13566231250565744607,gpcid:3629410606131023626,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Animaux 9 pièces",
+          "source": "galaxus.ch",
+          "price": "19.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Animals+Geomag&prds=localAnnotatedOfferId:1,catalogid:2636787889439663733,gpcid:10574710785836968213,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "b8458d33dd5700b2c08a8765": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"meme\",\"raison\":\"Même modèle Magicube Animaux avec 9 pièces ; le titre ne précise pas « 3Shapes », mais le produit correspond.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"Thème « Animaux de l'océan », une autre déclinaison de la gamme, et non le thème Animaux du produit recherché.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Le titre « Amis des animaux » désigne un autre ensemble, ce n'est pas le modèle Magicube Animaux 9 pièces.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Le titre « Personnes Animaux » désigne un ensemble différent, avec un thème de personnages.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Thème « Construction d'une histoire, 3 petits cochons », autre produit de la gamme.\"},{\"index\":5,\"correspondance\":\"autre\",\"raison\":\"Même nom de gamme, mais le nombre de pièces n'est pas indiqué et le prix (54.9 CHF) suggère un lot différent ; doute, donc catégorie prudente.\"},{\"index\":6,\"correspondance\":\"autre\",\"raison\":\"Thème « Animaux de l'océan », autre déclinaison que le produit recherché.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "0a25f5c12de5d0391ada5a70": {
+    "resume": "shopping : Geomag 3Shapes Starter Set",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Geomag Magnetic Supercolor Panel 52 Pieces",
+          "source": "McGrocer",
+          "price": "61.40 CHF"
+        },
+        {
+          "title": "Geomag MagiCube 3 Shapes Recycled Starter Set 6 pièces",
+          "source": "galaxus.ch",
+          "price": "24.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:5460647015343294435,gpcid:6387947527615616588,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube 3 Shapes Recycled Starter Set 6 pièces",
+          "source": "Amazon.it",
+          "price": "15.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:5460647015343294435,gpcid:6387947527615616588,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Panels",
+          "source": "bild der wissenschaft shop",
+          "price": "37.17 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:1836958187541192844,gpcid:7218903271786276116,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Maths Building",
+          "source": "McGrocer",
+          "price": "71.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:2489111795544310577,gpcid:1298198091870403172,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Panels",
+          "source": "Geomagworld",
+          "price": "46.47 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:1836958187541192844,gpcid:7218903271786276116,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Gravity Combo",
+          "source": "galaxus.ch",
+          "price": "30.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:2455921369316194261,gpcid:12322221390532100419,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Glow Recycled Plastic Magnetic Shapes Building Set 42 Pieces",
+          "source": "McGrocer",
+          "price": "61.40 CHF"
+        },
+        {
+          "title": "Geomag Pink",
+          "source": "McGrocer",
+          "price": "81.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:11633071799150526066,gpcid:15295899079190347312,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube 3 Shapes Recycled Starter Set 6 pièces",
+          "source": "galaxus.ch",
+          "price": "24.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:5460647015343294435,gpcid:6387947527615616588,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Magformers Magformers Isoceles Triangle",
+          "source": "galaxus.ch",
+          "price": "30.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:9439983032040009938,gpcid:14890276711246015082,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Pro",
+          "source": "Amazon.de",
+          "price": "45.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:16799913395549484977,gpcid:3683138047003204359,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Classic Green",
+          "source": "McGrocer",
+          "price": "112.57 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:12353036606419865921,gpcid:4520721749361525879,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Supercolor 60 pièces",
+          "source": "Amazon.fr",
+          "price": "34.38 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:5088842977437045044,gpcid:13324225670890461314,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Classic Green",
+          "source": "McGrocer",
+          "price": "42.71 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:12353036606419865921,gpcid:4520721749361525879,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Challenge Strike",
+          "source": "galaxus.ch",
+          "price": "85.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:4864228833828863872,gpcid:7590712599573882356,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Green Classic",
+          "source": "McGrocer",
+          "price": "64.05 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:3468401203186914152,gpcid:2088839741113275060,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Magnetic Shapes Maths Builder Magnetic Building Set 61 Pieces",
+          "source": "McGrocer",
+          "price": "92.08 CHF"
+        },
+        {
+          "title": "Geomag Magicube 4 Formes 32 pièces",
+          "source": "galaxus.ch",
+          "price": "59.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:2689204449078942973,gpcid:16568139766190988825,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Classic Green line 142 Teile",
+          "source": "tutti",
+          "price": "79.00 CHF"
+        },
+        {
+          "title": "Geomag Gravity Combo",
+          "source": "Amazon.de",
+          "price": "33.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:2455921369316194261,gpcid:12322221390532100419,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube 3 Shapes Recycled Starter Set 6 pièces",
+          "source": "galaxus.ch",
+          "price": "24.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:5460647015343294435,gpcid:6387947527615616588,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geosmart Set de départ",
+          "source": "betzold.ch",
+          "price": "29.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:17974053432554040639,gpcid:116544849405119291,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geosmart Set de départ",
+          "source": "Avenue des Jeux",
+          "price": "23.14 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:17974053432554040639,gpcid:116544849405119291,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Gravity Combo",
+          "source": "McGrocer",
+          "price": "92.08 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:2455921369316194261,gpcid:12322221390532100419,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Panneaux Supercolor",
+          "source": "Geomagworld",
+          "price": "65.06 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:6615272265006172614,gpcid:1490506528469477996,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Blocks & Cards",
+          "source": "galaxus.ch",
+          "price": "25.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:7798940265340902273,gpcid:7518519837963614070,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Kit de Démarrage 6 Pièces",
+          "source": "Geomagworld",
+          "price": "15.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:2317659716451726294,gpcid:8306311729291530117,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Mechanics Gravity RE Elev Circuit 207 pièces",
+          "source": "galaxus.ch",
+          "price": "44.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:13813358117522937640,gpcid:4643478089124286348,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Blocks & Cards",
+          "source": "galaxus.ch",
+          "price": "25.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:7798940265340902273,gpcid:7518519837963614070,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Savanna Animals",
+          "source": "galaxus.ch",
+          "price": "12.10 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:2762420848158066529,gpcid:1451414961059079308,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Kit de Démarrage 6 Pièces",
+          "source": "CeDe.ch",
+          "price": "30.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:2317659716451726294,gpcid:8306311729291530117,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Kit de Démarrage 6 Pièces",
+          "source": "Geomagworld",
+          "price": "15.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=3Shapes+Set+Geomag+Starter&prds=localAnnotatedOfferId:1,catalogid:2317659716451726294,gpcid:8306311729291530117,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "faf87cef05171b7f12626a6c": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"proche\", \"raison\": \"Même set de départ Magicube 3 Shapes à 6 pièces, mais la version « Recycled » peut différer par la matière.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Gravity Combo est un autre produit Geomag, pas le set de départ 3 Shapes.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Marque Magformers, autre produit (triangle isocèle).\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Challenge Strike est un autre modèle Geomag, de taille différente.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Magicube 4 Formes de 32 pièces : autre lot et autre gamme que le set de départ 6 pièces.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Geosmart est une autre marque, même si le set de départ est comparable.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Magicube Blocks & Cards est une autre déclinaison, avec des cartes et des blocs différents.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Mechanics Gravity Circuit de 207 pièces est un autre produit.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Savanna Animals est un autre thème de Magicube, pas un set 3 Shapes.\"}, {\"index\": 9, \"correspondance\": \"meme\", \"raison\": \"Magicube Kit de Démarrage 6 pièces correspond au même set de départ à 6 pièces, le titre ne précise pas les formes mais nomme le même modèle.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "1ba998ffd0c10fd7a4bf338d": {
+    "resume": "shopping : Geomag Blocks Stacking",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Geomag BOX 24pcs",
+          "source": "Geomagworld",
+          "price": "16.27 CHF"
+        },
+        {
+          "title": "Geomag Glow Recycled Plastic Magnetic Shapes Building Set 42 Pieces",
+          "source": "McGrocer",
+          "price": "61.40 CHF"
+        },
+        {
+          "title": "Bundle Geomag Color 5",
+          "source": "Geomagworld",
+          "price": "71.57 CHF"
+        },
+        {
+          "title": "Geomag Magicube Blocks Stacking Jungle 8 Teile",
+          "source": "galaxus.ch",
+          "price": "17.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:14870203791313374787,gpcid:1323716326186535609,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bundle Geomag Color 6",
+          "source": "Geomagworld",
+          "price": "48.33 CHF"
+        },
+        {
+          "title": "Geomag Magicube Blocks Stacking Safari 16 Teile",
+          "source": "galaxus.ch",
+          "price": "24.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:9830039908695911658,gpcid:13297323044951587074,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kor Geomag Tazoo Beto Building Set",
+          "source": "eBay",
+          "price": "25.74 CHF"
+        },
+        {
+          "title": "Lena Kidults Flower Bouquet The Craft Box, boîte de rangement",
+          "source": "galaxus.ch",
+          "price": "13.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:3019853661594381560,gpcid:4775085803029139348,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Blocks Stacking Safari 16 Teile",
+          "source": "galaxus.ch",
+          "price": "24.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:9830039908695911658,gpcid:13297323044951587074,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Blocks Stacking",
+          "source": "Manor.ch",
+          "price": "16.40 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:15402614789617199188,gpcid:9723841661753010364,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Panneaux Kids",
+          "source": "galaxus.ch",
+          "price": "91.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:8558928027004922663,gpcid:16201120961689228525,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Blocks Stacking Jungle 8 Teile",
+          "source": "Brack",
+          "price": "17.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:14870203791313374787,gpcid:1323716326186535609,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lena Kidults Flower Bouquet The Craft Box, boîte de rangement",
+          "source": "galaxus.ch",
+          "price": "13.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:3019853661594381560,gpcid:4775085803029139348,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Creative Set 16",
+          "source": "Geomagworld",
+          "price": "32.53 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:12813145914645287550,gpcid:16978822759046271424,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Blocks Stacking Safari 16 Teile",
+          "source": "Geomagworld",
+          "price": "40.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:9830039908695911658,gpcid:13297323044951587074,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Panels",
+          "source": "bild der wissenschaft shop",
+          "price": "37.17 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:1836958187541192844,gpcid:7218903271786276116,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Pink",
+          "source": "caverne-des-jouets.com",
+          "price": "26.62 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:1734971599352465776,gpcid:15295899079190347312,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "GEOMAG Magicube Blocks Stacking",
+          "source": "galaxus.ch",
+          "price": "15.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:3230812689957008002,gpcid:7843441679378606180,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Creative Set 16",
+          "source": "galaxus.ch",
+          "price": "36.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:12813145914645287550,gpcid:16978822759046271424,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magic Cube Building Blocks 56pc",
+          "source": "eBay",
+          "price": "38.55 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:18262921938718133357,gpcid:14757692924889531589,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Blocks Stacking Safari 16 Teile",
+          "source": "Amazon.it",
+          "price": "28.46 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:9830039908695911658,gpcid:13297323044951587074,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Challenge Strike",
+          "source": "galaxus.ch",
+          "price": "85.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:4864228833828863872,gpcid:7590712599573882356,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Kids",
+          "source": "caverne-des-jouets.com",
+          "price": "54.37 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:3756814623338713355,gpcid:58176279417888050,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Rainbow",
+          "source": "Amazon.fr - Seller",
+          "price": "21.33 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:15867330292211521641,gpcid:14516109913011444145,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Color 91 pièces",
+          "source": "Amazon.de",
+          "price": "32.34 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:10146477887362641236,gpcid:10035994392566304610,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Supercolor Double pack 77 Pièces 4815",
+          "source": "Geomagworld",
+          "price": "93.87 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:5179521021464550675,gpcid:2455986211414972754,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Blocks Stacking Jungle 8 Teile",
+          "source": "Brack",
+          "price": "17.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:14870203791313374787,gpcid:1323716326186535609,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Blocks Stacking Safari 16 Teile",
+          "source": "galaxus.ch",
+          "price": "24.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:9830039908695911658,gpcid:13297323044951587074,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Blocks Stacking Jungle 8 Teile",
+          "source": "galaxus.ch",
+          "price": "17.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:14870203791313374787,gpcid:1323716326186535609,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Pro",
+          "source": "Amazon.de",
+          "price": "45.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:16799913395549484977,gpcid:3683138047003204359,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Blocks Safari",
+          "source": "galaxus.ch",
+          "price": "15.70 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:9693274650192393323,gpcid:153260385142388542,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Classic Glow Recycled 25 pcs",
+          "source": "Geomagworld",
+          "price": "18.59 CHF"
+        },
+        {
+          "title": "Geomag Classic Supercolor Panels Recycled 114 pcs",
+          "source": "Geomagworld",
+          "price": "65.06 CHF"
+        },
+        {
+          "title": "Geomag Panels",
+          "source": "McGrocer",
+          "price": "92.08 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:1836958187541192844,gpcid:7218903271786276116,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Creative Set 16",
+          "source": "Antoine Online LB",
+          "price": "44.87 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:12813145914645287550,gpcid:16978822759046271424,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Blocks Safari",
+          "source": "galaxus.ch",
+          "price": "15.70 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:9693274650192393323,gpcid:153260385142388542,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Panneaux Supercolor",
+          "source": "Geomagworld",
+          "price": "65.06 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:6615272265006172614,gpcid:1490506528469477996,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "GEOMAG Magicube Blocks Stacking",
+          "source": "Finnegan's Corner",
+          "price": "16.72 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:3230812689957008002,gpcid:7843441679378606180,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Rainbow",
+          "source": "galaxus.ch",
+          "price": "67.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:15867330292211521641,gpcid:14516109913011444145,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Full Color Green line Crystal",
+          "source": "Brack",
+          "price": "99.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Stacking+Blocks&prds=localAnnotatedOfferId:1,catalogid:11431680598628911811,gpcid:732675283362424093,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "4af90fe02b2c7a995d35a194": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"proche\",\"raison\":\"Même gamme Magicube Blocks Stacking mais en lot de 8 pièces et thème Jungle, soit une autre contenance et un autre décor.\"},{\"index\":1,\"correspondance\":\"proche\",\"raison\":\"Même gamme Magicube Blocks Stacking en lot de 16 pièces Safari, soit une autre contenance et un autre thème.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Boîte de rangement Lena Kidults, produit d'une autre marque et d'un autre type.\"},{\"index\":3,\"correspondance\":\"meme\",\"raison\":\"Même titre Geomag Magicube Blocks Stacking chez Manor, sans précision de lot ; il s'agit très probablement du même produit.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Panneaux Geomag Kids, autre produit de la gamme sans rapport avec les demi-sphères magnétiques.\"},{\"index\":5,\"correspondance\":\"proche\",\"raison\":\"Même gamme Magicube Blocks Stacking en lot de 8 pièces Jungle chez Brack, soit une autre contenance et un autre thème.\"},{\"index\":6,\"correspondance\":\"meme\",\"raison\":\"Même titre Geomag Magicube Blocks Stacking chez Galaxus, sans précision de lot ; il s'agit très probablement du même produit.\"},{\"index\":7,\"correspondance\":\"autre\",\"raison\":\"Magicube Creative Set 16 est un set créatif différent, et non le coffret Blocks Stacking.\"},{\"index\":8,\"correspondance\":\"autre\",\"raison\":\"Geomag Challenge Strike est un autre jeu de construction, sans rapport avec le Blocks Stacking.\"},{\"index\":9,\"correspondance\":\"autre\",\"raison\":\"Magicube Blocks Safari est une variante à thème Safari sans précision de contenance ; le doute justifie la catégorie prudente.\"},{\"index\":10,\"correspondance\":\"autre\",\"raison\":\"Geomag Rainbow est un autre produit de la gamme, sans lien direct avec le Blocks Stacking.\"},{\"index\":11,\"correspondance\":\"autre\",\"raison\":\"Geomag Full Color Green line Crystal est une autre ligne de produits, avec une matière et un design différents.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "f912e9a2667a120b443c6790": {
+    "resume": "shopping : Geomag Blocks Crystal",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Geomag Full Color Green line Crystal",
+          "source": "Brack",
+          "price": "99.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:11431680598628911811,gpcid:732675283362424093,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Full Color Green line Crystal",
+          "source": "galaxus.ch",
+          "price": "99.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:11431680598628911811,gpcid:732675283362424093,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Full Color Green line Crystal",
+          "source": "Brack",
+          "price": "99.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:11431680598628911811,gpcid:732675283362424093,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Crystal Green line",
+          "source": "ingold-biwa",
+          "price": "58.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:7979973393151608675,gpcid:14140666325150168420,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Blocks Crystal 24 pcs",
+          "source": "galaxus.ch",
+          "price": "43.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:17667402695280034971,gpcid:17197969258060833845,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Blocks Crystal 24 pcs",
+          "source": "galaxus.ch",
+          "price": "43.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:17667402695280034971,gpcid:17197969258060833845,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "GEOMAG Blocchi Magnetici 24Pz Gemma Costruzioni Magnetiche Bambini 1-5 Anni | Magicube Gems Crystal, Cubi Magnetici 4 Colori Effetto Gemma, Giochi",
+          "source": "Amazon.it - Seller",
+          "price": "48.33 CHF"
+        },
+        {
+          "title": "Geomag Magicube Blocks Crystal 24 pcs",
+          "source": "galaxus.ch",
+          "price": "43.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:17667402695280034971,gpcid:17197969258060833845,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Blocks Crystal 24 pcs",
+          "source": "galaxus.ch",
+          "price": "43.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:17667402695280034971,gpcid:17197969258060833845,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bâtons Magnétiques Geomag Gems 70Pcs",
+          "source": "galaxus.ch",
+          "price": "38.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:8662722137215417142,gpcid:8160769642070381075,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Glitter",
+          "source": "galaxus.ch",
+          "price": "25.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:5647863921258904763,gpcid:7625893303512780592,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Glitter",
+          "source": "galaxus.ch",
+          "price": "25.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:5647863921258904763,gpcid:7625893303512780592,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "GEOMAG Blocchi Magnetici 64Pz Gemma Costruzioni Magnetiche Bambini 1-5 Anni | Magicube Gems Crystal, Cubi Magnetici 4 Colori Effetto Gemma, Giochi",
+          "source": "Amazon.it - Seller",
+          "price": "104.10 CHF"
+        },
+        {
+          "title": "Bâtons Magnétiques Geomag Gems 70Pcs",
+          "source": "galaxus.ch",
+          "price": "38.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:8662722137215417142,gpcid:8160769642070381075,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Glow",
+          "source": "galaxus.ch",
+          "price": "50.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:4671564034873695461,gpcid:3438260766321498820,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Glitter 22 pièces",
+          "source": "eBay DE",
+          "price": "23.51 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:3618028790310355486,gpcid:2917365752641049711,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Classic Glow Recycled 42 pcs",
+          "source": "Geomagworld",
+          "price": "32.53 CHF"
+        },
+        {
+          "title": "Geomag Glow",
+          "source": "galaxus.ch",
+          "price": "84.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:12638003492924182279,gpcid:7771138894911385834,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag GM245",
+          "source": "Geomagworld",
+          "price": "44.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:5416848942237283074,gpcid:62951459171906013,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Glitter Green line",
+          "source": "McGrocer",
+          "price": "81.87 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:369145107633157273,gpcid:8601675282508793229,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Panels Green line Glitter 22 pcs",
+          "source": "Amazon.de",
+          "price": "10.38 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:14827438259388314260,gpcid:677978748253644990,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magic Cube Building Blocks 56pc",
+          "source": "eBay",
+          "price": "38.55 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:18262921938718133357,gpcid:14757692924889531589,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Panels Green line Glitter 22 pcs",
+          "source": "eBay - everybuy_at",
+          "price": "26.86 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:14827438259388314260,gpcid:677978748253644990,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag GLOW GREEN line 60 Teile",
+          "source": "Geomagworld",
+          "price": "65.06 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:11292136998616847000,gpcid:6408231383726214744,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag MagiCube Animaux",
+          "source": "Amazon.de",
+          "price": "18.52 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:13566231250565744607,gpcid:3629410606131023626,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube 4 Formes 32 pièces",
+          "source": "Amazon.de",
+          "price": "42.49 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:2689204449078942973,gpcid:16568139766190988825,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Shapes Green line Little World",
+          "source": "bdw shop",
+          "price": "46.38 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:9066849556680447253,gpcid:3328904574025587081,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Pink",
+          "source": "McGrocer",
+          "price": "81.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:11633071799150526066,gpcid:15295899079190347312,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Panels Supercolor",
+          "source": "Amazon.de",
+          "price": "29.54 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:4501237853817206810,gpcid:16089069034291394320,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Free Building",
+          "source": "Amazon.de",
+          "price": "51.84 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:16218219920086621539,gpcid:6271784126030343362,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Maths Building",
+          "source": "McGrocer",
+          "price": "71.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:2489111795544310577,gpcid:1298198091870403172,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Supercolor Double pack 77 Pièces 4815",
+          "source": "Geomagworld",
+          "price": "93.87 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:5179521021464550675,gpcid:2455986211414972754,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Rainbow",
+          "source": "galaxus.ch",
+          "price": "67.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:6713573237311243987,gpcid:14516109913011444145,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Panels Supercolor",
+          "source": "Amazon.de",
+          "price": "20.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:4501237853817206810,gpcid:16089069034291394320,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Panels Supercolor",
+          "source": "Kleine Eland",
+          "price": "20.91 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:4501237853817206810,gpcid:16089069034291394320,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Magicube Magnetic Shapes Maths Builder Magnetic Building Set 61 Pieces",
+          "source": "McGrocer",
+          "price": "92.08 CHF"
+        },
+        {
+          "title": "Geomag Panels",
+          "source": "bild der wissenschaft shop",
+          "price": "37.17 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:1836958187541192844,gpcid:7218903271786276116,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Classic Green",
+          "source": "Amazon.de",
+          "price": "13.67 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:2507616676441172156,gpcid:4520721749361525879,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Classic Green",
+          "source": "McGrocer",
+          "price": "81.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:2507616676441172156,gpcid:4520721749361525879,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Geomag Supercolor 60 pièces",
+          "source": "ProSpiel",
+          "price": "39.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Geomag+Blocks+Crystal&prds=localAnnotatedOfferId:1,catalogid:5088842977437045044,gpcid:13324225670890461314,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "4cfc857fd901f42c5b2ce182": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Gamme Full Color Green line, pas la gamme Magicube Blocks Crystal.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Gamme Full Color Green line, pas la gamme Magicube Blocks Crystal.\"}, {\"index\": 2, \"correspondance\": \"meme\", \"raison\": \"Même gamme Magicube Blocks Crystal avec 24 pièces, comme le produit recherché.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Gamme Gems avec 70 pièces, autre produit et autre contenance.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Gamme Glitter, autre modèle.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Gamme Glow, autre modèle.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Gamme Glow, autre modèle.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Gamme Rainbow, autre modèle.\"}]}"
+          }
+        }
+      ]
+    }
+  }
+}

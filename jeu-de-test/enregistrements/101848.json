@@ -1,0 +1,530 @@
+{
+  "bc3662567ec5c81bb4f3ffe6": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"producteur\", \"marque\": null, \"produits\": [{\"id\": \"171678\", \"composants\": [{\"requete\": \"Axel Pauly Tres Naris Riesling\", \"description\": \"Weingut Axel Pauly Tres Naris Riesling trocken 2025\", \"quantite\": 3, \"unite\": \"bouteille\"}], \"bonus\": null}, {\"id\": \"171679\", \"composants\": [{\"requete\": \"Axel Pauly Bärlay GG Riesling\", \"description\": \"Weingut Axel Pauly Bärlay GG Riesling trocken 2024\", \"quantite\": 3, \"unite\": \"bouteille\"}], \"bonus\": null}, {\"id\": \"171680\", \"composants\": [{\"requete\": \"Axel Pauly Tres Naris Riesling\", \"description\": \"Weingut Axel Pauly Tres Naris Riesling trocken 2025\", \"quantite\": 1, \"unite\": \"bouteille\"}, {\"requete\": \"Axel Pauly Bärlay GG Riesling\", \"description\": \"Weingut Axel Pauly Bärlay GG Riesling trocken 2024\", \"quantite\": 1, \"unite\": \"bouteille\"}], \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "070f7775219c89e76fff1afb": {
+    "resume": "shopping : Axel Pauly Tres Naris Riesling",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Marsannay Clos du Roy 6x 75cl – Vin Blanc",
+          "source": "coop.ch",
+          "price": "195.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:15285707294870092973,gpcid:629734411999551096,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mater-Dôme Blanco 2023",
+          "source": "Uncork Wines - Garrafeira Online",
+          "price": "19.41 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:17888616524795173300,gpcid:1708895663814666189,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Markgräflerland Sauvignon Blanc",
+          "source": "by Vinello.ch",
+          "price": "13.35 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:5671673107818671488,gpcid:15124990874491410327,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rupestre Sauvignon Blanc 2025",
+          "source": "Hispavinus.de",
+          "price": "5.39 CHF"
+        },
+        {
+          "title": "Louis Latour Meursault Blagny Premier Cru 2016",
+          "source": "Millesima CHF",
+          "price": "130.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:18405200313232405431,gpcid:5375669278457235506,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sauvignon Moelleux White 2023 - Le Temps Des Rois - Vin De France",
+          "source": "thewineilove.com",
+          "price": "7.43 CHF"
+        },
+        {
+          "title": "Vin Domaine du Clos des Fées Vieilles Vignes 75 cl",
+          "source": "Les box de bacchus",
+          "price": "30.67 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:606403871138623099,gpcid:7296779768207468076,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cuvee Evidence Sauvignon White 2025 La Belle Pierre",
+          "source": "thewineilove.com",
+          "price": "6.97 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:5671128513526715258,gpcid:2313763329098711539,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Badalo Wines Destalo Blanc 2024",
+          "source": "Portugal Vineyards",
+          "price": "4.32 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:14078942488694861035,gpcid:6385241239983977275,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Domaine Frantz Chagnoleau Pouilly-Fuissé Pastoral",
+          "source": "Cave de Chaz",
+          "price": "34.39 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:15738827167456956897,gpcid:9869868093262750995,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Blanc Château 2016 White 2016 - Château D'estoublon - Vin De France (provence)",
+          "source": "thewineilove.com",
+          "price": "24.17 CHF"
+        },
+        {
+          "title": "Christian Moreau Père & Fils Chablis Grand Cru Valmur",
+          "source": "World Web Wines",
+          "price": "81.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:2091695039736271226,gpcid:7851382248996910998,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Domaine des Berthiers JC Dagueneau Pouilly Fume 2023",
+          "source": "thewineilove.com",
+          "price": "20.87 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:8664379338984832152,gpcid:5106264599725987038,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Valais AOC Fendant – Vin Blanc",
+          "source": "coop.ch",
+          "price": "11.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:8219123699509970473,gpcid:12363982124347201963,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Chardonnay Carnuntum Gerhard Markowitsch",
+          "source": "flaschenpost.ch",
+          "price": "13.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:13076240450707479072,gpcid:8466500252458835544,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Chenin Blanc Luddite Wines / Fam. Verburg & Meyer",
+          "source": "Baur au Lac Vins",
+          "price": "64.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:11121200524942254289,gpcid:3795148559751851993,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Donnafugata Anthilia DOC Sicilia",
+          "source": "Matasci Vini",
+          "price": "8.72 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:1586164663931238414,gpcid:349059241559196488,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "6x Palhinic Posip 75 cl",
+          "source": "OTTO'S",
+          "price": "59.70 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:15056455738270821090,gpcid:1502874258669337654,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Conciso Branco 2023 Niepoort Vinhos",
+          "source": "Decantalo.ch",
+          "price": "33.59 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:18080296389730077026,gpcid:10934588834711674915,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Freestyle Blanc Assortiment de Vin 2020",
+          "source": "thewineilove.com",
+          "price": "12.92 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:7736375580039650107,gpcid:4675241119913007667,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "M. Chapoutier Domaine Schieferkopf Schieferkopf Riesling Lieu-dit Buehl 2017",
+          "source": "thewineilove.com",
+          "price": "27.88 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:16849004351454214559,gpcid:14338005233853874964,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bulas Bulas Colheita Blanc 2025",
+          "source": "Portugal Vineyards",
+          "price": "6.71 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:7910995723350655642,gpcid:4757568352132615710,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "IGP Vin des Allobroges Blanc \"Silice",
+          "source": "Par amour du vin",
+          "price": "14.86 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:18349214018289453979,gpcid:7600279033075309579,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vinho Quinta Vale D'aldeia Grande Reserva Branco 2022",
+          "source": "Portugal Vineyards",
+          "price": "24.09 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:3228396059430627459,gpcid:6677998892349081256,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bourgogne Chardonnay Simon Faure 2024",
+          "source": "iDealwine",
+          "price": "24.17 CHF"
+        },
+        {
+          "title": "Matassa Cuvée Marguerite",
+          "source": "Tannico.ch",
+          "price": "41.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:6129106897044209060,gpcid:13313000036825715383,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vin de France La Pièce du Saule La Ferme du Mont Benault - Stéphane Rocher 2022",
+          "source": "iDealwine",
+          "price": "21.84 CHF"
+        },
+        {
+          "title": "Rang Des Fossiles - Chardonnay White 2024 - La Combe Aux Bœufs - Vin De France",
+          "source": "thewineilove.com",
+          "price": "9.29 CHF"
+        },
+        {
+          "title": "Remírez de Ganuza Blanco Reserva",
+          "source": "Decantalo.ch",
+          "price": "34.62 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:11752938037276232036,gpcid:89406430990043829,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Paserene Wines Vin Blanc",
+          "source": "galaxus.ch",
+          "price": "15.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:18015201395413696959,gpcid:5019191275902095494,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Colorea Sauvignon Blanc White 2024 - Bodegas Cristo De La Vega - La Mancha",
+          "source": "thewineilove.com",
+          "price": "5.54 CHF"
+        },
+        {
+          "title": "Casa da Torre Sousa Lopes Réserve Blanc 2019",
+          "source": "Uncork Wines - Garrafeira Online",
+          "price": "15.52 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:8491037078030189665,gpcid:10361024730135096977,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "BELLES FILLES - Chardonnay - 0.75 L",
+          "source": "Droz Vins - Genève",
+          "price": "14.90 CHF"
+        },
+        {
+          "title": "Domaine Weinbach Riesling Clos des Capucins",
+          "source": "Millesima CHF",
+          "price": "27.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:15221596127481846917,gpcid:3080288094230107635,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Il Colombaio di Santa Chiara Campo della Pieve Vernaccia di San Gimignano DOCG 2024",
+          "source": "Superiore.de",
+          "price": "21.09 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:15220240090146880731,gpcid:7012026295151295496,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Tiago Cabaço Tiago Cabaço Verdelho Blanc 2024",
+          "source": "Mercearia de Portugal",
+          "price": "13.93 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:11897957756532564436,gpcid:1673008847566292541,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Biobio Blanc Blanc 2022 - Wine Impact - Vin de France",
+          "source": "thewineilove.com",
+          "price": "9.11 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:15110092085968453182,gpcid:16869228238253113776,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ermitage Le Méal Blanc",
+          "source": "cavissima.ch",
+          "price": "228.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:10569561704389139901,gpcid:8926343620482427092,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vinho Raríssimo Branco Com Caixa 2019",
+          "source": "Wine & Stuff",
+          "price": "34.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:15087878109887610301,gpcid:15351112912902666209,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Domaines Ott Clos Mireille Blanc Côtes de Provence",
+          "source": "iDealwine",
+          "price": "31.60 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Axel+Pauly+Tres+Naris+Riesling&prds=localAnnotatedOfferId:1,catalogid:9210590967298799420,gpcid:9300768343035721373,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "d7fe8e1175d90e33bb7dee78": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Marsannay Clos du Roy, un bourgogne blanc d'une autre marque et d'une autre appellation, sans lien avec le Riesling Axel Pauly.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Sauvignon Blanc de Markgräflerland d'un autre producteur, cépage différent du Riesling.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Fendant valaisan, cépage Chasselas, sans rapport avec le Riesling de Axel Pauly.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Chardonnay de Carnuntum de Gerhard Markowitsch, autre producteur et autre cépage.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Posip portugais en carton de 6 bouteilles, autre producteur, cépage et origine.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Conciso Branco de Niepoort, vin portugais d'un autre producteur, sans rapport avec le Riesling.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Matassa Cuvée Marguerite, vin du Roussillon d'un autre domaine, sans Riesling.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Remírez de Ganuza Blanco Reserva, vin espagnol d'une autre maison, sans Riesling.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Vin blanc générique de Paserene Wines, sans marque ni cépage identifiable correspondant au produit.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Ermitage Le Méal, blanc de la vallée du Rhône d'un autre domaine, cépage Marsanne/Roussanne et non Riesling.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "0c29b2d24f2b889aac07214e": {
+    "resume": "shopping : Weingut Axel Pauly Tres Naris Riesling trocken 2025",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "8810aa79cc6c5647785dc84e": {
+    "resume": "shopping : Axel Pauly Bärlay GG Riesling",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Scheurebe trocken Schloss Proschwitz",
+          "source": "by Vinello.ch",
+          "price": "19.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:15283034070790772466,gpcid:3176288587749171151,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mater-Dôme Blanco 2023",
+          "source": "Uncork Wines - Garrafeira Online",
+          "price": "19.41 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:17888616524795173300,gpcid:1708895663814666189,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rioja Las Preferidas Blanco 2024",
+          "source": "Decantalo.ch",
+          "price": "20.31 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:12414952291021223273,gpcid:8573825739955781567,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ideal Drinks Graça da Pedra Alvarinho Blanc 2023",
+          "source": "1001 Vinhos",
+          "price": "11.19 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:13644553046431872852,gpcid:7013170556729184146,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Giroflé Bruto Vin Blanc Pétillant",
+          "source": "Portugal Vineyards",
+          "price": "10.18 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:823544413918858171,gpcid:4822686908575572083,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "La Cave de Genève Chardonnay - Belles Filles Blancs 2025 75 cl",
+          "source": "la Vinothèque S.A.",
+          "price": "14.90 CHF"
+        },
+        {
+          "title": "Hugel Alsace Pinot Gris Classic 2024",
+          "source": "Decantalo.ch",
+          "price": "19.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:4112581033243434429,gpcid:717956306138091875,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bourgogne Côtes d'Auxerre Blanc \"Biaumont",
+          "source": "iDealwine",
+          "price": "24.17 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:8447786424103581325,gpcid:15060225647815350994,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vin Blanc Prestige Viognier d'Aigle",
+          "source": "theWinefamily",
+          "price": "22.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:16724622853114734437,gpcid:4665654334217717874,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Glenelly Estate Glass Collection unoaked Chardonnay",
+          "source": "Kapweine",
+          "price": "14.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:18322395352009533601,gpcid:1645559476382162259,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Donnafugata Sul Vulcano Bianco Etna DOC 2021",
+          "source": "Matasci Vini",
+          "price": "23.12 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:7064246955825015372,gpcid:114740899797253672,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Artis Vin de France Sauvignon Blanc",
+          "source": "coop.ch",
+          "price": "8.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:2212782427288152364,gpcid:9226289698804624159,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Domaine des Berthiers JC Dagueneau Pouilly Fume 2023",
+          "source": "thewineilove.com",
+          "price": "20.87 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:8664379338984832152,gpcid:5106264599725987038,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Perlé de Palait Pirates of Palatinum Secco Blanc",
+          "source": "by Vinello.ch",
+          "price": "10.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:17148606390285597454,gpcid:5262984626594128,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "6x Edición Blanca Navarra DO Príncipe de Viana",
+          "source": "flaschenpost.ch",
+          "price": "83.70 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:16917971877769091717,gpcid:2768653008007781745,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Alsace Grand cru Mambourg Domaine Marcel Deiss",
+          "source": "Baur au Lac Vins",
+          "price": "109.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:18289302689097383498,gpcid:223162461561144239,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Louis Jadot Corton Charlemagne Grand Cru 2020",
+          "source": "Millesima CHF",
+          "price": "290.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:6765621686679945148,gpcid:5573248639013719210,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "6x Palhinic Posip 75 cl",
+          "source": "OTTO'S",
+          "price": "59.70 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:15056455738270821090,gpcid:1502874258669337654,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kühling Gillot Qvinterra Riesling Trocken 2023",
+          "source": "Decantalo.ch",
+          "price": "14.63 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:8628298215568044009,gpcid:7128274772653447584,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Castell de Raimat Chardonnay 2025",
+          "source": "Decantalo.ch",
+          "price": "11.11 CHF"
+        },
+        {
+          "title": "Clos San Quilico Patrimonio Blanc 2018",
+          "source": "iDealwine",
+          "price": "15.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:12806635140509189164,gpcid:13847648402154362200,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Domaine Jean-Pierre Maldant Ladoix Les Buis",
+          "source": "Arcana Cabinet",
+          "price": "43.22 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:3045691497230984955,gpcid:1205124414039353421,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Südsteiermark DAC Sauvignon Blanc Ried Zieregg KÅR Weingut Tement – Vin Blanc",
+          "source": "flaschenpost.ch",
+          "price": "41.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:3946487202168165389,gpcid:7495112172505020820,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Due Uve bianco Friuli DOC Bertani",
+          "source": "flaschenpost.ch",
+          "price": "13.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:3930029988064277522,gpcid:7302017684901253043,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Château Larrivet Haut-Brion",
+          "source": "iDealwine",
+          "price": "41.83 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:3032719383706406241,gpcid:1416700579927648241,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "6x Vin blanc de Cuisine L'Echanson - Schweiz",
+          "source": "flaschenpost.ch",
+          "price": "23.70 CHF"
+        },
+        {
+          "title": "Xeixedo White 2021 Bodegas Bordel",
+          "source": "thewineilove.com",
+          "price": "17.75 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:4246137922583782283,gpcid:7004551180810506137,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rang Des Fossiles - Chardonnay White 2024 - La Combe Aux Bœufs - Vin De France",
+          "source": "thewineilove.com",
+          "price": "9.29 CHF"
+        },
+        {
+          "title": "Quintas de Vila Garcia",
+          "source": "1001 Vinhos",
+          "price": "6.15 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:11616301833562791603,gpcid:9426970269625267590,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Aop alsace gewurztraminer roche roulée",
+          "source": "iDealwine",
+          "price": "26.02 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:2449785464699056767,gpcid:355722025561732516,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mas Des Combes Blanc Sec White 2025 - Gaillac",
+          "source": "thewineilove.com",
+          "price": "8.25 CHF"
+        },
+        {
+          "title": "Casa da Torre Sousa Lopes Réserve Blanc 2019",
+          "source": "Uncork Wines - Garrafeira Online",
+          "price": "15.52 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:8491037078030189665,gpcid:10361024730135096977,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vallado 3 Melros Branco",
+          "source": "Uncork Wines - Garrafeira Online",
+          "price": "8.84 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:3739423046198571573,gpcid:120588676389114801,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Grüner Veltliner Ried Loibenberg F.X. Pichler",
+          "source": "flaschenpost.ch",
+          "price": "73.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:15728460023446531874,gpcid:17528901479837935841,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Élio Lara Élio Lara View Blanc 2021",
+          "source": "Portugal Vineyards",
+          "price": "23.02 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:16350427030235909444,gpcid:3784954328673302732,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lyv Sauvignon Languedoc IGP",
+          "source": "by Vinello.ch",
+          "price": "11.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:16522119232832800641,gpcid:12925549960500605850,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Biobio Blanc Blanc 2022 - Wine Impact - Vin de France",
+          "source": "thewineilove.com",
+          "price": "9.11 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:15110092085968453182,gpcid:16869228238253113776,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Embruns White 2024 - Berry Althoff - Vin De France",
+          "source": "thewineilove.com",
+          "price": "21.19 CHF"
+        },
+        {
+          "title": "M. Chapoutier Domaine Schieferkopf Schieferkopf Riesling Lieu-dit Buehl 2017",
+          "source": "thewineilove.com",
+          "price": "27.88 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:16849004351454214559,gpcid:14338005233853874964,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Domaines Ott Clos Mireille Blanc Côtes de Provence",
+          "source": "iDealwine",
+          "price": "31.60 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=GG+B%C3%A4rlay+Axel+Pauly+Riesling&prds=localAnnotatedOfferId:1,catalogid:9210590967298799420,gpcid:9300768343035721373,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "870bb144f00a75079364bb11": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Scheurebe d'un autre domaine (Schloss Proschwitz), cépage différent du Riesling Bärlay GG d'Axel Pauly.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Rioja blanc d'une autre appellation et d'un autre producteur, sans rapport avec le produit.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Pinot Gris d'Alsace de la maison Hugel, cépage et producteur différents.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Sauvignon Blanc de Vin de France, cépage, producteur et gamme différents.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Vin pétillant (Secco) de Palatinat d'un autre producteur, type de vin différent.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Lot de 6 bouteilles d'un vin blanc espagnol de Navarre, producteur et cépage différents.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Lot de 6 bouteilles de Posip, cépage et producteur différents.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Riesling sec d'un autre domaine (Kühling-Gillot), millésime 2023 et cuvée différente du Bärlay GG 2024.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Chardonnay de Raimat, cépage, producteur et millésime différents.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Sauvignon Blanc autrichien d'un autre domaine (Tement), cépage et parcelle différents.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Vin blanc italien de Bertani, assemblage et producteur différents.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Vin blanc de cuisine suisse en lot de 6, produit et producteur différents.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Grüner Veltliner d'un autre domaine (F.X. Pichler), cépage différent.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Sauvignon du Languedoc de la marque Lyv, cépage, région et producteur différents.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "25251015b5f6848c552e1f62": {
+    "resume": "shopping : Weingut Axel Pauly Bärlay GG Riesling trocken 2024",
+    "reponse": {
+      "shopping": []
+    }
+  }
+}

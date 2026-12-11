@@ -1,0 +1,14 @@
+{
+  "f25ae95d0cf7084ad13a67d3": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"non_comparable\", \"marque\": null, \"produits\": []}"
+          }
+        }
+      ]
+    }
+  }
+}

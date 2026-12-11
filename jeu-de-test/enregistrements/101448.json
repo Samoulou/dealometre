@@ -1,0 +1,1039 @@
+{
+  "53bb8c15610f2ac39819bd5f": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"LIVLIG\", \"produits\": [{\"id\": \"170014\", \"composants\": [{\"requete\": \"Livlig brasero\", \"description\": \"LIVLIG Brasero avec couvercle, acier inoxydable 304 thermolaqué\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}, {\"id\": \"170011\", \"composants\": [{\"requete\": \"Livlig panier bûches\", \"description\": \"LIVLIG Panier à bûches 28 L\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}, {\"id\": \"170012\", \"composants\": [{\"requete\": \"Livlig set cheminée\", \"description\": \"LIVLIG Set d'accessoires pour cheminée (support, pelle, balayette, tisonnier)\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}, {\"id\": \"170013\", \"composants\": [{\"requete\": \"Livlig poubelle cendres\", \"description\": \"LIVLIG Poubelle à cendres avec couvercle 10 L\", \"quantite\": 1, \"unite\": \"article\"}], \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "629522a1e12f19e4584a8383": {
+    "resume": "shopping : Livlig brasero",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Brasero Zero texturé noir | Dimensions: Ø 200 cm (Zero), AK47 Design",
+          "source": "SayRUG.fr",
+          "price": "29'221.75 CHF"
+        },
+        {
+          "title": "Siena Garden feu XXL",
+          "source": "galaxus.ch",
+          "price": "184.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:17893635953289101384,gpcid:10119550811639861186,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Brasero + tisonnier",
+          "source": "home24.ch",
+          "price": "58.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:7877850150258201437,gpcid:9606814365997077119,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Barbecook Brasero Feu de Camp Jules avec Tiroir à Cendres en Acier Corten Pré-Rouillé",
+          "source": "Amazon.fr",
+          "price": "139.41 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:12015105224714727239,gpcid:11639183944892688471,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Nouvel Braséro Elegante Ø 85 cm noir",
+          "source": "OBI.ch",
+          "price": "200.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:16089800442372273225,gpcid:1386391379086464936,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Brasero tonneau en acier carbone",
+          "source": "home24.ch",
+          "price": "93.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:12055569159974835432,gpcid:2808407061205812763,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Czaja Brasero Coburg Ø 80 cm – pour Le Jardin",
+          "source": "Amazon.fr - Seller",
+          "price": "120.73 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:3826784760769699801,gpcid:249887949818195746,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sonnenkönig Brasero Bellow",
+          "source": "OBI.ch",
+          "price": "569.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:6798428139871113500,gpcid:6263331184354165967,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bonfeu Brasero BONPLANCHA ½ Ø 120",
+          "source": "Amazon.fr - Seller",
+          "price": "213.73 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:10720055187649728530,gpcid:894954355100932348,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Nouvel Cono",
+          "source": "OBI.ch",
+          "price": "1'199.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:1981599948395892991,gpcid:12595744656598247573,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vente-unique Brasero SEROZA 50 x 62 x 41cm",
+          "source": "home24.ch",
+          "price": "267.99 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:14137875471450656315,gpcid:952146811521915149,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Höfats Brasero MOON 45",
+          "source": "Connox.ch",
+          "price": "389.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:1581191987238533756,gpcid:2555406337853707844,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Base brasero rondes noir Ø",
+          "source": "hornbach.ch",
+          "price": "71.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:2451708383725110356,gpcid:13288537002200294040,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mr.Grill Mr. Grill Brasero avec pied en croix et anneau de grillade",
+          "source": "OBI.ch",
+          "price": "239.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:9597420937806713200,gpcid:16699090032153312859,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sonnenkönig Brasero Calma",
+          "source": "hornbach.ch",
+          "price": "459.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:15610321345066965353,gpcid:13918251725580795592,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cookking Braséro de jardin XXL PORTO",
+          "source": "Quai 702",
+          "price": "235.15 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:4645727004204275770,gpcid:4361018503334953427,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Beliani Foyer Pavo",
+          "source": "home24.ch",
+          "price": "996.99 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:10127263130918948567,gpcid:392723027131142225,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Blaser + Trösch Firebox",
+          "source": "hornbach.ch",
+          "price": "65.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:8175124234020482834,gpcid:4566840281881441726,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Blaser + Troesch Kala Foyer brasero Ø56cm",
+          "source": "Jardin-Confort SA",
+          "price": "165.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:15981175787158609932,gpcid:2407529116994496675,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Brasero acier Corten",
+          "source": "home24.ch",
+          "price": "135.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:17825438923197723204,gpcid:18037039701787987244,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "vidaXL Braise Marron 60 x 60 x 40 cm Acier",
+          "source": "galaxus.ch",
+          "price": "60.01 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:3797074330603759015,gpcid:7805157655472335671,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Nouvel Cono 60",
+          "source": "OBI.ch",
+          "price": "829.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:7766095112450769921,gpcid:11128280282670543194,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cookking Cook King foyer Tunis 60",
+          "source": "hornbach.ch",
+          "price": "83.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:9059634854582675074,gpcid:3734618540292724493,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Masuria Brasero sans fumée 80 cm Alpha 800 - Réduction brevetée de fumée Jusqu’à 95% - Fabriqué en UE - Brasero extérieur en INOX 304 et Acier Corten",
+          "source": "Amazon.fr - Seller",
+          "price": "738.91 CHF"
+        },
+        {
+          "title": "Feu du Jardin Topup",
+          "source": "OBI.ch",
+          "price": "569.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:3035576805260319053,gpcid:16038992316260499551,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brasero 1020 1020 mm pied range-bûches / Avec anneau",
+          "source": "Ocho Brasero",
+          "price": "1'425.77 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:1265703562421368629,gpcid:6085852940109384117,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Biscottini Brasero FLAMMAR 180 x 45 x 180cm 180 x 45 x 180 cm",
+          "source": "home24.ch",
+          "price": "1'670.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:9844877523408040962,gpcid:2213144569752926741,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Braséro Bandito acier",
+          "source": "OBI.ch",
+          "price": "579.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:11816668729129480962,gpcid:9560122960422752450,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Nouvel Foyer Pizza Passione",
+          "source": "hornbach.ch",
+          "price": "999.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:17385501715349909497,gpcid:5111596765762970348,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Brasero avec grille",
+          "source": "home24.ch",
+          "price": "84.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:2670161546763732927,gpcid:6725659889993429994,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Support 3 pieds pour brasero de jardin barbecue rond",
+          "source": "ioT-Pool",
+          "price": "157.08 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:2247088528961161206,gpcid:3234225479717120441,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brasero",
+          "source": "Mytholon",
+          "price": "25.01 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:13192297219350300768,gpcid:12165494409275522688,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Esschert Design Seau à feu",
+          "source": "Amazon.fr",
+          "price": "35.72 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:508593146837448216,gpcid:5850023256157622560,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brasero Bonbowl 150 cm",
+          "source": "galaxus.ch",
+          "price": "919.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:13472725102063473764,gpcid:2212334927944137779,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Unico Swiss Brasero Brasero « Edelrost » rond avec grille et plaque de cuisson",
+          "source": "galaxus.ch",
+          "price": "1'850.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:10703756782387136175,gpcid:5858720799581219429,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Nouvel Firebowl 100",
+          "source": "hornbach.ch",
+          "price": "1'599.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:10734910656152322633,gpcid:4603717576215928010,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "VonHaus Brasero Feuerstelle tragbar für Garten & Terrasse",
+          "source": "Amazon.fr - Seller",
+          "price": "65.05 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:2626791731536513120,gpcid:16546997267703139734,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "OFYR Classic",
+          "source": "Blumenmarkt Dietrich",
+          "price": "1'895.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:13491243604724150827,gpcid:3294851738315057425,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mr.Grill Couvercle pour brasero D85xH45cm",
+          "source": "Frankenspalter.ch",
+          "price": "49.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:6049580168482456265,gpcid:13071548482101533025,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "VOUNOT Brasero Exterieur avec Couverture en Maille Poêles à Bois Multifonctionnelle pour Jardin Terrasses Balcon Poêle Chauffant 81x81x45cm Noir",
+          "source": "Amazon.fr",
+          "price": "79.24 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero&prds=localAnnotatedOfferId:1,catalogid:17248736417102943611,gpcid:1338913748882888118,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "759e3b54a3c48465ca7919a5": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Marque Siena Garden, feu XXL, ne correspond pas au brasero LIVLIG.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Marque Relaxdays, brasero avec tisonnier, ne correspond pas au LIVLIG.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Marque Nouvel, modèle Elegante, ne correspond pas au LIVLIG.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Relaxdays en acier carbone tonneau, autre modèle et autre matière que le LIVLIG en inox.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Marque Sonnenkönig, modèle Bellow, ne correspond pas au LIVLIG.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Marque Nouvel, modèle Cono, ne correspond pas au LIVLIG.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Vente-unique, modèle Seroza, ne correspond pas au LIVLIG.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Höfats MOON 45, autre marque et modèle que le LIVLIG.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Simple base de brasero, pas un brasero complet, et autre marque.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Mr.Grill avec pied en croix et anneau de grillade, autre produit et autre marque.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Marque Sonnenkönig, modèle Calma, ne correspond pas au LIVLIG.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Beliani Foyer Pavo, autre marque et autre modèle.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Blaser + Trösch Firebox, autre marque et modèle que le LIVLIG.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Relaxdays en acier Corten, autre matière et autre modèle que le LIVLIG en inox.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"vidaXL Braise en acier marron, autre marque et autre modèle.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"Marque Nouvel, modèle Cono 60, ne correspond pas au LIVLIG.\"}, {\"index\": 16, \"correspondance\": \"autre\", \"raison\": \"Cook King foyer Tunis, autre marque et modèle que le LIVLIG.\"}, {\"index\": 17, \"correspondance\": \"autre\", \"raison\": \"Feu du Jardin Topup, autre marque et modèle que le LIVLIG.\"}, {\"index\": 18, \"correspondance\": \"autre\", \"raison\": \"Biscottini Flammar, autre marque et modèle, dimensions très différentes.\"}, {\"index\": 19, \"correspondance\": \"autre\", \"raison\": \"Braséro Bandito en acier, autre marque et modèle que le LIVLIG.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "e650b3f68d2d0196b761289a": {
+    "resume": "shopping : LIVLIG Brasero avec couvercle, acier inoxydable 304 thermolaqué",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "1e3bb17db8c8ad112dcab249": {
+    "resume": "shopping : Livlig panier bûches",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Handmade Willow Log Basket for Fireplace, Wicker Firewood Basket, Rustic Firewood Storage, Wood Carrier, Hearth Decor,Christmas gift for him",
+          "source": "Etsy",
+          "price": "72.91 CHF"
+        },
+        {
+          "title": "Wicker Firewood Basket - Willow Log Carrier - Fireplace Wood Holder - Rustic Log Basket - Farmhouse Hearth Decor - Handwoven Wood Storage",
+          "source": "Etsy - CozyWickerHome",
+          "price": "86.06 CHF"
+        },
+        {
+          "title": "Firewood Basket - Wicker Log Basket - Fireplace Log Holder - Natural Willow Firewood Carrier - Rustic Farmhouse Fireplace Decor",
+          "source": "Etsy - CozyWickerHome",
+          "price": "86.72 CHF"
+        },
+        {
+          "title": "Firewood Basket - Wicker Log Basket - Fireplace Log Holder - Willow Firewood Carrier - Rustic Farmhouse Hearth Decor - Woven Wood Basket",
+          "source": "Etsy - CozyWickerHome",
+          "price": "86.06 CHF"
+        },
+        {
+          "title": "Firewood Basket - Wicker Log Holder - Fireplace Wood Storage Basket - Rustic Willow Basket - Farmhouse Hearth Decor",
+          "source": "Etsy - CozyWickerHome",
+          "price": "80.65 CHF"
+        },
+        {
+          "title": "Wicker Firewood Basket - Handmade Willow Log Basket - Rustic Fireplace Wood Holder - Farmhouse Hearth Storage",
+          "source": "Etsy - CozyWickerHome",
+          "price": "67.02 CHF"
+        },
+        {
+          "title": "Wicker Firewood Basket - Willow Log Holder with Handle - Fireplace Wood Storage - Rustic Log Basket - Farmhouse Hearth Decor",
+          "source": "Etsy - CozyWickerHome",
+          "price": "87.40 CHF"
+        },
+        {
+          "title": "Wicker Firewood Basket - Rustic Willow Log Carrier - Fireplace Wood Basket - Farmhouse Hearth Decor - Handmade Storage",
+          "source": "Etsy - CozyWickerHome",
+          "price": "59.57 CHF"
+        },
+        {
+          "title": "Wicker Firewood Basket with Handle - Fireplace Log Basket - Handmade Wood Storage Basket - Rustic Home Decor",
+          "source": "Etsy - CozyWickerHome",
+          "price": "80.98 CHF"
+        },
+        {
+          "title": "Wicker Log Basket - Firewood Basket - Fireplace Log Holder - Handmade Wood Basket - Rustic Firewood Holder - Hearth Basket",
+          "source": "Etsy - CozyWickerHome",
+          "price": "87.39 CHF"
+        },
+        {
+          "title": "Large antique woven willow gathering basket 30\" wood framed hearth log/magazine trug, dark patina",
+          "source": "Etsy",
+          "price": "206.71 CHF"
+        },
+        {
+          "title": "Firewood Basket - Wicker Log Basket - Fireplace Log Holder - Natural Willow Firewood Carrier - Rustic Fireplace Decor - Farmhouse Storage",
+          "source": "Etsy - CozyWickerHome",
+          "price": "87.40 CHF"
+        },
+        {
+          "title": "Wicker Firewood Basket - Log Carrier Basket with Handle - Fireplace Wood Storage - Rustic Home Decor - Handmade Willow Basket",
+          "source": "Etsy - CozyWickerHome",
+          "price": "78.27 CHF"
+        },
+        {
+          "title": "Wicker Log Basket - Handmade Firewood Holder - Rustic Fireplace Wood Storage Basket - Farmhouse Hearth Decor",
+          "source": "Etsy - CozyWickerHome",
+          "price": "80.55 CHF"
+        },
+        {
+          "title": "Livlig Panier à bois de Cheminée",
+          "source": "bloomling.ch",
+          "price": "69.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:10468305858782577197,gpcid:4408864435909566329,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Livlig Panier à bois de Cheminée",
+          "source": "Livlig",
+          "price": "90.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:10468305858782577197,gpcid:4408864435909566329,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fire Vida Panier à bûches en Fonte, Taille L, Noire",
+          "source": "Amazon.fr - Seller",
+          "price": "47.55 CHF"
+        },
+        {
+          "title": "Cheminée accessoires Chunky Willow Round Log Basket with Liner & Rope Handle",
+          "source": "galaxus.ch",
+          "price": "73.51 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:5913233960437996206,gpcid:6173059451444795714,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Panier à bûches",
+          "source": "Amazon.fr",
+          "price": "41.82 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:17021987388020182322,gpcid:5803082813209659164,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ensemble de cheminée moderne avec serviteur et panier à bûches | LIVLIG Anthracite / Mint",
+          "source": "Livlig",
+          "price": "190.00 CHF"
+        },
+        {
+          "title": "Idmarket Panier range bûches Demi Lune 40 X 30 X 25 cm En Acier noir",
+          "source": "Amazon.fr - Seller",
+          "price": "12.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:15342506613331704591,gpcid:7884775918192185036,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LMTNNB Panier en bois pour bois de cheminée, 60 L, avec poignées, grand, en feutre extra épais, 45 x 32 x 40 cm",
+          "source": "Amazon.fr - Seller",
+          "price": "17.65 CHF"
+        },
+        {
+          "title": "Livlig Panier à bois de Cheminée",
+          "source": "Amazon.fr - Seller",
+          "price": "74.26 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:10468305858782577197,gpcid:4408864435909566329,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Landscape Panier À Bûche couleur écru matériaux naturels rond",
+          "source": "xxxlutz.ch",
+          "price": "14.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:2298938975581200078,gpcid:1927015591224515008,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ensemble de cheminée moderne avec serviteur et panier à bûches | LIVLIG Menthe / Mint",
+          "source": "Livlig",
+          "price": "190.00 CHF"
+        },
+        {
+          "title": "Aubry Gaspard Paniers à bûches en poelet gris",
+          "source": "Boisnature'l",
+          "price": "368.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:13263050879855983975,gpcid:7171702748377580262,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Landscape Panier À Bûche couleur écru matériaux naturels rond",
+          "source": "xxxlutz.ch",
+          "price": "18.70 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:2298938975581200078,gpcid:1927015591224515008,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Panier bois de cheminée en métal Corbeille pour Rangement de bûches",
+          "source": "xxxlutz.ch",
+          "price": "47.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:5378373249982538041,gpcid:8047352235302572292,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Panier à bois",
+          "source": "Amazon.fr",
+          "price": "55.76 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:5409578595582148372,gpcid:13071650272931085845,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Panier pour cheminée",
+          "source": "Landi",
+          "price": "29.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:1269732367772077438,gpcid:10741268151510657392,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "e-wicker24 Alles aus Weide Panier à bûches en osier buff,panier à bois de cheminée ovale (50 x 36 H: 29/40, Naturel_jute)",
+          "source": "Amazon.fr - Seller",
+          "price": "55.77 CHF"
+        },
+        {
+          "title": "Aubry Gaspard Panier à bûches en poelet avec anse renforcée",
+          "source": "Amazon.fr - Seller",
+          "price": "80.82 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:9891689093034623672,gpcid:2443108211258025992,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Panier à bûches, Range Bois de cheminée, Porte-revues Porte-journaux Similicuir, Noir",
+          "source": "Amazon.fr - Seller",
+          "price": "40.89 CHF"
+        },
+        {
+          "title": "Panier À Bûches En Jonc Naturel Et Métal Range-bois Moderne Et Robuste Avec Anses Pour Salon Et Cheminée",
+          "source": "Boisnature'l",
+          "price": "89.23 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:12946579038756214692,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "45/42,5 x 28,5 x 15 cm Panier à bûches en fonte, porte-bûches cheminée noir | Lunaway – Range-bûches en fonte robuste, design moderne et intemporel,",
+          "source": "Amazon.fr - Seller",
+          "price": "136.63 CHF"
+        },
+        {
+          "title": "Aubry Gaspard Panier à bûches en poelet oval",
+          "source": "Boisnature'l",
+          "price": "160.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:9659765700081496856,gpcid:661199686963257545,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LOT 2x paniers en bois panier en bois de cheminée en métal 35 cm 40... Kapaga",
+          "source": "Amazon.fr - Seller",
+          "price": "95.72 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:5813022175700305006,gpcid:6395565365852357376,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Sac à bois de cheminée",
+          "source": "Amazon.fr - Seller",
+          "price": "18.58 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:15537980177533272039,gpcid:3947895295499994363,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kapaga Panier à bois 33 26 cm métal noir thermolaqué",
+          "source": "Amazon.fr - Seller",
+          "price": "50.65 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:11663182815976397358,gpcid:2556939030269261257,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "vidaXL Panier à bois de chauffage",
+          "source": "fr.vidaxl.ch",
+          "price": "88.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:6695381931775998919,gpcid:6678009319553863629,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "0e4fab1e06de760d76525ac3": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle (Livlig Panier à bois de cheminée), le titre ne précise simplement pas la contenance de 28 L.\"}, {\"index\": 1, \"correspondance\": \"meme\", \"raison\": \"Même marque et même modèle Livlig Panier à bois de cheminée, la contenance n'est pas indiquée dans le titre.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Marque différente (Chunky Willow), produit d'une autre gamme.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Ensemble complet avec serviteur, il ne s'agit pas du panier seul.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Marque différente (Landscape).\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Ensemble complet avec serviteur, il ne s'agit pas du panier seul.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Marque différente (Landscape).\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Marque différente (Relaxdays), modèle métallique différent.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Aucune marque indiquée et produit générique, impossible de confirmer qu'il s'agit du même modèle.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Marque différente (vidaXL), produit générique.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "0e4888139e1555782d52453c": {
+    "resume": "shopping : Livlig set cheminée",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Relaxdays Chariot à bois",
+          "source": "Amazon.fr",
+          "price": "51.11 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:17883825290853338301,gpcid:1987080822575451394,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "XMTECH Set de 4 accessoires de cheminée en métal - Design moderne - Pour la cuisine et la maison - Noir - Avec balai, pelle, tisonnier et support avec",
+          "source": "Amazon.fr - Seller",
+          "price": "37.17 CHF"
+        },
+        {
+          "title": "Kit Nettoyage Poêle à Granulés, Kit Ramonage Poêle Pellet, Buche de Ramonage Brosse Hérisson de Ramonage Cheminée pour Conduits (6 Mètres en 15 Cannes",
+          "source": "Amazon.fr - Seller",
+          "price": "30.66 CHF"
+        },
+        {
+          "title": "CG91- STYLE - SERVITEUR DE CHEMINÉE CRUCCOLINI",
+          "source": "Amazon.fr - Seller",
+          "price": "74.31 CHF"
+        },
+        {
+          "title": "Maison Leon Van den Bogaert Ensemble à outils de cheminée 17e siècle en acier",
+          "source": "The Antique Fireplace Bank",
+          "price": "1'254.75 CHF"
+        },
+        {
+          "title": "VEVOR Kit Ramonage Cheminée Brosse Flexible Extensible 90° pour Conduits Rectangulaires Avec Rechange Lunettes de",
+          "source": "vevor.fr",
+          "price": "52.57 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:16642749927829222935,gpcid:14952601400787353085,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Conmoto Cheminée accessoires",
+          "source": "conmoto Offiziell",
+          "price": "1'938.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:8401520834067930290,gpcid:1155884103862216776,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Perel Cheminée accessoires",
+          "source": "Amazon.fr",
+          "price": "46.27 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:8987900711368230344,gpcid:1864099785404448192,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Aqbau Ensemble D'Accessoires de Cheminée Suspendu 4 Pièces. Aqbau. Noir. Tisonniers, outils et kits. 5903766184968.",
+          "source": "Amazon.fr - Seller",
+          "price": "18.28 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:101029923492237202,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kendo Hache + couperet",
+          "source": "galaxus.ch",
+          "price": "8.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:12841929911689545488,gpcid:9524074485566819158,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Esschert Design cheminée",
+          "source": "Brack",
+          "price": "32.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:6385988918693753159,gpcid:3081463728326704565,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Maison Leon Van den Bogaert Ensemble de 3 outils de cheminée du 17e siècle",
+          "source": "The Antique Fireplace Bank",
+          "price": "1'719.47 CHF"
+        },
+        {
+          "title": "Kotarbau® Chapeau de Cheminée Acier Galvanisé ø Argent Chapeau Cheminée Anti Pluie",
+          "source": "Amazon.fr - Seller",
+          "price": "15.05 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:8535774861099159875,gpcid:9342176122633363920,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Garniture de cheminée",
+          "source": "BAUHAUS Schweiz",
+          "price": "39.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:12836266483657610840,gpcid:4438489280023255911,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "EVO Kaminbesteck | Design Kaminzubehör | conmoto Anthracite",
+          "source": "conmoto Offiziell",
+          "price": "269.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:10357318174922189868,gpcid:24459031413104771,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ensemble d'accessoires de cheminée Calidola 4 pièces, set de tisonnier design classique avec support, 66 cm H, comprend pelle, tisonnier, brosse,",
+          "source": "Amazon.fr - Seller",
+          "price": "40.89 CHF"
+        },
+        {
+          "title": "VEVOR Aspirateur à Cendres 1200 W Aspirateur Cheminée avec Cuve en Acier pour Poêle à Granulés Poêle à Bois Brasero et Barbecue",
+          "source": "vevor.fr",
+          "price": "40.97 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:17920102112856556355,gpcid:14328128456505086984,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Blomus Ashi",
+          "source": "galaxus.ch",
+          "price": "172.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:13953716126898764117,gpcid:8117987712099787199,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Eberth Fendeur de bûches Manuel Coin de fendage",
+          "source": "Amazon.fr - Seller",
+          "price": "27.79 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:8067180160192102339,gpcid:8252312932099014064,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Melko Étagère à bois de cheminée 6 pièces Serviteur de cheminée et gants de cheminée",
+          "source": "Amazon.fr - Seller",
+          "price": "54.74 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:3657905328976562970,gpcid:4209474201972121289,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Blomus Ensemble de 4 pièces d'accessoires de cheminée Aska",
+          "source": "Breuninger",
+          "price": "229.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:15907256926157904277,gpcid:378254300630719982,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Ensemble de 5 outils de cheminée mural",
+          "source": "fr.relaxdays.ch",
+          "price": "42.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:11773700070252221743,gpcid:6599550517508011470,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Set de 5 outils de cheminée",
+          "source": "fr.relaxdays.ch",
+          "price": "41.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:2213695706308792003,gpcid:270526829021638213,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "MGE Soufflet de Cheminée En Bois Naturel Avec Embout Métallique",
+          "source": "Amazon.fr - Seller",
+          "price": "46.35 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:1816644165334571110,gpcid:18284220617813634649,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "VEVOR Range-bûches d'Intérieur 83x33x79,5 cm Porte-bûches en Métal Noir pour Cheminée Terrasse Cour Charge 250 kg Structure Acier Carbone Support à",
+          "source": "vevor.fr",
+          "price": "34.72 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:6329681608324792458,gpcid:10014635530435496046,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Hey Sign Panier à bûches format",
+          "source": "Bruno Wickart",
+          "price": "150.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:424818231792486304,gpcid:10043449735534366329,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Leecroft Cheminée accessoires Drehgriff Companion Set SchwarzMessing 25",
+          "source": "galaxus.ch",
+          "price": "72.43 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:3206195983565013873,gpcid:1420820325886300237,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "VEVOR Brosse de Cheminée Kit SucceBuy",
+          "source": "vevor.fr",
+          "price": "39.19 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:1992167405018464828,gpcid:15685172971096630785,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Panier bûches",
+          "source": "Amazon.fr",
+          "price": "55.76 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:15765323376467925852,gpcid:11837439872305021629,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Woltu Range-bûches en Métal Support pour Piles de Bois de Chenimée",
+          "source": "Amazon.fr - Seller",
+          "price": "61.33 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:10385237358632297933,gpcid:9904493762595246109,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Ensemble de cheminée ancien 4 pièces",
+          "source": "fr.relaxdays.ch",
+          "price": "56.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:17841966343350230963,gpcid:7310984860680284480,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Ensemble serviteur de cheminée 4 pièces accessoire pelle balai tisonnier",
+          "source": "Amazon.fr",
+          "price": "39.96 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:5025195433214044738,gpcid:13852546642383068525,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "VEVOR Aspirateur à Cendres 1200 W Aspirateur Cheminée avec Cuve en Acier pour Poêle à Granulés Poêle à Bois Brasero et Barbecue",
+          "source": "vevor.fr",
+          "price": "46.33 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:17920102112856556355,gpcid:14328128456505086984,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "B2X Panier à bois en métal avec ustensiles de poêle",
+          "source": "Manor.ch",
+          "price": "94.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:10123785156742773848,gpcid:72502843580279042,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Tiroir à cendre bac à graisse pour cheminée ou barbecue",
+          "source": "Amazon.fr - Seller",
+          "price": "53.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:14319894134466653920,gpcid:1400425630875378533,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "VEVOR Succebuy Kit de ramonage brosse de cheminée extensible jusqu'à 10 m",
+          "source": "vevor.fr",
+          "price": "56.14 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:1183767099221329324,gpcid:15207615289699979459,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Chapeau de Cheminée Inox Design Lamellaire Anti-Refoulement",
+          "source": "Amazon.fr - Seller",
+          "price": "51.96 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:6905871099699947341,gpcid:14265036913619559814,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Garden Trading Cheminée Latton",
+          "source": "bloomling.ch",
+          "price": "88.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:14550031818229887904,gpcid:14496372008320060996,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Raik Cheminée accessoires",
+          "source": "Amazon.fr - Seller",
+          "price": "28.52 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:2947703589955230804,gpcid:17867949030342214427,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Deco Express Cheminée",
+          "source": "Amazon.fr - Seller",
+          "price": "25.09 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+set+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:5059329625942681140,gpcid:15177914333816348676,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "8a09429ef982e4cd2f7a0599": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Hache et couperet, un outil de fendage du bois et non un ensemble de accessoires de cheminée.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Autre marque (Esschert Design) et aucun modèle identifiable, donc impossible de confirmer une correspondance avec LIVLIG.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Garniture générique sans marque ni modèle précisé, impossible de la rattacher au LIVLIG.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Marque et modèle différents (Blomus Ashi), d'un design et d'un prix sans rapport avec le LIVLIG.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Marque Relaxdays, ensemble de 5 outils muraux, autre modèle que le LIVLIG.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Marque Relaxdays, ensemble de 5 outils, autre modèle que le LIVLIG.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Marque Leecroft, ensemble « Companion Set » au design différent, pas le même modèle.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Marque Relaxdays, ensemble ancien de 4 pièces, autre modèle que le LIVLIG.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Panier à bois avec ustensiles, produit d'un autre type et d'une autre marque (B2X).\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Marque Garden Trading, modèle Latton, autre produit et autre marque que le LIVLIG.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "0d7869cb6106266531745252": {
+    "resume": "shopping : LIVLIG Set d'accessoires pour cheminée (support, pelle, balayette, tisonnier)",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "5ad1898e306db9b63d57e277": {
+    "resume": "shopping : Livlig poubelle cendres",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Atmosphera Poubelle \"Ariane\" 30 litres Atmosphéra",
+          "source": "Amazon.fr - Seller",
+          "price": "64.97 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:1510938754823347084,gpcid:3813948469789403502,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Juskys Poubelle automatique avec capteur, Poubelle",
+          "source": "Amazon.fr - Seller",
+          "price": "65.05 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:9063707706223541689,gpcid:3181665875026165395,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Stefanplast Poubelle Poubelle",
+          "source": "digitec.ch",
+          "price": "54.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:10540163195269413,gpcid:6934132919062810391,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "DELTACLEAN Poubelle 18 l",
+          "source": "Delta Zofingen",
+          "price": "33.94 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:14731918885420350759,gpcid:593305443964349790,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rossignol Poubelle à pédale Utilo Blanc",
+          "source": "Tri-Facile.fr",
+          "price": "85.88 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:8810024357749063010,gpcid:11136699166118866283,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brabantia Poubelle StepUp",
+          "source": "Brack",
+          "price": "59.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:8152796700542082162,gpcid:7821301910096436358,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rotho Poubelle à pédale Orbe",
+          "source": "xxxlutz.ch",
+          "price": "37.45 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:282851560254077720,gpcid:9110236316296459909,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brabantia Poubelle SortUp",
+          "source": "Le Gioie",
+          "price": "101.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:36006201078888013,gpcid:16306428045048769930,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Strend pro Conteneur Poubelle avec couvercle et roulettes",
+          "source": "Amazon.fr - Seller",
+          "price": "51.11 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:14497806000880976583,gpcid:10055655192138156325,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Juskys Poubelle automatique avec capteur, Poubelle",
+          "source": "Amazon.fr - Seller",
+          "price": "65.05 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:9063707706223541689,gpcid:3181665875026165395,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "IKEA KNODD poubelle avec couvercle gris",
+          "source": "IKEA Schweiz",
+          "price": "19.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:9205443685442044088,gpcid:16598372039843312271,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Veehaus Geruchsloses Mülltrennsystem",
+          "source": "Amazon.fr - Seller",
+          "price": "160.79 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:13442016901911396868,gpcid:13432043142686737023,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poubelle de Cuisine HOMCOM double Compartiments 2 X",
+          "source": "Amazon.fr",
+          "price": "89.13 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:12573967502867374847,gpcid:12093782340836750441,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Songmics Kosmetikeimer mit Softclose-Deckel LTB016BZ02",
+          "source": "Amazon.fr",
+          "price": "14.12 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:4864660263122656386,gpcid:307676439266368297,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Casaria Poubelle Poubelle",
+          "source": "Amazon.fr - Seller",
+          "price": "27.87 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:4596482833784069088,gpcid:568013057790259355,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Wenko Poubelle à pédale Design Easy-Close",
+          "source": "Manor.ch",
+          "price": "86.30 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:1033146615681702924,gpcid:454012020093898916,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brabantia Bo Touch Bin Poubelle",
+          "source": "Amazon.fr",
+          "price": "254.67 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:16708222967946587612,gpcid:1649654306928921499,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rotho Lot de 3 poubelles Twist avec couvercle",
+          "source": "galaxus.ch",
+          "price": "54.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:380813379069100265,gpcid:7071919259412799086,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "SONGMICS Poubelles de Tri Sélectif Lot Bacs en Plastique Empilables pour Cuisine",
+          "source": "Amazon.fr",
+          "price": "33.45 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:18048169156524877442,gpcid:16647838145640070592,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Keden Poubelle de Recyclage Compacta Q 48x28x51 cm",
+          "source": "Amazon.fr - Seller",
+          "price": "31.13 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:7058822269966372279,gpcid:8823751357737329508,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Prosperplast 3 Recyclage Sortibox",
+          "source": "galaxus.ch",
+          "price": "30.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:6770480418364467849,gpcid:8726006275591896586,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "IKEA SORTERA poubelle de tri avec couvercle beige 41 cm x 55 cm x",
+          "source": "Amazon.fr - Seller",
+          "price": "37.17 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:15463763922964880586,gpcid:18067924642118957052,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Rotho Poubelle à pédale 35 l Ribo",
+          "source": "Jumbo",
+          "price": "39.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:6409295194413229123,gpcid:14524830844116001737,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Juskys Poubelle automatique avec capteur, Poubelle",
+          "source": "Amazon.fr - Seller",
+          "price": "74.35 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:9063707706223541689,gpcid:3181665875026165395,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "vidaXL Poubelle à ordures acier inoxydable",
+          "source": "home24.ch",
+          "price": "78.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:1918167242457207192,gpcid:5081794637534447584,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "SONGMICS Poubelle 30L avec pédale",
+          "source": "Amazon.fr",
+          "price": "51.11 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:13651660576296091087,gpcid:7487903734897604775,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Amazon Basics Licensing Poubelle 50L",
+          "source": "Amazon.fr",
+          "price": "59.80 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:15284450926147723632,gpcid:9593196163546779678,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Poubelle de salle de bain murale 3 l",
+          "source": "Profiwerkzeug24.ch",
+          "price": "27.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:4766731612835517610,gpcid:2909894696533958086,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poubelle salle de bain 5L Purebamboo",
+          "source": "Amazon.fr - Seller",
+          "price": "18.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:14757198865993777770,gpcid:13716172881352669021,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poubelle RENNER modèle 7044 rectangulaire",
+          "source": "Jungheinrich Profishop Suisse",
+          "price": "378.35 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:151386582080831600,gpcid:1004362980162093740,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Songmics - Poubelle, 30 L",
+          "source": "Brack",
+          "price": "105.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:17256314330125033984,gpcid:7487903734897604775,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brabantia Poubelle à pédale NewIcon",
+          "source": "Brack",
+          "price": "69.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:18387824358624408837,gpcid:17485617823966290158,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poubelle automatique 42 litres",
+          "source": "Sas Euronegoce Distributions",
+          "price": "148.49 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:15691690029616903402,gpcid:17298381846060046329,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poubelle Simplehuman",
+          "source": "Brack",
+          "price": "36.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:9211972056201688331,gpcid:11000030178369595910,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poubelle à couvercle basculant",
+          "source": "Schäfer Shop Schweiz",
+          "price": "42.40 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:17523997144387124549,gpcid:6645191130606810475,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poubelle Tri Sélectif",
+          "source": "Amazon.fr - Seller",
+          "price": "35.13 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:10509783357079305663,gpcid:2871626181667065201,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Juskys Poubelle automatique avec capteur",
+          "source": "Amazon.fr - Seller",
+          "price": "46.46 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:16072602404356428813,gpcid:2458937140196781587,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "vidaXL Poubelle Acier inoxydable",
+          "source": "Manor.ch",
+          "price": "79.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:187895071322610450,gpcid:3468435371698129275,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poubelle professionnelle à pédale 60 L avec Couvercle - Rouge",
+          "source": "materiel-chr-pro.com",
+          "price": "73.98 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:1422050476730437608,gpcid:545270559934395081,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Batimex Mülltonne",
+          "source": "Amazon.fr",
+          "price": "55.76 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:17684442461425603326,gpcid:8400477006498266308,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "705a8a8ab0f377a0774efb29": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Marque Stefanplast, titre générique sans référence au modèle LIVLIG.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Brabantia StepUp, autre marque et autre modèle que LIVLIG.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Rotho Orbe à pédale, autre marque et autre modèle que LIVLIG.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"IKEA KNODD est une poubelle avec couvercle, pas le modèle LIVLIG à cendres.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Wenko Design Easy-Close, autre marque et autre modèle.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Rotho Twist en lot de 3, autre modèle et autre quantité.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Prosperplast Sortibox, système de tri, autre marque et autre modèle.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Rotho Ribo 35 l à pédale, autre marque et autre modèle.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"vidaXL en acier inoxydable, autre marque et autre modèle.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Relaxdays murale de salle de bain 3 l, autre marque et usage.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"RENNER modèle 7044 rectangulaire, autre marque et autre modèle.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Songmics 30 L, autre marque et autre contenance.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Brabantia NewIcon à pédale, autre marque et autre modèle.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Simplehuman, autre marque et autre modèle.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Poubelle à couvercle basculant sans marque indiquée, ne correspond pas au modèle LIVLIG.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"vidaXL en acier inoxydable, autre marque et autre modèle.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "9cb712bc5bc74695a4f3f88a": {
+    "resume": "shopping : LIVLIG Poubelle à cendres avec couvercle 10 L",
+    "reponse": {
+      "shopping": []
+    }
+  }
+}

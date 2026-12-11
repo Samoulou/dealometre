@@ -1,0 +1,461 @@
+{
+  "id": "99942",
+  "public_identifier": "39533487-92cb-4c31-8658-2b7d07f2f517",
+  "name": "Birkenstock Sabot Boston en cuir velours",
+  "locale": "fr",
+  "universe": "Mode",
+  "sub_universes": [
+    "Chaussures"
+  ],
+  "price_range_min": 119.0,
+  "price_range_max": 129.0,
+  "currency": "CHF",
+  "status": "live",
+  "started_at": "2026-12-09T20:00:00.000+01:00",
+  "ends_at": "2026-12-11T20:15:00.000+01:00",
+  "remaining_stock_percent": 30,
+  "discount": "Jusqu'à -33%",
+  "url": "https://www.qoqa.ch/fr/offers/99942",
+  "image_url": "https://public-storage.qoqa.ch/1n6x53iahje7cszunulrorjc9399",
+  "content_markdown": "# Birkenstock Sabot Boston en cuir velours\n\n## Descriptions\n\nDécembre, premiers frimas, et le tiroir à chaussettes en laine qui ressort enfin! Le moment idéal pour glisser tes pieds dans le Boston de Birkenstock, un classique en cuir velours tout doux. Lancé dans les années 70 comme chaussure d'intérieur et de travail (si, si), il a bien changé de vie depuis: on l'enfile en deux secondes, on ajuste la bride d'un coup de boucle et on file, de la maison au marché de Noël. Lit de pied anatomique, fabrication allemande et deux largeurs au choix: plus qu'à trouver celle qui te va, pour toi ou pour glisser sous le sapin!\n\n\n- Cuir velours\n  Une matière douce au toucher, à la surface légèrement poncée.\n\n- Lit de pied anatomique\n  Un lit de pied en liège, disponible en 2 largeurs.\n\n- Bride réglable\n  Une boucle métallique pour ajuster la bride à ton pied.\n\n- Fabriqué en Allemagne\n  Un classique de Birkenstock, conçu et fabriqué en Allemagne.\n\n\n\n\n## Delivery\n\n### Transporteur: La Poste\n\n### Expédié au plus tard le: 2026-12-16\n\n### Delivery information details\n\n##### Type d’envoi colis\n\n##### Option de livraison\nL'option \"contre signature\" est gratuite pour tous les envois. Elle est sélectionnée automatiquement dès que la valeur dépasse 300.–\n##### Service \"Mes envois\" de la Poste\nInscris-toi sur le site de la Poste pour, par exemple:\n- Interdire le dépôt en cas d’absence\n- Choisir la date et l’heure de livraison (hors encombrant)\n- Faire acheminer ton colis à un automate My Post 24 ou une autre adresse\n\nEn cas de livraison manquée:\n- Prolonger le délai de retrait\n- Planifier un second passage gratuit\n\nPlus d’infos: [www.post.ch/fr/reception/suivi-des-envois](http://www.post.ch/fr/reception/suivi-des-envois)\n\n",
+  "products": [
+    {
+      "id": "165288",
+      "name": "Sabots Boston en cuir velours, largeur étroite – Unisexe",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/99942/products/165288",
+      "variants": [
+        {
+          "id": "5f5ee954-8b81-4396-8299-f0abc279a6f7",
+          "name": "Couleur: Black - Pointure: 36",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "6c200292-e158-4159-a239-567175b2e00e",
+          "name": "Couleur: Black - Pointure: 37",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "4b2ab1ee-af0b-495e-8387-2be672a9f28d",
+          "name": "Couleur: Black - Pointure: 38",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "203d0ddf-5e0a-4298-8d66-8b1408c4cdae",
+          "name": "Couleur: Black - Pointure: 39",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "62e6b21a-b592-42e6-99d1-78a6c322ac51",
+          "name": "Couleur: Black - Pointure: 40",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "d74f72c5-3e3f-4bf3-b937-eb0d2254fdcd",
+          "name": "Couleur: Black - Pointure: 41",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "5d807a5d-f186-4a20-960c-eb89b2437d1a",
+          "name": "Couleur: Dark Tea - Pointure: 36",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "57076603-f9a2-4594-84d5-9281bea2db81",
+          "name": "Couleur: Dark Tea - Pointure: 37",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "f16e1c1d-97e8-4433-b00c-cd40688b3d7d",
+          "name": "Couleur: Dark Tea - Pointure: 38",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "1c61c754-3c5d-43ee-bd82-21a802363293",
+          "name": "Couleur: Dark Tea - Pointure: 39",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "e48dd704-1cce-4a79-ba65-f5e6ec06dba9",
+          "name": "Couleur: Dark Tea - Pointure: 40",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "fdac135c-cee5-4d0f-9ae2-1c8748ef2a23",
+          "name": "Couleur: Dark Tea - Pointure: 41",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "ca5a2726-3ac1-4448-b28c-a83b9c31b620",
+          "name": "Couleur: Dark Tea - Pointure: 42",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "427d3697-1895-41b0-8f71-9be93402912f",
+          "name": "Couleur: Dark Tea - Pointure: 43",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "f07137fe-b6e3-4387-98d3-a7820a80d98c",
+          "name": "Couleur: Dark Tea - Pointure: 44",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "83cb3363-6bf0-4b6b-8690-fbde2dfaef68",
+          "name": "Couleur: Mocca - Pointure: 36",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "271f2c2d-8504-4302-8d1b-7b243a1d1506",
+          "name": "Couleur: Mocca - Pointure: 37",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "6d8f7152-ead9-4ecf-b26e-36c2758c4bf8",
+          "name": "Couleur: Mocca - Pointure: 38",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "c6e2ad88-2a78-46c7-9950-c0ab9993507a",
+          "name": "Couleur: Mocca - Pointure: 39",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "038b9014-5c74-406a-bf31-67ce7ef54173",
+          "name": "Couleur: Mocca - Pointure: 40",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "96674a25-1b0d-465c-8245-3e829bdaf32c",
+          "name": "Couleur: Mocca - Pointure: 41",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "4f65e513-20d8-40f3-bcc2-b604e70fc61f",
+          "name": "Couleur: Sandcastle - Pointure: 36",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "48c67793-805f-4eb2-96f4-52ab71c35dc7",
+          "name": "Couleur: Sandcastle - Pointure: 37",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "b773c8da-7117-4818-a2c3-368427709172",
+          "name": "Couleur: Sandcastle - Pointure: 38",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "f2455887-12cf-428a-94e7-d8071aac1f55",
+          "name": "Couleur: Sandcastle - Pointure: 39",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "2883bd33-6110-4915-863a-448cfef8ddbc",
+          "name": "Couleur: Sandcastle - Pointure: 40",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "192839fd-15e4-4161-a7e4-e29c7505b6e0",
+          "name": "Couleur: Sandcastle - Pointure: 41",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "3b34a9e8-e72c-4ac5-9f5b-ad637deda123",
+          "name": "Couleur: Sandcastle - Pointure: 42",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "fd156c8d-cec8-4d8b-bfa5-22adac1ed994",
+          "name": "Couleur: Sandcastle - Pointure: 43",
+          "price": 119.0,
+          "regular_price": 180.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "5ad1c0b8-a39a-4b2f-9675-29bb53d4567c",
+          "name": "Couleur: Taupe - Pointure: 36",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "b47e8984-00fb-4bef-999b-2155c65cc082",
+          "name": "Couleur: Taupe - Pointure: 37",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "6ac85268-b8ea-46f2-8ea8-a34339bb1659",
+          "name": "Couleur: Taupe - Pointure: 38",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "d36e336b-ce64-4d90-a1af-32aa586ab6b6",
+          "name": "Couleur: Taupe - Pointure: 39",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "ed6ede6e-a443-4185-a113-ac981b9e4964",
+          "name": "Couleur: Taupe - Pointure: 40",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "76466d74-2612-4a02-89a3-3350161f6ce6",
+          "name": "Couleur: Taupe - Pointure: 41",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "6db11a34-909e-4f97-aaee-28d4389bd8f8",
+          "name": "Couleur: Taupe - Pointure: 42",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "fd0d176a-c8c0-4b03-ac71-b37132580732",
+          "name": "Couleur: Taupe - Pointure: 43",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "aadb4abc-b509-4dd5-bf98-a133f697086c",
+          "name": "Couleur: Taupe - Pointure: 44",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "sold_out"
+        }
+      ],
+      "content_markdown": "### Boston en cuir velours – Unisexe, largeur étroite\n\nLe Boston, c'est la version fermée de la maison Birkenstock: bout couvert, talon libre et cette silhouette arrondie qu'on reconnaît entre mille. Ici, il se pare de cuir velours, une matière douce au toucher, à la surface légèrement poncée, qui se porte toute l'année.  \nÀ l'intérieur, un lit de pied anatomique en liège pour marcher à l'aise. La semelle extérieure en EVA reste légère et élastique, et la bride se règle d'un coup de boucle métallique pour s'ajuster à ton pied.  \nModèle unisexe, ici en largeur étroite, pensée pour les pieds plus fins. La version à largeur normale est aussi de la partie dans cette vente.\n\n\n### Spécifications\n\n**Public**  \nUnisexe  \n  \n**Largeur**  \nÉtroite  \n  \n**Matières**  \n\n- Tige: cuir velours, avec finition cirée pour Dark Tea et Sandcastle\n- Semelle intérieure: cuir\n- Lit de pied: liège avec couche de mousse, sauf Dark Tea et Sandcastle (liège et latex)\n- Semelle extérieure: EVA\n\n**Fermeture**  \nBride réglable avec boucle métallique  \n  \n**Pays de fabrication**  \nAllemagne"
+    },
+    {
+      "id": "165289",
+      "name": "Sabots Boston en cuir velours, largeur normale – Unisexe",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/99942/products/165289",
+      "variants": [
+        {
+          "id": "0f848e78-650b-41e8-aa53-7fe3f5a5fc61",
+          "name": "Couleur: Black - Pointure: 40",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "2e0a84c4-dc9a-4d0a-8fbe-9e5b28230864",
+          "name": "Couleur: Black - Pointure: 41",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "934352c7-a5f6-4b42-9c69-50681c0725fc",
+          "name": "Couleur: Black - Pointure: 42",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "53e362c1-9287-41e0-9c04-36fde1123fc7",
+          "name": "Couleur: Black - Pointure: 43",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "5bc0d113-e39a-4c3d-9099-6eefe11073a1",
+          "name": "Couleur: Black - Pointure: 44",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "87ac9b8f-df3d-475e-b21c-5a4c22d50967",
+          "name": "Couleur: Black - Pointure: 45",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "4e429f11-ebcc-49a5-bda5-58dea7c919eb",
+          "name": "Couleur: Gray Taupe - Pointure: 36",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "36f8a3d5-e0e3-447d-a83c-b49d265dac91",
+          "name": "Couleur: Gray Taupe - Pointure: 37",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "f3be0799-779a-47c5-8756-d86e7ec0cfbe",
+          "name": "Couleur: Gray Taupe - Pointure: 38",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "0d403e7a-7bd7-48b4-bc68-9b71d2ae0a74",
+          "name": "Couleur: Gray Taupe - Pointure: 39",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "0516aa0a-b7e3-4c62-b1c7-0a2c6cf8b7e0",
+          "name": "Couleur: Gray Taupe - Pointure: 40",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "e9231b39-5c6c-4480-ba9a-6868abf7985d",
+          "name": "Couleur: Gray Taupe - Pointure: 41",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "2df91abd-d7c8-4c5f-84d1-3a481d5bfaf6",
+          "name": "Couleur: Gray Taupe - Pointure: 42",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "3f723a6f-6435-4476-9add-85f8a1f1a8eb",
+          "name": "Couleur: Gray Taupe - Pointure: 43",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "67bb3571-bf91-4031-a16e-bb1e8f859720",
+          "name": "Couleur: Gray Taupe - Pointure: 44",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "e4f87881-15c4-4595-a54f-162084f7e693",
+          "name": "Couleur: Gray Taupe - Pointure: 45",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "6d8137eb-5ad8-4de2-89d4-4683b6ba2e8f",
+          "name": "Couleur: Mocca - Pointure: 40",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "f1725687-1184-4a2a-b390-c3d9180708ea",
+          "name": "Couleur: Mocca - Pointure: 41",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "06108faa-5526-4388-a6f8-855f6e5b87e3",
+          "name": "Couleur: Mocca - Pointure: 42",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "4862c29c-6102-4026-bca7-d5fd51c11f43",
+          "name": "Couleur: Mocca - Pointure: 43",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "64cf575a-682c-4d09-90b0-566278f1cad3",
+          "name": "Couleur: Mocca - Pointure: 44",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "ccbb44f3-d808-4969-a36e-0a2d77b5070d",
+          "name": "Couleur: Mocca - Pointure: 45",
+          "price": 129.0,
+          "regular_price": 195.0,
+          "stock_status": "sold_out"
+        }
+      ],
+      "content_markdown": "### Boston en cuir velours – Unisexe, largeur normale\n\nLe Boston, c'est la version fermée de la maison Birkenstock: bout couvert, talon libre et cette silhouette arrondie qu'on reconnaît entre mille. Ici, il se pare de cuir velours, une matière douce au toucher, à la surface légèrement poncée, qui se porte toute l'année.  \nÀ l'intérieur, un lit de pied anatomique en liège, complété par une couche de mousse pour un confort un peu plus moelleux (chez Birkenstock, on appelle ça le lit de pied souple). La semelle extérieure en EVA reste légère et élastique, et la bride se règle d'un coup de boucle métallique pour s'ajuster à ton pied.  \nModèle unisexe, ici en largeur normale. Pour les pieds plus fins, la version étroite est aussi de la partie dans cette vente.\n\n\n### Spécifications\n\n**Public**  \nUnisexe  \n  \n**Largeur**  \nNormale  \n  \n**Matières**  \n\n- Tige: cuir velours\n- Semelle intérieure: cuir\n- Lit de pied: liège avec couche de mousse\n- Semelle extérieure: EVA\n\n**Fermeture**  \nBride réglable avec boucle métallique  \n  \n**Pays de fabrication**  \nAllemagne"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "102147",
+  "public_identifier": "df67defc-60f7-4b6d-8ced-6b0102bd3d39",
+  "name": "Bruichladdich Black Art Propheta 19 YO Black Art Propheta 19 YO",
+  "locale": "fr",
+  "universe": "Vins & Spiritueux",
+  "sub_universes": [
+    "Spiritueux"
+  ],
+  "price_range_min": 184.0,
+  "price_range_max": 525.0,
+  "currency": "CHF",
+  "status": "live",
+  "started_at": "2026-12-11T12:00:00.000+01:00",
+  "ends_at": "2026-12-13T12:15:00.000+01:00",
+  "remaining_stock_percent": 18,
+  "discount": null,
+  "url": "https://www.qoqa.ch/fr/offers/102147",
+  "image_url": "https://public-storage.qoqa.ch/qi9b8dmwb87hm3bdiyqcd2gkwycx",
+  "content_markdown": "# Bruichladdich Black Art Propheta 19 YO Black Art Propheta 19 YO\n\n## Descriptions\n\n##### Édition limitée iconique et mystérieuse de la distillerie Bruichladdich composée par le maître distillateur Adam Hannett\nComme pour tous les Black Art, la recette exacte des fûts est un secret gardé par le distillateur Adam Hannett. Cependant, on sait qu'il contient des stocks d'avant la réouverture de la distillerie en 2001 et des fûts plus jeunes pour atteindre le compte âge de 19 ans.\n\n\n- Profil non tourbé \n- Sortie fin 2026\n- Tirage limité \n\n### DÉGUSTATION\n\n**Nez**  \nOpulent et envoûtant, s'ouvrant sur des arômes riches de fruits noirs compotés, de pruneau et d'orange sanguine confite, entrelacés de chocolat noir, de cuir patiné, de noix grillées, de vanille bourbon et d'épices douces  \n  \n**Bouche**  \nAmple, veloutée et chaleureuse, dévoilant une matière soyeuse d'une grande complexité où se fondent les fruits secs, le caramel brun, le cacao amer, le bois de chêne noble et une subtile touche d'embruns marins.  \n  \n**Finale**  \nInterminable, élégante et persistante, marquée par des notes persistantes de fève de cacao, de tabac blond, d'épices fines et une délicate salinité propre à l'île d'Islay.\n\n\n### BRUICHLADDICH \n\n**BLACK ART PORPHETA 19 YEARS OLD**  \n  \n**Dénomination**  \nIslay Single Malt Scotch Whisky  \n  \n**Région**  \nIslay  \n  \n**Élevage**  \n19 ans, type de fûts non divulgué  \n  \n**Contenance**  \n70 cl  \n  \n**Degré Alcoolique**  \n48.4% vol  \n  \n**Supplément**  \nPas de filtration à froid, pas de coloration\n\n\n\n\n## Delivery\n\n### Transporteur: La Poste\n\n### Expédié au plus tard le: 2026-12-22\n\n### Delivery information details\n\n##### Type d’envoi colis\n\n##### Option de livraison\nL'option \"contre signature\" est gratuite pour tous les envois. Elle est sélectionnée automatiquement dès que la valeur dépasse 300.–\n##### Service \"Mes envois\" de la Poste\nInscris-toi sur le site de la Poste pour, par exemple:\n- Interdire le dépôt en cas d’absence\n- Choisir la date et l’heure de livraison (hors encombrant)\n- Faire acheminer ton colis à un automate My Post 24 ou une autre adresse\n\nEn cas de livraison manquée:\n- Prolonger le délai de retrait\n- Planifier un second passage gratuit\n\nPlus d’infos: [www.post.ch/fr/reception/suivi-des-envois](http://www.post.ch/fr/reception/suivi-des-envois)\n\n",
+  "products": [
+    {
+      "id": "172871",
+      "name": " Black Art Propheta 19 yo 70cl",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/102147/products/172871",
+      "variants": [
+        {
+          "id": "f9cf54a4-9999-47c3-87d6-487db90cd715",
+          "name": "1 bouteille",
+          "price": 184.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "d2809ea4-eab2-47ad-adef-b416d045d148",
+          "name": "2 bouteilles",
+          "price": 358.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "00b2963b-0f94-4355-bed1-f4cbbd657351",
+          "name": "3 bouteilles",
+          "price": 525.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": ""
+    }
+  ]
+}

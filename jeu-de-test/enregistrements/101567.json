@@ -1,0 +1,311 @@
+{
+  "e0a1a6fdd8e2729780563dda": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Liliflo\", \"produits\": [{\"id\": \"172115\", \"composants\": [{\"requete\": \"Liliflo Giorgia Murano\", \"description\": \"Liliflo boucles d'oreilles Giorgia Murano acier, avec 1 paire de Murano Pourpre et 1 paire de Murano Tahiti light\", \"quantite\": 1, \"unite\": \"paire\"}], \"bonus\": null}, {\"id\": \"172116\", \"composants\": [{\"requete\": \"Liliflo Giorgia Murano\", \"description\": \"Liliflo boucles d'oreilles Giorgia Murano acier doré, avec 1 paire de Murano Pourpre et 1 paire de Murano Tahiti light\", \"quantite\": 1, \"unite\": \"paire\"}], \"bonus\": null}, {\"id\": \"172117\", \"composants\": [{\"requete\": \"Liliflo Giorgia Murano\", \"description\": \"Liliflo boucles d'oreilles Giorgia Murano acier rosé, avec 1 paire de Murano Pourpre et 1 paire de Murano Tahiti light\", \"quantite\": 1, \"unite\": \"paire\"}], \"bonus\": null}, {\"id\": \"172118\", \"composants\": [{\"requete\": \"Liliflo Limbo\", \"description\": \"Liliflo bracelet Limbo hématite acier doré, avec 1 hématite (10mm) et 1 Lien « illusion » acier doré (11mm), taille S\", \"quantite\": 1, \"unite\": \"bracelet\"}], \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "a9fcb90775382ed5e8eb64d5": {
+    "resume": "shopping : Liliflo Giorgia Murano",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Vase Set 'Cilindro",
+          "source": "Danghyra Boutique",
+          "price": "256.53 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:10522532766613202593,gpcid:1248044858038943290,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vase Lesse verre soufflé à la bouche",
+          "source": "Cosy Home Ideas",
+          "price": "55.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:6293006693115721390,gpcid:2330259682035016242,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "1Pc Fashion Ceramics Table Floral Vase Flower Arrangement Container Desktop Decoration",
+          "source": "eBay - nukanorshop",
+          "price": "23.08 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:7490475413184287781,gpcid:2398725502029606638,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Le Vase Sneaky",
+          "source": "Bazar Bizar",
+          "price": "17.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:7716498276842958706,gpcid:16820140092592191389,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Hand Painted Tonala Floral Pottery Blue Flower Signed Gardiel Mexico",
+          "source": "eBay",
+          "price": "10.30 CHF"
+        },
+        {
+          "title": "Vases haut de gamme en céramique peints en or, style nordique léger, décoration personnalisée de salon, meuble TV, ornement créatif pour la maiso",
+          "source": "acacuss",
+          "price": "47.39 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:1185507167502649040,gpcid:1080692904590011546,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Krosno Poland Hand Blown Graduated Blue Glass Vase 10\" Tall B136",
+          "source": "eBay",
+          "price": "22.31 CHF"
+        },
+        {
+          "title": "Muuto Silent Vase",
+          "source": "Finnish Design Shop",
+          "price": "38.30 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:6188199244190478435,gpcid:1031575330891593497,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fiesta Medium Vase",
+          "source": "eBay",
+          "price": "60.08 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:5065618191573719374,gpcid:781713762931621973,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bernardaud Marco Mencacci Vase D. 13 cm H. 35,5 cm en Porcelaine de Limoges",
+          "source": "ASW",
+          "price": "1'010.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:13680727510068504318,gpcid:16918258244927458750,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Round Vase - Creative Metal/wood Vase,Modern Hollow Cylindrical Vases,Simple Flower Arrangement,Ideal Gift for Wedding Special Occasion (50 pcs)",
+          "source": "Rural handmade",
+          "price": "773.14 CHF"
+        },
+        {
+          "title": "Highland Stoneware X-Small Cylinder Vase",
+          "source": "The House of Bruar",
+          "price": "70.35 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:8316387674418467587,gpcid:216464600061539353,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "kate spade New york Kate Spade Make It Pop Small Vase",
+          "source": "The Mirage Store",
+          "price": "68.65 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:15703607257968674455,gpcid:11463368146762942614,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fine Robert Hanke Rh Austria Ewer Vase Porcelain Floral Design 11.25\"",
+          "source": "eBay",
+          "price": "59.23 CHF"
+        },
+        {
+          "title": "Japanese Soma Ware Porcelain Gourd-shaped Vase 16.1inch Decorative Jar",
+          "source": "eBay",
+          "price": "386.30 CHF"
+        },
+        {
+          "title": "Nobile Meadow Twist Vase",
+          "source": "Etsy - NobileGlassware",
+          "price": "130.75 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:2737119156232805229,gpcid:4225432260598428351,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Royal Scot Crystal London Barrel Crystal Vase",
+          "source": "James Pirie of St Andrews",
+          "price": "105.67 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:1358603181892303190,gpcid:8336157065655345931,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Octaevo Vase en Papier Jaime Hayon",
+          "source": "OMG BCN",
+          "price": "22.77 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:10152884376700505485,gpcid:4098949422737337617,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vase en cristal Primerose Gold lavande",
+          "source": "arnstadtkristall-shop.de",
+          "price": "1'245.46 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:8220657280547214467,gpcid:928333898126809963,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Flower Wall Metal Tube Vase",
+          "source": "eBay - cocoben",
+          "price": "9.10 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:18428307827996271163,gpcid:574063403696566231,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Salopette blue ceramic dungaree vase — Upside Stories",
+          "source": "Upside Stories",
+          "price": "40.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:9015940109208143320,gpcid:7856646898119376281,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ferm Living Vase Vulca",
+          "source": "Made In Design CH",
+          "price": "149.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:5408661960010619662,gpcid:16995839229725489565,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vase Flora en verre",
+          "source": "mutoni möbel",
+          "price": "179.10 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:18079701270497806873,gpcid:12403596950145482786,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "10\" Gold Round 8-tubes Minimalist Base Design Flower Vase Centerpiece",
+          "source": "eBay - leilaniwholesale",
+          "price": "17.80 CHF"
+        },
+        {
+          "title": "KARE Design Vase Toja Face",
+          "source": "galaxus.ch",
+          "price": "84.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:2617095834847084888,gpcid:1639693443659464505,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Grand Vase de Sol Sculptural en Céramique Fat Lava XXL 517-45 – Scheurich, Allemagne de l'Ouest, Années 1960-1970 - Gris/Blanc/Beige - Céramique -",
+          "source": "Whoppah",
+          "price": "277.90 CHF"
+        },
+        {
+          "title": "Old Antique Pair Of Two Art Nouveau Style Brass Urns Vases Set Floral",
+          "source": "eBay",
+          "price": "81.12 CHF"
+        },
+        {
+          "title": "Sourire slim vase",
+          "source": "ensoie.com",
+          "price": "351.53 CHF"
+        },
+        {
+          "title": "Handmade Brass Planter for Home & Office Decor",
+          "source": "IndianShelf.com",
+          "price": "31.76 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:9900661873994876708,gpcid:6198716076549345407,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Quail Ceramics Chouette Hulotte Mini Vase À Fleurs En Céramique",
+          "source": "Kitatori.ch",
+          "price": "37.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:118207655866054366,gpcid:1896489799122822614,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Centre de table à fleurs en porcelaine fine de capodimonte",
+          "source": "Museum Shop Italy",
+          "price": "334.60 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:16340312187062752062,gpcid:10164496251381443255,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vintage Bud Vase Hand Turned Wood 4” Hand Crafted Academia Apothecary",
+          "source": "eBay - kellyreally",
+          "price": "16.21 CHF"
+        },
+        {
+          "title": "C&225; D'oro Colored Glass Vase Confetti Effect Hand Blown",
+          "source": "eBay",
+          "price": "121.89 CHF"
+        },
+        {
+          "title": "Av Mazzegamurano Made In Italy White Opaque Vase12\" Tall Hand",
+          "source": "eBay - b-boutique",
+          "price": "200.87 CHF"
+        },
+        {
+          "title": "Serax - Vase Sophia - Bleu - Grès émaillé - Designer Marie Michielssen",
+          "source": "Made In Design CH",
+          "price": "40.31 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:16740830457004418741,gpcid:1759564828481734555,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fiesta - Chartreuse Green Millennium Vase Iii Y2k Homer Laughlin",
+          "source": "eBay",
+          "price": "67.81 CHF"
+        },
+        {
+          "title": "Toyo Japanese Pottery Burnt Red Pedestal Ikebana Vase Modernist Mcm",
+          "source": "eBay - maries.curio",
+          "price": "236.89 CHF"
+        },
+        {
+          "title": "Vintage Decorative Flower Vase Pair Blue Glass Handmade Pontil Mark",
+          "source": "eBay - vintagecollections2015",
+          "price": "303.89 CHF"
+        },
+        {
+          "title": "Zodax St. Martin Blown Glass Vase",
+          "source": "Carlyle Avenue",
+          "price": "201.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+Murano&prds=localAnnotatedOfferId:1,catalogid:16034149484918732406,gpcid:13776792439143280485,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bronze flower vase for gravestones - Carrara marble finish - Olla fela line (cm 32, ground mounted, plastic internal container)",
+          "source": "Real Votiva Store - Arte Funeraria",
+          "price": "593.92 CHF"
+        }
+      ]
+    }
+  },
+  "22fbcddd772ee74df228d0c0": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un vase Ferm Living, alors que le produit recherché est une paire de boucles d'oreilles Liliflo.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un vase KARE Design, et non de boucles d'oreilles Liliflo.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un vase en céramique Quail, et non de boucles d'oreilles Liliflo.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un vase Serax en grès émaillé, et non de boucles d'oreilles Liliflo.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "297c2417b4d9146ed52ea8df": {
+    "resume": "shopping : Liliflo boucles d'oreilles Giorgia Murano acier, avec 1 paire de Murano Pourpre et 1 paire de Murano Tahiti light",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "83a4bb6cc3293560f0421573": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un vase de décoration, alors que le produit recherché est une paire de boucles d'oreilles.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un vase en verre de décoration, et non de boucles d'oreilles.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un vase en céramique de décoration, et non de boucles d'oreilles.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un vase en grès émaillé, et non de boucles d'oreilles.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "f37716d66c021ea0fc58fc8a": {
+    "resume": "shopping : Liliflo boucles d'oreilles Giorgia Murano acier doré, avec 1 paire de Murano Pourpre et 1 paire de Murano Tahiti light",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "4762106535aea804569e640a": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un vase Ferm Living, alors que le produit recherché est une paire de boucles d'oreilles.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un vase KARE Design, alors que le produit recherché est une paire de boucles d'oreilles.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un mini vase en céramique Quail, alors que le produit recherché est une paire de boucles d'oreilles.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'un vase Serax en grès, alors que le produit recherché est une paire de boucles d'oreilles.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "733d7d6acd6d4aa2d739c0b4": {
+    "resume": "shopping : Liliflo boucles d'oreilles Giorgia Murano acier rosé, avec 1 paire de Murano Pourpre et 1 paire de Murano Tahiti light",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "bc58990df6ad7e82e8cfe2b8": {
+    "resume": "shopping : Liliflo Limbo",
+    "reponse": {
+      "shopping": []
+    }
+  },
+  "7d933005da463429cc81de4b": {
+    "resume": "shopping : Liliflo bracelet Limbo hématite acier doré, avec 1 hématite (10mm) et 1 Lien « illusion » acier doré (11mm), taille S",
+    "reponse": {
+      "shopping": []
+    }
+  }
+}

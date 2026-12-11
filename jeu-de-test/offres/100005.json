@@ -1,0 +1,942 @@
+{
+  "id": "100005",
+  "public_identifier": "b7932c6e-457c-4cbf-8fca-3f04bcf07d90",
+  "name": "Lalee Tapis Pierre Cardin",
+  "locale": "fr",
+  "universe": "Maison",
+  "sub_universes": [
+    "Décoration"
+  ],
+  "price_range_min": 59.9,
+  "price_range_max": 699.0,
+  "currency": "CHF",
+  "status": "live",
+  "started_at": "2026-12-11T12:00:00.000+01:00",
+  "ends_at": "2026-12-13T12:15:00.000+01:00",
+  "remaining_stock_percent": 64,
+  "discount": null,
+  "url": "https://www.qoqa.ch/fr/offers/100005",
+  "image_url": "https://public-storage.qoqa.ch/5eb3clq9am6t681qghzsjgq1qvv2",
+  "content_markdown": "# Lalee Tapis Pierre Cardin\n\n## Descriptions\n\nDécembre est là, les grosses chaussettes ressortent du tiroir et le parquet se fait un peu plus frisquet chaque matin. Le moment parfait pour offrir à ton salon (et à tes orteils) un vrai cocon sous les pieds! Voici une belle sélection de tapis signés Pierre Cardin: velours dense, motifs en relief qu'on a envie d'effleurer du bout des doigts et des styles pour toutes les envies, du beige tout doux au vintage qui ose la couleur. Petit format pour la chambre ou grand modèle pour y poser tout le canapé, il y a forcément le tien. Il ne te reste plus qu'à choisir ta place préférée pour l'hiver!\n\n\n- Signé Pierre Cardin\n  22 modèles, du sobre au vintage\n\n- Effet relief 3D\n  Des motifs sculptés dans le velours\n\n- Velours dense\n  Jusqu'à 13mm de poils et 2400g/m2\n\n- Certifié Oeko-Tex\n  Standard 100, compatible chauffage au sol\n\n\n### Pierre Cardin\n\nNé en 1922 près de Trévise, en Italie, Pierre Cardin fonde sa maison de couture à Paris en 1950. Dans les années 1960, ses collections aux lignes géométriques et futuristes marquent durablement la mode.  \nIl est aussi l'un des premiers couturiers à prêter son nom à bien d'autres univers que le vêtement, de la décoration aux objets du quotidien. Il s'éteint en 2020, mais sa griffe continue de vivre à travers de nombreuses collections.  \nLes tapis de cette vente sont distribués par Lalee et tissés en Turquie.\n\n\n\n\n## Delivery\n\n### Transporteur: Planète Express\n\n### Expédié au plus tard le: 2027-01-08\n\n### Delivery information details\n\n**Type de prestation:** Livraison étage, à la porte  \n  \n**Dernière date d'expédition différée possible:** 22.01.2027  \n  \n**Conseils de loutre**  \n\n- Vérifie que ton numéro de téléphone et ton adresse e-mail dans ton compte QoQa soient corrects, afin que le transporteur puisse te joindre facilement.\n- Assure-toi bien également que le colis puisse être acheminé jusqu'à l'endroit souhaité.\n\n",
+  "products": [
+    {
+      "id": "165570",
+      "name": "Tapis Calais 501",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165570",
+      "variants": [
+        {
+          "id": "53478894-b5bb-42d7-a8e6-83253a9976c1",
+          "name": "Couleur: Beige - Dimensions tapis (cm): 80x150cm",
+          "price": 59.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "6534b9eb-35e7-41d7-93c1-6b4429321530",
+          "name": "Couleur: Beige - Dimensions tapis (cm): 160x230cm",
+          "price": 189.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "59824721-595b-4891-8e63-1963ad015f2d",
+          "name": "Couleur: Beige - Dimensions tapis (cm): 200x290cm",
+          "price": 279.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "b3f70785-c149-475c-a204-f4185b64c7c3",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 80x150cm",
+          "price": 59.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "ca36f039-fab1-452c-ac57-014ceaa23937",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 120x170cm",
+          "price": 119.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "04ca006d-aed2-498b-80f3-ddbdb7b60c44",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 160x230cm",
+          "price": 189.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "1e0dbf3e-af22-4299-b0c7-100d1199dfed",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 200x290cm",
+          "price": 279.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "865d47ca-92de-4832-8bde-56798718e05b",
+          "name": "Couleur: Beige - Dimensions tapis (cm): 120x170cm",
+          "price": 119.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Calais 501\n\nLe Calais 501 joue la carte de la discrétion chic: un treillis de petits motifs ton sur ton court sur toute la surface, sculpté dans le velours grâce à un fil rétractable qui crée un effet relief 3D. De loin, on croirait un uni lumineux. De près, la texture accroche joliment la lumière.  \nCôté confort, son velours de 13mm et sa haute densité offrent un accueil bien moelleux sous les pieds. Il est tissé machine en Turquie et doté d'un dos en coton. Une valeur sûre pour réchauffer un salon ou une chambre sans voler la vedette à ta déco!\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 70% polypropylène heatset, 30% polyester\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil polyester rétractable (effet relief 3D)\n- Haute densité\n\n**Hauteur de poils**  \n13mm environ  \n  \n**Grammage**  \n2400g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.88kg\n- 120 × 170cm: 4.9kg\n- 160 × 230cm: 8.83kg\n- 200 × 290cm: 13.92kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165571",
+      "name": "Tapis Calais 503",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165571",
+      "variants": [
+        {
+          "id": "0b96d06d-9a20-4bfc-8b7e-b6de3ba96b89",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 80x150cm",
+          "price": 59.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "094cc84f-56b6-4d9b-bf91-1827fd804041",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 160x230cm",
+          "price": 189.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "6a50b73e-2c27-493c-8573-70d60a9b5b9f",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 200x290cm",
+          "price": 279.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Calais 503\n\nAvec le Calais 503, on part sur un look plus brut: des nuances gris taupe façon pierre brossée, traversées de coups de pinceau abstraits qui donnent du mouvement à la pièce. Le fil rétractable dessine un relief 3D qui renforce cet effet matière.  \nMême base généreuse que le reste de la gamme Calais: velours dense de 13mm et dos en coton, tissé machine en Turquie. Il sera parfait au pied d'un canapé clair ou dans un intérieur aux accents industriels.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 70% polypropylène heatset, 30% polyester\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil polyester rétractable (effet relief 3D)\n- Haute densité\n\n**Hauteur de poils**  \n13mm environ  \n  \n**Grammage**  \n2400g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.88kg\n- 120 × 170cm: 4.9kg\n- 160 × 230cm: 8.83kg\n- 200 × 290cm: 13.92kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165572",
+      "name": "Tapis Chalet 703",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165572",
+      "variants": [
+        {
+          "id": "8bc5ba2d-169a-46f2-9bfc-0b25a245c2d6",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 80x150cm",
+          "price": 69.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "1b9d77f4-bab9-46c9-a1cd-b83ea3535d5e",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 120x170cm",
+          "price": 129.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "4cf363a4-946c-4d69-8c1c-62607faa0338",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 160x230cm",
+          "price": 199.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "cd8f292c-8b82-47cf-b0a3-5277acc4d862",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 200x290cm",
+          "price": 279.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Chalet 703\n\nLe Chalet 703 ressemble à une toile peinte à grands gestes: des traits gris clair glissent sur un fond ivoire, comme de la neige fraîche balayée par le vent. Le fil polyester rétractable donne du relief à ces motifs, pour un rendu 3D tout en nuances.  \nSon velours 100% polyester de 11mm est doux au toucher et dense, posé sur un dos en coton. Il est tissé machine en Turquie. De quoi apporter de la lumière dans une pièce un peu sombre!\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 100% polyester\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil polyester rétractable (effet relief 3D)\n- Haute densité\n\n**Hauteur de poils**  \n11mm environ  \n  \n**Grammage**  \n2100g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.52kg\n- 120 × 170cm: 4.28kg\n- 160 × 230cm: 7.73kg\n- 200 × 290cm: 12.18kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165573",
+      "name": "Tapis Chalet 704",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165573",
+      "variants": [
+        {
+          "id": "8a44a0f2-6dc0-4488-8a51-365598931275",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 80x150cm",
+          "price": 69.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "d11c1297-8173-4adf-9db0-01484b12275e",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 120x170cm",
+          "price": 129.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "eca12fd5-96d8-4ba7-bc83-ed39bafa5578",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 160x230cm",
+          "price": 199.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "e1b52653-0940-4d90-9741-634e1a5baed2",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 200x290cm",
+          "price": 279.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Chalet 704\n\nLe Chalet 704 revisite le tapis à encadrement: plusieurs cadres fins se superposent sur un fond ivoire, dans un esprit patiné, comme un motif ancien adouci par le temps. Le relief 3D souligne ces lignes sans les durcir.  \nSon velours 100% polyester de 11mm est doux au toucher et dense, posé sur un dos en coton. Il est tissé machine en Turquie. Idéal pour structurer un coin repas ou délimiter le salon dans une pièce ouverte.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 100% polyester\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil polyester rétractable (effet relief 3D)\n- Haute densité\n\n**Hauteur de poils**  \n11mm environ  \n  \n**Grammage**  \n2100g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.52kg\n- 120 × 170cm: 4.28kg\n- 160 × 230cm: 7.73kg\n- 200 × 290cm: 12.18kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165574",
+      "name": "Tapis Chalet 705",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165574",
+      "variants": [
+        {
+          "id": "f689ba30-371e-4ba7-a794-9a8b22123c73",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 80x150cm",
+          "price": 69.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "dcc615c7-7720-4662-88c2-c3ae43c8a0f0",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 120x170cm",
+          "price": 129.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "1a095711-8a6a-4d55-928c-42271c8fabdd",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 200x290cm",
+          "price": 279.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Chalet 705\n\nEnvie d'un peu de géométrie? Le Chalet 705 encadre un fond ivoire marbré d'une large bordure plus soutenue, avec un jeu de losanges et de lignes graphiques au centre. Le tout en relief grâce au fil rétractable, pour un effet 3D bien visible.  \nSon velours 100% polyester de 11mm est doux au toucher et dense, posé sur un dos en coton. Il est tissé machine en Turquie. Un tapis qui structure l'espace tout en restant très doux visuellement.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 100% polyester\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil polyester rétractable (effet relief 3D)\n- Haute densité\n\n**Hauteur de poils**  \n11mm environ  \n  \n**Grammage**  \n2100g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.52kg\n- 120 × 170cm: 4.28kg\n- 160 × 230cm: 7.73kg\n- 200 × 290cm: 12.18kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165575",
+      "name": "Tapis Clairmont",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165575",
+      "variants": [
+        {
+          "id": "a779501c-7126-4fb0-afd0-61d08baeb2a8",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 80x150cm",
+          "price": 119.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "b436901b-1b6a-4436-8d8a-3e79251ae307",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 120x170cm",
+          "price": 199.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "b8408b81-5c4f-407a-b29e-24e38dd0b39e",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 160x230cm",
+          "price": 349.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "d0f52cdb-859b-43ed-8e5f-7c49bde671ac",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 200x290cm",
+          "price": 499.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Clairmont\n\nLe Clairmont mise tout sur la ligne: de fines rayures horizontales, légèrement effacées, créent un dégradé tout en douceur, avec des franges aux deux extrémités. Un style épuré qui se marie avec à peu près tout, du scandinave au plus classique.  \nIl est tissé machine en Turquie, avec un velours 100% acrylique de 8mm, doux et dense, sur un dos en coton. Le fil acrylique rétractable lui ajoute un léger relief 3D.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 100% acrylique\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil acrylique rétractable (effet relief 3D)\n- Haute densité\n- Franges aux extrémités\n\n**Hauteur de poils**  \n8mm environ  \n  \n**Grammage**  \n2300g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n- Peluchage normal au début, il diminue après quelques passages d'aspirateur\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.76kg\n- 120 × 170cm: 4.69kg\n- 160 × 230cm: 8.46kg\n- 200 × 290cm: 13.34kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165576",
+      "name": "Tapis Elysee 904",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165576",
+      "variants": [
+        {
+          "id": "b2a19b27-c3ec-496f-80ae-ec7928bd3522",
+          "name": "Couleur: Or - Dimensions tapis (cm): 80x150cm",
+          "price": 119.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "4a3186c7-ac20-4487-b0af-30c956f8d8ac",
+          "name": "Couleur: Or - Dimensions tapis (cm): 120x170cm",
+          "price": 199.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "57aea763-29c4-4404-bb77-15f186b8782e",
+          "name": "Couleur: Or - Dimensions tapis (cm): 160x230cm",
+          "price": 349.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "ed1a260a-ac3b-43db-a034-e89f6aa8a842",
+          "name": "Couleur: Or - Dimensions tapis (cm): 200x290cm",
+          "price": 499.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "3178172c-da1a-4233-aaf6-2e545578ec38",
+          "name": "Couleur: Or - Dimensions tapis (cm): 240x330cm",
+          "price": 699.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Elysee 904\n\nIci, on change d'ambiance! L'Elysee 904 affiche un look vintage patiné: un cœur aux reflets dorés et cuivrés qui se fond dans des bords sombres, comme une vieille toile dont la peinture s'écaille. Les franges aux extrémités complètent ce côté rétro.  \nSon velours de 9mm mêle 60% de viscose et 40% d'acrylique, pour un toucher doux et un joli lustre qui change selon la lumière. Tissé machine en Turquie, il est dense et doté d'un dos en coton. Il existe aussi en très grand format, de quoi accueillir tout le salon.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 60% viscose, 40% acrylique\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil acrylique rétractable (effet relief 3D)\n- Haute densité\n- Franges aux extrémités\n\n**Hauteur de poils**  \n9mm environ  \n  \n**Grammage**  \n2350g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n- Utiliser très peu d'eau (viscose)\n- Peluchage normal au début, il diminue après quelques passages d'aspirateur\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n- 240 × 330cm\n\n**Poids**  \n\n- 80 × 150cm: 2.82kg\n- 120 × 170cm: 4.79kg\n- 160 × 230cm: 8.65kg\n- 200 × 290cm: 13.63kg\n- 240 × 330cm: 18.61kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165577",
+      "name": "Tapis Elysee 905",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165577",
+      "variants": [
+        {
+          "id": "2b59f125-ddd7-4fcd-8382-c8afeccde372",
+          "name": "Couleur: Vert onyx - Dimensions tapis (cm): 80x150cm",
+          "price": 119.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "8a14f524-e7de-4642-9d98-3c9de4599bdd",
+          "name": "Couleur: Vert onyx - Dimensions tapis (cm): 120x170cm",
+          "price": 159.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "68f6f2a6-83b8-44bb-b528-e5b7daf7a2e3",
+          "name": "Couleur: Vert onyx - Dimensions tapis (cm): 200x290cm",
+          "price": 459.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "66bb30c2-340f-4112-bb03-6aa2919338a2",
+          "name": "Couleur: Vert onyx - Dimensions tapis (cm): 240x330cm",
+          "price": 599.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "53a4e218-a7cb-47cf-9bf8-ff0c75027b56",
+          "name": "Couleur: Terracotta - Dimensions tapis (cm): 80x150cm",
+          "price": 119.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "2321b3eb-b253-4a4d-a1c2-d304256a7712",
+          "name": "Couleur: Terracotta - Dimensions tapis (cm): 120x170cm",
+          "price": 159.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "0916cbfa-287d-4a95-a399-f00fb54076f5",
+          "name": "Couleur: Terracotta - Dimensions tapis (cm): 200x290cm",
+          "price": 459.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "609ea844-dfe3-4ced-b9c0-747afc44c254",
+          "name": "Couleur: Terracotta - Dimensions tapis (cm): 240x330cm",
+          "price": 599.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Elysee 905\n\nL'Elysee 905 décline cet esprit patiné dans des couleurs franches qui ne passent pas inaperçues: des bords sombres qui s'estompent vers un centre plus lumineux, avec des éclaboussures façon peinture. Un vrai point focal pour un salon aux tons neutres, franges comprises.  \nSon velours de 9mm mêle 60% de viscose et 40% d'acrylique, pour un toucher doux et un joli lustre qui change selon la lumière. Tissé machine en Turquie, il est dense et doté d'un dos en coton. Il existe aussi en très grand format.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 60% viscose, 40% acrylique\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil acrylique rétractable (effet relief 3D)\n- Haute densité\n- Franges aux extrémités\n\n**Hauteur de poils**  \n9mm environ  \n  \n**Grammage**  \n2350g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n- Utiliser très peu d'eau (viscose)\n- Peluchage normal au début, il diminue après quelques passages d'aspirateur\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n- 240 × 330cm\n\n**Poids**  \n\n- 80 × 150cm: 2.82kg\n- 120 × 170cm: 4.79kg\n- 160 × 230cm: 8.65kg\n- 200 × 290cm: 13.63kg\n- 240 × 330cm: 18.61kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165578",
+      "name": "Tapis Jardin 701",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165578",
+      "variants": [
+        {
+          "id": "c29d3f72-b131-42db-83d1-287fad20953a",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 80x150cm",
+          "price": 79.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "da687ae2-04f1-4784-b1a2-d14f96df244f",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 120x170cm",
+          "price": 149.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "bc623243-feeb-408c-b066-465da07267d8",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 160x230cm",
+          "price": 219.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "6fb16ee2-49da-4fa7-8af7-45f9d781a361",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 200x290cm",
+          "price": 299.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Jardin 701\n\nLe Jardin 701 aligne des motifs géométriques façon carreaux de ciment, ton sur ton dans les clairs avec quelques touches beige et gris. Le relief 3D fait ressortir chaque forme, pour un résultat graphique mais tout en douceur.  \nComme toute la gamme Jardin, il est tissé machine en Turquie avec un velours 100% acrylique de 8mm, doux et dense, sur un dos en coton. Des franges terminent les deux extrémités.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 100% acrylique\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil acrylique rétractable (effet relief 3D)\n- Haute densité\n- Franges aux extrémités\n\n**Hauteur de poils**  \n8mm environ  \n  \n**Grammage**  \n2100g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n- Peluchage normal au début, il diminue après quelques passages d'aspirateur\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.52kg\n- 120 × 170cm: 4.28kg\n- 160 × 230cm: 7.73kg\n- 200 × 290cm: 12.18kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165579",
+      "name": "Tapis Jardin 702",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165579",
+      "variants": [
+        {
+          "id": "bec3c004-3930-422d-8bf1-a0b0354cb3aa",
+          "name": "Couleur: Argent/Ivoire - Dimensions tapis (cm): 80x150cm",
+          "price": 79.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "aa2e6da3-3e15-45a4-8bb4-1be7df29c6f9",
+          "name": "Couleur: Argent/Ivoire - Dimensions tapis (cm): 120x170cm",
+          "price": 149.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "4c23251d-3d8e-4f9b-849c-c8344dd32a5e",
+          "name": "Couleur: Argent/Ivoire - Dimensions tapis (cm): 160x230cm",
+          "price": 219.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "601b0521-d566-4654-b298-79947aff5a94",
+          "name": "Couleur: Argent/Ivoire - Dimensions tapis (cm): 200x290cm",
+          "price": 299.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Jardin 702\n\nLe Jardin 702 dessine de grandes courbes, comme du sable ratissé dans un jardin zen, sur un fond clair nuancé de gris. Le fil rétractable met ces vagues en relief, pour un effet 3D qui invite à marcher pieds nus.  \nComme toute la gamme Jardin, il est tissé machine en Turquie avec un velours 100% acrylique de 8mm, doux et dense, sur un dos en coton. Des franges terminent les deux extrémités.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 100% acrylique\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil acrylique rétractable (effet relief 3D)\n- Haute densité\n- Franges aux extrémités\n\n**Hauteur de poils**  \n8mm environ  \n  \n**Grammage**  \n2100g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n- Peluchage normal au début, il diminue après quelques passages d'aspirateur\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.52kg\n- 120 × 170cm: 4.28kg\n- 160 × 230cm: 7.73kg\n- 200 × 290cm: 12.18kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165580",
+      "name": "Tapis Jardin 703",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165580",
+      "variants": [
+        {
+          "id": "f1c8d220-58a5-49f4-af6d-6e04572bf49b",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 80x150cm",
+          "price": 79.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "c0974d6d-3fd7-44d8-9f0b-5d3afd81d705",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 120x170cm",
+          "price": 149.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "62ec7101-3a50-4bd6-9a26-651ee623bdc0",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 160x230cm",
+          "price": 219.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "301d9542-43c7-48a8-95fd-f4bc464e0eb1",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 200x290cm",
+          "price": 299.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Jardin 703\n\nAvec le Jardin 703, des aplats aux formes libres se superposent en transparence, dans des nuances beige et gris très douces, un peu comme une aquarelle. Les zones en relief ajoutent une petite dimension tactile à ce motif aérien.  \nComme toute la gamme Jardin, il est tissé machine en Turquie avec un velours 100% acrylique de 8mm, doux et dense, sur un dos en coton. Des franges terminent les deux extrémités.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 100% acrylique\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil acrylique rétractable (effet relief 3D)\n- Haute densité\n- Franges aux extrémités\n\n**Hauteur de poils**  \n8mm environ  \n  \n**Grammage**  \n2100g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n- Peluchage normal au début, il diminue après quelques passages d'aspirateur\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.52kg\n- 120 × 170cm: 4.28kg\n- 160 × 230cm: 7.73kg\n- 200 × 290cm: 12.18kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165581",
+      "name": "Tapis Jardin 704",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165581",
+      "variants": [
+        {
+          "id": "6c70f40d-025b-4a87-9eb5-db4bc7ffd524",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 80x150cm",
+          "price": 79.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "e0bb10a7-278a-41af-a67f-8b51d298a0c7",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 120x170cm",
+          "price": 149.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "95f8ec4e-0dca-4591-83a1-eba5c2f1deba",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 160x230cm",
+          "price": 219.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "91387a59-3f9f-4e63-96d4-16616f52c006",
+          "name": "Couleur: Beige/Argent - Dimensions tapis (cm): 200x290cm",
+          "price": 299.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Jardin 704\n\nLe Jardin 704 s'inspire des veines du marbre: de longues lignes sinueuses en relief serpentent sur un fond clair presque uni. Sobre, élégant et très lumineux, il apporte du calme à n'importe quelle pièce.  \nComme toute la gamme Jardin, il est tissé machine en Turquie avec un velours 100% acrylique de 8mm, doux et dense, sur un dos en coton. Des franges terminent les deux extrémités.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 100% acrylique\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil acrylique rétractable (effet relief 3D)\n- Haute densité\n- Franges aux extrémités\n\n**Hauteur de poils**  \n8mm environ  \n  \n**Grammage**  \n2100g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n- Peluchage normal au début, il diminue après quelques passages d'aspirateur\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.52kg\n- 120 × 170cm: 4.28kg\n- 160 × 230cm: 7.73kg\n- 200 × 290cm: 12.18kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165582",
+      "name": "Tapis Jardin 705",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165582",
+      "variants": [
+        {
+          "id": "8eac2e73-9021-4459-8d62-101d6a536405",
+          "name": "Couleur: Argent/Ivoire - Dimensions tapis (cm): 80x150cm",
+          "price": 79.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "6e4d0b37-8769-44e3-bc90-7bbc523ccf7c",
+          "name": "Couleur: Argent/Ivoire - Dimensions tapis (cm): 120x170cm",
+          "price": 149.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "fbe8a8a5-3761-4b66-85b1-508203c59b1e",
+          "name": "Couleur: Argent/Ivoire - Dimensions tapis (cm): 160x230cm",
+          "price": 219.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "2955e411-98a7-42d0-a184-29e86ca170ce",
+          "name": "Couleur: Argent/Ivoire - Dimensions tapis (cm): 200x290cm",
+          "price": 299.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Jardin 705\n\nLe Jardin 705 joue avec des lignes horizontales effacées et des formes vaporeuses, pour un rendu brumeux très apaisant. Le relief 3D donne de la profondeur à ce motif tout en légèreté.  \nComme toute la gamme Jardin, il est tissé machine en Turquie avec un velours 100% acrylique de 8mm, doux et dense, sur un dos en coton. Des franges terminent les deux extrémités.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 100% acrylique\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil acrylique rétractable (effet relief 3D)\n- Haute densité\n- Franges aux extrémités\n\n**Hauteur de poils**  \n8mm environ  \n  \n**Grammage**  \n2100g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n- Peluchage normal au début, il diminue après quelques passages d'aspirateur\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.52kg\n- 120 × 170cm: 4.28kg\n- 160 × 230cm: 7.73kg\n- 200 × 290cm: 12.18kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165583",
+      "name": "Tapis Jardin 706",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165583",
+      "variants": [
+        {
+          "id": "9ac63369-4359-400a-8641-78281b826e43",
+          "name": "Couleur: Argent/Ivoire - Dimensions tapis (cm): 80x150cm",
+          "price": 79.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "62196571-0ea5-4bdf-b3f5-406fd6827444",
+          "name": "Couleur: Argent/Ivoire - Dimensions tapis (cm): 120x170cm",
+          "price": 149.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "534a789e-b9fb-46a0-b39f-ce0a3a137a16",
+          "name": "Couleur: Argent/Ivoire - Dimensions tapis (cm): 160x230cm",
+          "price": 219.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "9bbcb4a4-5c27-4c3e-aeca-2e94f8fbc803",
+          "name": "Couleur: Argent/Ivoire - Dimensions tapis (cm): 200x290cm",
+          "price": 299.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Jardin 706\n\nLe Jardin 706 trace un quadrillage léger fait de petits traits en relief, sur un fond clair. Un motif presque tissé, à la fois rétro et moderne, qui habille une chambre comme un salon.  \nComme toute la gamme Jardin, il est tissé machine en Turquie avec un velours 100% acrylique de 8mm, doux et dense, sur un dos en coton. Des franges terminent les deux extrémités.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 100% acrylique\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil acrylique rétractable (effet relief 3D)\n- Haute densité\n- Franges aux extrémités\n\n**Hauteur de poils**  \n8mm environ  \n  \n**Grammage**  \n2100g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n- Peluchage normal au début, il diminue après quelques passages d'aspirateur\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.52kg\n- 120 × 170cm: 4.28kg\n- 160 × 230cm: 7.73kg\n- 200 × 290cm: 12.18kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165584",
+      "name": "Tapis Lyon",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165584",
+      "variants": [
+        {
+          "id": "d982028a-28c6-4b70-a34c-6539ce2f835c",
+          "name": "Couleur: Taupe - Dimensions tapis (cm): 80x150cm",
+          "price": 59.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "a75ccd37-e0e0-447c-a6fb-6edec510d5af",
+          "name": "Couleur: Taupe - Dimensions tapis (cm): 120x170cm",
+          "price": 119.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "37813cc7-6e70-4f55-8eef-a679338b3819",
+          "name": "Couleur: Taupe - Dimensions tapis (cm): 160x230cm",
+          "price": 179.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Lyon\n\nLe Lyon a un charme vintage: un centre clair et nuageux, encadré d'une bordure patinée aux nuances taupe et cuivrées. Le genre de tapis qui donne l'impression d'avoir toujours été là, dans le bon sens du terme!  \nSon velours de 12mm associe un polypropylène heatset frisé (un fil thermofixé et bouclé qui donne une texture vivante) et du polyester, avec un relief 3D. Tissé machine en Turquie, il est dense et posé sur un dos en jute.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 80% polypropylène heatset frisé, 20% polyester\n- Dos: jute\n\n**Fabrication**  \n\n- Tissé machine\n- Fil polyester rétractable (effet relief 3D)\n- Haute densité\n\n**Hauteur de poils**  \n12mm environ  \n  \n**Grammage**  \n2350g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n\n**Poids**  \n\n- 80 × 150cm: 2.82kg\n- 120 × 170cm: 4.79kg\n- 160 × 230cm: 8.65kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165585",
+      "name": "Tapis Nancy 501",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165585",
+      "variants": [
+        {
+          "id": "9414922b-ef58-4994-9bf4-f447339af4c9",
+          "name": "Couleur: Beige/Ivoire - Dimensions tapis (cm): 80x150cm",
+          "price": 59.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "c881dcae-0c0a-471a-a8d0-af311023d255",
+          "name": "Couleur: Beige/Ivoire - Dimensions tapis (cm): 120x170cm",
+          "price": 119.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "eaad33fd-0576-41be-87d4-94a50cbf3a22",
+          "name": "Couleur: Beige/Ivoire - Dimensions tapis (cm): 160x230cm",
+          "price": 179.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "e3fd5208-4c8f-4a14-ba30-36493ff95933",
+          "name": "Couleur: Beige/Ivoire - Dimensions tapis (cm): 200x290cm",
+          "price": 249.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "06232f58-5b09-426f-98c9-209759090780",
+          "name": "Couleur: Argent/Ivoire - Dimensions tapis (cm): 80x150cm",
+          "price": 59.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "a41c9a8f-28b7-42c7-b196-148c62a848d4",
+          "name": "Couleur: Argent/Ivoire - Dimensions tapis (cm): 120x170cm",
+          "price": 119.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "802d0ee2-04e6-418f-af5b-09b7a7b0c9e2",
+          "name": "Couleur: Argent/Ivoire - Dimensions tapis (cm): 160x230cm",
+          "price": 179.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "aa8c6ade-f56a-4a54-a3cd-1c0b065a9bd6",
+          "name": "Couleur: Argent/Ivoire - Dimensions tapis (cm): 200x290cm",
+          "price": 249.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Nancy 501\n\nLe Nancy 501, ce sont des rayures horizontales qui alternent bandes unies et petits motifs graphiques en relief, dans un camaïeu doux. Simple et efficace, il apporte du rythme sans en faire trop.  \nIl est tissé machine en Turquie, avec un velours dense de 12mm en polypropylène et polyester, posé sur un dos en jute.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 60% polypropylène heatset, 40% polyester\n- Dos: jute\n\n**Fabrication**  \n\n- Tissé machine\n- Fil polyester rétractable (effet relief 3D)\n- Haute densité\n\n**Hauteur de poils**  \n12mm environ  \n  \n**Grammage**  \n2100g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.52kg\n- 120 × 170cm: 4.28kg\n- 160 × 230cm: 7.73kg\n- 200 × 290cm: 12.18kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165586",
+      "name": "Tapis Nancy 503",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165586",
+      "variants": [
+        {
+          "id": "fd9b7282-efa4-4b2f-a5fc-2d0aa9ca80e9",
+          "name": "Couleur: Ivoire - Dimensions tapis (cm): 80x150cm",
+          "price": 59.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "69931f4d-6d7b-4d91-b992-6cc7ff8473c9",
+          "name": "Couleur: Ivoire - Dimensions tapis (cm): 120x170cm",
+          "price": 119.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "e0c3a585-4d68-44a6-a946-0b2ac109d161",
+          "name": "Couleur: Ivoire - Dimensions tapis (cm): 160x230cm",
+          "price": 179.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "8c5b52a1-b18c-41cc-9064-47608d9b6a27",
+          "name": "Couleur: Ivoire - Dimensions tapis (cm): 200x290cm",
+          "price": 249.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Nancy 503\n\nLe Nancy 503 fait dans le minimalisme: un fond clair uni, animé seulement par de discrets motifs géométriques en relief qui se révèlent avec la lumière rasante. Parfait si tu aimes les intérieurs épurés.  \nIl est tissé machine en Turquie, avec un velours dense de 12mm en polypropylène et polyester, posé sur un dos en jute.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 60% polypropylène heatset, 40% polyester\n- Dos: jute\n\n**Fabrication**  \n\n- Tissé machine\n- Fil polyester rétractable (effet relief 3D)\n- Haute densité\n\n**Hauteur de poils**  \n12mm environ  \n  \n**Grammage**  \n2100g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.52kg\n- 120 × 170cm: 4.28kg\n- 160 × 230cm: 7.73kg\n- 200 × 290cm: 12.18kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165587",
+      "name": "Tapis Paris 502",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165587",
+      "variants": [
+        {
+          "id": "9d4f451c-9d18-4d29-9b05-90314ed2d514",
+          "name": "Couleur: Taupe - Dimensions tapis (cm): 80x150cm",
+          "price": 59.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "48ace7b0-0cd0-4deb-9dad-170dc8e673d1",
+          "name": "Couleur: Taupe - Dimensions tapis (cm): 120x170cm",
+          "price": 119.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "85bfb6f5-e4e7-4ac7-8cbd-a040e30cadc6",
+          "name": "Couleur: Taupe - Dimensions tapis (cm): 160x230cm",
+          "price": 179.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "8eab0ff2-37ea-4d70-ae04-d16489e591fa",
+          "name": "Couleur: Taupe - Dimensions tapis (cm): 200x290cm",
+          "price": 249.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Paris 502\n\nLe Paris 502 superpose plusieurs cadres fins autour d'un centre patiné, dans des tons taupe et gris. Un classique revisité, avec ce petit côté usé qui donne du caractère à un salon contemporain.  \nSon velours de 11mm associe polyester et polypropylène heatset (un fil thermofixé qui garde bien sa forme), sur un dos en jute. Tissé machine en Turquie, il est dense et agréable sous les pieds.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 50% polyester, 50% polypropylène heatset\n- Dos: jute\n\n**Fabrication**  \n\n- Tissé machine\n- Fil polyester rétractable (effet relief 3D)\n- Haute densité\n\n**Hauteur de poils**  \n11mm environ  \n  \n**Grammage**  \n2300g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.76kg\n- 120 × 170cm: 4.69kg\n- 160 × 230cm: 8.46kg\n- 200 × 290cm: 13.34kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165588",
+      "name": "Tapis Paris 503",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165588",
+      "variants": [
+        {
+          "id": "ea343708-8fa9-48a0-a435-a33c49f86dc3",
+          "name": "Couleur: Beige - Dimensions tapis (cm): 80x150cm",
+          "price": 59.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "a7a1397d-af04-4f54-b241-4831f4d04cb2",
+          "name": "Couleur: Beige - Dimensions tapis (cm): 120x170cm",
+          "price": 119.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "1d7c2fa7-6b84-4981-8687-82dcef5d767f",
+          "name": "Couleur: Taupe - Dimensions tapis (cm): 80x150cm",
+          "price": 59.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "e67087a2-5929-4c91-a47a-c4bf051c964b",
+          "name": "Couleur: Taupe - Dimensions tapis (cm): 120x170cm",
+          "price": 119.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Paris 503\n\nLe Paris 503 adopte un look abstrait façon mur brut: des nuances claires et grisées qui s'entremêlent, ponctuées de touches plus chaudes selon la version. Le relief 3D renforce cet effet matière très tendance.  \nSon velours de 11mm associe polyester et polypropylène heatset (un fil thermofixé qui garde bien sa forme), sur un dos en jute. Tissé machine en Turquie, il est dense et agréable sous les pieds.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 50% polyester, 50% polypropylène heatset\n- Dos: jute\n\n**Fabrication**  \n\n- Tissé machine\n- Fil polyester rétractable (effet relief 3D)\n- Haute densité\n\n**Hauteur de poils**  \n11mm environ  \n  \n**Grammage**  \n2300g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.76kg\n- 120 × 170cm: 4.69kg\n- 160 × 230cm: 8.46kg\n- 200 × 290cm: 13.34kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165589",
+      "name": "Tapis Tropez 501",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165589",
+      "variants": [
+        {
+          "id": "55437618-6381-46f0-ac8e-7c90aee554c6",
+          "name": "Couleur: Ivoire - Dimensions tapis (cm): 80x150cm",
+          "price": 69.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "75870b3d-c2c6-47f0-995f-b89dc01d0575",
+          "name": "Couleur: Ivoire - Dimensions tapis (cm): 120x170cm",
+          "price": 129.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "c5be68a6-7079-4427-af99-a05042cf1f1b",
+          "name": "Couleur: Ivoire - Dimensions tapis (cm): 200x290cm",
+          "price": 289.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "352f7f26-db09-4bd5-be86-416588110b00",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 80x150cm",
+          "price": 69.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "94d568b3-f046-4bc0-a1f8-dff0308472ed",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 120x170cm",
+          "price": 129.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "f94571d4-4e45-4bdb-8989-79367d7fcdfa",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 160x230cm",
+          "price": 199.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "46bafab0-880b-4169-a70e-c270a21351d6",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 200x290cm",
+          "price": 289.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Tropez 501\n\nLe Tropez 501 est presque uni, et c'est là tout son charme: un fin motif tressé en relief couvre toute la surface et ne se dévoile qu'en y regardant de plus près. La base idéale pour laisser briller ta déco.  \nSon velours de 13mm mêle polyester et polypropylène, pour un toucher doux et une belle densité. Il est tissé machine en Turquie, avec un dos en coton.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 55% polyester, 45% polypropylène heatset\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil polyester rétractable (effet relief 3D)\n- Haute densité\n\n**Hauteur de poils**  \n13mm environ  \n  \n**Grammage**  \n2400g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.88kg\n- 120 × 170cm: 4.9kg\n- 160 × 230cm: 8.83kg\n- 200 × 290cm: 13.92kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165590",
+      "name": "Tapis Tropez 502",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165590",
+      "variants": [
+        {
+          "id": "1e167704-895b-4c51-99b4-39ce55a8178b",
+          "name": "Couleur: Ivoire - Dimensions tapis (cm): 80x150cm",
+          "price": 69.9,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "a96b3f3a-ced1-4e75-8a20-dbf4c41651e5",
+          "name": "Couleur: Ivoire - Dimensions tapis (cm): 120x170cm",
+          "price": 129.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "2c03ebba-c36e-402e-a1d4-dec944e0d2d0",
+          "name": "Couleur: Ivoire - Dimensions tapis (cm): 200x290cm",
+          "price": 289.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "1c31e55c-df3a-4f4e-99dd-5806983039de",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 80x150cm",
+          "price": 69.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "57bc54d0-49af-44b5-b013-a99bf275972c",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 120x170cm",
+          "price": 129.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "c6ea57f8-38c1-4468-8751-a176b849841d",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 160x230cm",
+          "price": 199.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "1bbed601-ed4c-4af0-98bb-3cc0cddbac4a",
+          "name": "Couleur: Argent - Dimensions tapis (cm): 200x290cm",
+          "price": 289.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Tropez 502\n\nMême esprit sobre pour le Tropez 502, avec cette fois de grandes courbes en relief qui ondulent discrètement sur le fond uni. Un tapis tout doux qui se fait remarquer au toucher plus qu'au premier coup d'œil.  \nSon velours de 13mm mêle polyester et polypropylène, pour un toucher doux et une belle densité. Il est tissé machine en Turquie, avec un dos en coton.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 55% polyester, 45% polypropylène heatset\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil polyester rétractable (effet relief 3D)\n- Haute densité\n\n**Hauteur de poils**  \n13mm environ  \n  \n**Grammage**  \n2400g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.88kg\n- 120 × 170cm: 4.9kg\n- 160 × 230cm: 8.83kg\n- 200 × 290cm: 13.92kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    },
+    {
+      "id": "165591",
+      "name": "Tapis Tropez 503",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100005/products/165591",
+      "variants": [
+        {
+          "id": "04812b58-a2f1-425c-a4ac-0bfc837aa485",
+          "name": "Couleur: Beige - Dimensions tapis (cm): 80x150cm",
+          "price": 69.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "d8063bf1-addf-411e-bfcc-a394a7409f05",
+          "name": "Couleur: Beige - Dimensions tapis (cm): 120x170cm",
+          "price": 129.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "dbbb5fe7-d516-4fd3-87a8-a061c8cbda08",
+          "name": "Couleur: Beige - Dimensions tapis (cm): 160x230cm",
+          "price": 199.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Tapis Tropez 503\n\nLe Tropez 503 est le plus expressif de la gamme: un motif abstrait aux allures de pierre patinée, où les tons crème se mêlent à des touches brunes et taupe. Le relief 3D donne de la profondeur à chaque tache de couleur.  \nSon velours de 13mm mêle polyester et polypropylène, pour un toucher doux et une belle densité. Il est tissé machine en Turquie, avec un dos en coton.\n\n\n### Spécifications\n\n**Matières**  \n\n- Velours: 55% polyester, 45% polypropylène heatset\n- Dos: coton\n\n**Fabrication**  \n\n- Tissé machine\n- Fil polyester rétractable (effet relief 3D)\n- Haute densité\n\n**Hauteur de poils**  \n13mm environ  \n  \n**Grammage**  \n2400g/m2 environ  \n  \n**Utilisation**  \nIntérieur  \n  \n**Chauffage au sol**  \nCompatible  \n  \n**Antidérapant**  \nNon, sous-tapis antidérapant conseillé pour le format 80 × 150cm  \n  \n**Entretien**  \n\n- Aspirer régulièrement, sans brosse rotative\n- Taches: tamponner aussitôt avec un chiffon blanc, du bord vers le centre, sans frotter\n- Ne pas laver en machine\n\n**Certification**  \nOeko-Tex Standard 100  \n  \n**Dimensions (l × L)**  \n\n- 80 × 150cm\n- 120 × 170cm\n- 160 × 230cm\n- 200 × 290cm\n\n**Poids**  \n\n- 80 × 150cm: 2.88kg\n- 120 × 170cm: 4.9kg\n- 160 × 230cm: 8.83kg\n- 200 × 290cm: 13.92kg\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nTurquie"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "21cf5633086cf0e94c5bb5e4": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"genre\": \"autre\", \"etablissement\": \"Autodromo Nazionale Monza\", \"requete\": \"Autodromo Nazionale Monza site officiel Grand Prix d'Italie F1 billets Monza\", \"prestations\": []}"
+          }
+        }
+      ]
+    }
+  }
+}

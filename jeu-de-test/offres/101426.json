@@ -1,0 +1,69 @@
+{
+  "id": "101426",
+  "public_identifier": "582161eb-9b8d-428c-a452-ef5b22bbf03e",
+  "name": "Restaurant de l'Hôtel DuPeyrou – Neuchâtel Repas d'exception dans un palais",
+  "locale": "fr",
+  "universe": "Expériences",
+  "sub_universes": [
+    "Restaurants"
+  ],
+  "price_range_min": 189.0,
+  "price_range_max": 369.0,
+  "currency": "CHF",
+  "status": "live",
+  "started_at": "2026-12-11T10:00:00.000+01:00",
+  "ends_at": "2026-12-14T10:15:00.000+01:00",
+  "remaining_stock_percent": 56,
+  "discount": "Jusqu'à -32%",
+  "url": "https://www.qoqa.ch/fr/offers/101426",
+  "image_url": "https://public-storage.qoqa.ch/y1qwom0c0zziu8cqjw6p25nq6yph",
+  "content_markdown": "# Restaurant de l'Hôtel DuPeyrou – Neuchâtel Repas d'exception dans un palais\n\n## Descriptions\n\nOn ne mâche pas nos mots, tu seras à peine arrivé·e sur place que tu seras déjà bouche bée rien qu'en voyant le bâtiment. En effet, la bâtisse dont la construction débuta en 1765 est impressionnante. Et que dire des salles? Leur décoration est à la hauteur du repas qui t'attend: époustouflante. Le chef Edmond Bavois et son équipe te proposent deux façons de te régaler: le Menu d'Antan en 4 plats, pour un voyage gourmand dans le temps, ou le Menu Dégustation en 6 plats aux couleurs et saveurs de saison. Pour sublimer le tout, tu peux ajouter l'accord mets&vins à l'un ou l'autre.\n\n\n- 2 menus au choix\n  Avec ou sans accord mets&vins\n\n- Repas d’exception\n  15 points Gault&Millau\n\n- Palais du XVIIIe siècle  \n  Joyau du patrimoine neuchâtelois\n\n- Une pépite culinaire\n  Avec le Chef Edmond Bavois\n\n\n### Détails de l’offre\n\n**Pour 2 personnes**  \n\n##### Menu d'Antan\n\n- Menu en 4 plats\n- Mignardises\n- Option: avec accords\n\nou  \n\n##### Menu Dégustation\n\n- Menu en 6 plats\n- Fromages\n- Mignardises\n- Option: avec accords\n\n\n### Exemple de menu\n\n##### Menu d'Antan\nAmuse-bouche  \nDuo de foie gras et faisan au Chasselas  \n\\*\\*\\*  \nRaviole ouverte de lièvre (ou bolet) à la royale  \n\\*\\*\\*  \nMédaillon de chevreuil ou (bœuf), courge, marron, genièvre  \n\\*\\*\\*  \nExpérience cave à fromages (en supplément)  \n\\*\\*\\*  \nSaint-Honoré Dupeyrou  \n\\*\\*\\*  \nMignardises  \n  \n  \n\n##### Menu Dégustation\nAmuse-bouche  \n\\*\\*\\*  \nTruite en ceviche  \nÉcrevisses, coco et combava  \n\\*\\*\\*  \nTopinambour en royale  \nNoisettes, pesto, lait d’amande et bergamote  \n\\*\\*\\*  \nLe homard  \nRisotto de la Vallemaggia aux crustacés, beurre blanc yuzu-vanille  \n\\*\\*\\*  \nPintade des Ponts-de-Martel  \nBallotine, foie gras et sauce périgourdine  \n\\*\\*\\*  \nLa cave à fromages  \n\\*\\*\\*  \nMandarine & genmaicha  \n\\*\\*\\*  \nChocolat grand cru & cassis  \nGanache au poivre de Tasmanie, sorbet  \n\\*\\*\\*  \nMignardises\n\n\n### Le Palais DuPeyrou\n\nLe Palais DuPeyrou comme certains l’appellent encore est connu pour ses salons magnifiques du 1er étage où l’on organise diverses réceptions, telles que mariages, fêtes d’entreprises ou anniversaires. La cuisine se veut classique et un brin bourgeoise. Au rez-de-chaussée se trouvent le restaurant gastronomique, la terrasse avec vue sur le jardin, un bar à whisky et une cave à fromages.\n\n\n### Le chef Edmond Bavois\n\nEn mai 2022, le Restaurant de l’Hôtel DuPeyrou a été repris par Guillaume Toupance, jeune entrepreneur neuchâtelois, accompagné du chef Edmond Bavois. Un tournant pour l’un des plus prestigieux restaurants gastronomiques de la ville de Neuchâtel, cette remise s’inscrit dans un esprit de continuité et de pérennisation du travail exceptionnel réalisé auparavant.\n\n\n\n\n",
+  "products": [
+    {
+      "id": "170412",
+      "name": "Menu d'Antan - bon pour 2 personnes",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/101426/products/170412",
+      "variants": [
+        {
+          "id": "c9809b15-079b-4fd8-8dad-13395fa6d75a",
+          "name": "Menu avec accord",
+          "price": 285.0,
+          "regular_price": 380.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "3b72351f-21c3-48d2-bd4f-cd139b5298bd",
+          "name": "Menu uniquement",
+          "price": 189.0,
+          "regular_price": 280.0,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Détails de l’offre\n\n- Menu d'Antan en 4 plats\n- Mignardises\n- En option: accord mets&vins avec 3 verres\n\n**Supplément 3ᵉ personne**  \n\n- Repas uniquement: CHF 99.-\n- Accord mets&vins: CHF 145.-\n- Supplément fromage: CHF 24.–\n\n\n### Spécifications\n\n**Validité (selon disponibilité, horaires et conditions)**  \nDu 16 décembre 2026 au 18 décembre 2027  \n  \n**Dates d'exclusions**  \nÉvénements spéciaux et soirées à thèmes annoncés sur leur site internet  \n  \n**Fermetures annuelles (peuvent varier légèrement)**  \n\n- Du 24 décembre au soir au 31 décembre midi\n- Du 2 au 18 janvier 2027\n\n**Horaire (peuvent varier légèrement)**  \n\n- Du mardi au samedi\n- Bon valable le soir uniquement et le samedi midi\n- Service du soir: 18h30-22h30 (dernière commande de menu 20h30)\n- Service du midi: 11h30-14h00 (dernière commande de menu 12h30)\n\n**Il est possible d'acheter plusieurs bons pour venir manger à plusieurs**  \nOui\n\n\n### Bon à savoir\n\n**Ces informations sont données à titre indicatif au moment de la vente. N'hésite pas à contacter le partenaire pour obtenir les informations à jour.**  \n\n- Menu végétarien: oui, à mentionner lors de la réservation\n- Menu végan: non\n- L’établissement est accessible aux personnes à mobilité réduite. Pour garantir une expérience adaptée à tes besoins, nous te recommandons de contacter directement le partenaire avant ta visite.\n\n**Conditions enfant**  \nLes enfants sont les bienvenus et mangent à la carte  \n  \n**Accès en transports publics**  \n5min à pied de la gare de Neuchâtel  \n  \n**Parking**  \n\n- Parking privé à disposition gratuitement dans la cour arrière\n- Pas de borne pour voitures électriques\n\n\n### Comment profiter de l'offre\n\n- Afin de réserver la date souhaitée, il suffit de te rendre sur le site de réservation du partenaire que tu trouveras sur ton bon, sélectionner la date et l'expérience QoQa, et mentionner nom, prénom, régime spécial ou allergies et «le code unique».\n- Tu trouveras ton code unique une fois la vente terminée sur le bon dans ton compte QoQa sous Bons dématérialisés.\n- Si tu souhaites faire un cadeau, il te suffira d’offrir le bon qui n’est pas nominatif.\n- Les conditions d'annulation du restaurant font foi.\n- **Ton bon QoQa doit obligatoirement être mentionné lors de la réservation, en respectant le processus mentionné.**\n\n**Contact pour la réservation**  \nTél: +41 32 735 11 83  \n  \n**Adresse**  \nRestaurant de l'Hôtel DuPeyrou  \nAvenue DuPeyrou 1  \n2000 Neuchâtel"
+    },
+    {
+      "id": "170413",
+      "name": "Menu Dégustation - bon pour 2 personnes ",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/101426/products/170413",
+      "variants": [
+        {
+          "id": "e8a97a6d-4513-4db6-b755-e2c1f4c5c1cc",
+          "name": "Menu uniquement",
+          "price": 269.0,
+          "regular_price": 338.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "167e8177-071d-4daa-9928-5f01d5a217d1",
+          "name": "Menu avec accord",
+          "price": 369.0,
+          "regular_price": 478.0,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Détails de l’offre\n\n- Menu Dégustation en 6 plats\n- Fromages\n- Mignardises\n- En option: accord mets&vins avec 5 verres\n\n**Supplément 3ᵉ personne**  \n\n- Repas uniquement: CHF 129.-\n- Accord mets&vins: CHF 179.-\n\n\n### Spécifications\n\n**Validité (selon disponibilité, horaires et conditions)**  \nDu 16 décembre 2026 au 18 décembre 2027  \n  \n**Dates d'exclusions**  \nÉvénements spéciaux et soirées à thèmes annoncés sur leur site internet  \n  \n**Fermeture annuelle (peuvent varier légèrement)**  \n\n- ⚠️\n\n**Horaire (peuvent varier légèrement)**  \n\n- Du mardi au samedi\n- Bon valable le soir uniquement et le samedi midi\n- Service du soir: 18h30-22h30 (dernière commande de menu 20h30)\n- Service du midi: 11h30-14h00 (dernière commande de menu 12h30)\n\n**Il est possible d'acheter plusieurs bons pour venir manger à plusieur**  \nOui\n\n\n### Bon à savoir\n\n**Ces informations sont données à titre indicatif au moment de la vente. N'hésite pas à contacter le partenaire pour obtenir les informations à jour.**  \n\n- Menu végétarien: oui, à mentionner lors de la réservation\n- Menu végan: non\n- L’établissement est accessible aux personnes à mobilité réduite. Pour garantir une expérience adaptée à tes besoins, nous te recommandons de contacter directement le partenaire avant ta visite.\n\n**Conditions enfant**  \nLes enfants sont les bienvenus et mangent à la carte  \n  \n**Accès en transports publics**  \n5min à pied de la gare de Neuchâtel  \n  \n**Parking**  \n\n- Parking privé à disposition gratuitement dans la cour arrière\n- Pas de borne pour voitures électriques\n\n\n### Comment profiter de l'offre\n\n- Afin de réserver la date souhaitée, il suffit de te rendre sur le site de réservation du partenaire que tu trouveras sur ton bon, sélectionner la date et l'expérience QoQa, et mentionner nom, prénom, régime spécial ou allergies et «le code unique».\n- Tu trouveras ton code unique une fois la vente terminée sur le bon dans ton compte QoQa sous Bons dématérialisés.\n- Si tu souhaites faire un cadeau, il te suffira d’offrir le bon qui n’est pas nominatif.\n- Les conditions d'annulation du restaurant font foi.\n- **Ton bon QoQa doit obligatoirement être mentionné lors de la réservation, en respectant le processus mentionné.**\n\n**Contact pour la réservation**  \nTél: +41 32 735 11 83  \n  \n**Adresse**  \nRestaurant de l'Hôtel DuPeyrou  \nAvenue DuPeyrou 1  \n2000 Neuchâtel"
+    }
+  ]
+}

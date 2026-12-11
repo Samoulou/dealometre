@@ -1,0 +1,181 @@
+{
+  "id": "100934",
+  "public_identifier": "713d4717-e9c8-4247-b103-f75d00ee1b6a",
+  "name": "Zoofamily Appareils photo pour enfants - Zoo Friends ou Urban Zoo",
+  "locale": "fr",
+  "universe": "Enfants",
+  "sub_universes": [
+    "Enfant"
+  ],
+  "price_range_min": 59.9,
+  "price_range_max": 69.9,
+  "currency": "CHF",
+  "status": "live",
+  "started_at": "2026-12-11T12:00:00.000+01:00",
+  "ends_at": "2026-12-13T12:15:00.000+01:00",
+  "remaining_stock_percent": 62,
+  "discount": "Jusqu'à -32%",
+  "url": "https://www.qoqa.ch/fr/offers/100934",
+  "image_url": "https://public-storage.qoqa.ch/8oatpp5rlb2vf3maq3lz65of4m4j",
+  "content_markdown": "# Zoofamily Appareils photo pour enfants - Zoo Friends ou Urban Zoo\n\n## Descriptions\n\nCette année, la photo de famille devant le sapin, c'est ton loutron qui la prend. Avec un appareil The Zoofamily autour du cou, il devient le reporter officiel des fêtes (le plus adorable): l'ouverture des cadeaux, la bûche qui penche, mamie qui danse… rien ne lui échappe, même ce que tu n'aurais pas pensé à photographier. Les coques animales en silicone amortissent les maladresses, l'interface reste simple, et il y a même des cadres et des autocollants pour bidouiller ses chefs-d'œuvre. Pour les tout-petits, le Zoo Friends compact; pour les plus grands, l'Urban Zoo avec écran tactile et caméra selfie. Il ne reste plus qu'à choisir son animal favori… et à laisser ton téléphone dans ta poche pour profiter des fêtes!\n\n\n- Appareils photo et vidéo conçus\n  Pour les enfants, sans internet ni jeux.\n\n- Coque en silicone forme d'animal\n  Pour amortir les chocs.\n\n- Carte mémoire 16Go incluse\n  Jusqu'à 2'000 photos ou 4h de vidéo.\n\n- Accessible dès l'âge de 3 ans\n  Un arbre planté pour chaque appareil vendu.\n\n\n\n### Zoo Friends ou Urban Zoo?\n\nPour t'aider à choisir, voici ce qui les différencie en un coup d'œil. Les deux appareils partagent l'essentiel: photo, vidéo, coque en silicone et carte mémoire de 16Go. La différence se joue sur l'écran tactile, la caméra selfie et la résolution. Le Zoo Friends est parfait pour débuter, l'Urban Zoo pour les loutrons qui veulent aller plus loin!\n\n\n\n\n## Delivery\n\n### Transporteur: La Poste\n\n### Expédié au plus tard le: 2026-12-22\n\n### Delivery information details\n\n##### Type d’envoi colis\n\n##### Option de livraison\nL'option \"contre signature\" est gratuite pour tous les envois. Elle est sélectionnée automatiquement dès que la valeur dépasse 300.–\n##### Service \"Mes envois\" de la Poste\nInscris-toi sur le site de la Poste pour, par exemple:\n- Interdire le dépôt en cas d’absence\n- Choisir la date et l’heure de livraison (hors encombrant)\n- Faire acheminer ton colis à un automate My Post 24 ou une autre adresse\n\nEn cas de livraison manquée:\n- Prolonger le délai de retrait\n- Planifier un second passage gratuit\n\nPlus d’infos: [www.post.ch/fr/reception/suivi-des-envois](http://www.post.ch/fr/reception/suivi-des-envois)\n\n",
+  "products": [
+    {
+      "id": "168788",
+      "name": "Appareil photo C1 Zoo Friends - dès 3 ans ",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100934/products/168788",
+      "variants": [
+        {
+          "id": "14b11e23-7c12-4648-9e6c-e241573893ff",
+          "name": "Unicorn",
+          "price": 59.9,
+          "regular_price": 67.5,
+          "stock_status": "available"
+        },
+        {
+          "id": "1e2ad480-39d1-43e5-a6a0-137f07a1aa9c",
+          "name": "Racoon",
+          "price": 59.9,
+          "regular_price": 74.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "be42bcbe-6c5d-477e-b94a-7709d1a41e72",
+          "name": "Rabbit Flower",
+          "price": 59.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "dbbe770e-9ca6-4a96-8094-e242abd5e943",
+          "name": "Penguin",
+          "price": 59.9,
+          "regular_price": 83.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "254e2d09-293e-4831-894b-6c58707ca930",
+          "name": "Owl",
+          "price": 59.9,
+          "regular_price": 78.02,
+          "stock_status": "available"
+        },
+        {
+          "id": "502c61ed-db36-4a99-88b9-d2d3b6b6b9ab",
+          "name": "Koala",
+          "price": 59.9,
+          "regular_price": 74.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "c611ab0a-941d-427b-962c-82de02dc258c",
+          "name": "Giraffe",
+          "price": 59.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "0a642926-bedc-48bd-a530-ceb24d09b8d3",
+          "name": "Fox",
+          "price": 59.9,
+          "regular_price": 74.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "5bff25e9-0ba4-4fbe-aeb4-5f04119ec8b3",
+          "name": "Elephant",
+          "price": 59.9,
+          "regular_price": 69.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "81f90a68-71db-43ff-b200-9fb4946fc330",
+          "name": "Deer",
+          "price": 59.9,
+          "regular_price": 74.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "20b9cccc-475f-4e1d-ae34-20c6f3613b27",
+          "name": "Bear",
+          "price": 59.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "bda2d184-15bd-4835-baac-d7b6f0ba9df6",
+          "name": "Cat",
+          "price": 59.9,
+          "regular_price": 78.02,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### La chasse aux souvenirs est ouverte!\n\nLe Zoo Friends, c'est un premier appareil photo pensé pour les loutrons dès 3 ans. Compact (moins de 8cm de large) et léger, il tient bien dans de petites mains et se glisse dans une poche de manteau. Photo ou vidéo, tout se fait en quelques boutons, sans internet ni jeux pour détourner l'attention.  \nSa housse en silicone en forme d'animal, sans PVC ni phtalates, amortit les chutes du quotidien et s'enlève pour passer au lavage après une sortie un peu trop aventureuse. Sur l'écran de 2 pouces, ton enfant revoit ses clichés et les décore avec plus de 20 cadres et autocollants numériques.  \nLa carte mémoire de 16Go est fournie (de quoi stocker environ 2'000 photos ou 4h de vidéo) et la batterie rechargeable de 1000mAh tient jusqu'à 2h d'utilisation continue. Il ne reste plus qu'à partir à la chasse aux souvenirs!\n\n\n### Spécifications\n\n**Type**  \nAppareil photo et caméra numérique pour enfants  \n  \n**Âge recommandé**  \nDès 3 ans  \n  \n**Résolution photo**  \n3.2MP (32MP interpolés)  \n  \n**Écran**  \nIPS de 2 pouces, non tactile  \n  \n**Fonctions**  \n\n- Photo\n- Vidéo\n- Plus de 20 cadres et autocollants numériques\n- Sans internet ni jeux\n\n**Mémoire**  \nCarte mémoire de 16Go incluse (environ 2'000 photos ou 4h de vidéo)  \n  \n**Batterie**  \nRechargeable intégrée, 1000mAh  \n  \n**Autonomie**  \nJusqu'à 2h d'utilisation continue  \n  \n**Protection**  \nHousse en silicone amovible et lavable, sans PVC ni phtalates  \n  \n**Langues**  \nInterface multilingue  \n  \n**Dimensions (L x H x P)**  \n7.9 x 4.6 x 2.1cm  \n  \n**Contenu de la livraison**  \n\n- Appareil photo\n- Carte mémoire de 16Go\n- Autocollants\n- Cordon\n\n**Pays de fabrication**  \nChine  \n  \n**Garantie**  \n2 ans"
+    },
+    {
+      "id": "168789",
+      "name": "Appareil photo C5 Urban Zoo - dès 5 ans",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100934/products/168789",
+      "variants": [
+        {
+          "id": "828c7b53-9c21-4888-adeb-e06bbe2953c4",
+          "name": "Unicorn",
+          "price": 69.9,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "c14363b6-93b5-494c-8998-9bd9d680985c",
+          "name": "Racoon",
+          "price": 69.9,
+          "regular_price": 103.8,
+          "stock_status": "available"
+        },
+        {
+          "id": "2ddcebda-6ff7-4567-b052-2c93434316e6",
+          "name": "Lion",
+          "price": 69.9,
+          "regular_price": 87.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "bfa9a598-ab9a-4e6e-8c84-57b5a62093b6",
+          "name": "Koala",
+          "price": 69.9,
+          "regular_price": 101.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "0987aff3-83af-4a7f-b9d8-6812e49ba308",
+          "name": "Fox",
+          "price": 69.9,
+          "regular_price": 103.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "3448e162-837c-42b3-8793-cdcde0264a3b",
+          "name": "Dino Green",
+          "price": 69.9,
+          "regular_price": 102.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "0fd95292-17bc-4867-9f43-6215d566e77a",
+          "name": "Deer",
+          "price": 69.9,
+          "regular_price": 94.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "9a889892-4f87-473d-a307-6da17eb495b7",
+          "name": "Bear",
+          "price": 69.9,
+          "regular_price": 87.0,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Un doigt et c'est dans la boîte\n\nL'Urban Zoo, c'est l'appareil des enfants qui ont pris goût à la photo et veulent aller un peu plus loin. Son écran tactile de 3 pouces se pilote du bout du doigt pour cadrer, revoir ses images et les décorer avec plus de 20 cadres et autocollants numériques.  \nCôté prise de vue, il filme en Full HD 1080p et embarque une caméra selfie pour les autoportraits et les vidéos face caméra. Un cache-objectif en forme d'animal protège la lentille des rayures entre deux prises, et la housse en silicone amovible amortit les chocs.  \nCarte mémoire de 16Go (environ 2'000 photos ou 4h de vidéo), collier 2 en 1 et câble de charge sont fournis: il est prêt à partir dès l'ouverture du paquet. Sa batterie rechargeable de 1000mAh offre jusqu'à 2h d'utilisation continue, toujours sans internet ni jeux!\n\n\n### Spécifications\n\n**Type**  \nAppareil photo et caméra numérique pour enfants avec écran tactile  \n  \n**Âge recommandé**  \nDès 5 ans  \n  \n**Résolution photo**  \n4.8MP (48MP interpolés)  \n  \n**Résolution vidéo**  \nFull HD 1080p  \n  \n**Écran**  \nTactile IPS de 3 pouces  \n  \n**Fonctions**  \n\n- Photo\n- Vidéo\n- Caméra selfie\n- Plus de 20 cadres et autocollants numériques\n- Sans internet ni jeux\n\n**Mémoire**  \nCarte mémoire de 16Go incluse (environ 2'000 photos ou 4h de vidéo)  \n  \n**Batterie**  \nRechargeable intégrée, 1000mAh  \n  \n**Autonomie**  \nJusqu'à 2h d'utilisation continue  \n  \n**Protection**  \n\n- Housse en silicone amovible\n- Cache-objectif en forme d'animal\n\n**Langues**  \nInterface multilingue  \n  \n**Dimensions (L x H x P)**  \n6.1 x 9.5 x 4.1cm  \n  \n**Contenu de la livraison**  \n\n- Appareil photo\n- Carte mémoire de 16Go\n- Collier 2 en 1\n- Câble de charge\n- Autocollants\n\n**Pays de fabrication**  \nChine  \n  \n**Garantie**  \n2 ans"
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "d0367c2e501a3e58935c1637": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Bruichladdich\", \"produits\": [{\"id\": \"172871\", \"composants\": [{\"requete\": \"Bruichladdich Black Art Propheta\", \"description\": \"Bruichladdich Black Art Propheta 19 ans, 70 cl\", \"quantite\": 1, \"unite\": \"bouteille\"}], \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "db3658ea2a019a3f42fee0b4": {
+    "resume": "shopping : Bruichladdich Black Art Propheta",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Säntis Malt Edition Sigel",
+          "source": "pepillo.ch",
+          "price": "54.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:209483179090236425,gpcid:2424884543026498705,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Glenmorangie Company Le fût de whisky",
+          "source": "Glenbotal",
+          "price": "299.22 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:3474771802478466523,gpcid:7154766413117795381,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Tomintoul Single Malt Peaty Tang",
+          "source": "WhiskyGinRum.de",
+          "price": "26.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:14370700677384752542,gpcid:1673978595732596118,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "1936 Black White Scotch Whiskey Scottish Highland Terrier Morgan",
+          "source": "eBay - advertisingshop",
+          "price": "33.44 CHF"
+        },
+        {
+          "title": "Balmenach 12 ans 2011 Infrequent Flyers #806017",
+          "source": "The Whisky Barrel",
+          "price": "75.83 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:4792599223233580671,gpcid:2201891555684849786,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Whisky 41d Deloyre",
+          "source": "Amazon.fr",
+          "price": "26.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:18161862146119918071,gpcid:8029471431479715781,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Glengoyne Whisky 15",
+          "source": "Wine & Stuff",
+          "price": "81.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:17497293632368717249,gpcid:420415755629136574,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Single Malt Whisky Aerstone Sea Cask 10 Years",
+          "source": "coop.ch",
+          "price": "24.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:9997344838542659424,gpcid:6251077334232288187,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Grant's Whisky",
+          "source": "ullrich.ch",
+          "price": "21.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:11362040096822395808,gpcid:5821307158920122491,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Dalwhinnie 12 Year Old - The Manager's Dram Scotch Whisky | 700ML",
+          "source": "CaskCartel.com",
+          "price": "575.15 CHF"
+        },
+        {
+          "title": "Glenfarclas Single Malt Whisky 25 Years",
+          "source": "Glenbotal",
+          "price": "421.58 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:5882762122954591744,gpcid:1110963269514521408,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "D'yavol Inception Blended Scotch Whiskey 750ML",
+          "source": "Glenbotal",
+          "price": "154.62 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:14695193940073613911,gpcid:8318036135810089476,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Säntis Malt Edition Liechtenstein No. 12 50cl",
+          "source": "Korkenknaller.ch",
+          "price": "66.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:12731838355936628648,gpcid:8843789134207119286,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Balvenie Balvenie 14 ans Caribbean Cask",
+          "source": "Glenbotal",
+          "price": "105.67 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:14183943093969448194,gpcid:1952138484207898105,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Glenfarclas 105 – The Hourglass Limited Edition 12 Années",
+          "source": "Glenbotal",
+          "price": "132.37 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:11900238412348391163,gpcid:6332959090110139320,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Glen Breton Whisky canadien single malt Battle of the Glen",
+          "source": "bringts.ch",
+          "price": "67.55 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:15642604764836029655,gpcid:1101784216685913196,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Macallan 18 ans Sherry Oak",
+          "source": "Glenbotal",
+          "price": "555.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:98010982883042042,gpcid:4119038467437810029,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Isle of Jura Single Malt The Road",
+          "source": "gustero.ch",
+          "price": "84.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:12545828804074825758,gpcid:6990148487674212609,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Macallan Macallan 12 ans Double Cask",
+          "source": "Glenbotal",
+          "price": "132.37 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:6790329693520825826,gpcid:12216460972024486519,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Waterford The Cuvée",
+          "source": "galaxus.ch",
+          "price": "61.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:15319613601322070998,gpcid:8265855085160691050,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Filey Bay Flagship Single Malt Whisky",
+          "source": "Glenbotal",
+          "price": "78.98 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:8669264047179791998,gpcid:2641132066134217464,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Feckin Irish Whiskey",
+          "source": "Glenbotal",
+          "price": "47.83 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:2659514106783638637,gpcid:4739012286067837131,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Thomas H Handy Sazerac Rye",
+          "source": "Glenbotal",
+          "price": "899.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:5855081661112199554,gpcid:3130159800933441105,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Spreewood Distillers Stork Club Rye Malt Whiskey",
+          "source": "bringts.ch",
+          "price": "48.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:17295102742112706601,gpcid:2134264141525115557,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Balvenie Balvenie Whisky The Tun 1509 lot 6",
+          "source": "galaxus.ch",
+          "price": "431.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:8756570401759315327,gpcid:16296320659000286096,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "BenRiach – The Original Ten 10 Years",
+          "source": "Glenbotal",
+          "price": "65.63 CHF"
+        },
+        {
+          "title": "Ben Nevis 10 ans",
+          "source": "CaskCartel.com",
+          "price": "171.68 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:3317057122782850722,gpcid:6174662438358932554,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "The Japanese Whisky Tasting Set 5x3cl",
+          "source": "Drinks.ch",
+          "price": "29.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:7170070568545446865,gpcid:13117940289446512695,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Tullamore D.E.W. Tullamore Dew Honey Whisky Liqueur 70cl",
+          "source": "Whisky.de",
+          "price": "31.98 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:15695488664216385947,gpcid:3303894816468546488,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Old Pulteney 15 ans",
+          "source": "The Whisky Barrel",
+          "price": "54.69 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:15926852334391962704,gpcid:1744675970654917504,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Ben Nevis 18 Year Old 2007 Woodrow's of Edinburgh Single Malt Whisky",
+          "source": "Whisky guru",
+          "price": "137.93 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:7029497541890725642,gpcid:9628006322202030761,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Fettercairn 12 ans",
+          "source": "bringts.ch",
+          "price": "54.45 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:18124125133899503097,gpcid:4468470620828464211,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lark Single Malt Whisky Classic Cask 43% Abv",
+          "source": "Glenbotal",
+          "price": "37.82 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:11519228451980328682,gpcid:14925502598427923706,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kilchoman Machir Bay",
+          "source": "Glenbotal",
+          "price": "66.74 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:12774586289157482712,gpcid:3832727647110888333,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Whisky - histoire complète - Bruno Duhamel - cartonné",
+          "source": "BDfugue.com",
+          "price": "15.71 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:15307283069999563053,gpcid:11600867236581330872,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Carsebridge 48 ans",
+          "source": "galaxus.ch",
+          "price": "1'190.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:5242913831733413932,gpcid:9936204505166254401,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Glenfarclas Family Casks S22",
+          "source": "Whisky.de",
+          "price": "948.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:11479573672807574209,gpcid:12531052859438490611,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Nikka Coffey Grain Whisky",
+          "source": "Bottega Alcolica",
+          "price": "81.08 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:775218661398614204,gpcid:15710744110717795321,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Glenfarclas 190th Anniversary Edition",
+          "source": "Whisky Agents",
+          "price": "93.65 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:2708958153522097608,gpcid:3143736648914816504,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Blanton's Single Barrel Red – Japan-Only Bourbon",
+          "source": "Jwhisky.de",
+          "price": "116.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bruichladdich+Black+Art+Propheta&prds=localAnnotatedOfferId:1,catalogid:6971537947940763404,gpcid:6507417594569591232,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "1336a3a141e095a00c6fcc8c": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Säntis Malt, une autre marque de whisky, sans lien avec Bruichladdich Black Art.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Aerstone, une autre marque, avec un autre modèle (Sea Cask 10 ans).\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Grant's, une autre marque de whisky blended, sans rapport avec le produit.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Säntis Malt Liechtenstein, une autre marque et une édition spéciale en 50 cl.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Glen Breton, une autre marque de whisky canadien, sans rapport avec Bruichladdich.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Isle of Jura The Road, une autre distillerie et un autre modèle.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Waterford The Cuvée, une autre distillerie et un autre modèle.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Spreewood Distillers, une autre marque, et il s'agit d'un whiskey de seigle.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"The Balvenie Tun 1509, une autre distillerie, une édition spéciale et un autre modèle.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Coffret de dégustation japonais 5x3 cl, un format et un produit différents.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Fettercairn 12 ans, une autre distillerie et un autre âge.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Carsebridge 48 ans, une autre distillerie, un autre âge et un prix sans rapport.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "c6b43ed5e64c8f780f1a2170": {
+    "resume": "shopping : Bruichladdich Black Art Propheta 19 ans, 70 cl",
+    "reponse": {
+      "shopping": []
+    }
+  }
+}

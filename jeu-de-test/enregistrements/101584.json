@@ -1,0 +1,14 @@
+{
+  "7148e3b3be9a654ffa507e75": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"non_comparable\", \"marque\": \"TWINNER\", \"produits\": []}"
+          }
+        }
+      ]
+    }
+  }
+}

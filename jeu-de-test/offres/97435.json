@@ -1,0 +1,293 @@
+{
+  "id": "97435",
+  "public_identifier": "e4455aa1-f7d9-415d-9e95-f40ede971892",
+  "name": "Quiksilver / Roxy Chemises en velours côtelé",
+  "locale": "fr",
+  "universe": "Mode",
+  "sub_universes": [
+    "Vêtements"
+  ],
+  "price_range_min": 49.9,
+  "price_range_max": 49.9,
+  "currency": "CHF",
+  "status": "live",
+  "started_at": "2026-12-10T20:00:00.000+01:00",
+  "ends_at": "2026-12-12T20:15:00.000+01:00",
+  "remaining_stock_percent": 25,
+  "discount": "Jusqu'à -33%",
+  "url": "https://www.qoqa.ch/fr/offers/97435",
+  "image_url": "https://public-storage.qoqa.ch/gxw1lpp3ewy7gyu72j5rqwu1n8is",
+  "content_markdown": "# Quiksilver / Roxy Chemises en velours côtelé\n\n## Descriptions\n\nDécembre a ressorti les bonnets, le vin chaud et les soirées raclette: ta garde-robe aussi mérite de passer en mode hiver. Ces chemises en velours côtelé tombent à pic, avec leur coton bien dense qui tient chaud, leur coupe décontractée qui laisse de l'aisance et cette allure qui passe facilement du bureau au marché de Noël. Boutonnées jusqu'en haut ou portées ouvertes en surchemise sur un t-shirt, elles suivent toutes tes envies. Quiksilver pour lui, Roxy pour elle: il ne reste plus qu'à choisir ta teinte!\n\n\n- Velours côtelé en coton\n  Un tissu dense: 170g/m² pour lui, 205g/m² pour elle\n\n- En chemise ou en surchemise\n  Boutonnée seule ou ouverte sur un t-shirt\n\n- Coupe décontractée\n  Regular pour lui, Boyfriend ample pour elle\n\n\n\n\n## Delivery\n\n### Transporteur: La Poste\n\n### Expédié au plus tard le: 2026-12-16\n\n### Delivery information details\n\n##### Type d’envoi colis\n\n##### Option de livraison\nL'option \"contre signature\" est gratuite pour tous les envois. Elle est sélectionnée automatiquement dès que la valeur dépasse 300.–\n##### Service \"Mes envois\" de la Poste\nInscris-toi sur le site de la Poste pour, par exemple:\n- Interdire le dépôt en cas d’absence\n- Choisir la date et l’heure de livraison (hors encombrant)\n- Faire acheminer ton colis à un automate My Post 24 ou une autre adresse\n\nEn cas de livraison manquée:\n- Prolonger le délai de retrait\n- Planifier un second passage gratuit\n\nPlus d’infos: [www.post.ch/fr/reception/suivi-des-envois](http://www.post.ch/fr/reception/suivi-des-envois)\n\n",
+  "products": [
+    {
+      "id": "157404",
+      "name": "Chemise Smoke Trail Cord – Homme",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/97435/products/157404",
+      "variants": [
+        {
+          "id": "ab116b87-c11b-4480-88d4-a8d095a392fa",
+          "name": "Couleur: Dark Navy - Tailles universelles: XS",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "b7e93342-31d3-4236-8d89-8a75ae66ed15",
+          "name": "Couleur: Dark Navy - Tailles universelles: S",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "d71356be-5361-4e87-93be-ee7861c18f84",
+          "name": "Couleur: Dark Navy - Tailles universelles: M",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "44433a2a-23b3-49c0-8d94-be844a648f18",
+          "name": "Couleur: Dark Navy - Tailles universelles: L",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "d548f409-15be-4a31-9d3f-e89bc1218f90",
+          "name": "Couleur: Dark Navy - Tailles universelles: XL",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "858c8a31-06ed-49d5-a5f4-75e9792e65bc",
+          "name": "Couleur: Dark Navy - Tailles universelles: XXL",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "f80f9f00-0b94-4155-bc33-bf70946b63a6",
+          "name": "Couleur: Oxblood Red - Tailles universelles: XS",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "439fe421-65e9-4c95-b5f1-77650b54a6ae",
+          "name": "Couleur: Oxblood Red - Tailles universelles: S",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "d81d6b44-9498-4533-bdd0-b75ffaa7a2cd",
+          "name": "Couleur: Oxblood Red - Tailles universelles: M",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "08040388-dcda-4ee1-8169-f5e64b70b53b",
+          "name": "Couleur: Oxblood Red - Tailles universelles: L",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "9cb490ac-0c4b-4bb8-9d25-0a56a69efdf5",
+          "name": "Couleur: Oxblood Red - Tailles universelles: XL",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "ae687e1e-5cf6-4e61-8ef5-2663677d9943",
+          "name": "Couleur: Oxblood Red - Tailles universelles: XXL",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "041bb4c8-64f7-4421-b12e-405e58651836",
+          "name": "Couleur: Grape Leaf - Tailles universelles: XS",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "414e4264-e15e-4d2f-b67e-1737d7a79806",
+          "name": "Couleur: Grape Leaf - Tailles universelles: S",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "952b99f8-bda0-46f4-be9e-ba4fc7830e0c",
+          "name": "Couleur: Grape Leaf - Tailles universelles: M",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "53671bc4-e4f1-4ce0-88ee-6ae19f57c72f",
+          "name": "Couleur: Grape Leaf - Tailles universelles: L",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "7213a219-f7f7-43d0-a962-176947d072b1",
+          "name": "Couleur: Grape Leaf - Tailles universelles: XL",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "e0285b6b-d109-4516-aaef-b0d18a2910f4",
+          "name": "Couleur: Grape Leaf - Tailles universelles: XXL",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "b5004d38-2cc7-4aaa-a672-5533cb47f887",
+          "name": "Couleur: Rawhide - Tailles universelles: XS",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "25015130-1823-4bb9-9c4f-161bf36e553a",
+          "name": "Couleur: Rawhide - Tailles universelles: S",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "eff7aa18-a372-4684-8067-0e116c303873",
+          "name": "Couleur: Rawhide - Tailles universelles: M",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "fe61dfb5-4e3d-4d03-a448-ffac143dd2d5",
+          "name": "Couleur: Rawhide - Tailles universelles: L",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "d7ce5128-e66b-4c9d-a62d-d42689565755",
+          "name": "Couleur: Rawhide - Tailles universelles: XL",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "8888fbd2-91db-46e0-80fe-cdc75d0ca6e9",
+          "name": "Couleur: Rawhide - Tailles universelles: XXL",
+          "price": 49.9,
+          "regular_price": 69.0,
+          "stock_status": "sold_out"
+        }
+      ],
+      "content_markdown": "### Chemise Smoke Trail Cord – Homme\n\n\n### Spécifications\n\n**Matière**  \nVelours côtelé en coton [170 g/m2]  \n  \n**Délavage**  \nDélavage effet craie avec adoucissant  \n  \n**Coupe**  \nRegular  \n  \n**Encolure**  \nCol classique  \n  \n**Longueur dos**  \nEnv. 78cm (en L)  \n  \n**Manches**  \nLongues  \n  \n**Poches**  \nUne poche poitrine  \n  \n**Fermeture**  \nFermeture boutonnée  \n  \n**Logo**  \nÉtiquette Quiksilver sur la couture latérale  \n  \n**Autres caractéristiques**  \nOurlet festonné  \n  \n**Pays de fabrication**  \nBangladesh  \n  \n**Entretien**  \nLavage à 30°C, pas de séchoir"
+    },
+    {
+      "id": "157405",
+      "name": "Chemise Let It Go Cord – Femme",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/97435/products/157405",
+      "variants": [
+        {
+          "id": "ad1c673b-d7d7-479c-b5ba-bc739f4f43f9",
+          "name": "Couleur: Oil Green - Tailles universelles: XS",
+          "price": 49.9,
+          "regular_price": 75.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "de5f44c6-5782-4b67-9156-e61c7cd7f2f4",
+          "name": "Couleur: Oil Green - Tailles universelles: S",
+          "price": 49.9,
+          "regular_price": 75.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "23a1dc4b-8f75-4dfd-b4b9-f1994eefdd38",
+          "name": "Couleur: Oil Green - Tailles universelles: M",
+          "price": 49.9,
+          "regular_price": 75.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "8ed5f8be-3bbe-4568-bfa5-60b6b1de7975",
+          "name": "Couleur: Oil Green - Tailles universelles: L",
+          "price": 49.9,
+          "regular_price": 75.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "84c24bd5-fa2b-4452-9c3a-11f1a6a380c9",
+          "name": "Couleur: Oil Green - Tailles universelles: XL",
+          "price": 49.9,
+          "regular_price": 75.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "6fa6a560-043b-489d-920b-be030632ad09",
+          "name": "Couleur: Oil Green - Tailles universelles: XXL",
+          "price": 49.9,
+          "regular_price": 75.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "40bb1128-a5d3-42fc-b815-259670de6195",
+          "name": "Couleur: Anthracite - Tailles universelles: XS",
+          "price": 49.9,
+          "regular_price": 75.0,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "e8a78465-b596-4493-baf3-af7bb5b9c77a",
+          "name": "Couleur: Anthracite - Tailles universelles: S",
+          "price": 49.9,
+          "regular_price": 75.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "6d87de48-7971-4843-9193-81f47c69d8bc",
+          "name": "Couleur: Anthracite - Tailles universelles: M",
+          "price": 49.9,
+          "regular_price": 75.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "7f553a5e-6b6f-4123-a877-4886a6914d93",
+          "name": "Couleur: Anthracite - Tailles universelles: L",
+          "price": 49.9,
+          "regular_price": 75.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "b778446e-bf8c-491e-8c67-170a414ccdf1",
+          "name": "Couleur: Anthracite - Tailles universelles: XL",
+          "price": 49.9,
+          "regular_price": 75.0,
+          "stock_status": "available"
+        },
+        {
+          "id": "4d50f17c-5d76-40d5-b04c-44898d4b91af",
+          "name": "Couleur: Anthracite - Tailles universelles: XXL",
+          "price": 49.9,
+          "regular_price": 75.0,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Chemise Let It Go Cord – Femme\n\n\n### Spécifications\n\n**Matière**  \nCoton velours côtelé lourd [205 g/m2]  \n  \n**Coupe**  \nBoyfriend Fit  \n  \n**Col/décolleté**  \nCol de chemise  \n  \n**Longueur dos**  \nEnv. 81cm (en M)  \n  \n**Manches**  \nLongues  \n  \n**Fermeture**  \nBoutons recyclés, couleur écaille de tortue  \n  \n**Poches**  \n2 poches plaquées à l'avant avec rabat  \n  \n**Autres caractéristiques**  \nPoignets avec boutons recyclés, couleur écaille de tortue  \n  \n**Pays de fabrication**  \nInde  \n  \n**Entretien**  \nLavage à 30°C, pas de séchoir"
+    }
+  ]
+}

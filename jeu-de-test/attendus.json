@@ -1,0 +1,472 @@
+{
+  "releveLe": "2026-12-11",
+  "reluPar": "chasseur-bons-plans, 11.12.2026",
+  "valideParSam": false,
+  "regle": "Un produit sans entrée dans « produits » attend la couleur de l'offre.",
+  "cas": [
+    {
+      "id": "99942",
+      "titre": "Birkenstock Sabot Boston en cuir velours",
+      "lien": "https://www.qoqa.ch/fr/offers/99942",
+      "attendu": "vert",
+      "confiance": "moyenne",
+      "piege": "variante",
+      "raison": "Boston cuir velours à 119-129 CHF contre 180-185 CHF à la boutique Birkenstock Suisse et 191 CHF chez Galaxus : 30 % ou plus.",
+      "reference": {
+        "marchand": "Birkenstock (boutique Suisse)",
+        "prix": 185,
+        "lien": "https://www.birkenstock.com/ch/schuhe/clogs",
+        "produit": "Boston Veloursleder"
+      },
+      "produits": {}
+    },
+    {
+      "id": "101613",
+      "titre": "Edox Montres de la gamme SkyDiver en 42mm ou 38mm",
+      "lien": "https://www.qoqa.ch/fr/offers/101613",
+      "attendu": "blanc",
+      "confiance": "basse",
+      "piege": "marchand unique",
+      "raison": "Les 1890 CHF d'inoxy.ch sont le prix catalogue Edox, pas un prix de marché. Aucun prix suisse réel trouvé ; le −63 % compare au catalogue.",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "100647",
+      "titre": "POC Casque Obex MIPS ou masque Zonula",
+      "lien": "https://www.qoqa.ch/fr/offers/100647",
+      "attendu": "jaune",
+      "confiance": "moyenne",
+      "piege": "variante",
+      "raison": "Masque Zonula Clarity à 149 CHF contre 159 CHF chez Galaxus (−6 %). Le casque Obex MIPS a des références contradictoires (110 à 229 CHF).",
+      "reference": {
+        "marchand": "galaxus.ch",
+        "prix": 159,
+        "lien": "https://www.galaxus.ch/en/s3/product/poc-zonula-skibrille-ski-goggles-64919820",
+        "produit": "POC Zonula"
+      },
+      "produits": {
+        "167504": {
+          "attendu": "blanc",
+          "note": "références contradictoires : 110 CHF (moteur) contre 179 à 229 CHF"
+        },
+        "167505": {
+          "attendu": "jaune",
+          "note": "149 contre 159, −6 %"
+        }
+      }
+    },
+    {
+      "id": "100646",
+      "titre": "POC Protection dorsale Spine VPD Air Vest",
+      "lien": "https://www.qoqa.ch/fr/offers/100646",
+      "attendu": "blanc",
+      "confiance": "basse",
+      "piege": "date",
+      "raison": "Deux références contradictoires : Snowleader 111.90 CHF (rouge) et Hardloop 150 CHF (vert).",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "101179",
+      "titre": "Leki Gants ou moufles de ski",
+      "lien": "https://www.qoqa.ch/fr/offers/101179",
+      "attendu": "rouge",
+      "confiance": "moyenne",
+      "piege": "aucun",
+      "raison": "Tyton Zero à 69.90 CHF contre 68.02 CHF chez Bergfreunde.ch. Hevon Zero gants : −7 % contre Galaxus 64.40 CHF. Moufle : aucune référence.",
+      "reference": {
+        "marchand": "Bergfreunde.ch",
+        "prix": 68.02,
+        "lien": "https://www.berg-freunde.ch/leki-tyton-zero-handschuhe/",
+        "produit": "Leki Tyton Zero Handschuhe"
+      },
+      "produits": {
+        "169167": {
+          "attendu": "jaune",
+          "note": "59.90 contre 64.40, −7 %"
+        },
+        "169168": {
+          "attendu": "blanc",
+          "note": "moufle Hevon Zero Mitt, aucune référence"
+        },
+        "169169": {
+          "attendu": "rouge",
+          "note": "69.90 contre 68.02"
+        }
+      }
+    },
+    {
+      "id": "101107",
+      "titre": "Woowind Mini pompe à vélo Ventus Race",
+      "lien": "https://www.qoqa.ch/fr/offers/101107",
+      "attendu": "vert",
+      "confiance": "haute",
+      "piege": "aucun",
+      "raison": "49.90 CHF contre 65.95 à 71.90 CHF chez Conrad, Brack et Galaxus : −24 % ou plus.",
+      "reference": {
+        "marchand": "Conrad.ch",
+        "prix": 65.95,
+        "lien": "https://business.brack.ch/en/product/2104856",
+        "produit": "Woowind Ventus Race"
+      },
+      "produits": {}
+    },
+    {
+      "id": "100934",
+      "titre": "Zoofamily Appareils photo pour enfants - Zoo Friends ou Urban Zoo",
+      "lien": "https://www.qoqa.ch/fr/offers/100934",
+      "attendu": "vert",
+      "confiance": "moyenne",
+      "piege": "aucun",
+      "raison": "C1 à 59.90 CHF contre 74.90 CHF (−20 %), C5 à 69.90 CHF contre environ 94 CHF (−26 %).",
+      "reference": {
+        "marchand": "Orchestra / Manor",
+        "prix": 74.9,
+        "lien": null,
+        "produit": "Zoofamily C1 Zoo Friends"
+      },
+      "produits": {}
+    },
+    {
+      "id": "101422",
+      "titre": "Columbia Vestes ou pantalons de ski / snowboard",
+      "lien": "https://www.qoqa.ch/fr/offers/101422",
+      "attendu": "vert",
+      "confiance": "moyenne",
+      "piege": "variante",
+      "raison": "Snowy Summit à 139.90 CHF contre 194 CHF chez Galaxus ; Shafer Canyon II à 89.90 CHF contre 154.90 CHF. Last Tracks III introuvable (seule la II existe).",
+      "reference": {
+        "marchand": "galaxus.ch",
+        "prix": 194,
+        "lien": "https://www.galaxus.ch/en/s3/product/columbia-snowy-summit-insulated-jacket-xs-ski-jackets-47523300",
+        "produit": "Columbia Snowy Summit"
+      },
+      "produits": {
+        "169959": {
+          "attendu": "blanc",
+          "note": "Last Tracks III introuvable"
+        },
+        "169960": {
+          "attendu": "vert",
+          "note": "139.90 contre 194 à 220"
+        },
+        "169961": {
+          "attendu": "vert",
+          "note": "89.90 contre 154.90 à 165"
+        }
+      }
+    },
+    {
+      "id": "97435",
+      "titre": "Quiksilver / Roxy Chemises en velours côtelé",
+      "lien": "https://www.qoqa.ch/fr/offers/97435",
+      "attendu": "vert",
+      "confiance": "moyenne",
+      "piege": "variante",
+      "raison": "Roxy Let It Go Cord à 49.90 CHF contre 70 CHF (Hardloop) : −29 %. Quiksilver Smoke Trail à 49.90 contre 54.90 CHF : −9 %.",
+      "reference": {
+        "marchand": "Hardloop.ch",
+        "prix": 70,
+        "lien": "https://en.hardloop.ch/product/89182-roxy-let-it-go-cord-shirt-womens",
+        "produit": "Roxy Let It Go Cord Shirt"
+      },
+      "produits": {
+        "157404": {
+          "attendu": "jaune",
+          "note": "49.90 contre 54.90, −9 %"
+        },
+        "157405": {
+          "attendu": "vert",
+          "note": "49.90 contre 70 à 75"
+        }
+      }
+    },
+    {
+      "id": "101413",
+      "titre": "AL-KO Fraise à neige thermique ou électrique",
+      "lien": "https://www.qoqa.ch/fr/offers/101413",
+      "attendu": "jaune",
+      "confiance": "basse",
+      "piege": "variante",
+      "raison": "Fraise 620.4 E III LED à 899 CHF contre 949 CHF chez Brack (−5 %). Le modèle à batterie est un lot sans référence.",
+      "reference": {
+        "marchand": "Brack",
+        "prix": 949,
+        "lien": null,
+        "produit": "AL-KO Snow Line 620.4 E III LED"
+      },
+      "produits": {
+        "169900": {
+          "attendu": "blanc",
+          "note": "lot avec batterie et chargeur, pas de référence"
+        },
+        "169901": {
+          "attendu": "jaune",
+          "note": "899 contre 949, −5 %"
+        }
+      }
+    },
+    {
+      "id": "101799",
+      "titre": "Roborock Sélection de robots aspirateurs",
+      "lien": "https://www.qoqa.ch/fr/offers/101799",
+      "attendu": "jaune",
+      "confiance": "basse",
+      "piege": "lot",
+      "raison": "Saros 20X à 659 CHF contre 699 CHF (−6 %). Saros 20 Sonic Complete et Qrevo 2 ProX sans référence sûre.",
+      "reference": {
+        "marchand": "Interdiscount / Galaxus",
+        "prix": 699,
+        "lien": null,
+        "produit": "Roborock Saros 20X"
+      },
+      "produits": {
+        "171503": {
+          "attendu": "blanc",
+          "note": "lot Complete, pas la même chose que le Sonic seul"
+        },
+        "171504": {
+          "attendu": "jaune",
+          "note": "659 contre 699, −6 %"
+        },
+        "171505": {
+          "attendu": "blanc",
+          "note": "299 CHF non confirmé, peut-être un autre modèle"
+        }
+      }
+    },
+    {
+      "id": "101978",
+      "titre": "Withings Pèse-personnes, tensiomètres, capteur de sommeil et thermomètre 4-en-1 connectés",
+      "lien": "https://www.qoqa.ch/fr/offers/101978",
+      "attendu": "jaune",
+      "confiance": "basse",
+      "piege": "date",
+      "raison": "Body Comp à 129 CHF contre 149 CHF chez Galaxus (−13 %). Body Scan et BPM Connect sans prix suisse courant confirmé.",
+      "reference": {
+        "marchand": "galaxus.ch",
+        "prix": 149,
+        "lien": "https://www.galaxus.ch/en/s6/product/withings-body-comp-200-kg-bathroom-scales-32901378",
+        "produit": "Withings Body Comp"
+      },
+      "produits": {
+        "172856": {
+          "attendu": "blanc",
+          "note": "prix courant non établi"
+        },
+        "172857": {
+          "attendu": "jaune",
+          "note": "129 contre 149, −13 %"
+        },
+        "172335": {
+          "attendu": "blanc",
+          "note": "source unique non datée"
+        }
+      }
+    },
+    {
+      "id": "101448",
+      "titre": "Livlig Brasero & accessoires pour le feu",
+      "lien": "https://www.qoqa.ch/fr/offers/101448",
+      "attendu": "blanc",
+      "confiance": "basse",
+      "piege": "marchand unique",
+      "raison": "Livlig n'est vendu en Suisse que par bloomling.ch et sa boutique : pas de comparaison sûre.",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "100782",
+      "titre": "Bed Republic Boxspring N°4",
+      "lien": "https://www.qoqa.ch/fr/offers/100782",
+      "attendu": "blanc",
+      "confiance": "basse",
+      "piege": "marchand unique",
+      "raison": "Seul le fabricant Bed Republic affiche des prix, selon la taille et le matelas.",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "101426",
+      "titre": "Restaurant de l'Hôtel DuPeyrou – Neuchâtel Repas d'exception dans un palais",
+      "lien": "https://www.qoqa.ch/fr/offers/101426",
+      "attendu": "blanc",
+      "confiance": "moyenne",
+      "piege": "date",
+      "raison": "Bon de restaurant. Les prix publics de la carte donnent −20 à −32 %, mais les conditions du bon ne sont pas lues : à évaluer quand la méthode des expériences sera en service (thread vins, lots et restaurants).",
+      "reference": {
+        "marchand": "Hôtel DuPeyrou (carte)",
+        "prix": 338,
+        "lien": "https://dupeyrou.ch/en/le-restaurant/la-carte/",
+        "produit": "Menu Dégustation pour 2"
+      },
+      "produits": {}
+    },
+    {
+      "id": "101433",
+      "titre": "Hôtel Six Senses 5 étoiles Supérieur – Crans-Montana Nuitée avec un crédit de CHF 180.– à utiliser au restaurant ou au spa",
+      "lien": "https://www.qoqa.ch/fr/offers/101433",
+      "attendu": "blanc",
+      "confiance": "haute",
+      "piege": "date",
+      "raison": "Nuitée d'hôtel : prix selon la date, aucun tarif public équivalent.",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "101901",
+      "titre": "Grand Prix d'Italie 2027 de F1 à Monza 2 nuits à Milan et billets pour les 3 jours",
+      "lien": "https://www.qoqa.ch/fr/offers/101901",
+      "attendu": "blanc",
+      "confiance": "haute",
+      "piege": "lot",
+      "raison": "Forfait F1 (2 nuits et billets) : pas de prix de marché unique.",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "101584",
+      "titre": "TWINNER QoQa Anniversary Special : bon de réduction de CHF 5'000.– pour le T1 Pro S-Pedelec d'une valeur de CHF 14'950.–",
+      "lien": "https://www.qoqa.ch/fr/offers/101584",
+      "attendu": "blanc",
+      "confiance": "haute",
+      "piege": "lot",
+      "raison": "Bon de réduction sur un vélo : pas un produit comparable.",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "101691",
+      "titre": "Mug Loutre QoQa Le seul et l'unique, à l'effigie de notre chère Otty",
+      "lien": "https://www.qoqa.ch/fr/offers/101691",
+      "attendu": "blanc",
+      "confiance": "haute",
+      "piege": "lot",
+      "raison": "Mug QoQa créé pour l'offre.",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "101902",
+      "titre": "Viven Bières belges classiques",
+      "lien": "https://www.qoqa.ch/fr/offers/101902",
+      "attendu": "blanc",
+      "confiance": "moyenne",
+      "piege": "lot",
+      "raison": "Assortiments de bières composés pour l'offre.",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "98679",
+      "titre": "Gosset Champagne AOP",
+      "lien": "https://www.qoqa.ch/fr/offers/98679",
+      "attendu": "blanc",
+      "confiance": "basse",
+      "piege": "lot",
+      "raison": "Champagne vendu par lots de 3, 6 ou 12 : pas de marchand suisse sérieux confirmé à la bouteille.",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "101817",
+      "titre": "Castello di Cacchiano Chianti Classico Riserva 2020 jusqu'à 94/100",
+      "lien": "https://www.qoqa.ch/fr/offers/101817",
+      "attendu": "blanc",
+      "confiance": "basse",
+      "piege": "lot",
+      "raison": "Lot de 3 bouteilles, aucune référence suisse.",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "101848",
+      "titre": "Weingut Axel Pauly Rieslings cristallins jusqu'à 93+/100 Parker",
+      "lien": "https://www.qoqa.ch/fr/offers/101848",
+      "attendu": "blanc",
+      "confiance": "basse",
+      "piege": "lot",
+      "raison": "Vins de producteur par lots, aucune référence suisse.",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "101854",
+      "titre": "Cascina del Monastero - 2005 & 2006 Barolo Annunziata en direct sortie de cave du domaine !",
+      "lien": "https://www.qoqa.ch/fr/offers/101854",
+      "attendu": "blanc",
+      "confiance": "basse",
+      "piege": "marchand unique",
+      "raison": "Barolo 2005-2006 en sortie de cave, aucune référence suisse.",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "102104",
+      "titre": "Weingut Obrecht - Graubünden Grands Pinot Noirs : Monolith & Trocla Nera",
+      "lien": "https://www.qoqa.ch/fr/offers/102104",
+      "attendu": "blanc",
+      "confiance": "basse",
+      "piege": "lot",
+      "raison": "Vins du domaine, aucune référence suisse.",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "100508",
+      "titre": "Don Papa Rum Gayuma",
+      "lien": "https://www.qoqa.ch/fr/offers/100508",
+      "attendu": "blanc",
+      "confiance": "basse",
+      "piege": "marchand unique",
+      "raison": "Don Papa Gayuma : aucune référence suisse sérieuse ouverte (jaune possible).",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "102147",
+      "titre": "Bruichladdich Black Art Propheta 19 YO Black Art Propheta 19 YO",
+      "lien": "https://www.qoqa.ch/fr/offers/102147",
+      "attendu": "blanc",
+      "confiance": "basse",
+      "piege": "variante",
+      "raison": "Black Art Propheta 19 ans, édition limitée sans prix suisse.",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "100005",
+      "titre": "Lalee Tapis Pierre Cardin",
+      "lien": "https://www.qoqa.ch/fr/offers/100005",
+      "attendu": "blanc",
+      "confiance": "basse",
+      "piege": "variante",
+      "raison": "Tapis Calais et Chalet introuvables chez un marchand suisse.",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "101567",
+      "titre": "Liliflo Bijoux Swiss Made au look interchangeable en sets",
+      "lien": "https://www.qoqa.ch/fr/offers/101567",
+      "attendu": "blanc",
+      "confiance": "basse",
+      "piege": "marchand unique",
+      "raison": "Bijoux vendus seulement par la marque.",
+      "reference": null,
+      "produits": {}
+    },
+    {
+      "id": "101664",
+      "titre": "Geomag Jeux de constructions magnétiques pour stimuler la créativité",
+      "lien": "https://www.qoqa.ch/fr/offers/101664",
+      "attendu": "blanc",
+      "confiance": "basse",
+      "piege": "variante",
+      "raison": "Geomag Magicube recyclé : prix en EUR et GBP seulement.",
+      "reference": null,
+      "produits": {}
+    }
+  ]
+}
