@@ -1,6 +1,6 @@
 {
-  "score": 71.8,
-  "couleursTrouvees": 16,
+  "score": 73.2,
+  "couleursTrouvees": 17,
   "couleursAttendues": 22,
   "fauxRouges": 0,
   "fauxVerts": 4,
@@ -352,10 +352,10 @@
       "produit": "170412",
       "nom": "Menu d'Antan - bon pour 2 personnes",
       "attendu": "vert",
-      "obtenu": "blanc",
-      "reference": null,
-      "points": 0,
-      "classe": "manque"
+      "obtenu": "vert",
+      "reference": 380,
+      "points": 1,
+      "classe": "juste"
     },
     {
       "offre": "101426",
