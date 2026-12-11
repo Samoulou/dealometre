@@ -95,3 +95,10 @@ maj: 2026-12-11
 **Alternatives écartées :** 🟡 au lieu de ⚪ sur un seul vendeur (essayé : un prix unique non confirmé n'est pas une preuve, et le score reculait) ; ne compter que les vendeurs indépendants de la marque pour la confiance (trop sévère pour Last Tracks III, Manor et Columbia à 240) ; prendre la médiane des prix plutôt que le plus bas (moins prudent).
 **Décidé par :** agent
 **Statut :** active
+
+## D-015 · 11.12.2026 · Expériences : conditions du bon, accord nommé d'après son menu, soins et activités
+**Décision :** l'analyse d'une expérience relève jusqu'à 4 conditions du bon (validité, jours et horaires, exclusions, ce qui n'est pas compris), affichées avec chaque verdict. L'accord mets-vins devient « Accord mets-vins du Menu X », pour que l'IA le retrouve sur la carte. Un bon valable seulement à un créneau étroit (midi, semaine, basse saison) le porte dans son libellé, pour être comparé au prix de ce créneau. Un soin se décompose par soin et par durée, une activité par durée ou nombre de tours. Une analyse qui ne reconnaît aucune prestation est relue une fois, avec un rappel. Sur le site officiel, les autres pages du même site renvoyées par la recherche (réservation, tarifs) sont lues avant les liens découverts.
+**Pourquoi :** Sam veut qu'on vérifie les disponibilités, les exclusions et les conditions (11.12.2026). Au jeu de test, l'accord du Menu d'Antan restait « proche » faute de menu nommé (offre ⚪) ; il est trouvé à 50 CHF et l'offre devient 🟢 (285 contre 380). L'analyse de Six Senses avait rendu « aucune prestation » une fois sur trois en production. Le simulateur Nürburgring (60 min à 49 CHF contre 85 CHF) avait son tarif sur une page de réservation que l'exploration ne lisait pas.
+**Alternatives écartées :** baisser la valeur d'un bon selon ses restrictions par un coefficient (arbitraire, pas une preuve) ; compter un élément non chiffré à zéro comme borne basse (sûr, mais n'a rien changé au jeu de test : gardé pour plus tard).
+**Décidé par :** agent
+**Statut :** active

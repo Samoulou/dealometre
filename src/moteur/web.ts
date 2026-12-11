@@ -124,7 +124,10 @@ export async function explorerSite(depart: string, lecteur: Lecteur, budget = 6,
   } catch {
     // adresse illisible : seule la page de départ
   }
-  for (const u of trouvees) ajouter(u, 8 + Math.max(0, interetLien(u, "")));
+  // Au plus 2 pages utiles (tarifs, réservation), en plus du budget : elles ne prennent pas la place de la carte.
+  const utiles = trouvees.filter((u) => hote(u) === h && u !== depart && interetLien(u, "") > 0).slice(0, 2);
+  for (const u of utiles) ajouter(u, 8);
+  budget += utiles.length;
   while (file.length > 0 && pages.length < budget) {
     file.sort((a, b) => b.score - a.score);
     const prochain = file.shift() as { url: string; score: number };

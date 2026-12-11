@@ -67,6 +67,6 @@ describe("exploration avec les pages trouvées par Google", () => {
     expect(lues[0]).toBe("https://n.ch/fr/lounge");
     expect(lues).toContain("https://n.ch/fr/booking/roche");
     expect(lues).not.toContain("https://autre.ch/booking");
-    expect(lues).toHaveLength(3);
+    expect(lues).toHaveLength(4); // budget 3, plus la page de réservation
   });
 });
