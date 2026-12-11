@@ -38,3 +38,9 @@ maj: 2026-12-11
 **Pourquoi :** garde-fou 6 ; un déploiement Vercel est joignable par quiconque a l'adresse, autant qu'il ne soit pas référencé. Ce n'est pas une protection d'accès : une adresse partagée reste lisible.
 **Décidé par :** agent
 **Statut :** active
+
+## D-006 · 11.12.2026 · Prix du marché en production : Google Shopping via Serper, derrière une interface
+**Décision :** l'application obtient les prix des produits de marque par Google Shopping (Suisse, français) via l'API Serper, avec une clé à elle rangée dans les secrets Vercel. Les produits de producteur et les expériences passent par une recherche web Serper puis la lecture polie de la page du vendeur, le prix étant extrait par l'IA. Le moteur ne connaît qu'une interface « source de prix » : changer de fournisseur ne touche qu'un fichier. Plan B si le jeu de test le demande : DataForSEO (liste des vendeurs avec liens). Treg reste l'outil des agents pour construire le jeu de test, pas celui de l'application.
+**Pourquoi :** testé le 11.12.2026, Google Shopping en Suisse rend les grands marchands suisses avec leur prix en CHF ; Serper est le moins cher fiable (2 crédits par recherche, 2 500 crédits offerts, environ 300 recherches par mois prévues, donc rien à payer pendant des mois, bien sous H-05). Alternatives écartées : toppreise.ch (pas d'API, bloque les centres de données : garde-fou 5), SerpApi (abonnement), Treg en production (compte de Sam). Détail : `docs/etudes/sources-de-prix.md`.
+**Décidé par :** agent
+**Statut :** active

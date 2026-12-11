@@ -15,3 +15,4 @@ maj: 2026-12-11
 | H-03 | Des gens s'abonnent à un verdict quotidien gratuit. | Abonnés au canal et à l'e-mail après 30 jours. | à tester |
 | H-04 | Quelqu'un paie pour ce service. | À définir après H-03 ; une alternative gratuite et manuelle existe (Preispirat). | à tester |
 | H-05 | Le passage quotidien coûte moins de 20 $ par mois de données. | `docs/depenses.md` après 30 jours. | à tester |
+| H-06 | Google Shopping Suisse (via Serper) donne un prix de marchand suisse sérieux pour au moins deux tiers des produits de marque. | Jeu de test, au début d'E2 ; sinon plan B de D-006. | à tester |
