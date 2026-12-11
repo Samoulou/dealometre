@@ -2,6 +2,7 @@
 // Les réponses Serper et OpenRouter sont enregistrées une fois, puis rejouées à l'identique.
 import { createHash } from "node:crypto";
 import type { Fetch } from "./http.ts";
+import { reduireReponseGoogleHotels, type ReponseGoogleHotels } from "./hotels.ts";
 import type { Couleur, OffreVerifiee } from "./types.ts";
 
 /** Une réponse enregistrée, réduite aux champs que le moteur lit. */
@@ -30,9 +31,17 @@ export type Cassette = Record<string, Enregistrement>;
 /** Réponse absente de la cassette, en mode rejeu : l'offre est à réenregistrer. */
 export class ReponseManquante extends Error {}
 
-/** Clé d'un appel : l'adresse et le corps, sans les en-têtes (donc sans la clé d'API). */
+/** Clé d'un appel : l'adresse et le corps, sans les en-têtes ni le paramètre api_key (donc sans la clé d'API). */
 export function cleAppel(url: string, corps: string): string {
-  return createHash("sha256").update(`${url}\n${corps}`).digest("hex").slice(0, 24);
+  return createHash("sha256").update(`${sansCle(url)}\n${corps}`).digest("hex").slice(0, 24);
+}
+
+/** SerpApi met la clé dans l'adresse : on la retire. Les autres adresses restent telles quelles. */
+export function sansCle(url: string): string {
+  if (!/[?&]api_key=/.test(url)) return url;
+  const u = new URL(url);
+  u.searchParams.delete("api_key");
+  return u.toString();
 }
 
 function reduire(url: string, brut: unknown): unknown {
@@ -40,6 +49,7 @@ function reduire(url: string, brut: unknown): unknown {
     const r = brut as { shopping?: { title: string; source: string; price?: string; link?: string }[] };
     return { shopping: (r.shopping ?? []).map(({ title, source, price, link }) => ({ title, source, price, link })) };
   }
+  if (url.includes("serpapi.com")) return reduireReponseGoogleHotels(brut as ReponseGoogleHotels);
   if (url.includes("openrouter.ai")) {
     const r = brut as { choices?: { message?: { content?: string } }[] };
     return { choices: (r.choices ?? []).map((c) => ({ message: { content: c.message?.content ?? "" } })) };
@@ -48,6 +58,10 @@ function reduire(url: string, brut: unknown): unknown {
 }
 
 function resumer(url: string, corps: string): string {
+  if (url.includes("serpapi.com")) {
+    const p = new URL(url).searchParams;
+    return `google hotels : ${p.get("q")} ${p.get("check_in_date")}`;
+  }
   try {
     const c = JSON.parse(corps) as { q?: string; messages?: { content: string }[] };
     if (c.q) return `shopping : ${c.q}`;

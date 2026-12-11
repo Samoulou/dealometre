@@ -25,6 +25,7 @@ jobs:
     timeout-minutes: 60
     env:
       SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+      SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
       MODELE_IA: ${{ vars.MODELE_IA }}
     steps:

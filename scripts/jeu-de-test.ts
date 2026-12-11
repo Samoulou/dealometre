@@ -1,6 +1,6 @@
 // Jeu de test des verdicts (référence, section 6) : `pnpm jeu-de-test`.
 //   (sans option)   rejoue le moteur sur les réponses enregistrées, gratuitement, et écrit le score.
-//   --enregistrer   appelle Serper et OpenRouter pour les seules réponses manquantes (clés requises).
+//   --enregistrer   appelle Serper et OpenRouter (et SerpApi si SERPAPI_API_KEY) pour les seules réponses manquantes.
 //   --verifier      échoue si le score recule par rapport à jeu-de-test/score.json.
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -19,6 +19,7 @@ import {
 } from "../src/moteur/jeu-de-test.ts";
 import { verifierOffre } from "../src/moteur/passage.ts";
 import { sourceSerper } from "../src/moteur/serper.ts";
+import { sourceSerpApiHotels } from "../src/moteur/hotels.ts";
 import type { ContenuOffreQoqa, Couleur, OffreVerifiee } from "../src/moteur/types.ts";
 
 const RACINE = "jeu-de-test";
@@ -38,6 +39,8 @@ if (enregistrer && (!cleSerper || !cleIa)) {
   console.error("--enregistrer demande SERPER_API_KEY et OPENROUTER_API_KEY.");
   process.exit(1);
 }
+// Google Hotels (D-013) : sans clé, seules les réponses déjà enregistrées servent.
+const cleSerpApi = process.env.SERPAPI_API_KEY?.trim() ?? "";
 const modele = process.env.MODELE_IA || MODELE_PAR_DEFAUT;
 const sansPause = async () => {};
 
@@ -67,6 +70,7 @@ for (const c of cas) {
     source: sourceSerper(cleSerper || "rejeu", options),
     juge: jugeOpenRouter(cleIa || "rejeu", modele, options),
     web: rechercheSerper(cleSerper || "rejeu", options),
+    hotels: sourceSerpApiHotels(cleSerpApi || "rejeu", options),
     // Lecture polie en enregistrement (1 s entre deux pages), immédiate en rejeu.
     lecteur: lecteurPoli({ fetch: f, dormir: options.dormir, pause: enregistrer ? 1000 : 0 }),
   };

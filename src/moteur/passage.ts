@@ -1,6 +1,7 @@
 // Le passage : collecte, prix de référence, verdict (plans : docs/plans/mvp.md, docs/plans/verification-approfondie.md).
 import { ErreurAcces } from "./http.ts";
-import { contenance, varianteComparee, type AnalyseExperience, type Composant, type Juge } from "./ia.ts";
+import { datesDeSejour, lireValidite, memeEtablissement, plusJours, type SourceHotels, type TarifHotel } from "./hotels.ts";
+import { contenance, varianteComparee, type AnalyseExperience, type Composant, type ElementPrestation, type Juge } from "./ia.ts";
 import type { Lecteur, Page } from "./lecteur.ts";
 import { estRetenu, statutMarchand } from "./marchands.ts";
 import type { SourcePrix } from "./serper.ts";
@@ -48,6 +49,8 @@ export interface Outils {
   /** Recherche web et lecture des pages (D-011) ; sans elles, Google Shopping seul. */
   web?: RechercheWeb;
   lecteur?: Lecteur;
+  /** Prix d'une nuitée à une date (D-013) ; sans elle, un hôtel se compare au seul site officiel. */
+  hotels?: SourceHotels;
 }
 
 function suspect(preuve: Preuve, prixUnitaireQoqa: number | null): Preuve {
@@ -159,10 +162,107 @@ async function verifierProduit(
   };
 }
 
+/** Dates relevées par séjour, et le minimum pour conclure (référence, section 3 : « 3 ou 4 dates »). */
+const DATES_PAR_SEJOUR = 4;
+const DATES_MINIMUM = 3;
+
+const estNuit = (e: ElementPrestation) => /nuit/i.test(e.unite ?? "") || /\bnuit/i.test(e.libelle);
+const estPetitDejeuner = (e: ElementPrestation) => /petit[- ]?d[ée]j|breakfast/i.test(e.libelle);
+
+/** Ce que Google Hotels a permis de chiffrer pour une variante : la chambre (petit-déjeuner compris s'il l'est) ; null sinon. */
+interface Sejour {
+  composant: ComposantVerifie;
+  /** Éléments de l'offre couverts par ce composant (la nuit, et le petit-déjeuner s'il est compris dans le tarif). */
+  couverts: ElementPrestation[];
+}
+
+/** Nombre d'adultes du bon (« pour 2 personnes ») ; 2 par défaut. */
+function adultes(texte: string): number {
+  const m = texte.match(/pour (\d) (?:personnes|adultes)/i);
+  return m ? Math.min(4, Math.max(1, Number(m[1]))) : 2;
+}
+
+/**
+ * Un séjour à l'hôtel (D-013) : la même chambre, relevée sur Google Hotels à 4 dates de la validité du bon.
+ * Par date, le tarif le plus bas de la même chambre, avec ou sans petit-déjeuner comme dans l'offre.
+ */
+async function prixSejour(
+  offre: ContenuOffreQoqa,
+  produit: ProduitQoqa,
+  nomVariante: string | null,
+  elements: ElementPrestation[],
+  etablissement: string,
+  outils: Outils,
+  maintenant: Date,
+): Promise<{ sejour: Sejour | null; reserve: string | null }> {
+  const nuit = elements.find((e) => e.valeur === null && estNuit(e));
+  if (!nuit || !outils.hotels) return { sejour: null, reserve: null };
+  const validite = lireValidite(produit.content_markdown ?? "") ?? lireValidite(offre.content_markdown);
+  if (!validite) return { sejour: null, reserve: "Validité du bon introuvable dans l'offre : pas de dates à comparer." };
+  const nuits = nuit.quantite;
+  const dates = datesDeSejour(validite, nuits, maintenant, DATES_PAR_SEJOUR);
+  const nombre = adultes(`${nomVariante ?? ""} ${offre.content_markdown}`);
+  const avecPetitDejeuner = elements.some((e) => e.valeur === null && estPetitDejeuner(e));
+
+  const tarifs: TarifHotel[] = [];
+  let lien: string | null = null;
+  for (const d of dates) {
+    const releve = await outils.hotels.tarifs(etablissement, d, plusJours(d, nuits), nombre);
+    if (!releve || !memeEtablissement(releve.nom, etablissement)) continue;
+    lien ??= releve.lien;
+    tarifs.push(...releve.tarifs);
+  }
+  if (tarifs.length === 0) return { sejour: null, reserve: "Google Hotels ne donne pas de tarif par chambre pour cet établissement." };
+
+  // L'IA dit quelles chambres sont la même que celle du bon, une fois pour toutes les dates.
+  const chambres = [...new Set(tarifs.map((t) => t.chambre))];
+  const jugements = await outils.juge.juger(
+    `Chambre d'hôtel « ${nuit.libelle} » à ${etablissement}`,
+    chambres.map((c) => ({ titre: c, marchand: etablissement, prix: Math.min(...tarifs.filter((t) => t.chambre === c).map((t) => t.prix)), lien: null })),
+  );
+  const memes = new Set(jugements.filter((j) => j.correspondance === "meme").map((j) => chambres[j.index]));
+
+  const preuves: Preuve[] = [];
+  for (const d of dates) {
+    const candidats = tarifs.filter((t) => t.arrivee === d && memes.has(t.chambre) && t.petitDejeuner === avecPetitDejeuner);
+    if (candidats.length === 0) continue;
+    const t = candidats.reduce((a, b) => (b.prix < a.prix ? b : a));
+    const jour = new Date(`${d}T00:00:00Z`).toLocaleDateString("fr-CH", { weekday: "short", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+    preuves.push({
+      titre: `${t.chambre}, ${nombre} adultes, arrivée le ${jour}${avecPetitDejeuner ? ", petit-déjeuner compris" : ""}${t.annulable ? "" : ", non remboursable"}`,
+      marchand: t.source,
+      prix: Math.round((t.prix / nuits) * 100) / 100,
+      lien,
+      correspondance: "meme",
+      raison: "Même chambre selon l'IA ; tarif le plus bas du jour sur Google Hotels.",
+      source: "hotel",
+      date: d,
+    });
+  }
+  if (preuves.length < DATES_MINIMUM) {
+    return { sejour: null, reserve: `Prix de la même chambre trouvé pour ${preuves.length} date(s) sur ${dates.length} : pas assez pour conclure.` };
+  }
+  const couverts = elements.filter((e) => e === nuit || (avecPetitDejeuner && e.valeur === null && estPetitDejeuner(e)));
+  return {
+    sejour: {
+      composant: {
+        description: `${nuit.libelle}${avecPetitDejeuner ? `, petit-déjeuner compris pour ${nombre}` : ""}`,
+        quantite: nuits,
+        unite: "nuit",
+        requete: etablissement,
+        preuves,
+        ecartes: 0,
+      },
+      couverts,
+    },
+    reserve: null,
+  };
+}
+
 const RAISON_AUTRE = "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service.";
 
 /** Une expérience : la même prestation sur le site officiel de l'établissement, et les avantages QoQa valorisés (D-011). */
-async function verifierExperience(offre: ContenuOffreQoqa, outils: Outils): Promise<{ produits: ProduitVerifie[]; nonVerifies: number }> {
+async function verifierExperience(offre: ContenuOffreQoqa, outils: Outils, maintenant: Date): Promise<{ produits: ProduitVerifie[]; nonVerifies: number }> {
   const sansMethode = () => ({ produits: offre.products.slice(0, PRODUITS_PAR_OFFRE).map((p) => produitBlanc(p, "experience")), nonVerifies: Math.max(0, offre.products.length - PRODUITS_PAR_OFFRE) });
   if (!outils.web || !outils.lecteur || !outils.juge.analyserExperience || !outils.juge.lirePrix) return sansMethode();
 
@@ -172,7 +272,19 @@ async function verifierExperience(offre: ContenuOffreQoqa, outils: Outils): Prom
     return { produits: offre.products.slice(0, PRODUITS_PAR_OFFRE).map((p) => produitBlanc(p, "experience", blanc(raison))), nonVerifies: Math.max(0, offre.products.length - PRODUITS_PAR_OFFRE) };
   }
 
-  const site = siteOfficiel(await outils.web.chercher(ex.requete ?? ex.etablissement ?? offre.name));
+  // Un hôtel : la chambre d'abord sur Google Hotels, à plusieurs dates (D-013).
+  const sejours = new Map<string, { sejour: Sejour | null; reserve: string | null }>();
+  if (ex.genre === "hotel" && outils.hotels && ex.etablissement) {
+    for (const p of ex.prestations) {
+      const produit = offre.products.find((x) => x.id === p.produit) as ProduitQoqa;
+      const variante = produit.variants.find((v) => v.id === p.variante);
+      sejours.set(p.variante, await prixSejour(offre, produit, variante?.name ?? null, p.elements, ex.etablissement, outils, maintenant));
+    }
+  }
+  const couvert = (variante: string, e: ElementPrestation) => sejours.get(variante)?.sejour?.couverts.includes(e) ?? false;
+  const resteAChercher = sejours.size === 0 || ex.prestations.some((p) => p.elements.some((e) => e.valeur === null && !couvert(p.variante, e)));
+
+  const site = resteAChercher ? siteOfficiel(await outils.web.chercher(ex.requete ?? ex.etablissement ?? offre.name)) : null;
   const pages = site ? await explorerSite(site.lien, outils.lecteur, PAGES_PAR_ETABLISSEMENT) : [];
 
   // Chaque élément à chercher une seule fois, même s'il revient dans plusieurs variantes.
@@ -181,7 +293,7 @@ async function verifierExperience(offre: ContenuOffreQoqa, outils: Outils): Prom
   for (const p of ex.prestations) {
     for (const e of p.elements) {
       const cle = `${e.libelle.toLowerCase()}|${e.unite ?? ""}`;
-      if (e.valeur === null && !indexArticle.has(cle)) {
+      if (e.valeur === null && !couvert(p.variante, e) && !indexArticle.has(cle)) {
         indexArticle.set(cle, articles.length);
         articles.push({ description: e.libelle, unite: e.unite });
       }
@@ -194,7 +306,8 @@ async function verifierExperience(offre: ContenuOffreQoqa, outils: Outils): Prom
     const produit = offre.products.find((x) => x.id === p.produit) as ProduitQoqa;
     const variante = produit.variants.find((v) => v.id === p.variante);
     if (!variante) continue;
-    const composants: ComposantVerifie[] = p.elements.map((e) => {
+    const sejour = sejours.get(p.variante);
+    const composantElement = (e: ElementPrestation): ComposantVerifie => {
       if (e.valeur !== null) {
         const preuve: Preuve = { titre: "Valeur indiquée dans l'offre", marchand: "QoQa", prix: e.valeur, lien: null, correspondance: "meme", raison: "Crédit ou bon en francs compris dans l'offre, compté à sa valeur.", source: "qoqa" };
         return { description: e.libelle, quantite: e.quantite, unite: e.unite, requete: null, preuves: [preuve], ecartes: 0 };
@@ -214,12 +327,18 @@ async function verifierExperience(offre: ContenuOffreQoqa, outils: Outils): Prom
         }))
         .sort((x, y) => x.prix - y.prix);
       return { description: e.libelle, quantite: e.quantite, unite: e.unite, requete: ex.requete, preuves, ecartes: 0 };
-    });
+    };
+    const composants: ComposantVerifie[] = [
+      ...(sejour?.sejour ? [sejour.sejour.composant] : []),
+      ...p.elements.filter((x) => !couvert(p.variante, x)).map(composantElement),
+    ];
     let verdict = verdictComposants("experience", variante.price, composants);
-    if (pages.length === 0) {
+    if (pages.length === 0 && !sejour?.sejour) {
       verdict = blanc(site ? `Le site ${hote(site.lien)} n'a pas pu être lu (fermé aux robots ou illisible).` : "Site officiel de l'établissement introuvable.");
-    } else if (verdict.couleur === "blanc" && ex.genre === "hotel") {
-      verdict = { ...verdict, reserves: [...verdict.reserves, "Le prix d'une nuitée dépend de la date : le site officiel n'affiche pas de tarif fixe lisible."] };
+      if (sejour?.reserve) verdict.reserves.push(sejour.reserve);
+    } else if (verdict.couleur === "blanc" && ex.genre === "hotel" && !sejour?.sejour) {
+      const pourquoi = sejour?.reserve ?? "Le prix d'une nuitée dépend de la date : le site officiel n'affiche pas de tarif fixe lisible.";
+      verdict = { ...verdict, reserves: [...verdict.reserves, pourquoi] };
     }
     produits.push({
       id: `${produit.id}-${variante.id}`,
@@ -250,7 +369,7 @@ export async function verifierOffre(offre: ContenuOffreQoqa, outils: Outils, mai
   let produits: ProduitVerifie[] = [];
   let nonVerifies = Math.max(0, offre.products.length - selection.length);
   if (type === "experience") {
-    ({ produits, nonVerifies } = await verifierExperience(offre, outils));
+    ({ produits, nonVerifies } = await verifierExperience(offre, outils, maintenant));
   } else {
     const cache = new Map<string, Promise<ComposantVerifie>>();
     for (const produit of selection) {

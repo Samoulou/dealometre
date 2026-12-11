@@ -52,8 +52,8 @@ export interface ResultatPrix {
   lien: string | null;
 }
 
-/** D'où vient un prix : Google Shopping, une page lue par l'IA, le site officiel d'un établissement, ou la valeur faciale d'un bon. */
-export type SourcePreuve = "shopping" | "web" | "site" | "qoqa";
+/** D'où vient un prix : Google Shopping, une page lue par l'IA, le site officiel d'un établissement, la valeur faciale d'un bon, ou Google Hotels à une date (D-013). */
+export type SourcePreuve = "shopping" | "web" | "site" | "qoqa" | "hotel";
 
 /** Un résultat avec le jugement porté dessus. */
 export interface Preuve extends ResultatPrix {
@@ -67,6 +67,8 @@ export interface Preuve extends ResultatPrix {
   citation?: string;
   /** Nombre d'unités couvertes par le prix lu (caisse de 6 : 6) ; le prix affiché est déjà ramené à l'unité. */
   unitesPrix?: number;
+  /** Date d'arrivée du tarif d'hôtel relevé (source « hotel »), AAAA-MM-JJ. */
+  date?: string;
 }
 
 /**

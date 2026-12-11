@@ -16,6 +16,8 @@ export interface LigneJournal {
   recherchesPrix: number;
   /** Recherches web et pages lues (D-011) ; absentes avant. */
   recherchesWeb?: number;
+  /** Recherches Google Hotels (D-013) ; absentes avant. */
+  recherchesHotels?: number;
   pagesLues?: number;
   appelsIa: number;
 }

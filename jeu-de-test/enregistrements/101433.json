@@ -16,5 +16,687 @@
     "reponse": {
       "shopping": []
     }
+  },
+  "85d462145301d67ecbc7d433": {
+    "resume": "google hotels : Six Senses Crans-Montana 2027-04-28",
+    "reponse": {
+      "search_information": {
+        "hotels_results_state": "Showing results for property details"
+      },
+      "name": "Six Senses Crans-Montana",
+      "link": "https://www.sixsenses.com/en/hotels-resorts/europe/switzerland/crans-montana/",
+      "featured_prices": [
+        {
+          "source": "Expedia.co.uk",
+          "rooms": [
+            {
+              "name": "Chambre, terrasse",
+              "total_rate": {
+                "extracted_lowest": 548
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 548
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 728
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Chambre Supérieure, terrasse",
+              "total_rate": {
+                "extracted_lowest": 623
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 623
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 827
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Chambre Deluxe, terrasse",
+              "total_rate": {
+                "extracted_lowest": 698
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 698
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 927
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Chambre Premium",
+              "total_rate": {
+                "extracted_lowest": 877
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 877
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Suite Deluxe, terrasse",
+              "total_rate": {
+                "extracted_lowest": 1131
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 1131
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 1505
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Chambre Supérieure, 2 chambres, terrasse",
+              "total_rate": {
+                "extracted_lowest": 1281
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 1281
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 1704
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Suite, terrasse",
+              "total_rate": {
+                "extracted_lowest": 1580
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 1580
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 2103
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Chambre, 3 chambres, terrasse",
+              "total_rate": {
+                "extracted_lowest": 3150
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 3150
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 4196
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "source": "Hotels.com",
+          "rooms": [
+            {
+              "name": "Chambre, terrasse",
+              "total_rate": {
+                "extracted_lowest": 548
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 548
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 728
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Chambre Supérieure, terrasse",
+              "total_rate": {
+                "extracted_lowest": 623
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 623
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 827
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Chambre Deluxe, terrasse",
+              "total_rate": {
+                "extracted_lowest": 698
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 698
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 927
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Chambre Premium",
+              "total_rate": {
+                "extracted_lowest": 877
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 877
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Suite Deluxe, terrasse",
+              "total_rate": {
+                "extracted_lowest": 1131
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 1131
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 1505
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Chambre Supérieure, 2 chambres, terrasse",
+              "total_rate": {
+                "extracted_lowest": 1281
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 1281
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 1704
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Suite, terrasse",
+              "total_rate": {
+                "extracted_lowest": 1580
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 1580
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 2103
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Chambre, 3 chambres, terrasse",
+              "total_rate": {
+                "extracted_lowest": 3150
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 3150
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 4196
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "source": "Vio.com",
+          "rooms": []
+        },
+        {
+          "source": "Booking.com",
+          "rooms": [
+            {
+              "name": "Terrasse",
+              "total_rate": {
+                "extracted_lowest": 550
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 550
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 730
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Chambre Familiale",
+              "total_rate": {
+                "extracted_lowest": 1285
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 1285
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 1710
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Suite 3 Chambres avec Terrasse",
+              "total_rate": {
+                "extracted_lowest": 3160
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 3160
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 4210
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "eeecc62ae10fe73203cdd87a": {
+    "resume": "google hotels : Six Senses Crans-Montana 2027-06-16",
+    "reponse": {
+      "search_information": {
+        "hotels_results_state": "Showing results for property details"
+      },
+      "name": "Six Senses Crans-Montana",
+      "link": "https://www.sixsenses.com/en/hotels-resorts/europe/switzerland/crans-montana/",
+      "featured_prices": [
+        {
+          "source": "HolidayCheck.ch",
+          "rooms": []
+        },
+        {
+          "source": "Vio.com",
+          "rooms": []
+        },
+        {
+          "source": "Booking.com",
+          "rooms": [
+            {
+              "name": "Terrasse",
+              "total_rate": {
+                "extracted_lowest": 707
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 707
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 830
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Chambre Familiale",
+              "total_rate": {
+                "extracted_lowest": 1625
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 1625
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 1910
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Suite 3 Chambres avec Terrasse",
+              "total_rate": {
+                "extracted_lowest": 3835
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 3835
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 4510
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "427f3630e9adfaf3c8e2385e": {
+    "resume": "google hotels : Six Senses Crans-Montana 2027-08-11",
+    "reponse": {
+      "search_information": {
+        "hotels_results_state": "Showing results for property details"
+      },
+      "name": "Six Senses Crans-Montana",
+      "link": "https://www.sixsenses.com/en/hotels-resorts/europe/switzerland/crans-montana/",
+      "featured_prices": [
+        {
+          "source": "Booking.com",
+          "rooms": [
+            {
+              "name": "Terrasse",
+              "total_rate": {
+                "extracted_lowest": 835
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 835
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 980
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Chambre Familiale",
+              "total_rate": {
+                "extracted_lowest": 1880
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 1880
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 2210
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Suite 3 Chambres avec Terrasse",
+              "total_rate": {
+                "extracted_lowest": 4430
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 4430
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 5210
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "source": "Vio.com",
+          "rooms": []
+        },
+        {
+          "source": "dealbase.com",
+          "rooms": []
+        },
+        {
+          "source": "HolidayCheck.ch",
+          "rooms": []
+        }
+      ]
+    }
+  },
+  "db3e4accd0cbaf6b865df594": {
+    "resume": "google hotels : Six Senses Crans-Montana 2027-09-29",
+    "reponse": {
+      "search_information": {
+        "hotels_results_state": "Showing results for property details"
+      },
+      "name": "Six Senses Crans-Montana",
+      "link": "https://www.sixsenses.com/en/hotels-resorts/europe/switzerland/crans-montana/",
+      "featured_prices": [
+        {
+          "source": "Booking.com",
+          "rooms": [
+            {
+              "name": "Terrasse",
+              "total_rate": {
+                "extracted_lowest": 550
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 550
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 730
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Chambre Familiale",
+              "total_rate": {
+                "extracted_lowest": 1285
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 1285
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 1710
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Suite 3 Chambres avec Terrasse",
+              "total_rate": {
+                "extracted_lowest": 3160
+              },
+              "rates": [
+                {
+                  "breakfast_included": true,
+                  "total_rate": {
+                    "extracted_lowest": 3160
+                  }
+                },
+                {
+                  "breakfast_included": true,
+                  "free_cancellation": true,
+                  "total_rate": {
+                    "extracted_lowest": 4210
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "source": "HolidayCheck.ch",
+          "rooms": []
+        }
+      ]
+    }
   }
 }
