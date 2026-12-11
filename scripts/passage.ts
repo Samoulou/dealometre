@@ -6,8 +6,8 @@ import { contenuOffre, offresEnCours } from "../src/moteur/qoqa.ts";
 import { sourceSerper, type SourcePrix } from "../src/moteur/serper.ts";
 import { stockage } from "../src/moteur/stockage.ts";
 
-const cleSerper = process.env.SERPER_API_KEY;
-const cleIa = process.env.OPENROUTER_API_KEY;
+const cleSerper = process.env.SERPER_API_KEY?.trim();
+const cleIa = process.env.OPENROUTER_API_KEY?.trim();
 if (!cleSerper || !cleIa) {
   console.error("Il manque SERPER_API_KEY ou OPENROUTER_API_KEY : passage annulé.");
   process.exit(1);

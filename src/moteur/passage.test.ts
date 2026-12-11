@@ -5,6 +5,7 @@ import robots from "./__fixtures__/qoqa-offre-101799.json";
 import dolder from "./__fixtures__/qoqa-offre-101220.json";
 import serperSony from "./__fixtures__/serper-sony.json";
 import serperRoborock from "./__fixtures__/serper-roborock.json";
+import { ErreurAcces } from "./http";
 import type { Juge } from "./ia";
 import { lancerPassage, prixDuProduit, verifierOffre } from "./passage";
 import { lireReponseSerper, type SourcePrix } from "./serper";
@@ -93,15 +94,30 @@ describe("vérification d'une offre", () => {
     expect(verifiee.produits[0].verdict.couleur).toBe("blanc"); // proche et plus cher : jamais 🔴
   });
 
-  it("une panne de la source de prix rend le produit invérifiable sans arrêter le passage", async () => {
+  it("une panne de la source de prix fait échouer l'offre, pour qu'elle soit reprise", async () => {
     const s: SourcePrix = { chercher: vi.fn().mockRejectedValue(new Error("HTTP 500")) };
-    const verifiee = await verifierOffre(gants as ContenuOffreQoqa, { source: s, juge: juge() }, maintenant);
-    expect(verifiee.produits.every((p) => p.verdict.couleur === "blanc")).toBe(true);
-    expect(verifiee.produits[0].verdict.reserves[0]).toMatch(/HTTP 500/);
+    await expect(verifierOffre(gants as ContenuOffreQoqa, { source: s, juge: juge() }, maintenant)).rejects.toThrow(/HTTP 500/);
   });
 });
 
 describe("passage", () => {
+  const collecteGants = () => ({
+    offresEnCours: vi.fn().mockResolvedValue((offres.offers as OffreQoqa[]).filter((o) => ["101179", "101220"].includes(o.id))),
+    contenuOffre: vi.fn(async (id: string) => (id === "101179" ? gants : dolder) as ContenuOffreQoqa),
+  });
+
+  it("n'enregistre pas une offre dont la recherche de prix a échoué", async () => {
+    const s: SourcePrix = { chercher: vi.fn().mockRejectedValue(new Error("HTTP 500")) };
+    const bilan = await lancerPassage(collecteGants(), { source: s, juge: juge() }, new Set(), maintenant);
+    expect(bilan.nouvelles.map((o) => o.id)).toEqual(["101220"]);
+    expect(bilan.erreurs).toEqual([{ id: "101179", message: "HTTP 500" }]);
+  });
+
+  it("arrête tout le passage si une clé est refusée", async () => {
+    const s: SourcePrix = { chercher: vi.fn().mockRejectedValue(new ErreurAcces("accès refusé")) };
+    await expect(lancerPassage(collecteGants(), { source: s, juge: juge() }, new Set(), maintenant)).rejects.toThrow(ErreurAcces);
+  });
+
   it("vérifie seulement les offres pas encore vues, et note les erreurs sans s'arrêter", async () => {
     const liste = (offres.offers as OffreQoqa[]).filter((o) => ["101179", "101220", "97435"].includes(o.id));
     const contenus: Record<string, unknown> = { "101179": gants, "101220": dolder };
