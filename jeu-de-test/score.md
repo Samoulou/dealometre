@@ -43,7 +43,7 @@
 | Bed Republic Boxspring N°4 | Lit boxspring N°4 | ⚪ | ⚪ |  | ✅ |
 | Bed Republic Boxspring N°4 | Lit boxspring N°4 avec matelas intégré d | ⚪ | ⚪ | 2008.13 | ✅ |
 | Bed Republic Boxspring N°4 | Lit boxspring N°4 avec 2 matelas Twin co | ⚪ | ⚪ | 2091.84 | ✅ |
-| Restaurant de l'Hôtel DuPeyrou – Neuchât | Menu d'Antan - bon pour 2 personnes | 🟢 | 🟢 | 380 | ✅ |
+| Restaurant de l'Hôtel DuPeyrou – Neuchât | Menu d'Antan - bon pour 2 personnes | 🟢 | ⚪ |  | · |
 | Restaurant de l'Hôtel DuPeyrou – Neuchât | Menu Dégustation - bon pour 2 personnes  | 🟢 | 🟢 | 338 | ✅ |
 | Hôtel Six Senses 5 étoiles Supérieur – C | Six Senses Crans-Montana | 🟡 | 🟡 | 808.5 | ✅ |
 | Grand Prix d'Italie 2027 de F1 à Monza 2 | Grand Prix d'Italie 2027 de F1 à Monza | ⚪ | ⚪ |  | ✅ |
@@ -76,7 +76,7 @@
 | Geomag Jeux de constructions magnétiques | Magicube 3Shapes Animals - 9pcs | ⚪ | ⚪ | 19.9 | ✅ |
 | Geomag Jeux de constructions magnétiques | Magicube 3Shapes Starter Set - 6pcs | ⚪ | ⚪ | 30.5 | ✅ |
 | Geomag Jeux de constructions magnétiques | Magicube Blocks Stacking - 6pcs | ⚪ | 🟡 | 15.9 | ❌ |
-| Nürburgring eSports Bar – 5 lieux au cho | Nürburgring eSports Bar  | 🟢 | ⚪ |  | · |
+| Nürburgring eSports Bar – 5 lieux au cho | Nürburgring eSports Bar  | 🟢 | 🟢 | 85 | ✅ |
 | Jean-Louis Dutraive (Domaine de la Grand | Domaine de la Grand'Cour 2024 75cl | ⚪ | ⚪ |  | ✅ |
 | Jean-Louis Dutraive (Domaine de la Grand | Lieu dit Vuril 2024 75cl | ⚪ | ⚪ |  | ✅ |
 | Jean-Louis Dutraive (Domaine de la Grand | Tous Ensemble 2024 75cl | ⚪ | ⚪ |  | ✅ |
