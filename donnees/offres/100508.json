@@ -1,0 +1,96 @@
+{
+  "id": "100508",
+  "titre": "Don Papa Rum Gayuma",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/100508",
+  "prixMin": 59,
+  "prixMax": 165,
+  "debut": "2026-12-10T12:00:00.000+01:00",
+  "fin": "2026-12-12T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "167047",
+      "nom": "Gayuma",
+      "prixQoqa": 59,
+      "prixBarreQoqa": null,
+      "requete": "Don Papa Gayuma rhum",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Acheter Don Papa Baroko - Rhum Suisse",
+          "marchand": "bringts.ch",
+          "prix": 53.2,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même marque Don Papa, mais l'expression Baroko est une autre version que Gayuma."
+        },
+        {
+          "titre": "DON PAPA - Baroko, 70 cl",
+          "marchand": "Manor.ch",
+          "prix": 54.9,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même marque Don Papa en 70 cl, mais l'expression Baroko est une autre version que Gayuma."
+        },
+        {
+          "titre": "Don Papa Rhum + cachaça Eternal Spring In Sugarlandia + GB 40% Vol. 0,7l",
+          "marchand": "trinkgenuss.ch",
+          "prix": 58.1,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma+rhum&prds=localAnnotatedOfferId:1,catalogid:14255337336690466461,gpcid:2918974675847697390,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même marque Don Papa 70 cl, mais l'édition Eternal Spring In Sugarlandia avec étui cadeau est une autre version."
+        },
+        {
+          "titre": "Don Papa Gayuma",
+          "marchand": "Drinks.ch",
+          "prix": 66.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma+rhum&prds=localAnnotatedOfferId:1,catalogid:5932563413592332472,gpcid:840927268370122465,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Le nom correspond exactement (Don Papa Gayuma), mais le volume n'est pas indiqué dans le titre et l'édition annuelle n'est pas précisée."
+        },
+        {
+          "titre": "Rum Don Papa Gayuma, Don Papa, 70 cl, Rum",
+          "marchand": "pepillo.ch",
+          "prix": 74,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même produit Don Papa Gayuma en 70 cl, sans différence signalée."
+        },
+        {
+          "titre": "Rye Cask Don Papa",
+          "marchand": "Manor.ch",
+          "prix": 89,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Don+Papa+Gayuma+rhum&prds=localAnnotatedOfferId:1,catalogid:16050040602992158540,gpcid:13708827759400934579,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même marque Don Papa, mais l'expression Rye Cask est une autre version que Gayuma."
+        }
+      ],
+      "ecartes": 34,
+      "verdict": {
+        "couleur": "jaune",
+        "confiance": "haute",
+        "reference": 66.9,
+        "ecart": 0.11808669656203297,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "jaune",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": []
+  },
+  "releveLe": "2026-12-11T10:59:02.099Z"
+}

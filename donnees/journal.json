@@ -27,5 +27,22 @@
     ],
     "recherchesPrix": 57,
     "appelsIa": 74
+  },
+  {
+    "le": "2026-12-11T10:59:02.099Z",
+    "enCours": 34,
+    "nouvelles": 32,
+    "erreurs": [
+      {
+        "id": "97435",
+        "message": "https://google.serper.dev/shopping : HTTP 504"
+      },
+      {
+        "id": "102104",
+        "message": "https://google.serper.dev/shopping : HTTP 500"
+      }
+    ],
+    "recherchesPrix": 65,
+    "appelsIa": 84
   }
 ]

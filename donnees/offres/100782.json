@@ -1,0 +1,184 @@
+{
+  "id": "100782",
+  "titre": "Bed Republic Boxspring N°4",
+  "univers": "Maison",
+  "lien": "https://www.qoqa.ch/fr/offers/100782",
+  "prixMin": 999,
+  "prixMax": 1499,
+  "debut": "2026-12-09T12:00:00.000+01:00",
+  "fin": "2026-12-11T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "167975",
+      "nom": "Lit boxspring N°4",
+      "prixQoqa": 999,
+      "prixBarreQoqa": null,
+      "requete": "Bed Republic Boxspring N°4 lit",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Lit Boxspring N°4 200 cm",
+          "marchand": "Bed Republic",
+          "prix": 1504.75,
+          "lien": "https://www.google.com/search?ibp=oshop&q=N%C2%B04+Republic+Bed+Boxspring+lit&prds=localAnnotatedOfferId:1,catalogid:9558290254464412829,gpcid:6988575009606104865,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même modèle N°4 sans matelas indiqué, mais largeur non confirmée (140 cm attendu)."
+        },
+        {
+          "titre": "lit BOXSPRING N°3 Avec tête de lit coffre intégré",
+          "marchand": "Bed Republic",
+          "prix": 1580.28,
+          "lien": "https://www.google.com/search?ibp=oshop&q=N%C2%B04+Republic+Bed+Boxspring+lit&prds=localAnnotatedOfferId:1,catalogid:10446831208132120860,gpcid:1167854324040973381,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même marque et gamme avec le N°3, mais modèle différent du N°4."
+        },
+        {
+          "titre": "Lit Boxspring N°4 200 cm",
+          "marchand": "Bed Republic",
+          "prix": 1588.39,
+          "lien": "https://www.google.com/search?ibp=oshop&q=N%C2%B04+Republic+Bed+Boxspring+lit&prds=localAnnotatedOfferId:1,catalogid:9558290254464412829,gpcid:6988575009606104865,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même modèle N°4 sans matelas indiqué, mais largeur non confirmée (140 cm attendu)."
+        },
+        {
+          "titre": "Lit Boxspring N°4 200 cm",
+          "marchand": "Bed Republic",
+          "prix": 1672.03,
+          "lien": "https://www.google.com/search?ibp=oshop&q=N%C2%B04+Republic+Bed+Boxspring+lit&prds=localAnnotatedOfferId:1,catalogid:9558290254464412829,gpcid:6988575009606104865,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même modèle N°4 sans matelas indiqué, mais seule la longueur 200 cm est mentionnée : la largeur n'est pas confirmée comme 140 cm."
+        },
+        {
+          "titre": "Lit Boxspring N°4 Matelas intégré double confort 19 cm",
+          "marchand": "Bed Republic",
+          "prix": 1672.03,
+          "lien": "https://www.google.com/search?ibp=oshop&q=N%C2%B04+Republic+Bed+Boxspring+lit&prds=localAnnotatedOfferId:1,catalogid:10510454418381119404,gpcid:9895359820265056727,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même gamme N°4, mais avec matelas intégré 19 cm : autre version."
+        },
+        {
+          "titre": "Lit Boxspring N°4 Matelas intégré double confort 19 cm",
+          "marchand": "Bed Republic",
+          "prix": 2006.61,
+          "lien": "https://www.google.com/search?ibp=oshop&q=N%C2%B04+Republic+Bed+Boxspring+lit&prds=localAnnotatedOfferId:1,catalogid:10510454418381119404,gpcid:9895359820265056727,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même gamme N°4, mais avec matelas intégré double confort 19 cm, donc une autre version que le sommier seul."
+        },
+        {
+          "titre": "Lit Boxspring N°4 avec 2 matelas TWIN connectables intégrés double confort 19 cm",
+          "marchand": "Bed Republic",
+          "prix": 2090.25,
+          "lien": "https://www.google.com/search?ibp=oshop&q=N%C2%B04+Republic+Bed+Boxspring+lit&prds=localAnnotatedOfferId:1,catalogid:10101921196903625417,gpcid:240083846028450758,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même gamme N°4, mais avec deux matelas TWIN intégrés : autre version et autre lot."
+        },
+        {
+          "titre": "lit BOXSPRING N°3 Avec tête de lit coffre intégré",
+          "marchand": "Bed Republic",
+          "prix": 2257.54,
+          "lien": "https://www.google.com/search?ibp=oshop&q=N%C2%B04+Republic+Bed+Boxspring+lit&prds=localAnnotatedOfferId:1,catalogid:10446831208132120860,gpcid:1167854324040973381,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même marque et gamme avec le N°3, mais modèle différent du N°4."
+        }
+      ],
+      "ecartes": 32,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        ]
+      }
+    },
+    {
+      "id": "167976",
+      "nom": "Lit boxspring N°4 avec matelas intégré double confort 19cm",
+      "prixQoqa": 1199,
+      "prixBarreQoqa": null,
+      "requete": "Bed Republic Boxspring N°4 matelas intégré",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Lit Boxspring N°4 Matelas intégré double confort 19 cm",
+          "marchand": "Bed Republic",
+          "prix": 1672.39,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04+matelas+int%C3%A9gr%C3%A9&prds=localAnnotatedOfferId:1,catalogid:10510454418381119404,gpcid:9895359820265056727,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "meme",
+          "raison": "Même modèle N°4 avec matelas intégré double confort 19 cm ; la dimension 140x200 n'est pas indiquée dans le titre."
+        },
+        {
+          "titre": "Lit Boxspring N°4 Matelas intégré double confort 19 cm",
+          "marchand": "Bed Republic",
+          "prix": 2007.05,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04+matelas+int%C3%A9gr%C3%A9&prds=localAnnotatedOfferId:1,catalogid:10510454418381119404,gpcid:9895359820265056727,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "meme",
+          "raison": "Même modèle N°4 avec matelas intégré double confort 19 cm ; la dimension 140x200 n'est pas indiquée dans le titre."
+        },
+        {
+          "titre": "Lit Boxspring N°4 avec 2 matelas TWIN connectables intégrés double confort 19 cm",
+          "marchand": "Bed Republic",
+          "prix": 2090.7,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04+matelas+int%C3%A9gr%C3%A9&prds=localAnnotatedOfferId:1,catalogid:10101921196903625417,gpcid:240083846028450758,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même modèle N°4 et même matelas double confort 19 cm, mais en version avec deux matelas TWIN connectables, donc une configuration différente."
+        }
+      ],
+      "ecartes": 7,
+      "verdict": {
+        "couleur": "jaune",
+        "confiance": "moyenne",
+        "reference": 1672.39,
+        "ecart": 0.2830619652114639,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit.",
+          "Seul le prix public de la boutique de la marque a été trouvé : souvent plus haut que le marché."
+        ]
+      }
+    },
+    {
+      "id": "167977",
+      "nom": "Lit boxspring N°4 avec 2 matelas Twin connectables double confort 19cm",
+      "prixQoqa": 1299,
+      "prixBarreQoqa": null,
+      "requete": "Bed Republic Boxspring N°4 2 matelas Twin",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 1,
+  "verdict": {
+    "couleur": "jaune",
+    "confiance": "moyenne",
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "2 produit(s) de l'offre invérifiable(s)."
+    ]
+  },
+  "releveLe": "2026-12-11T10:59:02.099Z"
+}

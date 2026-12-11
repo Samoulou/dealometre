@@ -1,0 +1,211 @@
+{
+  "id": "101978",
+  "titre": "Withings Pèse-personnes, tensiomètres, capteur de sommeil et thermomètre 4-en-1 connectés",
+  "univers": "Bien-être",
+  "lien": "https://www.qoqa.ch/fr/offers/101978",
+  "prixMin": 89.9,
+  "prixMax": 249,
+  "debut": "2026-12-09T20:00:00.000+01:00",
+  "fin": "2026-12-11T20:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "172856",
+      "nom": "Balance connectée Body Scan",
+      "prixQoqa": 249,
+      "prixBarreQoqa": 310,
+      "requete": "Withings Body Scan balance connectée",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Withings Body Smart",
+          "marchand": "Manor.ch",
+          "prix": 128.35,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Withings+Body+Scan+balance+connect%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:3875383853079793166,gpcid:146007178844848861,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Withings Body Smart : même marque et gamme Body, mais modèle différent."
+        },
+        {
+          "titre": "Withings BodyFit",
+          "marchand": "LDLC Suisse",
+          "prix": 200.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Withings+Body+Scan+balance+connect%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:7693112061058747426,gpcid:11348381115280000978,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Withings BodyFit : même marque, autre modèle de la gamme Body."
+        },
+        {
+          "titre": "Withings BodyFit",
+          "marchand": "Withings",
+          "prix": 232.13,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Withings+Body+Scan+balance+connect%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:7693112061058747426,gpcid:11348381115280000978,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Withings BodyFit : même marque, autre modèle de la gamme Body."
+        },
+        {
+          "titre": "WITHINGS Body Scan",
+          "marchand": "LDLC Suisse",
+          "prix": 321.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Withings+Body+Scan+balance+connect%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:4072399094107039569,gpcid:196217978758344582,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "WITHINGS Body Scan, même modèle."
+        },
+        {
+          "titre": "WITHINGS Body Scan",
+          "marchand": "Interdiscount",
+          "prix": 339.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Withings+Body+Scan+balance+connect%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:4072399094107039569,gpcid:196217978758344582,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Withings Body Scan, même modèle, chez un marchand connu."
+        },
+        {
+          "titre": "Withings BodyScan 2 Pèse-personne",
+          "marchand": "LDLC Suisse",
+          "prix": 407.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Withings+Body+Scan+balance+connect%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:7127417048273418697,gpcid:10265989922932465754,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Withings BodyScan 2 : même gamme, mais génération différente du Body Scan."
+        },
+        {
+          "titre": "Withings BodyScan 2 Pèse-personne",
+          "marchand": "Withings",
+          "prix": 464.31,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Withings+Body+Scan+balance+connect%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:7127417048273418697,gpcid:10265989922932465754,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Withings BodyScan 2 : même gamme, mais génération différente du Body Scan."
+        }
+      ],
+      "ecartes": 29,
+      "verdict": {
+        "couleur": "jaune",
+        "confiance": "haute",
+        "reference": 321.95,
+        "ecart": 0.22658797949992232,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Une version proche est vendue 128.35 CHF chez Manor.ch."
+        ]
+      }
+    },
+    {
+      "id": "172857",
+      "nom": "Balance connectée Body Comp",
+      "prixQoqa": 129,
+      "prixBarreQoqa": 172,
+      "requete": "Withings Body Comp balance connectée",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "WITHINGS Body",
+          "marchand": "Brack",
+          "prix": 52.4,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Withings+Body+Comp+balance+connect%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:17630328867650060729,gpcid:17905245363935021942,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Withings Body est un modèle d'entrée de gamme différent du Body Comp, de la même marque et gamme."
+        },
+        {
+          "titre": "Withings Body Comp",
+          "marchand": "LDLC Suisse",
+          "prix": 160.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Withings+Body+Comp+balance+connect%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:13627291993817519254,gpcid:505046972592989764,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Withings Body Comp, même modèle, le prix et le vendeur ne changent pas l'identification du produit."
+        },
+        {
+          "titre": "WITHINGS Body Scan",
+          "marchand": "LDLC Suisse",
+          "prix": 321.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Withings+Body+Comp+balance+connect%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:18222563832663075761,gpcid:196217978758344582,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Withings Body Scan est un autre modèle de la même gamme de balances de composition corporelle."
+        },
+        {
+          "titre": "Withings BodyScan 2 Pèse-personne",
+          "marchand": "LDLC Suisse",
+          "prix": 407.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Withings+Body+Comp+balance+connect%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:7127417048273418697,gpcid:10265989922932465754,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même marque et même gamme de pèse-personnes connectés, mais le BodyScan 2 est un modèle différent du Body Comp."
+        }
+      ],
+      "ecartes": 34,
+      "verdict": {
+        "couleur": "jaune",
+        "confiance": "moyenne",
+        "reference": 160.95,
+        "ecart": 0.19850885368126742,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit.",
+          "Une version proche est vendue 52.40 CHF chez Brack."
+        ]
+      }
+    },
+    {
+      "id": "172335",
+      "nom": "BPM Connect",
+      "prixQoqa": 89.9,
+      "prixBarreQoqa": 110,
+      "requete": "Withings BPM Connect tensiomètre",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Withings BPM Connect Tensiomètre",
+          "marchand": "Interdiscount",
+          "prix": 109.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Withings+BPM+Connect+tensiom%C3%A8tre&prds=localAnnotatedOfferId:1,catalogid:4549051649945109360,gpcid:9180461802945869650,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même produit, Withings BPM Connect tensiomètre connecté, chez Interdiscount."
+        },
+        {
+          "titre": "Withings BPM Connect Tensiomètre",
+          "marchand": "galaxus.ch",
+          "prix": 110,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Withings+BPM+Connect+tensiom%C3%A8tre&prds=localAnnotatedOfferId:1,catalogid:4549051649945109360,gpcid:9180461802945869650,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même produit, Withings BPM Connect tensiomètre, chez Galaxus."
+        },
+        {
+          "titre": "Withings BPM Core",
+          "marchand": "dq-solutions.ch",
+          "prix": 239,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Withings+BPM+Connect+tensiom%C3%A8tre&prds=localAnnotatedOfferId:1,catalogid:7725779573584964861,gpcid:1586977656656260832,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même marque et gamme de tensiomètres, mais il s'agit du modèle BPM Core, distinct du BPM Connect."
+        }
+      ],
+      "ecartes": 16,
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 109.95,
+        "ecart": 0.18235561618917687,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 4,
+  "verdict": {
+    "couleur": "jaune",
+    "confiance": "moyenne",
+    "reference": null,
+    "ecart": null,
+    "reserves": []
+  },
+  "releveLe": "2026-12-11T10:59:02.099Z"
+}

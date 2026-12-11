@@ -1,0 +1,109 @@
+{
+  "id": "98679",
+  "titre": "Gosset Champagne AOP",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/98679",
+  "prixMin": 95,
+  "prixMax": 569,
+  "debut": "2026-12-10T12:00:00.000+01:00",
+  "fin": "2026-12-12T20:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "160981",
+      "nom": "Grande Réserve Champagne AOC 75cl",
+      "prixQoqa": 119,
+      "prixBarreQoqa": null,
+      "requete": "Gosset Grande Réserve Brut Champagne",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "160982",
+      "nom": "Grand Rosé Champagne AOC 75cl",
+      "prixQoqa": 149,
+      "prixBarreQoqa": null,
+      "requete": "Gosset Grand Rosé Champagne",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "160984",
+      "nom": "Dégustation",
+      "prixQoqa": 95,
+      "prixBarreQoqa": null,
+      "requete": "Gosset Grande Réserve Brut et Grand Rosé Champagne",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Champagne Gosset Grand Rosé Brut",
+          "marchand": "ullrich.ch",
+          "prix": 49,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Brut+et+Grand+Ros%C3%A9+Champagne&prds=localAnnotatedOfferId:1,catalogid:570139474544308983,gpcid:9004445321358576827,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même Grand Rosé Brut de Gosset, mais vendu à l'unité alors que le lot en contient deux et ne comprend pas la Grande Réserve."
+        },
+        {
+          "titre": "Champagne Gosset Grand Blanc de Blancs Brut",
+          "marchand": "flaschenpost.ch",
+          "prix": 59.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Brut+et+Grand+Ros%C3%A9+Champagne&prds=localAnnotatedOfferId:1,catalogid:1470117241470171188,gpcid:3079674358032615512,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même maison Gosset, mais cuvée Grand Blanc de Blancs différente de la Grande Réserve, vendue à l'unité."
+        },
+        {
+          "titre": "Gosset Grand Blanc de Blancs Brut",
+          "marchand": "flaschenpost.ch",
+          "prix": 59.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Brut+et+Grand+Ros%C3%A9+Champagne&prds=localAnnotatedOfferId:1,catalogid:10772269285244177080,gpcid:11808382869261879297,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même maison Gosset, mais cuvée Grand Blanc de Blancs différente de la Grande Réserve, vendue à l'unité."
+        }
+      ],
+      "ecartes": 37,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-11T10:59:02.099Z"
+}
