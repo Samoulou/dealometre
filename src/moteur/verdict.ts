@@ -100,7 +100,8 @@ export function verdictComposants(type: TypeOffre, prixQoqa: number | null, part
     const deuxieme = (p: PartAPrixer) => {
       const m = memes(p);
       if (m.every((x) => x.source === "site" || x.source === "qoqa")) return prixUnitaire(p);
-      const premier = societe(m.find((x) => x.prix === prixUnitaire(p))!.marchand);
+      const moinsCher = m.reduce((a, b) => (b.prix < a.prix ? b : a));
+      const premier = societe(moinsCher.marchand);
       const autres = m.filter((x) => societe(x.marchand) !== premier).map((x) => x.prix);
       return autres.length > 0 ? Math.min(...autres) : Infinity;
     };

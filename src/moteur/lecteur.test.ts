@@ -34,6 +34,10 @@ describe("robots.txt", () => {
     expect(permis(r, "/admin/public")).toBe(true);
   });
 
+  it("un groupe « User-agent: » vide ne vise pas Dealomètre", () => {
+    expect(permis(reglesRobots("User-agent:\nDisallow: /\n\nUser-agent: *\nAllow: /"), "/carte")).toBe(true);
+  });
+
   it("applique le groupe de Dealomètre s'il existe", () => {
     expect(permis(reglesRobots("User-agent: *\nAllow: /\n\nUser-agent: Dealometre\nDisallow: /"), "/carte")).toBe(false);
   });
@@ -70,6 +74,18 @@ describe("lecture polie", () => {
     expect(await refuse.lire("https://a.ch/carte")).toBeNull();
     const absent = lecteurPoli({ fetch: (async (url: string) => (url.endsWith("/robots.txt") ? reponse("", 404) : reponse("<p>ok</p>"))) as never, dormir: async () => {} });
     expect((await absent.lire("https://b.ch/carte"))?.texte).toBe("ok");
+  });
+
+  it("ne garde pas une page redirigée vers un site dont robots.txt l'interdit", async () => {
+    const fetch = vi.fn(async (url: string) => {
+      if (url === "https://autre.ch/robots.txt") return reponse("User-agent: *\nDisallow: /");
+      if (url.endsWith("/robots.txt")) return reponse("", 404);
+      const r = reponse("<p>Menu 140 CHF</p>");
+      Object.defineProperty(r, "url", { value: "https://autre.ch/carte" });
+      return r;
+    });
+    const l = lecteurPoli({ fetch: fetch as never, dormir: async () => {} });
+    expect(await l.lire("https://resto.ch/carte")).toBeNull();
   });
 
   it("lit un PDF par le lecteur de PDF, et rend null sur une erreur", async () => {

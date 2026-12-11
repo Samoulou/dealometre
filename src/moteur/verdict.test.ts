@@ -182,6 +182,8 @@ describe("verdict d'un lot, d'un carton ou d'un bon (D-011)", () => {
   it("jamais rouge si un seul vendeur est moins cher : le deuxième doit confirmer", () => {
     expect(verdictProduit("marque", 100, [preuve("ullrich.ch", 99), preuve("Brack", 130)]).couleur).toBe("blanc");
     expect(verdictProduit("marque", 100, [preuve("ullrich.ch", 99), preuve("Brack", 101)]).couleur).toBe("rouge");
+    // Digitec et Galaxus sont une seule société : Galaxus ne confirme pas Digitec.
+    expect(verdictProduit("marque", 100, [preuve("digitec.ch", 99), preuve("galaxus.ch", 100), preuve("Brack", 130)]).couleur).toBe("blanc");
   });
 
   it("restaurant : le même menu au prix du site officiel, cité, donne une confiance haute", () => {
