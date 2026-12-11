@@ -107,7 +107,7 @@ async function prixComposant(c: Composant, prixUnitaireQoqa: number | null, marq
       if (deja.has(`${marchand}|${prix}`)) continue;
       deja.add(`${marchand}|${prix}`);
       const raison = lu.unites > 1 ? `${lu.prix} CHF les ${lu.unites}. ${lu.raison}` : lu.raison;
-      preuves.push(suspect({ titre: lu.titre || c.description, marchand, prix, lien: page.url, correspondance: lu.correspondance, raison, source: "web", citation: lu.citation }, prixUnitaireQoqa));
+      preuves.push(suspect({ titre: lu.titre || c.description, marchand, prix, lien: page.url, correspondance: lu.correspondance, raison, source: "web", citation: lu.citation, unitesPrix: lu.unites }, prixUnitaireQoqa));
     }
     ecartes += Math.max(0, urls.length - lus.length);
   }
@@ -135,7 +135,13 @@ async function verifierProduit(
     const cle = `${c.requete.toLowerCase()}|${c.description.toLowerCase()}`;
     if (!cache.has(cle)) cache.set(cle, prixComposant(c, prixUnitaire, marque, outils));
     const trouve = await (cache.get(cle) as Promise<ComposantVerifie>);
-    composants.push({ ...trouve, quantite: c.quantite, unite: c.unite });
+    // Un prix par caisse plus grande que ce que vend QoQa (6 bouteilles contre 3) n'est pas le même achat.
+    const preuves = trouve.preuves.map((x) =>
+      (x.unitesPrix ?? 1) > c.quantite && x.correspondance === "meme"
+        ? { ...x, correspondance: "proche" as const, raison: `Prix par lot de ${x.unitesPrix}, plus grand que celui de QoQa. ${x.raison}` }
+        : x,
+    );
+    composants.push({ ...trouve, preuves, quantite: c.quantite, unite: c.unite });
   }
   const simple = composants.length === 1 && composants[0].quantite === 1;
   return {

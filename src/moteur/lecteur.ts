@@ -105,7 +105,7 @@ export function reglesRobots(robots: string): Regle[] {
     );
     courant.regles.push({ autorise: cle === "allow", motif, longueur: valeur.length });
   }
-  const nous = groupes.find((g) => g.agents.some((a) => a !== "*" && "dealometre".includes(a)));
+  const nous = groupes.find((g) => g.agents.some((a) => a !== "*" && a !== "" && "dealometre".includes(a)));
   return (nous ?? groupes.find((g) => g.agents.includes("*")))?.regles ?? [];
 }
 
@@ -199,7 +199,17 @@ export function lecteurPoli(options: OptionsLecteur = {}): Lecteur & { pagesLues
       if (permis(await reglesDe(url.origin), url.pathname + url.search)) {
         const r = await telecharger(url.href);
         lues++;
-        if (r?.ok) {
+        // Redirigé vers un autre site : son robots.txt compte aussi.
+        let ailleursInterdit = false;
+        if (r?.url) {
+          try {
+            const fin = new URL(r.url);
+            if (fin.origin !== url.origin) ailleursInterdit = !permis(await reglesDe(fin.origin), fin.pathname + fin.search);
+          } catch {
+            ailleursInterdit = true;
+          }
+        }
+        if (r?.ok && !ailleursInterdit) {
           const type = r.headers.get("content-type") ?? "";
           const taille = Number(r.headers.get("content-length") ?? "0");
           if (taille <= TAILLE_MAX) {

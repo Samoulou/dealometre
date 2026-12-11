@@ -65,6 +65,8 @@ export interface Preuve extends ResultatPrix {
   source?: SourcePreuve;
   /** Extrait exact de la page qui porte le prix (sources « web » et « site »). */
   citation?: string;
+  /** Nombre d'unités couvertes par le prix lu (caisse de 6 : 6) ; le prix affiché est déjà ramené à l'unité. */
+  unitesPrix?: number;
 }
 
 /**

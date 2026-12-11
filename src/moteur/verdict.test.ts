@@ -179,6 +179,11 @@ describe("verdict d'un lot, d'un carton ou d'un bon (D-011)", () => {
     expect(v.reserves.join(" ")).toMatch(/84\.00 CHF/);
   });
 
+  it("jamais rouge si un seul vendeur est moins cher : le deuxième doit confirmer", () => {
+    expect(verdictProduit("marque", 100, [preuve("ullrich.ch", 99), preuve("Brack", 130)]).couleur).toBe("blanc");
+    expect(verdictProduit("marque", 100, [preuve("ullrich.ch", 99), preuve("Brack", 101)]).couleur).toBe("rouge");
+  });
+
   it("restaurant : le même menu au prix du site officiel, cité, donne une confiance haute", () => {
     const site = { source: "site" as const, citation: "Cent quarante francs" };
     const v = verdictComposants("experience", 189, [{ description: "Menu d'Antan", quantite: 2, preuves: [p("dupeyrou.ch", 140, site)] }]);

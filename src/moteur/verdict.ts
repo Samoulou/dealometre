@@ -96,6 +96,22 @@ export function verdictComposants(type: TypeOffre, prixQoqa: number | null, part
 
   if (couleur === "rouge") {
     // Garde-fou 2 : un 🔴 exige une confiance haute et un produit vendu tel quel.
+    // Et un deuxième vendeur doit le confirmer : un seul prix bas peut être une erreur de format ou de page.
+    const deuxieme = (p: PartAPrixer) => {
+      const m = memes(p);
+      if (m.every((x) => x.source === "site" || x.source === "qoqa")) return prixUnitaire(p);
+      const premier = societe(m.find((x) => x.prix === prixUnitaire(p))!.marchand);
+      const autres = m.filter((x) => societe(x.marchand) !== premier).map((x) => x.prix);
+      return autres.length > 0 ? Math.min(...autres) : Infinity;
+    };
+    const confirmation = parts.reduce((s, p) => s + p.quantite * deuxieme(p), 0);
+    if (confiance === "haute" && (confirmation - prixQoqa) / confirmation >= SEUIL_ROUGE) {
+      return blanc(
+        `Trouvé à ${formatChf(reference)} chez un seul vendeur ; les autres sont plus chers que QoQa : à confirmer avant de conclure.`,
+        reference,
+        ecart,
+      );
+    }
     if (confiance !== "haute") {
       return blanc(
         multi

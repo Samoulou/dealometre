@@ -215,6 +215,17 @@ describe("vins, lots et cartons (D-011)", () => {
     expect(preuves.filter((x) => x.correspondance === "meme").map((x) => x.prix)).toEqual([38, 40]);
   });
 
+  it("un prix par caisse de 6 ne sert pas de référence pour un carton de 3", async () => {
+    const j = jugeVin();
+    j.lirePrix = vi.fn(async (articles, pages: Page[]): Promise<PrixLu[]> =>
+      pages.map((p, page) => ({ article: 0, page, titre: "", prix: 6 * Number(/(\d+) CHF/.exec(p.texte)?.[1]), unites: 6, correspondance: "meme" as const, raison: "", citation: p.texte })),
+    );
+    const v = await verifierOffre(offre, { source: source({}), juge: j, web, lecteur }, maintenant);
+    const p3 = v.produits.find((x) => x.id === trocla.id)!;
+    expect(p3.composants![0].preuves.every((x) => x.correspondance === "proche")).toBe(true);
+    expect(p3.verdict.couleur).toBe("blanc");
+  });
+
   it("sans recherche web, Google Shopping seul : invérifiable plutôt qu'un prix faux", async () => {
     const v = await verifierOffre(offre, { source: source({}), juge: jugeVin() }, maintenant);
     expect(v.produits.every((p) => p.verdict.couleur === "blanc")).toBe(true);
