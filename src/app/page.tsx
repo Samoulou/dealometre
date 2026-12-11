@@ -17,7 +17,8 @@ export default function Accueil() {
           </p>
           <ul className="offres">
             {offres.map((o) => {
-              const principal = o.produits.find((p) => p.verdict.reference !== null);
+              // Le prix affiché vient d'un produit qui a la même couleur que l'offre, pour ne pas se contredire.
+              const principal = o.produits.find((p) => p.verdict.couleur === o.verdict.couleur && p.verdict.reference !== null);
               return (
                 <li key={o.id} className={`carte ${o.verdict.couleur}`}>
                   <p className="verdict">
