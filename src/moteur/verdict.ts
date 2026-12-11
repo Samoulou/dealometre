@@ -66,6 +66,12 @@ export function verdictProduit(type: TypeOffre, prixQoqa: number | null, preuves
     }
   }
 
+  // Le seul prix public de la marque ne suffit pas pour dire « vraie affaire ».
+  if (couleur === "vert" && memes.every((p) => p.officiel)) {
+    couleur = "jaune";
+    reserves.push("Seul le prix public de la boutique de la marque a été trouvé : souvent plus haut que le marché.");
+  }
+
   // Une version proche vendue moins cher que la référence retire la « vraie affaire ».
   const procheMoinsCher = proches.filter((p) => p.prix < reference).sort((a, b) => a.prix - b.prix)[0];
   if (couleur === "vert" && procheMoinsCher) {
