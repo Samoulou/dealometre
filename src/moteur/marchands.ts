@@ -2,7 +2,7 @@
 // Règle : on garde seulement les marchands suisses reconnus ; occasions, petites annonces
 // et marchands étrangers sont écartés. Dans le doute, on écarte (garde-fou 2).
 
-const OCCASIONS = ["stockx", "vestiaire", "ricardo", "tutti", "anibis", "ebay", "facebook", "marketplace", "vinted", "willhaben", "kleinanzeigen"];
+const OCCASIONS = ["stockx", "vestiaire", "ricardo", "tutti", "anibis", "ebay", "facebook", "marketplace", "vinted", "willhaben", "kleinanzeigen", "resell", "resale", "reseller", "occasion", "occasions", "second hand", "secondhand", "seconde main", "gebraucht", "brocki"];
 
 const ETRANGERS = ["farfetch", "amazon", "onbuy", "made-in-china", "aliexpress", "temu", "reichelt", "cdiscount", "fnac", "idealo", "wish", "alibaba", "yoho", "big apple buddy"];
 

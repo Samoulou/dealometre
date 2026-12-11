@@ -63,3 +63,9 @@ maj: 2026-12-11
 **Pourquoi :** sur 31 offres, deux 🟢 reposaient sur une version plus chère alors qu'une version proche était vendue presque au prix de QoQa (masque POC Zonula : 🟢 à 42 % au lieu d'environ 6 %), et des 🟡 « confiance basse » comparaient des produits différents (montre Edox). Garde-fou 2. Remplace la phrase « comparaison au plus proche, confiance basse » de la référence produit, section 4.
 **Décidé par :** agent
 **Statut :** active
+
+## D-010 · 11.12.2026 · « Même produit » : titre abrégé accepté, autre matière écartée, revendeurs exclus
+**Décision :** l'IA compte comme « même produit » un titre de marchand moins précis qui nomme le même modèle (matière ou couleur non indiquée). Une autre matière annoncée, un autre type de produit (pantoufle au lieu de sabot) ou une édition spéciale devient « autre » : ces produits ne retirent plus le 🟢. « Proche » est réservé à une version qu'un acheteur prendrait à la place (génération voisine, autre verre, autre contenance). Les revendeurs et la seconde main (« resell », « occasion », « seconde main »…) sont écartés comme les petites annonces. Les verdicts en cours sont recalculés.
+**Pourquoi :** Sam a relevé que les Birkenstock Boston à 129 CHF étaient 🟡 au lieu de 🟢. La seule référence venait d'un revendeur (Resell-lausanne.ch), Manor (165 CHF) et la boutique Birkenstock étaient classés « proche » faute de matière dans le titre, et une pantoufle Boston LEOI à 69.90 CHF retirait le 🟢. Complète D-009.
+**Décidé par :** agent
+**Statut :** active
