@@ -1,0 +1,92 @@
+{
+  "id": "97435",
+  "titre": "Quiksilver / Roxy Chemises en velours côtelé",
+  "univers": "Mode",
+  "lien": "https://www.qoqa.ch/fr/offers/97435",
+  "prixMin": 49.9,
+  "prixMax": 49.9,
+  "debut": "2026-12-10T20:00:00.000+01:00",
+  "fin": "2026-12-12T20:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "157404",
+      "nom": "Chemise Smoke Trail Cord – Homme",
+      "prixQoqa": 49.9,
+      "prixBarreQoqa": 69,
+      "requete": "Quiksilver Smoke Trail Cord chemise",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Quiksilver Smoke Trail Cord Chemise Homme",
+          "marchand": "Snowleader.ch",
+          "prix": 54.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Smoke+Trail+chemise+Quiksilver+Cord&prds=localAnnotatedOfferId:1,catalogid:2028814995727934680,gpcid:5173941040991017759,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Quiksilver Smoke Trail Cord en chemise homme ; le titre ne précise pas la matière ni la coupe, mais le modèle est identique."
+        },
+        {
+          "titre": "Quiksilver Smoke Trail Cord Chemise Homme",
+          "marchand": "Sarenza.com Suisse",
+          "prix": 72,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Smoke+Trail+chemise+Quiksilver+Cord&prds=localAnnotatedOfferId:1,catalogid:2028814995727934680,gpcid:5173941040991017759,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Quiksilver Smoke Trail Cord en chemise homme, avec un titre abrégé mais identique au produit."
+        }
+      ],
+      "ecartes": 5,
+      "verdict": {
+        "couleur": "jaune",
+        "confiance": "haute",
+        "reference": 54.9,
+        "ecart": 0.09107468123861567,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
+        ]
+      }
+    },
+    {
+      "id": "157405",
+      "nom": "Chemise Let It Go Cord – Femme",
+      "prixQoqa": 49.9,
+      "prixBarreQoqa": 75,
+      "requete": "Roxy Let It Go Cord chemise",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Femme Roxy Let It Go Cord Chemise",
+          "marchand": "de.Zalando.ch",
+          "prix": 75,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Roxy+Let+It+Go+Cord+chemise&prds=localAnnotatedOfferId:1,catalogid:15192700996936067347,gpcid:13286287365392108519,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Roxy Let It Go Cord, en chemise femme ; le titre ne précise pas la matière velours côtelé, mais le nom Cord identifie le même modèle."
+        }
+      ],
+      "ecartes": 2,
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "moyenne",
+        "reference": 75,
+        "ecart": 0.33466666666666667,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "jaune",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Les produits de l'offre n'ont pas tous le même verdict."
+    ]
+  },
+  "releveLe": "2026-12-11T11:22:18.139Z"
+}

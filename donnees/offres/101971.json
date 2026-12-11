@@ -1,0 +1,78 @@
+{
+  "id": "101971",
+  "titre": "Yūgen Lab Vaisselle ou boîtes à thé fabriquées au Japon",
+  "univers": "Cuisine",
+  "lien": "https://www.qoqa.ch/fr/offers/101971",
+  "prixMin": 17.9,
+  "prixMax": 74.9,
+  "debut": "2026-12-11T12:00:00.000+01:00",
+  "fin": "2026-12-13T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "172652",
+      "nom": "Set de 2 bols à ramen",
+      "prixQoqa": 36.9,
+      "prixBarreQoqa": 47,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "172655",
+      "nom": "Set de 3 bols moyens",
+      "prixQoqa": 68.9,
+      "prixBarreQoqa": 82,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "172656",
+      "nom": "Set de 4 petits bols",
+      "prixQoqa": 39.9,
+      "prixBarreQoqa": 51.5,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 7,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-11T11:22:18.139Z"
+}

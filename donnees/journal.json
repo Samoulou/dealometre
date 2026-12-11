@@ -44,5 +44,18 @@
     ],
     "recherchesPrix": 65,
     "appelsIa": 84
+  },
+  {
+    "le": "2026-12-11T11:22:18.139Z",
+    "enCours": 33,
+    "nouvelles": 32,
+    "erreurs": [
+      {
+        "id": "101664",
+        "message": "terminated"
+      }
+    ],
+    "recherchesPrix": 62,
+    "appelsIa": 80
   }
 ]

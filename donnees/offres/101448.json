@@ -1,0 +1,130 @@
+{
+  "id": "101448",
+  "titre": "Livlig Brasero & accessoires pour le feu",
+  "univers": "Brico, Jardin & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/101448",
+  "prixMin": 54.9,
+  "prixMax": 199,
+  "debut": "2026-12-10T12:00:00.000+01:00",
+  "fin": "2026-12-12T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "170014",
+      "nom": "Brasero avec couvercle",
+      "prixQoqa": 199,
+      "prixBarreQoqa": 280,
+      "requete": "Livlig brasero avec couvercle",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Livlig Brasero avec couvercle",
+          "marchand": "bloomling.ch",
+          "prix": 248,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Livlig+brasero+avec+couvercle&prds=localAnnotatedOfferId:1,catalogid:13015763464345567284,gpcid:11890756376331079204,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même marque LIVLIG et même modèle de brasero avec couvercle ; le titre ne précise pas la matière ni la couleur, mais nomme le même produit."
+        }
+      ],
+      "ecartes": 34,
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "moyenne",
+        "reference": 248,
+        "ecart": 0.1975806451612903,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "170011",
+      "nom": "Panier à bûches",
+      "prixQoqa": 69.9,
+      "prixBarreQoqa": 95.9,
+      "requete": "Livlig panier à bûches",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Livlig Panier à bois de Cheminée",
+          "marchand": "bloomling.ch",
+          "prix": 69,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+%C3%A0+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:10468305858782577197,gpcid:4408864435909566329,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même marque Livlig et même type de produit, mais le titre ne donne ni le modèle, ni la contenance, ni le matériau, donc l'identité exacte reste incertaine."
+        },
+        {
+          "titre": "Livlig Panier à bois de Cheminée",
+          "marchand": "Livlig",
+          "prix": 90,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Livlig+panier+%C3%A0+b%C3%BBches&prds=localAnnotatedOfferId:1,catalogid:10468305858782577197,gpcid:4408864435909566329,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même marque Livlig et même type de produit, mais le titre ne précise pas le modèle, la contenance ni le matériau ; probablement le même panier, sans confirmation."
+        }
+      ],
+      "ecartes": 38,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        ]
+      }
+    },
+    {
+      "id": "170012",
+      "nom": "Set d'accessoires pour cheminée",
+      "prixQoqa": 99.9,
+      "prixBarreQoqa": 151.9,
+      "requete": "Livlig set d'accessoires pour cheminée",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Livlig Accessoires de Cheminée",
+          "marchand": "bloomling.ch",
+          "prix": 129,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Livlig+set+d'accessoires+pour+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:14056295824749801363,gpcid:268543693457295360,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même marque LIVLIG et même type de produit (accessoires de cheminée) ; le titre est simplement moins précis."
+        },
+        {
+          "titre": "Livlig Accessoires de Cheminée",
+          "marchand": "Livlig",
+          "prix": 146,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Livlig+set+d'accessoires+pour+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:14056295824749801363,gpcid:268543693457295360,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "meme",
+          "raison": "Même marque LIVLIG et même type d'produit (accessoires de cheminée) ; le titre est simplement moins précis."
+        }
+      ],
+      "ecartes": 38,
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 129,
+        "ecart": 0.22558139534883717,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 1,
+  "verdict": {
+    "couleur": "vert",
+    "confiance": "moyenne",
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "1 produit(s) de l'offre invérifiable(s)."
+    ]
+  },
+  "releveLe": "2026-12-11T11:22:18.139Z"
+}

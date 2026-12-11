@@ -1,0 +1,81 @@
+{
+  "id": "101539",
+  "titre": "Blanc des Vosges Linge de lit en satin",
+  "univers": "Maison",
+  "lien": "https://www.qoqa.ch/fr/offers/101539",
+  "prixMin": 33.9,
+  "prixMax": 199,
+  "debut": "2026-12-11T12:00:00.000+01:00",
+  "fin": "2026-12-13T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "170545",
+      "nom": "Housse de couette Jardins de Babylone Indigo",
+      "prixQoqa": 129,
+      "prixBarreQoqa": null,
+      "requete": "Blanc des Vosges Jardins de Babylone housse de couette",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 1,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "170546",
+      "nom": "Taie d'oreiller Jardins de Babylone Indigo",
+      "prixQoqa": 39.9,
+      "prixBarreQoqa": null,
+      "requete": "Blanc des Vosges Jardins de Babylone taie d'oreiller",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 7,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "170547",
+      "nom": "Housse de couette Elixir Indigo",
+      "prixQoqa": 129,
+      "prixBarreQoqa": null,
+      "requete": "Blanc des Vosges Elixir housse de couette",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 15,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 13,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-11T11:22:18.139Z"
+}

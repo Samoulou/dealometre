@@ -1,0 +1,81 @@
+{
+  "id": "102104",
+  "titre": "Weingut Obrecht - Graubünden Grands Pinot Noirs : Monolith & Trocla Nera",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/102104",
+  "prixMin": 92,
+  "prixMax": 720,
+  "debut": "2026-12-10T12:00:00.000+01:00",
+  "fin": "2026-12-12T12:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "172481",
+      "nom": "Trocla Nera 2024 75cl",
+      "prixQoqa": 96,
+      "prixBarreQoqa": null,
+      "requete": "Obrecht Trocla Nera 2024",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "172482",
+      "nom": "Monolith 2024 75cl",
+      "prixQoqa": 120,
+      "prixBarreQoqa": null,
+      "requete": "Obrecht Monolith 2024",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "172484",
+      "nom": " Monolith 2024 150cl",
+      "prixQoqa": 120,
+      "prixBarreQoqa": null,
+      "requete": "Obrecht Monolith 2024 magnum",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 1,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-11T11:22:18.139Z"
+}

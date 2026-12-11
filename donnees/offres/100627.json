@@ -1,0 +1,42 @@
+{
+  "id": "100627",
+  "titre": "Funky Fluid Bières sans alcool au houblon et aux fruits 0.5%",
+  "univers": "Bière, NoLo & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/100627",
+  "prixMin": 29.9,
+  "prixMax": 95,
+  "debut": "2026-12-11T12:00:00.000+01:00",
+  "fin": "2026-12-13T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "167387",
+      "nom": "Pack Découverte",
+      "prixQoqa": 29.9,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-11T11:22:18.139Z"
+}

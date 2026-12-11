@@ -1,0 +1,81 @@
+{
+  "id": "101924",
+  "titre": "Diaïwaïe Kits à semer fleurs des champs ou trèfles, en boîte illustrée avec message",
+  "univers": "Brico, Jardin & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/101924",
+  "prixMin": 39.8,
+  "prixMax": 39.8,
+  "debut": "2026-12-11T12:00:00.000+01:00",
+  "fin": "2026-12-13T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "172026",
+      "nom": "Fleurs à semer",
+      "prixQoqa": 19.9,
+      "prixBarreQoqa": null,
+      "requete": "Diaïwaïe kit à semer fleurs des champs",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "172025",
+      "nom": "Trèfles à semer",
+      "prixQoqa": 19.9,
+      "prixBarreQoqa": null,
+      "requete": "Diaïwaïe kit à semer trèfles",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 4,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "172046",
+      "nom": "Graines à semer - DE",
+      "prixQoqa": 19.9,
+      "prixBarreQoqa": null,
+      "requete": "Diaïwaïe graines à semer fleurs des champs",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-11T11:22:18.139Z"
+}

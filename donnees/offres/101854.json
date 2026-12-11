@@ -1,0 +1,80 @@
+{
+  "id": "101854",
+  "titre": "Cascina del Monastero - 2005 & 2006 Barolo Annunziata en direct sortie de cave du domaine !",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/101854",
+  "prixMin": 49,
+  "prixMax": 489,
+  "debut": "2026-12-11T12:00:00.000+01:00",
+  "fin": "2026-12-13T12:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "171769",
+      "nom": "Barolo Annunziata 2006 75cl",
+      "prixQoqa": 49,
+      "prixBarreQoqa": null,
+      "requete": "Cascina del Monastero Barolo Annunziata 2006",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "171770",
+      "nom": "Barolo Annunziata 2005 75cl",
+      "prixQoqa": 49,
+      "prixBarreQoqa": null,
+      "requete": "Cascina del Monastero Barolo Annunziata 2005",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "171771",
+      "nom": "Dégustation 75cl",
+      "prixQoqa": 85,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-11T11:22:18.139Z"
+}

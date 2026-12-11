@@ -1,0 +1,81 @@
+{
+  "id": "101563",
+  "titre": "Théobroma Coffrets cadeaux de Noël",
+  "univers": "Bien-être",
+  "lien": "https://www.qoqa.ch/fr/offers/101563",
+  "prixMin": 33.9,
+  "prixMax": 124,
+  "debut": "2026-12-09T20:00:00.000+01:00",
+  "fin": "2026-12-11T20:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "170531",
+      "nom": "Coffret de soins Théobroma Lucky Star n°1",
+      "prixQoqa": 94,
+      "prixBarreQoqa": 112,
+      "requete": "Théobroma Lucky Star n°1 coffret soins",
+      "bonus": "Étoile en chocolat noir 70 % à déguster à part",
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "170533",
+      "nom": "Coffret de soins Théobroma Lucky Star n°2",
+      "prixQoqa": 79,
+      "prixBarreQoqa": 99,
+      "requete": "Théobroma Lucky Star n°2 coffret soins",
+      "bonus": "Étoile en chocolat noir 70 % à déguster à part",
+      "preuves": [],
+      "ecartes": 10,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "170524",
+      "nom": "Coffret de soins Théobroma Rituel Complet Jour & Nuit + Lait corps 150ml Offert",
+      "prixQoqa": 124,
+      "prixBarreQoqa": 145,
+      "requete": "Théobroma Rituel Complet Jour & Nuit coffret",
+      "bonus": "Lait corps 150 ml",
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 7,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-11T11:22:18.139Z"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "99324",
+  "titre": "Creano Coffret de thés ou infusions, avec ou sans théière",
+  "univers": "Cuisine",
+  "lien": "https://www.qoqa.ch/fr/offers/99324",
+  "prixMin": 32.9,
+  "prixMax": 39.9,
+  "debut": "2026-12-11T12:00:00.000+01:00",
+  "fin": "2026-12-13T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "169181",
+      "nom": "Coffret théière & thés ",
+      "prixQoqa": 34.9,
+      "prixBarreQoqa": 37.1,
+      "requete": "Creano fleurs de thé coffret 6",
+      "bonus": "théière en verre 500 ml",
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "169184",
+      "nom": "Creano BIO- Coffret Sélection",
+      "prixQoqa": 39.9,
+      "prixBarreQoqa": 49.9,
+      "requete": "Creano coffret thés bio 72 sachets",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "169176",
+      "nom": "Coffret 12 thés ",
+      "prixQoqa": 32.9,
+      "prixBarreQoqa": 38.9,
+      "requete": "Creano fleurs de thé coffret 12",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 1,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-11T11:22:18.139Z"
+}

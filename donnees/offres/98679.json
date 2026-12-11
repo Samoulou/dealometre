@@ -1,0 +1,100 @@
+{
+  "id": "98679",
+  "titre": "Gosset Champagne AOP",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/98679",
+  "prixMin": 95,
+  "prixMax": 569,
+  "debut": "2026-12-10T12:00:00.000+01:00",
+  "fin": "2026-12-12T20:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "160981",
+      "nom": "Grande Réserve Champagne AOC 75cl",
+      "prixQoqa": 119,
+      "prixBarreQoqa": null,
+      "requete": "Gosset Grande Réserve Brut",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Champagne Gosset Grande Réserve Brut",
+          "marchand": "neunweine.ch",
+          "prix": 115,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve+Brut&prds=localAnnotatedOfferId:1,catalogid:16178623667921253321,gpcid:1115704775068839288,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même cuvée Gosset Grande Réserve Brut, même bouteille de 75 cl, à un prix normal pour ce champagne."
+        }
+      ],
+      "ecartes": 39,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 115,
+        "ecart": -0.034782608695652174,
+        "reserves": [
+          "Trouvé à 115.00 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
+        ]
+      }
+    },
+    {
+      "id": "160982",
+      "nom": "Grand Rosé Champagne AOC 75cl",
+      "prixQoqa": 149,
+      "prixBarreQoqa": null,
+      "requete": "Gosset Grand Rosé",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Champagne Gosset Grand Rosé Brut",
+          "marchand": "ullrich.ch",
+          "prix": 49,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:570139474544308983,gpcid:9004445321358576827,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Prix très inférieur à celui de QoQa : à vérifier. Même marque Gosset, même cuvée Grand Rosé en Champagne Brut ; le titre ne précise pas AOP ni la contenance."
+        }
+      ],
+      "ecartes": 39,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        ]
+      }
+    },
+    {
+      "id": "160984",
+      "nom": "Dégustation",
+      "prixQoqa": 95,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 115,
+    "ecart": -0.034782608695652174,
+    "reserves": [
+      "Trouvé à 115.00 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
+    ]
+  },
+  "releveLe": "2026-12-11T11:22:18.139Z"
+}

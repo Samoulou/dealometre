@@ -1,0 +1,81 @@
+{
+  "id": "102138",
+  "titre": "French Bloom Bulle 🫧 Bio 🧑‍🌾 Réveillon🍾Fomule1🏁",
+  "univers": "Bière, NoLo & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/102138",
+  "prixMin": 64,
+  "prixMax": 349,
+  "debut": "2026-12-11T12:00:00.000+01:00",
+  "fin": "2026-12-14T12:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "172859",
+      "nom": "Le Blanc",
+      "prixQoqa": 89,
+      "prixBarreQoqa": 102,
+      "requete": "French Bloom Le Blanc",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "172860",
+      "nom": "Le Rosé",
+      "prixQoqa": 94,
+      "prixBarreQoqa": 111,
+      "requete": "French Bloom Le Rosé",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "172861",
+      "nom": "Mix Duo",
+      "prixQoqa": 64,
+      "prixBarreQoqa": 71,
+      "requete": "French Bloom Le Blanc Le Rosé",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-11T11:22:18.139Z"
+}
