@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from "vitest";
 import offres from "./__fixtures__/qoqa-offres.json";
 import gants from "./__fixtures__/qoqa-offre-101179.json";
 import { contenuOffre, offresEnCours } from "./qoqa";
-import { lireJson } from "./http";
+import { ErreurAcces, lireJson } from "./http";
 
 const sansPause = () => Promise.resolve();
 
@@ -45,6 +45,10 @@ describe("collecte des offres QoQa (E1)", () => {
   it("abandonne après deux 429", async () => {
     const f = vi.fn().mockResolvedValue(reponse({}, 429, { "Retry-After": "1" }));
     await expect(lireJson("https://x.test", { fetch: f, dormir: sansPause })).rejects.toThrow();
+  });
+
+  it("distingue une clé refusée (401, 403)", async () => {
+    await expect(lireJson("https://x.test", { fetch: vi.fn().mockResolvedValue(reponse({}, 403)), dormir: sansPause })).rejects.toThrow(ErreurAcces);
   });
 
   it("signale une erreur HTTP", async () => {

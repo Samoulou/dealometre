@@ -1,4 +1,5 @@
 // Le passage : collecte, prix de référence, verdict (plan : docs/plans/mvp.md).
+import { ErreurAcces } from "./http.ts";
 import type { Juge } from "./ia.ts";
 import { estRetenu } from "./marchands.ts";
 import type { SourcePrix } from "./serper.ts";
@@ -19,10 +20,9 @@ export function prixDuProduit(produit: ProduitQoqa): { prix: number | null; barr
   return { prix, barre: barres.length > 0 ? Math.min(...barres) : null };
 }
 
-function produitBlanc(produit: ProduitQoqa, type: TypeOffre, raison?: string): ProduitVerifie {
+function produitBlanc(produit: ProduitQoqa, type: TypeOffre): ProduitVerifie {
   const { prix, barre } = prixDuProduit(produit);
   const verdict = verdictProduit(type, prix, []);
-  if (raison) verdict.reserves = [raison];
   return { id: produit.id, nom: produit.name ?? "Produit", prixQoqa: prix, prixBarreQoqa: barre, requete: null, preuves: [], ecartes: 0, verdict };
 }
 
@@ -47,7 +47,7 @@ export async function verifierOffre(offre: ContenuOffreQoqa, outils: Outils, mai
       produits.push(produitBlanc(produit, type === "marque" || type === "producteur" ? "non_comparable" : type));
       continue;
     }
-    try {
+    {
       const { prix, barre } = prixDuProduit(produit);
       const resultats = await outils.source.chercher(a.requete);
       const retenus = resultats.filter((r) => estRetenu(r.marchand)).slice(0, RESULTATS_JUGES);
@@ -74,8 +74,6 @@ export async function verifierOffre(offre: ContenuOffreQoqa, outils: Outils, mai
         ecartes: resultats.length - preuves.length,
         verdict: verdictProduit(type, prix, preuves),
       });
-    } catch (erreur) {
-      produits.push(produitBlanc(produit, "non_comparable", `Recherche de prix impossible pendant le passage : ${(erreur as Error).message}`));
     }
   }
 
@@ -107,7 +105,11 @@ export interface BilanPassage {
   erreurs: { id: string; message: string }[];
 }
 
-/** Vérifie les offres en cours qui ne l'ont pas encore été. */
+/**
+ * Vérifie les offres en cours qui ne l'ont pas encore été.
+ * Une offre en erreur n'est pas enregistrée : elle sera reprise au passage suivant.
+ * Une clé refusée arrête tout le passage.
+ */
 export async function lancerPassage(collecte: Collecte, outils: Outils, dejaVerifiees: Set<string>, maintenant: Date): Promise<BilanPassage> {
   const offres = await collecte.offresEnCours();
   const bilan: BilanPassage = { enCours: offres.map((o) => o.id), nouvelles: [], erreurs: [] };
@@ -117,6 +119,7 @@ export async function lancerPassage(collecte: Collecte, outils: Outils, dejaVeri
       const contenu = await collecte.contenuOffre(offre.id);
       bilan.nouvelles.push(await verifierOffre(contenu, outils, maintenant));
     } catch (erreur) {
+      if (erreur instanceof ErreurAcces) throw erreur;
       bilan.erreurs.push({ id: offre.id, message: (erreur as Error).message });
     }
   }
