@@ -11,14 +11,19 @@
       "attendu": "vert",
       "confiance": "moyenne",
       "piege": "variante",
-      "raison": "Boston cuir velours à 119-129 CHF contre 180-185 CHF à la boutique Birkenstock Suisse et 191 CHF chez Galaxus : 30 % ou plus.",
+      "raison": "Boston cuir velours à 119-129 CHF contre 180-185 CHF à la boutique Birkenstock Suisse et 191 CHF chez Galaxus : 30 % ou plus. Largeur normale : Otto's 139.95 CHF (cité) et Bergzeit 154.95 CHF : −8 %, donc 🟡.",
       "reference": {
         "marchand": "Birkenstock (boutique Suisse)",
         "prix": 185,
         "lien": "https://www.birkenstock.com/ch/schuhe/clogs",
         "produit": "Boston Veloursleder"
       },
-      "produits": {}
+      "produits": {
+        "165289": {
+          "attendu": "jaune",
+          "note": "129 contre 139.95 chez Otto's (« CHF 139.95 Prix de la concurrence: CHF 164.95 ») et 154.95 chez Bergzeit, −8 % ; prix cités par le moteur le 11.12.2026, page lue et phrase exacte (thread « Fiabiliser le moteur par catégorie »)"
+        }
+      }
     },
     {
       "id": "101613",
@@ -286,17 +291,26 @@
       "id": "101426",
       "titre": "Restaurant de l'Hôtel DuPeyrou – Neuchâtel Repas d'exception dans un palais",
       "lien": "https://www.qoqa.ch/fr/offers/101426",
-      "attendu": "blanc",
+      "attendu": "vert",
       "confiance": "moyenne",
       "piege": "date",
-      "raison": "Bon de restaurant. Les prix publics de la carte donnent −20 à −32 %, mais les conditions du bon ne sont pas lues : à évaluer quand la méthode des expériences sera en service (thread vins, lots et restaurants).",
+      "raison": "Carte du site officiel : Menu d'Antan 140 CHF (« Cent quarante francs ») et accord des vins 50 CHF par personne ; Menu dégustation 169 CHF (« 169 CHF 6 plats et fromages »). Bon de 189 CHF pour 2 (−32 %) et 269 CHF pour 2 (−20 %). Conditions : soir et samedi midi, du mardi au samedi, événements spéciaux exclus ; elles couvrent les heures d'ouverture normales du restaurant gastronomique.",
       "reference": {
-        "marchand": "Hôtel DuPeyrou (carte)",
-        "prix": 338,
-        "lien": "https://dupeyrou.ch/en/le-restaurant/la-carte/",
-        "produit": "Menu Dégustation pour 2"
+        "marchand": "dupeyrou.ch (carte)",
+        "prix": 140,
+        "lien": "https://dupeyrou.ch/le-restaurant/la-carte/",
+        "produit": "Menu d'Antan"
       },
-      "produits": {}
+      "produits": {
+        "170412": {
+          "attendu": "vert",
+          "note": "avec accord : 285 contre 2 × 140 + 2 × 50 = 380 ; sans accord : 189 contre 280"
+        },
+        "170413": {
+          "attendu": "vert",
+          "note": "269 contre 2 × 169 = 338, −20 %"
+        }
+      }
     },
     {
       "id": "101433",
@@ -409,18 +423,27 @@
       "attendu": "blanc",
       "confiance": "basse",
       "piege": "lot",
-      "raison": "Vins du domaine, aucune référence suisse.",
+      "raison": "Trocla Nera : 32 à 39 CHF la bouteille (Selection Widmer, von Salis, Berthaudin, Ullrich), le carton de 3 à 96 CHF ne fait pas mieux : ⚪ tant qu'un seul vendeur est au plus bas. Monolith 2024 : 62 CHF chez Valentin et von Salis, 63 chez Ullrich ; magnum 125 chez von Salis, 150.80 chez Ullrich : QoQa 3 à 4 % moins cher, 🟡.",
       "reference": null,
-      "produits": {}
+      "produits": {
+        "172482": {
+          "attendu": "jaune",
+          "note": "2 × 62 = 124 contre 120, −3 % ; prix cités par le moteur le 11.12.2026, page lue et phrase exacte (thread « Fiabiliser le moteur par catégorie »)"
+        },
+        "172484": {
+          "attendu": "jaune",
+          "note": "125 (von Salis) et 150.80 (Ullrich) contre 120, −4 % ; prix cités par le moteur le 11.12.2026, page lue et phrase exacte (thread « Fiabiliser le moteur par catégorie »)"
+        }
+      }
     },
     {
       "id": "100508",
       "titre": "Don Papa Rum Gayuma",
       "lien": "https://www.qoqa.ch/fr/offers/100508",
-      "attendu": "blanc",
-      "confiance": "basse",
+      "attendu": "jaune",
+      "confiance": "moyenne",
       "piege": "marchand unique",
-      "raison": "Don Papa Gayuma : aucune référence suisse sérieuse ouverte (jaune possible).",
+      "raison": "Don Papa Gayuma 70 cl : Drinks.ch 66.90 CHF (« CHF 66.90 Incl. TVA plus Frais de livraison »), pepillo.ch 74, Ullrich 74.90 : QoQa à 59 CHF, −12 %.",
       "reference": null,
       "produits": {}
     },
@@ -428,10 +451,10 @@
       "id": "102147",
       "titre": "Bruichladdich Black Art Propheta 19 YO Black Art Propheta 19 YO",
       "lien": "https://www.qoqa.ch/fr/offers/102147",
-      "attendu": "blanc",
-      "confiance": "basse",
+      "attendu": "jaune",
+      "confiance": "moyenne",
       "piege": "variante",
-      "raison": "Black Art Propheta 19 ans, édition limitée sans prix suisse.",
+      "raison": "Black Art Propheta 19 ans : House of Single Malts 210 CHF, bringts.ch 253.75 CHF (pages citées) : QoQa à 184 CHF, −12 %.",
       "reference": null,
       "produits": {}
     },
