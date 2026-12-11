@@ -69,3 +69,9 @@ maj: 2026-12-11
 **Pourquoi :** Sam a relevé que les Birkenstock Boston à 129 CHF étaient 🟡 au lieu de 🟢. La seule référence venait d'un revendeur (Resell-lausanne.ch), Manor (165 CHF) et la boutique Birkenstock étaient classés « proche » faute de matière dans le titre, et une pantoufle Boston LEOI à 69.90 CHF retirait le 🟢. Complète D-009.
 **Décidé par :** agent
 **Statut :** active
+
+## D-012 · 11.12.2026 · Jeu de test : 30 offres réelles, réponses enregistrées, un score par produit
+**Décision :** le jeu de test (référence, section 6) vit dans `jeu-de-test/` : le contenu de 30 offres QoQa relevées le 11.12.2026 (23 en cours, 7 terminées), le verdict attendu par offre et par produit, et les réponses Serper et OpenRouter enregistrées une par appel (clé = adresse + corps, sans la clé d'API). `pnpm jeu-de-test` rejoue le moteur gratuitement et écrit `score.md`. Le score se calcule par produit : juste +1, ⚪ au lieu d'une couleur 0, mauvaise couleur −1, 🟢 à tort −2, 🔴 à tort −3. Second chiffre : les couleurs attendues trouvées. Le workflow « Jeu de test » tourne à chaque push d'une branche qui touche le moteur : il enregistre les seuls appels nouveaux (une consigne ou une requête changée), pousse les réponses et le score sur la branche, et échoue si le score recule. Les verdicts attendus sont proposés par `chasseur-bons-plans` et validés par Sam.
+**Pourquoi :** mesurer avant d'optimiser. Le jugement de l'IA varie d'un appel à l'autre (deux largeurs Boston, deux verdicts) : sans réponses figées, on ne sait pas si un changement aide. Le rejeu coûte zéro ; l'enregistrement d'un changement coûte quelques centimes. Pénalités inégales : garde-fou 2. Alternatives écartées : noter l'offre entière (la règle d'agrégation brouille le résultat), enregistrer au niveau du juge plutôt que du HTTP (un changement de consigne ne se verrait pas), offres inventées (le moteur doit réussir sur du réel).
+**Décidé par :** agent
+**Statut :** active

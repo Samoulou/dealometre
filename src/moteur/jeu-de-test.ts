@@ -8,7 +8,15 @@ import type { Couleur, OffreVerifiee } from "./types.ts";
 export interface Enregistrement {
   /** Pour un humain : la requête Google Shopping, ou le type d'appel à l'IA. */
   resume: string;
-  reponse: unknown;
+  /** Réponse JSON réduite ; ou bien `texte` pour une page lue (HTML). */
+  reponse?: unknown;
+  texte?: string;
+  typeContenu?: string;
+}
+
+function rejouer(e: Enregistrement): Response {
+  if (e.texte !== undefined) return new Response(e.texte, { status: 200, headers: { "Content-Type": e.typeContenu ?? "text/html" } });
+  return new Response(JSON.stringify(e.reponse), { status: 200, headers: { "Content-Type": "application/json" } });
 }
 
 export type Cassette = Record<string, Enregistrement>;
@@ -56,12 +64,20 @@ export function fetchEnregistre(cassette: Cassette, mode: "rejeu" | "enregistrer
     const cle = cleAppel(url, corps);
     utilises.add(cle);
     const connu = cassette[cle];
-    if (connu) return new Response(JSON.stringify(connu.reponse), { status: 200, headers: { "Content-Type": "application/json" } });
+    if (connu) return rejouer(connu);
     if (mode === "rejeu") throw new ReponseManquante(`réponse non enregistrée (${resumer(url, corps)})`);
     const reponse = await vrai(entree, init);
     if (!reponse.ok) return reponse;
-    cassette[cle] = { resume: resumer(url, corps), reponse: reduire(url, await reponse.json()) };
-    return new Response(JSON.stringify(cassette[cle].reponse), { status: 200, headers: { "Content-Type": "application/json" } });
+    const typeContenu = reponse.headers.get("Content-Type") ?? "";
+    const texte = await reponse.text();
+    let json: unknown;
+    try {
+      json = typeContenu.includes("json") || corps !== "" ? JSON.parse(texte) : undefined;
+    } catch {
+      json = undefined;
+    }
+    cassette[cle] = json !== undefined ? { resume: resumer(url, corps), reponse: reduire(url, json) } : { resume: `page : ${url}`, texte, typeContenu };
+    return rejouer(cassette[cle]);
   }) as Fetch;
 }
 

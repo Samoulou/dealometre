@@ -99,17 +99,18 @@ console.log(resume);
 if (enregistrer) console.log(`Nouveaux appels enregistrés : ${nouveauxAppels}.`);
 if (ancien) console.log(`Score précédent : ${ancien.score} % · couleurs trouvées ${ancien.couleursTrouvees}/${ancien.couleursAttendues}`);
 
+// Le détail est toujours écrit ; la référence (score.json) seulement si le score est complet et ne recule pas.
+writeFileSync(join(RACINE, "score.md"), lignes.join("\n"));
 if (manquantes.length > 0) {
   console.error(`Réponses manquantes pour ${manquantes.length} offre(s) : ${manquantes.join(", ")}. Lancer avec --enregistrer (workflow « Jeu de test »).`);
   if (verifier) process.exit(2);
-}
-if (verifier && ancien && estEnRecul(score, ancien)) {
+} else if (verifier && ancien && estEnRecul(score, ancien)) {
   console.error("Le score recule : le changement du moteur n'est pas meilleur.");
   process.exit(1);
+} else {
+  const { lignes: details, ...chiffres } = score;
+  ecrire(cheminScore, { ...chiffres, modele, lignes: details });
 }
-const { lignes: details, ...chiffres } = score;
-ecrire(cheminScore, { ...chiffres, modele, lignes: details });
-writeFileSync(join(RACINE, "score.md"), lignes.join("\n"));
 // Pas de fichier de cassette orphelin : une offre retirée des attendus perd ses réponses.
 for (const fichier of readdirSync(dossierCassettes)) {
   if (!cas.some((c) => `${c.id}.json` === fichier)) console.warn(`Cassette orpheline : ${fichier}`);

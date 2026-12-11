@@ -75,7 +75,8 @@ filtrées par catégorie, WhatsApp (API officielle, coût par message à mesurer
 Une trentaine d'offres passées, chacune avec le verdict attendu et sa raison, réparties sur les trois
 catégories, dont des cas pièges (variante différente, lot exclusif, prix selon la date).
 Sam valide les verdicts attendus. Le moteur doit réussir ce jeu avant tout merge qui le touche.
-Premier cas à ajouter : le masque de ski que Sam a vérifié à la main (lien à fournir par Sam).
+En place depuis le 11.12.2026 (D-012) : `jeu-de-test/`, `pnpm jeu-de-test`, workflow « Jeu de test ». Un changement du moteur
+ne doit pas faire reculer le score. Cas à ajouter : le masque de ski que Sam a vérifié à la main (lien à fournir par Sam).
 
 ## 7. Règles
 - Lecture du site source : quelques pages par jour, `robots.txt` respecté, aucun contournement.

@@ -42,6 +42,15 @@ describe("cassette", () => {
     expect(utilises.has(cle)).toBe(true);
     expect(cassette[cle]).toEqual({ resume: "shopping : Leki Hevon Zero", reponse: { shopping: [{ title: "T", source: "S", price: "CHF 10", link: "https://l" }] } });
   });
+
+  it("enregistre et rejoue une page HTML telle quelle", async () => {
+    const vrai = vi.fn(async () => new Response("<html>CHF 49.90</html>", { headers: { "Content-Type": "text/html; charset=utf-8" } }));
+    const cassette: Cassette = {};
+    await (await fetchEnregistre(cassette, "enregistrer", new Set(), vrai as unknown as typeof fetch)("https://marchand.ch/p")).text();
+    const rejeu = await fetchEnregistre(cassette, "rejeu", new Set())("https://marchand.ch/p");
+    expect(await rejeu.text()).toBe("<html>CHF 49.90</html>");
+    expect(Object.values(cassette)[0].resume).toBe("page : https://marchand.ch/p");
+  });
 });
 
 describe("score", () => {
