@@ -1,7 +1,7 @@
 // Le passage : collecte, prix de référence, verdict (plans : docs/plans/mvp.md, docs/plans/verification-approfondie.md).
 import { ErreurAcces } from "./http.ts";
 import { datesDeSejour, lireValidite, memeEtablissement, plusJours, type SourceHotels, type TarifHotel } from "./hotels.ts";
-import { contenance, varianteComparee, type AnalyseExperience, type Composant, type ElementPrestation, type Juge } from "./ia.ts";
+import { CONSIGNE_CHAMBRE, contenance, varianteComparee, type AnalyseExperience, type Composant, type ElementPrestation, type Juge } from "./ia.ts";
 import type { Lecteur, Page } from "./lecteur.ts";
 import { estRetenu, statutMarchand } from "./marchands.ts";
 import type { SourcePrix } from "./serper.ts";
@@ -222,8 +222,9 @@ async function prixSejour(
     .map((t) => ({ source: t.source, chambre: t.chambre, prix: Math.min(...tarifs.filter((x) => cle(x) === cle(t)).map((x) => x.prix)) }))
     .sort((a, b) => a.source.localeCompare(b.source) || a.prix - b.prix);
   const jugements = await outils.juge.juger(
-    `Chambre « ${nuit.libelle} » de l'hôtel ${etablissement}, pour ${nombre} adultes. Les résultats sont les chambres de ce même hôtel sur des sites de réservation : chacun traduit ou abrège le nom à sa façon. Compare chaque chambre aux autres chambres du même site.`,
+    `Chambre « ${nuit.libelle} » de l'hôtel ${etablissement}, pour ${nombre} adultes`,
     chambres.map((c) => ({ titre: `chambre « ${c.chambre} »`, marchand: c.source, prix: c.prix, lien: null })),
+    CONSIGNE_CHAMBRE,
   );
   const memes = new Set(jugements.filter((j) => j.correspondance === "meme").map((j) => `${chambres[j.index].source}|${chambres[j.index].chambre}`));
 

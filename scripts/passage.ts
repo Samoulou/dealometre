@@ -32,7 +32,7 @@ const hotels: SourceHotels | undefined = serpApi ? { tarifs: (e, a, d, n) => (re
 const ia = jugeOpenRouter(cleIa, process.env.MODELE_IA || MODELE_PAR_DEFAUT);
 const juge: Juge = {
   analyser: (o, p) => (appelsIa++, ia.analyser(o, p)),
-  juger: (d, r) => (r.length > 0 && appelsIa++, ia.juger(d, r)),
+  juger: (d, r, c) => (r.length > 0 && appelsIa++, ia.juger(d, r, c)),
   lirePrix: (a, p, e) => (a.length > 0 && p.length > 0 && appelsIa++, ia.lirePrix!(a, p, e)),
   analyserExperience: (o) => (appelsIa++, ia.analyserExperience!(o)),
 };
