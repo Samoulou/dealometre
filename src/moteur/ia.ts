@@ -92,7 +92,8 @@ Pour chaque résultat, dis si c'est :
 - "meme" : même marque, même modèle, même génération, même contenance ou nombre d'unités. La couleur, la taille ou la largeur peuvent différer. Un titre moins précis que le produit (matière ou couleur non indiquée) qui nomme le même modèle compte comme "meme" : les marchands abrègent souvent leurs titres ;
 - "proche" : le même modèle avec une petite différence qu'un acheteur accepterait à la place (génération voisine, autre écran ou verre, autre contenance ou lot) ;
 - "autre" : autre type de produit (pantoufle au lieu de sabot, veste au lieu de gilet), autre matière annoncée (laine au lieu de cuir), édition spéciale ou professionnelle, accessoire, pièce détachée, ou doute.
-Exemple : pour « Birkenstock Boston en cuir velours », « Birkenstock Boston Sabots » est "meme", « Boston laine » et « Boston LEOI slipper » sont "autre". Réponds en JSON seulement :
+Exemple : pour « Birkenstock Boston en cuir velours », « Birkenstock Boston Sabots » est "meme", « Boston laine » et « Boston LEOI slipper » sont "autre".
+Dans le doute, choisis la catégorie la plus prudente. Réponds en JSON seulement :
 {"jugements": [{"index": 0, "correspondance": "meme" | "proche" | "autre", "raison": "<une phrase>"}]}`;
 
 export function jugeOpenRouter(cle: string, modele = MODELE_PAR_DEFAUT, options: OptionsHttp = {}): Juge {
