@@ -133,7 +133,7 @@ describe("séjour à l'hôtel (D-013)", () => {
       analyser: vi.fn(),
       analyserExperience: vi.fn(async () => analyse),
       lirePrix: vi.fn(async () => []),
-      juger: vi.fn(async (_d: string, r: { titre: string }[]) => r.map((x, index) => ({ index, correspondance: x.titre === "Terrasse" ? ("meme" as const) : ("autre" as const), raison: "test" }))),
+      juger: vi.fn(async (_d: string, r: { titre: string }[]) => r.map((x, index) => ({ index, correspondance: x.titre.endsWith("« Terrasse »") ? ("meme" as const) : ("autre" as const), raison: "test" }))),
     };
     const web = { chercher: vi.fn(async () => []) };
     const lecteur = { lire: vi.fn(async () => null), pagesLues: () => 0 };

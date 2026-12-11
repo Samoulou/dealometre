@@ -216,9 +216,10 @@ async function prixSejour(
 
   // L'IA dit quelles chambres sont la même que celle du bon, une fois pour toutes les dates.
   const chambres = [...new Set(tarifs.map((t) => t.chambre))];
+  // Les sites de réservation traduisent et abrègent les noms (« Terrace Room » devient « Terrasse ») : on le dit à l'IA.
   const jugements = await outils.juge.juger(
-    `Chambre d'hôtel « ${nuit.libelle} » à ${etablissement}`,
-    chambres.map((c) => ({ titre: c, marchand: etablissement, prix: Math.min(...tarifs.filter((t) => t.chambre === c).map((t) => t.prix)), lien: null })),
+    `Chambre « ${nuit.libelle} » de l'hôtel ${etablissement}, pour ${nombre} adultes. Les résultats sont les chambres de ce même hôtel sur des sites de réservation, qui traduisent ou abrègent souvent le nom de la chambre.`,
+    chambres.map((c) => ({ titre: `${etablissement}, chambre « ${c} »`, marchand: "Google Hotels", prix: Math.min(...tarifs.filter((t) => t.chambre === c).map((t) => t.prix)), lien: null })),
   );
   const memes = new Set(jugements.filter((j) => j.correspondance === "meme").map((j) => chambres[j.index]));
 
