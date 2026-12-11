@@ -19,6 +19,8 @@ permissions:
 jobs:
   score:
     name: Score du moteur
+    # Jamais sur main : le bot pousse sur la branche lancée.
+    if: github.ref != 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:

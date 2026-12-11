@@ -1,6 +1,6 @@
 # Jeu de test des verdicts
 
-Référence produit, section 6, et décision D-011. Il sert à mesurer le moteur avant de l'optimiser :
+Référence produit, section 6, et décision D-012. Il sert à mesurer le moteur avant de l'optimiser :
 chaque changement du moteur doit faire monter le score, ou au moins ne pas le faire baisser.
 
 - `offres/` : le contenu de 30 offres QoQa, relevé le 11.12.2026 par l'API agents. Les offres terminées
