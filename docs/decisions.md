@@ -44,3 +44,9 @@ maj: 2026-12-11
 **Pourquoi :** testé le 11.12.2026, Google Shopping en Suisse rend les grands marchands suisses avec leur prix en CHF ; Serper est le moins cher fiable (2 crédits par recherche, 2 500 crédits offerts, environ 300 recherches par mois prévues, donc rien à payer pendant des mois, bien sous H-05). Alternatives écartées : toppreise.ch (pas d'API, bloque les centres de données : garde-fou 5), SerpApi (abonnement), Treg en production (compte de Sam). Détail : `docs/etudes/sources-de-prix.md`.
 **Décidé par :** agent
 **Statut :** active
+
+## D-007 · 11.12.2026 · Sources de prix par type d'offre
+**Décision :** une table par type d'offre (référence produit, section 3.1) fixe où chercher le prix : d'abord ce que QoQa inclut, puis le site officiel, puis les marchands suisses de la catégorie. Pour un produit de marque, la référence est le meilleur prix marchand, le site officiel ne donne que le prix conseillé. Occasions, petites annonces et marchands étrangers sont exclus. Tout passe par Serper (D-006) : Google Shopping pour les produits, recherche web pour trouver le site officiel.
+**Pourquoi :** Sam a proposé cet ordre le 11.12.2026 (site officiel, avantages QoQa, marketplaces, toppreise, Galaxus, Digitec). On le garde, avec un ajustement : le prix conseillé de la marque est souvent au-dessus du marché, et le prendre comme référence ferait passer de fausses affaires pour des vraies. Alternative écartée : toppreise.ch, qui bloque les serveurs (garde-fou 5) ; Digitec et Galaxus remontent déjà par Google Shopping.
+**Décidé par :** agent, sur la proposition de Sam
+**Statut :** active

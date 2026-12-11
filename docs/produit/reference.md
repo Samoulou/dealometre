@@ -26,6 +26,28 @@ Chaque jour, pour chaque offre du jour :
 | Produit de producteur (vin, alimentaire) | Prix en direct chez le producteur, ramené à l'unité (bouteille, kilo, portion), port compris | Cuvée ou lot créé pour l'offre |
 | Expérience (hôtel, spa, activité) | Prix direct de la même prestation sur 3 ou 4 dates de la validité ; extras au tarif catalogue | Prix dynamique, extras non voulus, conditions du bon |
 
+### 3.1 Où chercher, par type d'offre (D-007)
+
+Ordre de lecture d'une offre : **1.** ce que QoQa inclut vraiment (port, accessoire ou extra offert, conditions du bon) ;
+**2.** le site officiel (marque, producteur, hôtel, restaurant) ; **3.** les marchands suisses de la catégorie.
+Le site officiel donne le prix conseillé ou le prix direct ; pour un produit de marque, la référence reste le meilleur prix
+d'un marchand suisse sérieux, car le prix conseillé est souvent au-dessus du marché.
+
+| Type d'offre | Référence | Où chercher | Pièges propres |
+|---|---|---|---|
+| Électronique, sport, maison | Meilleur prix marchand suisse | Google Shopping Suisse (Digitec, Galaxus, MediaMarkt, Interdiscount, Fust, Brack, SportX, Ochsner Sport) ; site de la marque pour le prix conseillé | Variante, génération précédente, lot |
+| Vêtements, chaussures | Meilleur prix marchand suisse, taille courante disponible | Google Shopping Suisse (Zalando, Galaxus, Manor, magasins de sport) ; site de la marque | Collection précédente, couleur ou taille introuvable |
+| Vin | Prix au domaine, par bouteille, port compris | Site du producteur ; sinon cavistes suisses (Flaschenpost, Mövenpick Wein, Gerstl) | Millésime, cuvée créée pour l'offre, 75 cl ou magnum |
+| Spiritueux (whisky, gin, fine) | Meilleur prix caviste suisse | Google Shopping Suisse et cavistes (Flaschenpost, Globus, Mövenpick Wein) ; site de la marque | Âge, 70 cl ou 50 cl, coffret, édition limitée |
+| Alimentaire de producteur | Prix direct, au kilo ou à la portion | Boutique du producteur | Lot exclusif, poids différent |
+| Hôtel, séjour | Prix direct de la même chambre et du même forfait, 3 ou 4 dates | Site officiel de l'hôtel ; Booking ou Google Hotels pour contrôler | Type de chambre, petit-déjeuner, dates exclues, taxe de séjour |
+| Restaurant, repas | Prix à la carte du même menu | Carte sur le site du restaurant | Menu créé pour l'offre (sans carte : ⚪), boissons |
+| Spa, activité | Prix direct de la même prestation | Site officiel du prestataire | Jours exclus, durée différente |
+
+Exclus partout : occasions et petites annonces (Ricardo, tutti, anibis, eBay) et marchands étrangers, car ce n'est pas
+le même achat. toppreise.ch bloque les serveurs : l'application ne le lit pas (garde-fou 5), mais Digitec et Galaxus
+y figurent déjà via Google Shopping.
+
 ## 4. Le verdict
 - 🟢 vraie affaire · 🟡 correct, sans plus · 🔴 moins cher ou équivalent ailleurs · ⚪ invérifiable.
 - Toujours avec : prix de l'offre, prix de référence, écart, sources, confiance (haute, moyenne, basse), réserves.
