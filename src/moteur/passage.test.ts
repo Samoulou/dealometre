@@ -339,4 +339,14 @@ describe("recherche par catégorie : requête de secours et deuxième vendeur", 
     expect(web.chercher).toHaveBeenCalledTimes(1);
     expect(v.produits[0].verdict).toMatchObject({ couleur: "vert", confiance: "haute", reference: 95 });
   });
+
+  it("un 🟢 à deux vendeurs est mis à l'épreuve : un prix plus bas lu sur une page le ramène à 🟡", async () => {
+    const s = source({ "Leki Hevon Zero": { shopping: [{ title: "Leki Gants Hevon Zero", source: "Manor.ch", price: "99.00 CHF" }, { title: "Leki Gants Hevon Zero", source: "Brack", price: "104.00 CHF" }] } });
+    const web: RechercheWeb = { chercher: vi.fn(async () => [{ titre: "", lien: "https://www.galaxus.ch/hevon" }]) };
+    const lecteur: Lecteur = { lire: vi.fn(async (u: string) => ({ url: u, texte: "Leki Hevon Zero 64.40 CHF", liens: [] })) };
+    const j = jugeMarque("Leki Hevon Zero", "Leki Hevon Zero gants", "Leki");
+    j.lirePrix = vi.fn(async (): Promise<PrixLu[]> => [{ article: 0, page: 0, titre: "Leki Hevon Zero", prix: 64.4, unites: 1, correspondance: "meme", raison: "", citation: "64.40 CHF" }]);
+    const v = await verifierOffre(unProduit("Leki Hevon Zero", 59.9), { source: s, juge: j, web, lecteur }, maintenant);
+    expect(v.produits[0].verdict).toMatchObject({ couleur: "jaune", reference: 64.4 });
+  });
 });

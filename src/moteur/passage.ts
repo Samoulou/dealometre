@@ -5,7 +5,7 @@ import { CONSIGNE_CHAMBRE, contenance, varianteComparee, type AnalyseExperience,
 import type { Lecteur, Page } from "./lecteur.ts";
 import { estRetenu, societe, statutMarchand } from "./marchands.ts";
 import type { SourcePrix } from "./serper.ts";
-import { MARCHANDS_CONFIANCE_HAUTE, PRODUITS_PAR_OFFRE, SEUIL_VERT } from "./seuils.ts";
+import { PRODUITS_PAR_OFFRE, SEUIL_VERT } from "./seuils.ts";
 import type { ComposantVerifie, ContenuOffreQoqa, OffreQoqa, OffreVerifiee, Preuve, ProduitQoqa, ProduitVerifie, TypeOffre, Verdict } from "./types.ts";
 import { verdictComposants, verdictOffre, verdictProduit } from "./verdict.ts";
 import { explorerSite, hote, pagesMarchandsSuisses, siteOfficiel, type RechercheWeb } from "./web.ts";
@@ -85,11 +85,6 @@ function estBoutiqueMarque(marchand: string, marque: string | null): boolean {
   return ` ${n} `.includes(` ${m} `);
 }
 
-/** Sociétés distinctes, hors boutique de la marque, qui vendent le même produit. */
-function vendeursIndependants(preuves: Preuve[]): number {
-  return new Set(preuves.filter((p) => p.correspondance === "meme" && !p.officiel).map((p) => societe(p.marchand))).size;
-}
-
 /** Résultats Google Shopping d'une requête, jugés par l'IA. */
 async function preuvesShopping(requete: string, c: Composant, prixUnitaireQoqa: number | null, marque: string | null, outils: Outils): Promise<{ preuves: Preuve[]; ecartes: number }> {
   const resultats = await outils.source.chercher(requete);
@@ -136,9 +131,10 @@ async function prixComposant(c: Composant, prixUnitaireQoqa: number | null, marq
     preuves = [...preuves, ...second.preuves];
     ecartes += second.ecartes;
   }
-  // Une vraie affaire sur la foi d'un seul vendeur : on cherche un deuxième prix sur les pages des marchands.
+  // Avant de dire « vraie affaire », on cherche à la contredire : un prix plus bas sur les pages des marchands suisses
+  // (Google Shopping ne montre pas tous les vendeurs ; faux 🟢 du jeu de test, 11.12.2026).
   const plusBas = memes().length > 0 ? Math.min(...memes().map((p) => p.prix)) : null;
-  const vraieAffaireAConfirmer = plusBas !== null && prixUnitaireQoqa !== null && prixUnitaireQoqa <= plusBas * (1 - SEUIL_VERT) && vendeursIndependants(preuves) < MARCHANDS_CONFIANCE_HAUTE;
+  const vraieAffaireAConfirmer = plusBas !== null && prixUnitaireQoqa !== null && prixUnitaireQoqa <= plusBas * (1 - SEUIL_VERT);
 
   if ((memes().length === 0 || vraieAffaireAConfirmer) && outils.web && outils.lecteur && outils.juge.lirePrix) {
     const urls = pagesMarchandsSuisses(await outils.web.chercher(c.description), PAGES_PAR_ARTICLE);
