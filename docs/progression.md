@@ -15,6 +15,7 @@ maj: 2026-12-11
 
 ## Prochaines actions
 0. Dès que les clés sont dans les secrets GitHub : lancer le passage à la main, relire les premiers verdicts avec `chasseur-bons-plans`, recaler les seuils.
+   Suivis notés par le vérificateur : variantes de contenance dans une même offre, verdict jamais recalculé, mesure du coût réel (H-05), push du bot si `main` devient protégée.
 1. Constituer le jeu de test (référence, section 6) : une trentaine d'offres passées avec le verdict attendu, relues par `chasseur-bons-plans`, validées par Sam.
 2. E1 « Collecte ».
 3. Au début d'E2 : mesurer H-06 sur le jeu de test ; Sam crée alors le compte Serper (gratuit, sans carte).
