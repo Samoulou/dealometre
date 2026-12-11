@@ -698,5 +698,17 @@
         }
       ]
     }
+  },
+  "4973739e7ca3421785f4a443": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Titre abrégé « Chambre, terrasse » qui désigne le même type de chambre avec terrasse, sans nommer de catégorie différente.\"}, {\"index\": 1, \"correspondance\": \"proche\", \"raison\": \"Chambre Supérieure avec terrasse : catégorie voisine de la Terrace Room, qu'un acheteur pourrait accepter à la place.\"}, {\"index\": 2, \"correspondance\": \"proche\", \"raison\": \"Chambre Deluxe avec terrasse : catégorie voisine de la Terrace Room, avec une petite différence de standing.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Chambre Premium sans mention de terrasse : autre catégorie de chambre.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Suite Deluxe : type d'hébergement différent d'une chambre.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Chambre Supérieure à 2 chambres : configuration différente (appartement plutôt que chambre simple).\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Suite avec terrasse : type d'hébergement différent d'une chambre.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Chambre à 3 chambres : configuration différente, plus grande que la Terrace Room.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Titre « Terrasse » seul : ne nomme pas clairement la chambre, doute sur le type de produit, catégorie la plus prudente.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Chambre Familiale : type de chambre différent, orienté famille.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Suite 3 chambres avec terrasse : type d'hébergement et capacité différents.\"}]}"
+          }
+        }
+      ]
+    }
   }
 }
