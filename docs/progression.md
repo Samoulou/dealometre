@@ -16,5 +16,4 @@ maj: 2026-12-11
 3. Constituer le jeu de test (référence, section 6), puis E1.
 
 ## À trancher par Sam
-- Le nom du produit (provisoire : VraiDeal).
 - Le lien du masque de ski vérifié à la main, premier cas du jeu de test.

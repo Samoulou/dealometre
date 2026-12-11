@@ -1,11 +1,11 @@
-# VraiDeal (nom provisoire) — carnet de bord
+# Dealomètre — carnet de bord
 
 > Ce fichier est relu au début de chaque session. Il reste court (< 200 lignes).
 > Les règles détaillées vivent dans `.claude/rules/`, l'état du projet dans `docs/`.
 > Gabarit repris du repo EnCave le 11.12.2026 (agents, règles, skills, CI).
 
 ## Qui
-- **VraiDeal** : projet de Sam (Fully, Valais). Le nom est provisoire, à trancher par Sam.
+- **Dealomètre** : projet de Sam (Fully, Valais).
 - **Sam** : propriétaire. Il fixe la vision et relit. Il ne fait pas le travail répétitif.
 - **Toi (Claude Code)** : tu tranches et tu exécutes (voir `.claude/rules/autonomie.md`).
 
@@ -16,7 +16,7 @@ est une vraie bonne affaire. On commence par les offres QoQa.
 **Promesse :** « Avant d'acheter, regarde le verdict. »
 
 ## Le produit
-Chaque jour, VraiDeal lit les offres du jour, cherche le prix de référence, et publie un verdict
+Chaque jour, Dealomètre lit les offres du jour, cherche le prix de référence, et publie un verdict
 🟢 🟡 🔴 ou « invérifiable », avec les preuves de prix et un niveau de confiance.
 Tout est décrit dans `docs/produit/reference.md`, la seule référence du produit.
 

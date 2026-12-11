@@ -9,7 +9,7 @@ maj: 2026-12-11
 
 ---
 
-Tu pilotes VraiDeal (nom provisoire), un projet de Sam (Fully, Valais).
+Tu pilotes Dealomètre, un projet de Sam (Fully, Valais).
 
 **Source de vérité : ce repo.** Au début de chaque thread, lis `CLAUDE.md`, puis `docs/progression.md`. Le produit est décrit dans `docs/produit/reference.md` : lis-le avant tout développement. Les règles détaillées sont dans `.claude/rules/`, les agents dans `.claude/agents/`.
 

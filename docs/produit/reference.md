@@ -3,10 +3,9 @@ type: reference
 maj: 2026-12-11
 ---
 
-# VraiDeal — référence produit
+# Dealomètre — référence produit
 
 > Seule référence du produit. Issue du cadrage du 10 et 11.12.2026 entre Sam et Claude.
-> Nom provisoire.
 
 ## 1. Le problème
 Un site de bonnes affaires n'affiche pas toujours de bonnes affaires. Vérifier un produit de marque
@@ -63,6 +62,5 @@ Premier cas à ajouter : le masque de ski que Sam a vérifié à la main (lien �
 - Pas de marque tierce dans le nom du produit.
 
 ## 8. Questions ouvertes pour Sam
-1. Le nom du produit.
 2. Le modèle de revenus (affiliation, formule annuelle, ou rien au début).
 3. Le moment de la première mise en ligne publique.
