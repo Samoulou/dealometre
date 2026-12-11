@@ -1,0 +1,141 @@
+{
+  "id": "101413",
+  "titre": "AL-KO Fraise à neige thermique ou électrique",
+  "univers": "Brico, Jardin & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/101413",
+  "prixMin": 319,
+  "prixMax": 899,
+  "debut": "2026-12-09T12:00:00.000+01:00",
+  "fin": "2026-12-11T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "169900",
+      "nom": "Fraise à neige à batterie",
+      "prixQoqa": 319,
+      "prixBarreQoqa": 356,
+      "requete": "AL-KO ST 4048 fraise à neige",
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit, ou rien d'assez proche pour comparer."
+        ]
+      }
+    },
+    {
+      "id": "169901",
+      "nom": "Fraise à neige à essence",
+      "prixQoqa": 899,
+      "prixBarreQoqa": 1090,
+      "requete": "AL-KO 620.4 E III LED fraise à neige",
+      "preuves": [
+        {
+          "titre": "Fraise à neige à essence AL-KO Snowline 620 E II",
+          "marchand": "Foletti Computer",
+          "prix": 723.4,
+          "lien": "https://www.google.com/search?ibp=oshop&q=AL-KO+620.4+E+III+LED+fraise+%C3%A0+neige&prds=localAnnotatedOfferId:1,catalogid:17904400456466913636,gpcid:11479267947097173345,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Même gamme Snow Line, mais la 620 E II est une génération antérieure, sans le suffixe 4 ni la version III."
+        },
+        {
+          "titre": "Fraise à neige à essence AL-KO Snowline 620 E II",
+          "marchand": "Brack",
+          "prix": 739,
+          "lien": "https://www.google.com/search?ibp=oshop&q=AL-KO+620.4+E+III+LED+fraise+%C3%A0+neige&prds=localAnnotatedOfferId:1,catalogid:17904400456466913636,gpcid:11479267947097173345,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Même gamme Snow Line, mais il s'agit de la 620 E II, une génération antérieure sans le 4 ni le modèle III."
+        },
+        {
+          "titre": "Al-Ko Fraise à neige Fraise à neige à essence Snow Line 620 E II",
+          "marchand": "Jumbo",
+          "prix": 799,
+          "lien": "https://www.google.com/search?ibp=oshop&q=AL-KO+620.4+E+III+LED+fraise+%C3%A0+neige&prds=localAnnotatedOfferId:1,catalogid:8246094984987089958,gpcid:12400112558007377171,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Même gamme Snow Line, mais la 620 E II est une génération antérieure, sans le suffixe 4 ni la version III."
+        },
+        {
+          "titre": "Fraise à neige à essence AL-KO Snowline 620 E II",
+          "marchand": "Ackermann Schweiz",
+          "prix": 869,
+          "lien": "https://www.google.com/search?ibp=oshop&q=AL-KO+620.4+E+III+LED+fraise+%C3%A0+neige&prds=localAnnotatedOfferId:1,catalogid:17904400456466913636,gpcid:11479267947097173345,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Même gamme Snow Line, mais la 620 E II est une génération antérieure, sans le suffixe 4 ni la version III."
+        },
+        {
+          "titre": "Al-Ko Fraise à neige à essence Snow Line 620.4 E III LED",
+          "marchand": "Brack",
+          "prix": 949,
+          "lien": "https://www.google.com/search?ibp=oshop&q=AL-KO+620.4+E+III+LED+fraise+%C3%A0+neige&prds=localAnnotatedOfferId:1,catalogid:4918685779450829390,gpcid:9900437796431085814,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "meme",
+          "raison": "Même marque, même modèle Snow Line 620.4 E III LED, avec la même motorisation essence."
+        },
+        {
+          "titre": "Al-Ko Fraise à neige à essence Snow Line 620.4 E III LED",
+          "marchand": "Ackermann Schweiz",
+          "prix": 1090,
+          "lien": "https://www.google.com/search?ibp=oshop&q=AL-KO+620.4+E+III+LED+fraise+%C3%A0+neige&prds=localAnnotatedOfferId:1,catalogid:4918685779450829390,gpcid:9900437796431085814,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "meme",
+          "raison": "Même modèle Snow Line 620.4 E III LED, seul le marchand change."
+        },
+        {
+          "titre": "AL-KO Fraise à neige à essence 700.4 E LED",
+          "marchand": "hornbach.ch",
+          "prix": 1399,
+          "lien": "https://www.google.com/search?ibp=oshop&q=AL-KO+620.4+E+III+LED+fraise+%C3%A0+neige&prds=localAnnotatedOfferId:1,catalogid:2238860937859929750,gpcid:7753348709633865367,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Même marque, modèle 700.4 E LED d'une autre version et d'une autre taille que le 620.4 E III."
+        },
+        {
+          "titre": "AL-KO Fraise à neige à essence 700.4 E LED",
+          "marchand": "hornbach.ch",
+          "prix": 1399,
+          "lien": "https://www.google.com/search?ibp=oshop&q=AL-KO+620.4+E+III+LED+fraise+%C3%A0+neige&prds=localAnnotatedOfferId:1,catalogid:2238860937859929750,gpcid:7753348709633865367,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Même marque, modèle 700.4 E LED d'une autre version et d'une autre taille que le 620.4 E III."
+        },
+        {
+          "titre": "AL-KO Fraise à neige à essence Snow LINE 760.4 TE LED",
+          "marchand": "Jumbo",
+          "prix": 1599,
+          "lien": "https://www.google.com/search?ibp=oshop&q=AL-KO+620.4+E+III+LED+fraise+%C3%A0+neige&prds=localAnnotatedOfferId:1,catalogid:12772259728400710120,gpcid:12059902948570477653,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Même gamme Snow Line, mais le modèle 760.4 TE LED est une fraise plus grande, d'une autre version."
+        },
+        {
+          "titre": "AL-KO Fraise à neige à essence Snow LINE 760.4 TE LED",
+          "marchand": "Jumbo",
+          "prix": 1599,
+          "lien": "https://www.google.com/search?ibp=oshop&q=AL-KO+620.4+E+III+LED+fraise+%C3%A0+neige&prds=localAnnotatedOfferId:1,catalogid:12772259728400710120,gpcid:12059902948570477653,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Même gamme Snow Line, mais le modèle 760.4 TE LED est une fraise plus grande, d'une autre version."
+        }
+      ],
+      "ecartes": 2,
+      "verdict": {
+        "couleur": "jaune",
+        "confiance": "haute",
+        "reference": 949,
+        "ecart": 0.05268703898840885,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "jaune",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "1 produit(s) de l'offre invérifiable(s)."
+    ]
+  },
+  "releveLe": "2026-12-11T10:44:56.367Z"
+}

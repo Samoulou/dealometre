@@ -6,5 +6,26 @@
     "erreurs": [],
     "recherchesPrix": 66,
     "appelsIa": 30
+  },
+  {
+    "le": "2026-12-11T10:44:56.367Z",
+    "enCours": 34,
+    "nouvelles": 31,
+    "erreurs": [
+      {
+        "id": "100782",
+        "message": "https://google.serper.dev/shopping : HTTP 504"
+      },
+      {
+        "id": "101214",
+        "message": "https://google.serper.dev/shopping : HTTP 504"
+      },
+      {
+        "id": "102104",
+        "message": "https://google.serper.dev/shopping : HTTP 504"
+      }
+    ],
+    "recherchesPrix": 57,
+    "appelsIa": 74
   }
 ]

@@ -1,0 +1,60 @@
+{
+  "id": "100646",
+  "titre": "POC Protection dorsale Spine VPD Air Vest",
+  "univers": "Sport",
+  "lien": "https://www.qoqa.ch/fr/offers/100646",
+  "prixMin": 109.9,
+  "prixMax": 109.9,
+  "debut": "2026-12-09T12:00:00.000+01:00",
+  "fin": "2026-12-11T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "167506",
+      "nom": "Protection dorsale - Spine VPD Air Vest - Homme",
+      "prixQoqa": 109.9,
+      "prixBarreQoqa": 179,
+      "requete": "POC Spine VPD Air Vest",
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit, ou rien d'assez proche pour comparer."
+        ]
+      }
+    },
+    {
+      "id": "167507",
+      "nom": "Protection dorsale - Spine VPD Air Vest - Femme",
+      "prixQoqa": 109.9,
+      "prixBarreQoqa": 179,
+      "requete": "POC Spine VPD Air Vest",
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit, ou rien d'assez proche pour comparer."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit, ou rien d'assez proche pour comparer."
+    ]
+  },
+  "releveLe": "2026-12-11T10:44:56.367Z"
+}

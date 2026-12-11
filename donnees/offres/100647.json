@@ -1,0 +1,254 @@
+{
+  "id": "100647",
+  "titre": "POC Casque Obex MIPS ou masque Zonula",
+  "univers": "Sport",
+  "lien": "https://www.qoqa.ch/fr/offers/100647",
+  "prixMin": 139,
+  "prixMax": 149,
+  "debut": "2026-12-09T12:00:00.000+01:00",
+  "fin": "2026-12-11T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "167504",
+      "nom": "Casque de ski Obex MIPS – Unisexe",
+      "prixQoqa": 139,
+      "prixBarreQoqa": 249,
+      "requete": "POC Obex MIPS casque ski",
+      "preuves": [
+        {
+          "titre": "Casque POC Obex Pure",
+          "marchand": "Snowleader.ch",
+          "prix": 88.5,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Obex+MIPS+casque+ski&prds=localAnnotatedOfferId:1,catalogid:214568140988886678,gpcid:15809870242554548200,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Obex Pure est une autre version de la même gamme, pas le modèle MIPS standard."
+        },
+        {
+          "titre": "Poc Casque de ski POCito Obex MIPS",
+          "marchand": "xspo ch",
+          "prix": 120.66,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Obex+MIPS+casque+ski&prds=localAnnotatedOfferId:1,catalogid:10598097892199507033,gpcid:13974311085985415575,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "POCito Obex MIPS est une déclinaison junior de la même gamme, pas le modèle adulte."
+        },
+        {
+          "titre": "Poc Obex WF MIPS Casque",
+          "marchand": "Snowleader.ch",
+          "prix": 126.5,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Obex+MIPS+casque+ski&prds=localAnnotatedOfferId:1,catalogid:3765316235792600836,gpcid:9408354363903551893,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Obex WF MIPS est une autre version de la même gamme, pas le modèle exact."
+        },
+        {
+          "titre": "Poc Casque de ski POCito Obex MIPS",
+          "marchand": "Snowleader.ch",
+          "prix": 139.41,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Obex+MIPS+casque+ski&prds=localAnnotatedOfferId:1,catalogid:10598097892199507033,gpcid:13974311085985415575,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "POCito Obex MIPS est une déclinaison junior de la même gamme, pas le modèle adulte."
+        },
+        {
+          "titre": "POC Obex Contour Casque",
+          "marchand": "galaxus.ch",
+          "prix": 170,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Obex+MIPS+casque+ski&prds=localAnnotatedOfferId:1,catalogid:7164839606661420903,gpcid:14090534575640446980,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Obex Contour est une autre version de la même gamme, sans la mention MIPS du modèle de base."
+        },
+        {
+          "titre": "Casque POC Obex BC Mips",
+          "marchand": "Brack",
+          "prix": 172,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Obex+MIPS+casque+ski&prds=localAnnotatedOfferId:1,catalogid:11421606959040856155,gpcid:11018120875405846250,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Obex BC Mips est une version backcountry, différente du modèle Obex MIPS standard."
+        },
+        {
+          "titre": "Casque de ski POC Obex MIPS",
+          "marchand": "Transa.ch",
+          "prix": 174.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Obex+MIPS+casque+ski&prds=localAnnotatedOfferId:1,catalogid:6760309634811104353,gpcid:968075247774833425,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "meme",
+          "raison": "Même modèle POC Obex MIPS, seule l'enseigne du marchand diffère."
+        },
+        {
+          "titre": "Casque de ski POC Obex Contour Marco Odermatt",
+          "marchand": "Ochsner Sport",
+          "prix": 183.2,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Obex+MIPS+casque+ski&prds=localAnnotatedOfferId:1,catalogid:14261520596376790786,gpcid:2944658683949956622,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Obex Contour édition Marco Odermatt, version différente du modèle de base."
+        },
+        {
+          "titre": "Poc Casque Obex Visor",
+          "marchand": "Snowleader.ch",
+          "prix": 207.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Obex+MIPS+casque+ski&prds=localAnnotatedOfferId:1,catalogid:3951158223155605579,gpcid:562105456502415669,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Obex Visor est une version avec visière, même gamme mais autre version."
+        },
+        {
+          "titre": "Poc Obex WF MIPS Casque",
+          "marchand": "galaxus.ch",
+          "prix": 210,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Obex+MIPS+casque+ski&prds=localAnnotatedOfferId:1,catalogid:3765316235792600836,gpcid:9408354363903551893,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Obex WF MIPS est une autre version de la même gamme, pas le modèle exact."
+        },
+        {
+          "titre": "Casque POC Obex BC Mips",
+          "marchand": "galaxus.ch",
+          "prix": 240,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Obex+MIPS+casque+ski&prds=localAnnotatedOfferId:1,catalogid:11421606959040856155,gpcid:11018120875405846250,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Obex BC Mips est une version backcountry, différente du modèle Obex MIPS standard."
+        },
+        {
+          "titre": "Poc Casque Obex Visor",
+          "marchand": "Snowleader.ch",
+          "prix": 260.31,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Obex+MIPS+casque+ski&prds=localAnnotatedOfferId:1,catalogid:3951158223155605579,gpcid:562105456502415669,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Obex Visor est une version avec visière, même gamme mais autre version."
+        },
+        {
+          "titre": "Poc Casque Obex Visor",
+          "marchand": "Ochsner Sport",
+          "prix": 263.2,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Obex+MIPS+casque+ski&prds=localAnnotatedOfferId:1,catalogid:3951158223155605579,gpcid:562105456502415669,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Obex Visor est une version avec visière, même gamme mais autre version."
+        },
+        {
+          "titre": "POC Casque de ski Obex Contour Communication By JBL",
+          "marchand": "galaxus.ch",
+          "prix": 344,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Obex+MIPS+casque+ski&prds=localAnnotatedOfferId:1,catalogid:11782051624934029842,gpcid:6535595224926220167,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Obex Contour avec système de communication JBL, version différente du modèle de base."
+        },
+        {
+          "titre": "POC Casque de ski Obex Contour Communication By JBL",
+          "marchand": "galaxus.ch",
+          "prix": 344,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Obex+MIPS+casque+ski&prds=localAnnotatedOfferId:1,catalogid:11782051624934029842,gpcid:6535595224926220167,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Obex Contour avec système de communication JBL, version différente du modèle de base."
+        },
+        {
+          "titre": "POC Casque de ski Obex Connect",
+          "marchand": "Snowleader.ch",
+          "prix": 511.41,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Obex+MIPS+casque+ski&prds=localAnnotatedOfferId:1,catalogid:10811856053427339560,gpcid:10192887290201242817,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Obex Connect est une version connectée de la même gamme, pas le modèle standard."
+        }
+      ],
+      "ecartes": 24,
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "moyenne",
+        "reference": 174.9,
+        "ecart": 0.2052601486563751,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "167505",
+      "nom": "Masque de ski Zonula Clarity",
+      "prixQoqa": 149,
+      "prixBarreQoqa": 269,
+      "requete": "POC Zonula Clarity masque ski",
+      "preuves": [
+        {
+          "titre": "POC Masque de ski Zonula",
+          "marchand": "galaxus.ch",
+          "prix": 159,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity+masque+ski&prds=localAnnotatedOfferId:1,catalogid:17607473326652549216,gpcid:14218863096229671504,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Même modèle Zonula, mais la version Clarity n'est pas précisée, donc la correspondance exacte est incertaine."
+        },
+        {
+          "titre": "Poc Lunettes de ski Zonula WF",
+          "marchand": "Sport is Good CH",
+          "prix": 166.75,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity+masque+ski&prds=localAnnotatedOfferId:1,catalogid:14039664982485724892,gpcid:1283044184882814915,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Même gamme Zonula, mais il s'agit de la version Wide Fit (WF), donc une autre version."
+        },
+        {
+          "titre": "POC Masque de ski Zonula Race Marco Odermatt Ed",
+          "marchand": "Ekosport CH",
+          "prix": 186,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity+masque+ski&prds=localAnnotatedOfferId:1,catalogid:17088310689113198640,gpcid:14172948370244300234,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Même gamme Zonula, mais il s'agit de l'édition Race Marco Odermatt, donc une autre version."
+        },
+        {
+          "titre": "POC Masque de ski Zonula Race Marco Odermatt Ed",
+          "marchand": "xspo ch",
+          "prix": 204.23,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity+masque+ski&prds=localAnnotatedOfferId:1,catalogid:17088310689113198640,gpcid:14172948370244300234,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Même gamme Zonula, mais il s'agit de l'édition Race Marco Odermatt, donc une autre version."
+        },
+        {
+          "titre": "POC Masque de ski Zonula",
+          "marchand": "galaxus.ch",
+          "prix": 207,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity+masque+ski&prds=localAnnotatedOfferId:1,catalogid:17607473326652549216,gpcid:14218863096229671504,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Même modèle Zonula, mais la version Clarity n'est pas précisée, donc la correspondance exacte est incertaine."
+        },
+        {
+          "titre": "POC Masque de ski Zonula",
+          "marchand": "galaxus.ch",
+          "prix": 210,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity+masque+ski&prds=localAnnotatedOfferId:1,catalogid:17607473326652549216,gpcid:14218863096229671504,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Même modèle Zonula, mais la version Clarity n'est pas précisée, donc la correspondance exacte est incertaine."
+        },
+        {
+          "titre": "Poc Lunettes de ski Zonula WF",
+          "marchand": "bergzeit.ch",
+          "prix": 217.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity+masque+ski&prds=localAnnotatedOfferId:1,catalogid:14039664982485724892,gpcid:1283044184882814915,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "proche",
+          "raison": "Même gamme Zonula, mais il s'agit de la version Wide Fit (WF), donc une autre version."
+        },
+        {
+          "titre": "Poc Masque ski Zonula Clarity",
+          "marchand": "galaxus.ch",
+          "prix": 257,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POC+Zonula+Clarity+masque+ski&prds=localAnnotatedOfferId:1,catalogid:12026053452044747663,gpcid:10515133883448330404,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "correspondance": "meme",
+          "raison": "Même marque et même modèle Zonula Clarity, avec le nom de la version annoncé dans le titre."
+        }
+      ],
+      "ecartes": 32,
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "moyenne",
+        "reference": 257,
+        "ecart": 0.42023346303501946,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "vert",
+    "confiance": "moyenne",
+    "reference": null,
+    "ecart": null,
+    "reserves": []
+  },
+  "releveLe": "2026-12-11T10:44:56.367Z"
+}

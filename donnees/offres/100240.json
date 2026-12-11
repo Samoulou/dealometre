@@ -1,0 +1,42 @@
+{
+  "id": "100240",
+  "titre": "Pretty Decent Beer Co Hazy, West Coast & Pale – Angleterre",
+  "univers": "Bière, NoLo & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/100240",
+  "prixMin": 39.9,
+  "prixMax": 129,
+  "debut": "2026-12-09T12:00:00.000+01:00",
+  "fin": "2026-12-11T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "166160",
+      "nom": "Pretty decent",
+      "prixQoqa": 39.9,
+      "prixBarreQoqa": null,
+      "requete": "Pretty Decent Beer Co bière canette 44cl",
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit, ou rien d'assez proche pour comparer."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit, ou rien d'assez proche pour comparer."
+    ]
+  },
+  "releveLe": "2026-12-11T10:44:56.367Z"
+}

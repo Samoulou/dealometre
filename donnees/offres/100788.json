@@ -1,0 +1,60 @@
+{
+  "id": "100788",
+  "titre": "Lotus Lotus Duvet et oreiller Bio Comfort",
+  "univers": "Maison",
+  "lien": "https://www.qoqa.ch/fr/offers/100788",
+  "prixMin": 42.9,
+  "prixMax": 159,
+  "debut": "2026-12-09T12:00:00.000+01:00",
+  "fin": "2026-12-11T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "168178",
+      "nom": "Oreiller Primaloft Bio",
+      "prixQoqa": 42.9,
+      "prixBarreQoqa": 53.9,
+      "requete": "Lotus Bio Comfort oreiller PrimaLoft Bio",
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit, ou rien d'assez proche pour comparer."
+        ]
+      }
+    },
+    {
+      "id": "168177",
+      "nom": "Duvet Primaloft Bio",
+      "prixQoqa": 89.9,
+      "prixBarreQoqa": 119,
+      "requete": "Lotus Bio Comfort duvet PrimaLoft Bio",
+      "preuves": [],
+      "ecartes": 16,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit, ou rien d'assez proche pour comparer."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit, ou rien d'assez proche pour comparer."
+    ]
+  },
+  "releveLe": "2026-12-11T10:44:56.367Z"
+}
