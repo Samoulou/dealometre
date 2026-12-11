@@ -2,15 +2,15 @@
 
 > Écrit par `pnpm jeu-de-test`. Ne pas modifier à la main.
 
-- **Score : 50.7 %** (juste +1, ⚪ au lieu d'une couleur 0, mauvaise couleur −1, 🟢 à tort −2, 🔴 à tort −3)
-- **Couleurs trouvées : 9 sur 15** (produits où l'on attend 🟢 🟡 ou 🔴)
-- Faux 🔴 : 0 · faux 🟢 : 6
+- **Score : 68.7 %** (juste +1, ⚪ au lieu d'une couleur 0, mauvaise couleur −1, 🟢 à tort −2, 🔴 à tort −3)
+- **Couleurs trouvées : 15 sur 21** (produits où l'on attend 🟢 🟡 ou 🔴)
+- Faux 🔴 : 0 · faux 🟢 : 5
 - Modèle IA : anthropic/claude-haiku-5.5 · produits notés : 67
 
 | Offre | Produit | Attendu | Moteur | Réf. CHF | |
 |---|---|---|---|---|---|
 | Birkenstock Sabot Boston en cuir velours | Sabots Boston en cuir velours, largeur é | 🟢 | 🟢 | 154.95 | ✅ |
-| Birkenstock Sabot Boston en cuir velours | Sabots Boston en cuir velours, largeur n | 🟢 | 🟡 | 139.95 | ❌ |
+| Birkenstock Sabot Boston en cuir velours | Sabots Boston en cuir velours, largeur n | 🟡 | 🟡 | 139.95 | ✅ |
 | Edox Montres de la gamme SkyDiver en 42m | SkyDiver Date Automatic Limited Edition  | ⚪ | ⚪ | 688 | ✅ |
 | Edox Montres de la gamme SkyDiver en 42m | SkyDiver Date Automatic 38mm | ⚪ | ⚪ | 688 | ✅ |
 | Edox Montres de la gamme SkyDiver en 42m | SkyDiver Date Automatic Gold PVD 38mm | ⚪ | ⚪ |  | ✅ |
@@ -43,8 +43,8 @@
 | Bed Republic Boxspring N°4 | Lit boxspring N°4 | ⚪ | ⚪ |  | ✅ |
 | Bed Republic Boxspring N°4 | Lit boxspring N°4 avec matelas intégré d | ⚪ | ⚪ | 2008.13 | ✅ |
 | Bed Republic Boxspring N°4 | Lit boxspring N°4 avec 2 matelas Twin co | ⚪ | ⚪ | 2091.84 | ✅ |
-| Restaurant de l'Hôtel DuPeyrou – Neuchât | Menu d'Antan - bon pour 2 personnes | ⚪ | ⚪ |  | ✅ |
-| Restaurant de l'Hôtel DuPeyrou – Neuchât | Menu Dégustation - bon pour 2 personnes  | ⚪ | 🟢 | 338 | ❌ faux 🟢 |
+| Restaurant de l'Hôtel DuPeyrou – Neuchât | Menu d'Antan - bon pour 2 personnes | 🟢 | ⚪ |  | · |
+| Restaurant de l'Hôtel DuPeyrou – Neuchât | Menu Dégustation - bon pour 2 personnes  | 🟢 | 🟢 | 338 | ✅ |
 | Hôtel Six Senses 5 étoiles Supérieur – C | Six Senses Crans-Montana | 🟡 | 🟡 | 808.5 | ✅ |
 | Grand Prix d'Italie 2027 de F1 à Monza 2 | Grand Prix d'Italie 2027 de F1 à Monza | ⚪ | ⚪ |  | ✅ |
 | TWINNER QoQa Anniversary Special : bon d | QoQa Anniversary Special: Bon de réducti | ⚪ | ⚪ |  | ✅ |
@@ -63,10 +63,10 @@
 | Cascina del Monastero - 2005 & 2006 Baro | Barolo Annunziata 2005 75cl | ⚪ | ⚪ |  | ✅ |
 | Cascina del Monastero - 2005 & 2006 Baro | Dégustation 75cl | ⚪ | ⚪ |  | ✅ |
 | Weingut Obrecht - Graubünden Grands Pino | Trocla Nera 2024 75cl | ⚪ | ⚪ | 96 | ✅ |
-| Weingut Obrecht - Graubünden Grands Pino | Monolith 2024 75cl | ⚪ | 🟡 | 124 | ❌ |
-| Weingut Obrecht - Graubünden Grands Pino |  Monolith 2024 150cl | ⚪ | 🟡 | 125 | ❌ |
-| Don Papa Rum Gayuma | Gayuma | ⚪ | 🟡 | 66.9 | ❌ |
-| Bruichladdich Black Art Propheta 19 YO B |  Black Art Propheta 19 yo 70cl | ⚪ | 🟡 | 210 | ❌ |
+| Weingut Obrecht - Graubünden Grands Pino | Monolith 2024 75cl | 🟡 | 🟡 | 124 | ✅ |
+| Weingut Obrecht - Graubünden Grands Pino |  Monolith 2024 150cl | 🟡 | 🟡 | 125 | ✅ |
+| Don Papa Rum Gayuma | Gayuma | 🟡 | 🟡 | 66.9 | ✅ |
+| Bruichladdich Black Art Propheta 19 YO B |  Black Art Propheta 19 yo 70cl | 🟡 | 🟡 | 210 | ✅ |
 | Lalee Tapis Pierre Cardin | Tapis Calais 501 | ⚪ | ⚪ |  | ✅ |
 | Lalee Tapis Pierre Cardin | Tapis Calais 503 | ⚪ | ⚪ |  | ✅ |
 | Lalee Tapis Pierre Cardin | Tapis Chalet 703 | ⚪ | ⚪ |  | ✅ |

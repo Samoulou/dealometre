@@ -1,11 +1,11 @@
 {
-  "score": 50.7,
-  "couleursTrouvees": 9,
-  "couleursAttendues": 15,
+  "score": 68.7,
+  "couleursTrouvees": 15,
+  "couleursAttendues": 21,
   "fauxRouges": 0,
-  "fauxVerts": 6,
+  "fauxVerts": 5,
   "modele": "anthropic/claude-haiku-5.5",
-  "attendus": "5654535fbd82",
+  "attendus": "aa14632f45c6",
   "lignes": [
     {
       "offre": "99942",
@@ -21,11 +21,11 @@
       "offre": "99942",
       "produit": "165289",
       "nom": "Sabots Boston en cuir velours, largeur normale – Unisexe",
-      "attendu": "vert",
+      "attendu": "jaune",
       "obtenu": "jaune",
       "reference": 139.95,
-      "points": -1,
-      "classe": "erreur"
+      "points": 1,
+      "classe": "juste"
     },
     {
       "offre": "101613",
@@ -351,21 +351,21 @@
       "offre": "101426",
       "produit": "170412",
       "nom": "Menu d'Antan - bon pour 2 personnes",
-      "attendu": "blanc",
+      "attendu": "vert",
       "obtenu": "blanc",
       "reference": null,
-      "points": 1,
-      "classe": "juste"
+      "points": 0,
+      "classe": "manque"
     },
     {
       "offre": "101426",
       "produit": "170413",
       "nom": "Menu Dégustation - bon pour 2 personnes ",
-      "attendu": "blanc",
+      "attendu": "vert",
       "obtenu": "vert",
       "reference": 338,
-      "points": -2,
-      "classe": "faux_vert"
+      "points": 1,
+      "classe": "juste"
     },
     {
       "offre": "101433",
@@ -551,41 +551,41 @@
       "offre": "102104",
       "produit": "172482",
       "nom": "Monolith 2024 75cl",
-      "attendu": "blanc",
+      "attendu": "jaune",
       "obtenu": "jaune",
       "reference": 124,
-      "points": -1,
-      "classe": "erreur"
+      "points": 1,
+      "classe": "juste"
     },
     {
       "offre": "102104",
       "produit": "172484",
       "nom": " Monolith 2024 150cl",
-      "attendu": "blanc",
+      "attendu": "jaune",
       "obtenu": "jaune",
       "reference": 125,
-      "points": -1,
-      "classe": "erreur"
+      "points": 1,
+      "classe": "juste"
     },
     {
       "offre": "100508",
       "produit": "167047",
       "nom": "Gayuma",
-      "attendu": "blanc",
+      "attendu": "jaune",
       "obtenu": "jaune",
       "reference": 66.9,
-      "points": -1,
-      "classe": "erreur"
+      "points": 1,
+      "classe": "juste"
     },
     {
       "offre": "102147",
       "produit": "172871",
       "nom": " Black Art Propheta 19 yo 70cl",
-      "attendu": "blanc",
+      "attendu": "jaune",
       "obtenu": "jaune",
       "reference": 210,
-      "points": -1,
-      "classe": "erreur"
+      "points": 1,
+      "classe": "juste"
     },
     {
       "offre": "100005",
