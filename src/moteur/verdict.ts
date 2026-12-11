@@ -109,6 +109,24 @@ export function verdictComposants(type: TypeOffre, prixQoqa: number | null, part
   else if (ecart >= SEUIL_ROUGE) couleur = "jaune";
   else couleur = "rouge";
 
+  // Un verdict se prouve par deux vendeurs (ou le site officiel de l'établissement) : un seul prix peut être
+  // un prix catalogue, une fiche périmée ou une erreur de lecture (faux 🟢 du jeu de test, 11.12.2026).
+  // Le 🔴 garde ses propres règles, plus bas.
+  if (couleur !== "rouge" && fragiles.length > 0) {
+    return {
+      couleur: "blanc",
+      confiance: null,
+      reference,
+      ecart,
+      reserves: [
+        multi
+          ? `Trouvé à ${formatChf(reference)} au total, mais avec un seul vendeur pour : ${fragiles.map((p) => p.description).join(" ; ")}. Pas assez de sources pour conclure.`
+          : `Trouvé à ${formatChf(reference)} chez un seul vendeur : pas assez de sources pour conclure.`,
+        ...reserves,
+      ],
+    };
+  }
+
   if (couleur === "rouge") {
     // Garde-fou 2 : un 🔴 exige une confiance haute et un produit vendu tel quel.
     // Et un deuxième vendeur doit le confirmer : un seul prix bas peut être une erreur de format ou de page.

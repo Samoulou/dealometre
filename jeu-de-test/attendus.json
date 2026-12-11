@@ -11,14 +11,19 @@
       "attendu": "vert",
       "confiance": "moyenne",
       "piege": "variante",
-      "raison": "Boston cuir velours à 119-129 CHF contre 180-185 CHF à la boutique Birkenstock Suisse et 191 CHF chez Galaxus : 30 % ou plus.",
+      "raison": "Boston cuir velours à 119-129 CHF contre 180-185 CHF à la boutique Birkenstock Suisse et 191 CHF chez Galaxus : 30 % ou plus. Largeur normale : Otto's 139.95 CHF (cité) et Bergzeit 154.95 CHF : −8 %, donc 🟡.",
       "reference": {
         "marchand": "Birkenstock (boutique Suisse)",
         "prix": 185,
         "lien": "https://www.birkenstock.com/ch/schuhe/clogs",
         "produit": "Boston Veloursleder"
       },
-      "produits": {}
+      "produits": {
+        "165289": {
+          "attendu": "jaune",
+          "note": "129 contre 139.95 chez Otto's (« CHF 139.95 Prix de la concurrence: CHF 164.95 ») et 154.95 chez Bergzeit, −8 % ; prix cités par le moteur le 11.12.2026, page lue et phrase exacte (thread « Fiabiliser le moteur par catégorie »)"
+        }
+      }
     },
     {
       "id": "101613",
@@ -35,24 +40,19 @@
       "id": "100647",
       "titre": "POC Casque Obex MIPS ou masque Zonula",
       "lien": "https://www.qoqa.ch/fr/offers/100647",
-      "attendu": "jaune",
+      "attendu": "blanc",
       "confiance": "moyenne",
       "piege": "variante",
-      "raison": "Masque Zonula Clarity à 149 CHF contre 159 CHF chez Galaxus (−6 %). Le casque Obex MIPS a des références contradictoires (110 à 229 CHF).",
-      "reference": {
-        "marchand": "galaxus.ch",
-        "prix": 159,
-        "lien": "https://www.galaxus.ch/en/s3/product/poc-zonula-skibrille-ski-goggles-64919820",
-        "produit": "POC Zonula"
-      },
+      "raison": "Obex MIPS : le prix de 110 CHF n'est confirmé nulle part ; les prix suisses vont de 162 à 249 CHF (Intersport 199.20 lu), sans deuxième source lue sous 165. Zonula Clarity : fourchette suisse de 174.95 (Blue Tomato, autre coloris) à 269 CHF, le 159 de Galaxus n'est pas confirmé. Réaudit du 11.12.2026.",
+      "reference": null,
       "produits": {
         "167504": {
           "attendu": "blanc",
-          "note": "références contradictoires : 110 CHF (moteur) contre 179 à 229 CHF"
+          "note": "162 à 249 CHF, pas de 110 ; vert plausible si xspo 167.25 est confirmé (réaudit chasseur-bons-plans du 11.12.2026 (thread « Fiabiliser le moteur par catégorie »))"
         },
         "167505": {
-          "attendu": "jaune",
-          "note": "149 contre 159, −6 %"
+          "attendu": "blanc",
+          "note": "174.95 à 269 CHF selon le coloris, aucun prix daté sur le même masque (réaudit chasseur-bons-plans du 11.12.2026 (thread « Fiabiliser le moteur par catégorie »))"
         }
       }
     },
@@ -135,7 +135,7 @@
       "attendu": "vert",
       "confiance": "moyenne",
       "piege": "variante",
-      "raison": "Snowy Summit à 139.90 CHF contre 194 CHF chez Galaxus ; Shafer Canyon II à 89.90 CHF contre 154.90 CHF. Last Tracks III introuvable (seule la II existe).",
+      "raison": "Snowy Summit à 139.90 CHF contre 194 CHF chez Galaxus ; Shafer Canyon II à 89.90 CHF contre 154.90 CHF. Last Tracks III : elle existe bien (Boozt, Bergzeit, Manor 240 CHF), vert à confiance moyenne.",
       "reference": {
         "marchand": "galaxus.ch",
         "prix": 194,
@@ -144,8 +144,8 @@
       },
       "produits": {
         "169959": {
-          "attendu": "blanc",
-          "note": "Last Tracks III introuvable"
+          "attendu": "vert",
+          "note": "la III existe : Manor et Columbia CH 240 CHF, Boozt 220 EUR (réaudit chasseur-bons-plans du 11.12.2026 (thread « Fiabiliser le moteur par catégorie »))"
         },
         "169960": {
           "attendu": "vert",
@@ -214,7 +214,7 @@
       "attendu": "jaune",
       "confiance": "basse",
       "piege": "lot",
-      "raison": "Saros 20X à 659 CHF contre 699 CHF (−6 %). Saros 20 Sonic Complete et Qrevo 2 ProX sans référence sûre.",
+      "raison": "Saros 20X : références contradictoires (Galaxus 643.08, Digitec 949, attendu passé 699 sans source). Qrevo 2 ProX : risque de confusion avec le Qrevo Curv 2 ProX. Le lot QoQa ajoute 3 sacs et 10 flacons.",
       "reference": {
         "marchand": "Interdiscount / Galaxus",
         "prix": 699,
@@ -227,8 +227,8 @@
           "note": "lot Complete, pas la même chose que le Sonic seul"
         },
         "171504": {
-          "attendu": "jaune",
-          "note": "659 contre 699, −6 %"
+          "attendu": "blanc",
+          "note": "643 à 949 CHF selon la source, contradictoire (réaudit chasseur-bons-plans du 11.12.2026 (thread « Fiabiliser le moteur par catégorie »))"
         },
         "171505": {
           "attendu": "blanc",
@@ -291,17 +291,26 @@
       "id": "101426",
       "titre": "Restaurant de l'Hôtel DuPeyrou – Neuchâtel Repas d'exception dans un palais",
       "lien": "https://www.qoqa.ch/fr/offers/101426",
-      "attendu": "blanc",
+      "attendu": "vert",
       "confiance": "moyenne",
       "piege": "date",
-      "raison": "Bon de restaurant. Les prix publics de la carte donnent −20 à −32 %, mais les conditions du bon ne sont pas lues : à évaluer quand la méthode des expériences sera en service (thread vins, lots et restaurants).",
+      "raison": "Carte du site officiel : Menu d'Antan 140 CHF (« Cent quarante francs ») et accord des vins 50 CHF par personne ; Menu dégustation 169 CHF (« 169 CHF 6 plats et fromages »). Bon de 189 CHF pour 2 (−32 %) et 269 CHF pour 2 (−20 %). Conditions : soir et samedi midi, du mardi au samedi, événements spéciaux exclus ; elles couvrent les heures d'ouverture normales du restaurant gastronomique.",
       "reference": {
-        "marchand": "Hôtel DuPeyrou (carte)",
-        "prix": 338,
-        "lien": "https://dupeyrou.ch/en/le-restaurant/la-carte/",
-        "produit": "Menu Dégustation pour 2"
+        "marchand": "dupeyrou.ch (carte)",
+        "prix": 140,
+        "lien": "https://dupeyrou.ch/le-restaurant/la-carte/",
+        "produit": "Menu d'Antan"
       },
-      "produits": {}
+      "produits": {
+        "170412": {
+          "attendu": "vert",
+          "note": "avec accord : 285 contre 2 × 140 + 2 × 50 = 380 ; sans accord : 189 contre 280"
+        },
+        "170413": {
+          "attendu": "vert",
+          "note": "269 contre 2 × 169 = 338, −20 %"
+        }
+      }
     },
     {
       "id": "101433",
@@ -414,18 +423,27 @@
       "attendu": "blanc",
       "confiance": "basse",
       "piege": "lot",
-      "raison": "Vins du domaine, aucune référence suisse.",
+      "raison": "Trocla Nera : 32 à 39 CHF la bouteille (Selection Widmer, von Salis, Berthaudin, Ullrich), le carton de 3 à 96 CHF ne fait pas mieux : ⚪ tant qu'un seul vendeur est au plus bas. Monolith 2024 : 62 CHF chez Valentin et von Salis, 63 chez Ullrich ; magnum 125 chez von Salis, 150.80 chez Ullrich : QoQa 3 à 4 % moins cher, 🟡.",
       "reference": null,
-      "produits": {}
+      "produits": {
+        "172482": {
+          "attendu": "jaune",
+          "note": "2 × 62 = 124 contre 120, −3 % ; prix cités par le moteur le 11.12.2026, page lue et phrase exacte (thread « Fiabiliser le moteur par catégorie »)"
+        },
+        "172484": {
+          "attendu": "jaune",
+          "note": "125 (von Salis) et 150.80 (Ullrich) contre 120, −4 % ; prix cités par le moteur le 11.12.2026, page lue et phrase exacte (thread « Fiabiliser le moteur par catégorie »)"
+        }
+      }
     },
     {
       "id": "100508",
       "titre": "Don Papa Rum Gayuma",
       "lien": "https://www.qoqa.ch/fr/offers/100508",
-      "attendu": "blanc",
-      "confiance": "basse",
+      "attendu": "jaune",
+      "confiance": "moyenne",
       "piege": "marchand unique",
-      "raison": "Don Papa Gayuma : aucune référence suisse sérieuse ouverte (jaune possible).",
+      "raison": "Don Papa Gayuma 70 cl : Drinks.ch 66.90 CHF (« CHF 66.90 Incl. TVA plus Frais de livraison »), pepillo.ch 74, Ullrich 74.90 : QoQa à 59 CHF, −12 %.",
       "reference": null,
       "produits": {}
     },
@@ -433,10 +451,10 @@
       "id": "102147",
       "titre": "Bruichladdich Black Art Propheta 19 YO Black Art Propheta 19 YO",
       "lien": "https://www.qoqa.ch/fr/offers/102147",
-      "attendu": "blanc",
-      "confiance": "basse",
+      "attendu": "jaune",
+      "confiance": "moyenne",
       "piege": "variante",
-      "raison": "Black Art Propheta 19 ans, édition limitée sans prix suisse.",
+      "raison": "Black Art Propheta 19 ans : House of Single Malts 210 CHF, bringts.ch 253.75 CHF (pages citées) : QoQa à 184 CHF, −12 %.",
       "reference": null,
       "produits": {}
     },
@@ -469,7 +487,7 @@
       "attendu": "blanc",
       "confiance": "basse",
       "piege": "variante",
-      "raison": "Geomag Magicube recyclé : prix en EUR et GBP seulement.",
+      "raison": "Prix en CHF chez Galaxus, CeDe et Manor, mais version recyclée ou non et pièces (6 ou 8) à confirmer : ⚪ tant que deux sources lues ne concordent pas. Réaudit du 11.12.2026.",
       "reference": null,
       "produits": {}
     }

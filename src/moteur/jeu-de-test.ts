@@ -45,6 +45,11 @@ export function sansCle(url: string): string {
 }
 
 function reduire(url: string, brut: unknown): unknown {
+  if (url.includes("serper.dev/search")) {
+    // Recherche web (D-011) : seuls le titre et l'adresse servent au moteur.
+    const r = brut as { organic?: { title?: string; link?: string }[] };
+    return { organic: (r.organic ?? []).map(({ title, link }) => ({ title, link })) };
+  }
   if (url.includes("serper.dev")) {
     const r = brut as { shopping?: { title: string; source: string; price?: string; link?: string }[] };
     return { shopping: (r.shopping ?? []).map(({ title, source, price, link }) => ({ title, source, price, link })) };
@@ -64,7 +69,7 @@ function resumer(url: string, corps: string): string {
   }
   try {
     const c = JSON.parse(corps) as { q?: string; messages?: { content: string }[] };
-    if (c.q) return `shopping : ${c.q}`;
+    if (c.q) return `${url.includes("/search") ? "web" : "shopping"} : ${c.q}`;
     const consigne = c.messages?.[0]?.content ?? "";
     return consigne.includes("vérifie si une offre") ? "ia : analyse de l'offre" : "ia : jugement même produit";
   } catch {
@@ -91,17 +96,28 @@ export function fetchEnregistre(
     const cle = cleAppel(url, corps);
     utilises.add(cle);
     const connu = cassette[cle];
-    if (connu) return rejouer(connu);
+    // Avant le 11.12.2026, la recherche web était enregistrée sans ses résultats : on la réenregistre.
+    const webIncomplet = mode === "enregistrer" && url.includes("serper.dev/search") && !(connu?.reponse as { organic?: unknown } | undefined)?.organic;
+    if (connu && !webIncomplet) return rejouer(connu);
     if (mode === "rejeu") {
       manquants.add(cle);
+      if (process.env.JEU_DEBUG) console.error(`manquant : ${resumer(url, corps)}`);
       throw new ReponseManquante(`réponse non enregistrée (${resumer(url, corps)})`);
     }
-    const reponse = await vrai(entree, init);
-    const typeContenu = reponse.headers.get("Content-Type") ?? "";
     const methode = init?.method ?? "GET";
+    let reponse: Response;
+    try {
+      reponse = await vrai(entree, init);
+    } catch (erreur) {
+      if (methode !== "GET") throw erreur;
+      // Une page injoignable est enregistrée comme telle : sinon le rejeu réclame une réponse qui n'existe pas.
+      cassette[cle] = { resume: `page : ${url}`, texte: "", typeContenu: "text/plain", status: 599 };
+      return rejouer(cassette[cle]);
+    }
+    const typeContenu = reponse.headers.get("Content-Type") ?? "";
     if (!reponse.ok) {
-      // Une erreur d'API (POST) n'est pas enregistrée : on la retentera. Une page absente ou refusée l'est.
-      if (methode !== "GET" || reponse.status >= 500 || reponse.status === 429) return reponse;
+      // Une erreur d'API (POST) n'est pas enregistrée : on la retentera. Une page en erreur l'est, comme le moteur l'a vue.
+      if (methode !== "GET") return reponse;
       cassette[cle] = { resume: `page : ${url}`, texte: await reponse.text(), typeContenu, status: reponse.status };
       return rejouer(cassette[cle]);
     }

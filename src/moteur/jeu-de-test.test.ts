@@ -43,6 +43,31 @@ describe("cassette", () => {
     expect(cassette[cle]).toEqual({ resume: "shopping : Leki Hevon Zero", reponse: { shopping: [{ title: "T", source: "S", price: "CHF 10", link: "https://l" }] } });
   });
 
+  it("garde les résultats d'une recherche web, et réenregistre une recherche web enregistrée sans eux", async () => {
+    const url = "https://google.serper.dev/search";
+    const corps = JSON.stringify({ q: "Leki Hevon Zero", gl: "ch", hl: "fr", num: 10 });
+    const cassette: Cassette = { [cleAppel(url, corps)]: { resume: "shopping : Leki Hevon Zero", reponse: { shopping: [] } } };
+    const vrai = vi.fn(async () => Response.json({ organic: [{ title: "Gants", link: "https://www.bergfreunde.ch/x", snippet: "…" }] }));
+    const f = fetchEnregistre(cassette, "enregistrer", new Set(), vrai as unknown as typeof fetch);
+    await (await f(url, { method: "POST", body: corps })).json();
+    expect(vrai).toHaveBeenCalledTimes(1);
+    expect(cassette[cleAppel(url, corps)]).toEqual({ resume: "web : Leki Hevon Zero", reponse: { organic: [{ title: "Gants", link: "https://www.bergfreunde.ch/x" }] } });
+  });
+
+  it("enregistre une page injoignable ou en erreur 503, pour que le rejeu la voie comme le moteur l'a vue", async () => {
+    const cassette: Cassette = {};
+    const vrai = vi.fn(async (u: string) => {
+      if (u.includes("panne")) throw new TypeError("fetch failed");
+      return new Response("indisponible", { status: 503 });
+    });
+    const f = fetchEnregistre(cassette, "enregistrer", new Set(), vrai as unknown as typeof fetch);
+    expect((await f("https://marchand.ch/panne")).status).toBe(599);
+    expect((await f("https://marchand.ch/503")).status).toBe(503);
+    const rejeu = fetchEnregistre(cassette, "rejeu", new Set());
+    expect((await rejeu("https://marchand.ch/panne")).status).toBe(599);
+    expect((await rejeu("https://marchand.ch/503")).status).toBe(503);
+  });
+
   it("enregistre et rejoue une page HTML telle quelle", async () => {
     const vrai = vi.fn(async () => new Response("<html>CHF 49.90</html>", { headers: { "Content-Type": "text/html; charset=utf-8" } }));
     const cassette: Cassette = {};

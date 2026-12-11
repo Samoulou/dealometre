@@ -35,12 +35,19 @@ describe("verdict d'un produit", () => {
 
   it("deux offres du même marchand ne font pas une confiance haute", () => {
     const v = verdictProduit("marque", 80, [preuve("digitec.ch", 100), preuve("Digitec.ch", 101)]);
-    expect(v.confiance).toBe("moyenne");
+    expect(v.couleur).toBe("blanc");
+  });
+
+  it("un seul vendeur ne fait pas de verdict : invérifiable, avec le prix trouvé", () => {
+    const v = verdictProduit("marque", 149, [preuve("galaxus.ch", 257)]);
+    expect(v).toMatchObject({ couleur: "blanc", reference: 257 });
+    expect(v.reserves[0]).toMatch(/seul vendeur/);
+    expect(verdictProduit("marque", 90, [preuve("galaxus.ch", 100)]).couleur).toBe("blanc");
   });
 
   it("deux enseignes d'une même société comptent pour un seul marchand", () => {
     expect(verdictProduit("marque", 99, [preuve("digitec.ch", 100), preuve("galaxus.ch", 100)])).toMatchObject({ couleur: "blanc" });
-    expect(verdictProduit("marque", 80, [preuve("Interdiscount", 100), preuve("Fust", 100)]).confiance).toBe("moyenne");
+    expect(verdictProduit("marque", 80, [preuve("Interdiscount", 100), preuve("Fust", 100)]).couleur).toBe("blanc");
   });
 
   it("des produits proches seuls ne font pas de verdict", () => {
@@ -55,7 +62,7 @@ describe("verdict d'un produit", () => {
   });
 
   it("une version proche moins chère que la référence retire le vert", () => {
-    const v = verdictProduit("marque", 149, [preuve("Snowleader.ch", 257), preuve("galaxus.ch", 159, "proche")]);
+    const v = verdictProduit("marque", 149, [preuve("Snowleader.ch", 257), preuve("Transa", 260), preuve("galaxus.ch", 159, "proche")]);
     expect(v.couleur).toBe("jaune");
     expect(v.reserves.join(" ")).toMatch(/159\.00 CHF chez galaxus\.ch/);
   });
@@ -72,8 +79,8 @@ describe("verdict d'un produit", () => {
 
   it("le seul prix de la boutique officielle ne donne pas de vert", () => {
     const v = verdictProduit("marque", 119, [{ ...preuve("BIRKENSTOCK", 185), officiel: true }]);
-    expect(v.couleur).toBe("jaune");
-    expect(v.reserves.join(" ")).toMatch(/prix public/);
+    expect(v.couleur).toBe("blanc");
+    expect(v.reserves.join(" ")).toMatch(/seul vendeur/);
     expect(verdictProduit("marque", 119, [{ ...preuve("BIRKENSTOCK", 185), officiel: true }, preuve("Zalando.ch", 179)]).couleur).toBe("vert");
   });
 
