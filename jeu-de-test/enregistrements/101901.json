@@ -1,11 +1,11 @@
 {
-  "21cf5633086cf0e94c5bb5e4": {
+  "de015270712fa1cd2d4c314d": {
     "resume": "ia : analyse de l'offre",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"genre\": \"autre\", \"etablissement\": \"Autodromo Nazionale Monza\", \"requete\": \"Autodromo Nazionale Monza site officiel Grand Prix d'Italie F1 billets Monza\", \"prestations\": []}"
+            "content": "{\"genre\": \"autre\", \"etablissement\": \"Autodromo Nazionale Monza\", \"requete\": \"Autodromo Nazionale Monza Grand Prix d'Italie F1 2027 billets officiel\", \"conditions\": [\"Séjour du vendredi 3 au dimanche 5 septembre 2027 : 2 nuits au nhow Milan en chambre double, petit-déjeuner buffet, billets 3 jours.\", \"Les billets General Admission (placement debout) et Tribune GF Parabolica (places assises non numérotées) ne sont pas interchangeables et les Tribune ne permettent pas l'accès en fauteuil roulant.\", \"Chaque enfant doit avoir son propre billet, au même tarif qu'un adulte.\", \"Non inclus : voyage aller-retour jusqu'à Milan, transport entre Milan et le circuit, repas hors petit-déjeuner, taxe de séjour, dépenses personnelles, assurance voyage et annulation.\"], \"prestations\": []}"
           }
         }
       ]

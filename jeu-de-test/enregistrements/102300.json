@@ -1,0 +1,1101 @@
+{
+  "ac807d2f77df5dc7580e8a5b": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"producteur\", \"marque\": null, \"produits\": [{\"id\": \"173570\", \"composants\": [{\"requete\": \"Clos de la Grand'Cour Fleurie\", \"description\": \"Clos de la Grand'Cour 2024, Fleurie, Jean-Louis Dutraive, 75 cl\", \"quantite\": 3, \"unite\": \"bouteille\"}], \"bonus\": null}, {\"id\": \"173571\", \"composants\": [{\"requete\": \"Dutraive Vuril Brouilly\", \"description\": \"Lieu-dit Vuril 2024, Brouilly, Jean-Louis Dutraive, 75 cl\", \"quantite\": 3, \"unite\": \"bouteille\"}], \"bonus\": null}, {\"id\": \"173572\", \"composants\": [{\"requete\": \"Dutraive Tous Ensemble\", \"description\": \"Tous Ensemble 2024, Jean-Louis Dutraive, 75 cl\", \"quantite\": 3, \"unite\": \"bouteille\"}], \"bonus\": null}, {\"id\": \"173573\", \"composants\": [{\"requete\": \"Clos de la Grand'Cour\", \"description\": \"Clos de la Grand'Cour 2024, Fleurie, Jean-Louis Dutraive, 75 cl\", \"quantite\": 1, \"unite\": \"bouteille\"}, {\"requete\": \"Dutraive Vuril Brouilly\", \"description\": \"Lieu-dit Vuril 2024, Brouilly, Jean-Louis Dutraive, 75 cl\", \"quantite\": 1, \"unite\": \"bouteille\"}, {\"requete\": \"Dutraive Tous Ensemble\", \"description\": \"Tous Ensemble 2024, Jean-Louis Dutraive, 75 cl\", \"quantite\": 1, \"unite\": \"bouteille\"}], \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "777cec247f4c2dfa26ddde08": {
+    "resume": "shopping : Clos de la Grand'Cour Fleurie",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "La Closerie de Fourtet Rouge",
+          "source": "cavissima.ch",
+          "price": "183.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:5732532827959597939,gpcid:17288885138963928820,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Insula Vinus Insula Chão de Sal Clarete Rouge",
+          "source": "Uncork Wines - Garrafeira Online",
+          "price": "25.75 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:5532510618020728718,gpcid:17043425856398537878,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Chateau D\"yquem Sauternes 2015",
+          "source": "Garrafeira Nacional",
+          "price": "488.13 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:381440574939323031,gpcid:10942243156712540450,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lo Zoccolaio Pinot Nero \"Re Noir\" 2018 DOC",
+          "source": "Wine Shop IT",
+          "price": "28.89 CHF"
+        },
+        {
+          "title": "Vinyes del Tiet Pere Gaianada 2022",
+          "source": "Hispavinus.de",
+          "price": "12.78 CHF"
+        },
+        {
+          "title": "Boris Champy - Gamay Fin 2022 - Côteaux Bourguignons",
+          "source": "Le-meilleur-du-vin",
+          "price": "24.78 CHF"
+        },
+        {
+          "title": "Vin de France Syrah Ephémère Vaisse (Domaine) 2023",
+          "source": "iDealwine",
+          "price": "29.75 CHF"
+        },
+        {
+          "title": "Poliziano Cortona Merlot In Violas 2020",
+          "source": "flaschenpost.ch",
+          "price": "28.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:10683080227493167857,gpcid:15132052658224348610,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sauvignon Collio Komjanc Simon",
+          "source": "by Vinello.ch",
+          "price": "13.35 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:10373946191974026251,gpcid:16539329869730158143,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Dom Bella Tinto",
+          "source": "1001 Vinhos",
+          "price": "21.04 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:6351564787157124494,gpcid:4175131305458023032,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Tre Saggi Montepulciano d'Abruzzo DOC",
+          "source": "coop.ch",
+          "price": "16.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:1049263542268807434,gpcid:9863030552538475288,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "David & Nadia Elpidios",
+          "source": "Kapweine",
+          "price": "29.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:3438185351522622146,gpcid:1733439566285699488,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Legend Vintage Vins Doux Naturels Rivesaltes",
+          "source": "Gérard Bertrand",
+          "price": "226.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:12467140593343599233,gpcid:11810221567903755838,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vin de France Rouge Sylvain Messager 2023",
+          "source": "iDealwine",
+          "price": "22.31 CHF"
+        },
+        {
+          "title": "Domaine Maxime Magnon La Bégou",
+          "source": "iDealwine",
+          "price": "29.75 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:864401372082163094,gpcid:4085375325573619,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "HeusSS Tinto 2025 75cl",
+          "source": "Hispavinus.de",
+          "price": "7.62 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:10528785753099040261,gpcid:8406855530001018253,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Bourgogne La Grande Carelle Maxime Dubuet Boillot 2024",
+          "source": "iDealwine",
+          "price": "27.89 CHF"
+        },
+        {
+          "title": "(parenthèse) - Vin De France Blanc White 2025 - Domaine Val De L'orme - Aoc Supprimée",
+          "source": "thewineilove.com",
+          "price": "11.16 CHF"
+        },
+        {
+          "title": "Moscato d'Asti DOCG",
+          "source": "thewineilove.com",
+          "price": "16.08 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:15604988134870265450,gpcid:9338049925940017119,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Devant Le Mas AOC Domaine des Schistes - 2017 - Midi - Languedoc-Roussillon, France",
+          "source": "flaschenpost.ch",
+          "price": "25.95 CHF"
+        },
+        {
+          "title": "Vin de France Léon & Séraphin Matthieu Dumarcher 2024",
+          "source": "iDealwine",
+          "price": "12.09 CHF"
+        },
+        {
+          "title": "Klein Constantia Klein Constantia Vin de Constance 2015 150cl",
+          "source": "laboutique.bagherawines.com",
+          "price": "360.00 CHF"
+        },
+        {
+          "title": "Vale da Capucha Parcela de São José Arinto e Fernão Pires Blanc 2018, 75cl",
+          "source": "Uncork Wines - Garrafeira Online",
+          "price": "20.54 CHF"
+        },
+        {
+          "title": "Fattoria Nicodemi Montepulciano d'Abruzzo Le Murate",
+          "source": "flaschenpost.ch",
+          "price": "15.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:1304315818021572157,gpcid:13370112744557912873,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Porto Kopke Récolte",
+          "source": "Uncork Wines - Garrafeira Online",
+          "price": "53.66 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:3770026741193973667,gpcid:9828794736853505844,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lavaux AOC Gamay Plant-Robert Dizerens – Vin Rouge",
+          "source": "coop.ch",
+          "price": "16.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:13809383918954223131,gpcid:17751077868314532610,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Petit Mouton 2eme Vin de Château Mouton 75 CL",
+          "source": "Matasci Vini",
+          "price": "223.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:5820625376517299662,gpcid:17749125106140812286,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vin de France Syrah",
+          "source": "iDealwine",
+          "price": "13.02 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:10456089177899248993,gpcid:5938391816845246915,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lamole di Lamole Vigna Grospoli Chianti Classico DOCG Gran Selezione 2020 0,75 l",
+          "source": "Vino.com",
+          "price": "55.00 CHF"
+        },
+        {
+          "title": "Costa Ovest Toscana IGT Podere 414",
+          "source": "flaschenpost.ch",
+          "price": "16.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:7447976406919835429,gpcid:17054677683981060846,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Château Mouton Rothschild Pauillac 2022 1er Grand Cru Classé",
+          "source": "1jour1vin",
+          "price": "780.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:18372089679041723453,gpcid:6122778656245713889,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Herdade Do Peso Sossego Rosé 2023",
+          "source": "1001 Vinhos",
+          "price": "5.82 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:1638621170432602142,gpcid:13150907247361119524,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Saint-Aubin \"La Princée",
+          "source": "iDealwine",
+          "price": "60.43 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:5302615430323623296,gpcid:7093917175028589830,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Nebla Verdejo 0,0%",
+          "source": "coop.ch",
+          "price": "6.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:15930350311377166299,gpcid:4290901078362310236,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Château Lafon-Rochet Red",
+          "source": "iDealwine",
+          "price": "32.54 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:17231126746218363161,gpcid:3949709140013397556,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vin des Cyclades Octave Sous le Végétal",
+          "source": "iDealwine",
+          "price": "19.53 CHF"
+        },
+        {
+          "title": "Syrah Cayenne Domaine de Castelnau",
+          "source": "by Vinello.ch",
+          "price": "7.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:2319854701845225916,gpcid:16361276536866232670,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Domaine de Chevalier Cru Classé 2023 Pessac-Léognan AC 13° 75cl",
+          "source": "Millesima CHF",
+          "price": "188.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour+Fleurie&prds=localAnnotatedOfferId:1,catalogid:6338659837315664232,gpcid:17296279668859386297,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vin 1990 PETRUS 1990",
+          "source": "SoDivin.fr",
+          "price": "4'276.92 CHF"
+        },
+        {
+          "title": "Achat Vin Vieux Chateau Certan 1993, Pomerol - Maison Wineted",
+          "source": "Maison Wineted",
+          "price": "178.51 CHF"
+        }
+      ]
+    }
+  },
+  "0b4c07f14202e440f3db9c5b": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"La Closerie de Fourtet est un autre vin, d'un autre domaine, sans lien avec le Fleurie Clos de la Grand'Cour de Jean-Louis Dutraive.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Poliziano Cortona Merlot est un vin italien d'un autre domaine et cépage, sans rapport avec le Fleurie.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Sauvignon Collio de Komjanc est un vin blanc italien, d'un autre domaine et d'un autre cépage.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Tre Saggi Montepulciano d'Abruzzo est un vin italien d'un autre producteur, sans lien avec le Fleurie.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Devant Le Mas est un vin du Languedoc d'un autre domaine, différent du Fleurie de Dutraive.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Fattoria Nicodemi Montepulciano d'Abruzzo est un vin italien d'un autre producteur.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Lavaux Gamay de Dizerens est un vin suisse d'une autre appellation et d'un autre domaine, pas un Fleurie.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Costa Ovest Podere 414 est un vin toscan d'un autre producteur, sans rapport avec le Fleurie.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Nebla Verdejo 0,0% est un vin sans alcool à base de verdejo, produit totalement différent.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Syrah Cayenne de Domaine de Castelnau est un vin du Languedoc d'un autre domaine et d'un autre cépage.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "1e003f8085d8b810ffa105bf": {
+    "resume": "shopping : Domaine de la Grand'Cour 2024 75cl",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "DOMAINE GRAND'COUR - J.-P. PELLEGRIN Peissy - Rouge Rouges 2024 75 cl",
+          "source": "la Vinothèque S.A.",
+          "price": "24.90 CHF"
+        },
+        {
+          "title": "6 x Domaine de l'Ecu \"Granite\" blanc sec 2024",
+          "source": "Vignerons d'Exception",
+          "price": "15.81 CHF"
+        },
+        {
+          "title": "Domaine Grand'Cour - Pellegrin Pinot Noir 2024",
+          "source": "Vivino",
+          "price": "42.90 CHF"
+        },
+        {
+          "title": "DOMAINE GRAND'COUR - J.-P. PELLEGRIN Merlot Rouges 2024 75 cl",
+          "source": "la Vinothèque S.A.",
+          "price": "43.90 CHF"
+        },
+        {
+          "title": "2024 Pinot Noir Domaine Grand'Cour - Jean-Pierre Pellegrin 75 cl AOC Genève Schweiz Genf Pinot Noir Rotwein",
+          "source": "Gerstl.ch",
+          "price": "35.00 CHF"
+        },
+        {
+          "title": "DOMAINE GRAND'COUR - J.-P. PELLEGRIN Sauvignon Blancs 2024 75 cl",
+          "source": "la Vinothèque S.A.",
+          "price": "43.90 CHF"
+        },
+        {
+          "title": "2024 Pinot Noir - Domaine Grand'Cour - Jean-Pierre Pellegrin, Aoc Genève - 75cl Rotwein",
+          "source": "vinovario.ch",
+          "price": "35.00 CHF"
+        },
+        {
+          "title": "Código Granius Rouge 2024, 75cl",
+          "source": "Uncork Wines - Garrafeira Online",
+          "price": "15.72 CHF"
+        },
+        {
+          "title": "2024 Sauvignon Blanc - Domaine Grand'Cour - Jean-Pierre Pellegrin, Aoc Genève - 75cl Weisswein",
+          "source": "vinovario.ch",
+          "price": "35.00 CHF"
+        },
+        {
+          "title": "2024 Sauvignon Blanc Domaine Grand'Cour - Jean-Pierre Pellegrin 75 cl AOC Genève Schweiz Genf Sauvignon Blanc Weisswein",
+          "source": "Gerstl.ch",
+          "price": "35.00 CHF"
+        },
+        {
+          "title": "Pellegrin Grand'Cour Blanc 2024 AOC Genève 13.5% 75cl -",
+          "source": "GeneveAvenue SA",
+          "price": "41.50 CHF"
+        },
+        {
+          "title": "Grand'Cour Blanc 2025",
+          "source": "terravigna.ch",
+          "price": "39.90 CHF"
+        },
+        {
+          "title": "Jean Chartron : Chevalier-Montrachet Grand cru Clos des Chevaliers Monopole 2024 - Bouteille",
+          "source": "Millesima CHF",
+          "price": "591.00 CHF"
+        },
+        {
+          "title": "DOMAINE GRAND'COUR - J.-P. PELLEGRIN Grand Cour Blancs 2025 75 cl",
+          "source": "la Vinothèque S.A.",
+          "price": "55.00 CHF"
+        },
+        {
+          "title": "3 x Domaine Comte Georges de Vogue : Bonnes-Mares Grand cru 2024 - Flasche",
+          "source": "Millesima CHD",
+          "price": "1'975.00 CHF"
+        },
+        {
+          "title": "Bonnes Mares Grand Cru 2024",
+          "source": "Maniola Wines e.U.",
+          "price": "790.30 CHF"
+        },
+        {
+          "title": "Louis Latour : Echezeaux Grand cru 2024 - Bouteille",
+          "source": "Millesima CHF",
+          "price": "345.00 CHF"
+        },
+        {
+          "title": "Comte Georges de Vogüé Bonnes-Mares Grand Cru 2024",
+          "source": "Decantalo.ch",
+          "price": "707.03 CHF"
+        },
+        {
+          "title": "1 x Louis Latour : Echezeaux Grand cru 2024 - Flasche",
+          "source": "Millesima CHD",
+          "price": "345.00 CHF"
+        },
+        {
+          "title": "Cuvée Syrah «s» - Domaine Grand'Cour - Jean-Pierre Pellegrin, Aoc Genève - 75cl Rotwein",
+          "source": "vinovario.ch",
+          "price": "82.00 CHF"
+        },
+        {
+          "title": "2024 Domaine Comte de Vogue Bonnes Mares Grand Cru",
+          "source": "Grubis Weine",
+          "price": "641.54 CHF"
+        },
+        {
+          "title": "2024 Viognier - Domaine Grand'Cour - Jean-Pierre Pellegrin, Aoc Genève - 75cl Weisswein",
+          "source": "vinovario.ch",
+          "price": "35.00 CHF"
+        },
+        {
+          "title": "Musigny Vieilles Vignes Grand Cru Domaine Comte Georges de Vogüé 2024",
+          "source": "Granchâteaux SA",
+          "price": "698.00 CHF"
+        },
+        {
+          "title": "Comte Georges de Vogüé Musigny Grand Cru Cuvée Vieilles Vignes 2024",
+          "source": "Decantalo.ch",
+          "price": "914.54 CHF"
+        }
+      ]
+    }
+  },
+  "f3cd81fbdce2cca54c659f8a": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Pinot Noir AOC Genève de Jean-Pierre Pellegrin, alors que le produit est un Fleurie (Gamay) de Jean-Louis Dutraive.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Pinot Noir AOC Genève de Jean-Pierre Pellegrin, alors que le produit est un Fleurie (Gamay) de Jean-Louis Dutraive.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Sauvignon Blanc AOC Genève d'un autre domaine et d'une autre couleur, sans lien avec le Fleurie rouge du produit.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Sauvignon Blanc AOC Genève d'un autre domaine et d'une autre couleur, sans lien avec le Fleurie rouge du produit.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Vin blanc de millésime 2025 au nom proche (Grand'Cour), mais d'une autre cuvée, couleur et probablement d'un autre producteur.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Bonnes-Mares Grand Cru du Comte Georges de Vougeot, une autre appellation et un autre producteur.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Syrah « s » du Domaine Grand'Cour (Genève), un autre cépage, une autre appellation et un autre producteur.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Viognier AOC Genève du Domaine Grand'Cour, un autre cépage et une autre couleur.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Musigny Grand Cru Vieilles Vignes du Comte Georges de Vogüé, une autre appellation et un autre producteur.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "51c1b2a7d8ad724a2abf37a3": {
+    "resume": "web : Clos de la Grand'Cour 2024, Fleurie, Jean-Louis Dutraive, 75 cl",
+    "reponse": {
+      "organic": [
+        {
+          "title": "Jean-Louis Dutraive (Domaine de la Grand'Cour) Fleurie & Brouilly 2023",
+          "link": "https://www.qoqa.ch/fr/offers/64744?srsltid=AY6E961z5DUW8CR4LJywhueKK299hE-OzItRHdL8G3FTLNxwHTkslhg4"
+        },
+        {
+          "title": "Jean-Louis Dutraive Domaine de la Grand 'Cour Fleurie 'Clos ...",
+          "link": "https://www.wine-searcher.com/find/jean+louis+dutraive+dom+de+la+grand+cour+clos+fleurie+beaujolais+france?srsltid=AY6E9607n69hqX_EDJ_gs_lvdDfu4ELL-tp6d9gWTPEQU42voAnoesTq"
+        },
+        {
+          "title": "Dutraive Ophélie et Lucas (Domaine de la Grand'Cour) - Clos de ...",
+          "link": "https://buveurdevin.com/cave/dutraive-jean-louis-fleurie-clos-vieilles-vignes/"
+        },
+        {
+          "title": "Domaine de la Grand'Cour Fleurie Clos De La Grand'Cour 2022",
+          "link": "https://www.lecarredesvins.com/16688-domaine-de-la-grand-cour-fleurie-clos-de-la-grand-cour-2022-6693000.html?srsltid=AY6E963bxH5jiofHBu-WnfOEFzMWr-S7Tdq67EIhd_IvpmD2eFGeBMXO"
+        },
+        {
+          "title": "Domaine de la Grand'Cour",
+          "link": "https://www.lapassionduvin.com/bourgognebeaujolais/19854-domaine-de-la-grand-cour"
+        },
+        {
+          "title": "Jean-Louis Dutraive - Grand Cour",
+          "link": "https://thesourceimports.com/producers/dutraive/"
+        },
+        {
+          "title": "2023 Jean Louis Dutraive Fleurie Domaine de la Grand Cour Clos de ...",
+          "link": "https://www.winedecider.com/fr/find/jean-louis-dutraive-fleurie-domaine-de-la-grand-cour-clos-de-la-grand-cour/2023/ch/CHF"
+        },
+        {
+          "title": "Famille Dutraive | Domaine de la Grand'Cour",
+          "link": "https://oenopole.ca/les-vignerons/detail/famille-dutraive/"
+        },
+        {
+          "title": "Famille Dutraive - Clos de la Grand'cour 2023 - Fleurie / Beaujolais",
+          "link": "https://www.copainscommeraisins.com/fleurie/1469-clos-de-la-grand-cour-2023.html?srsltid=AY6E962sv-rmJww6uxzs42JQ1MDOQ4bHm2oA8U7SgBQ_anr6unBi2fnw"
+        },
+        {
+          "title": "Domaine de la Grand'Cour JL Dutraive Fleurie Clos de la Grand'Cour 201",
+          "link": "https://8wines.com/wines/domaine-de-la-grand-cour-jl-dutraive-fleurie-clos-de-la-grand-cour-2019"
+        }
+      ]
+    }
+  },
+  "54dc430f1d55980b9b867a22": {
+    "resume": "shopping : Dutraive Vuril Brouilly",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Côte de Brouilly 2023",
+          "source": "Les Amis du Château",
+          "price": "23.50 CHF"
+        },
+        {
+          "title": "Brouilly 'Vieilles Vignes",
+          "source": "Trallala Weine",
+          "price": "29.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:17338653589393271039,gpcid:6906032028876072693,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brouilly 'Vieilles Vignes",
+          "source": "iDealwine",
+          "price": "16.74 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:17338653589393271039,gpcid:6906032028876072693,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Côte de Brouilly",
+          "source": "Trallala Weine",
+          "price": "35.00 CHF"
+        },
+        {
+          "title": "Brouilly La Folie 2021 | Beaujolais Cru",
+          "source": "Whisky Brokers Associates",
+          "price": "29.69 CHF"
+        },
+        {
+          "title": "Côte de Brouilly Magnum 2023",
+          "source": "La Couleur du Vin SA",
+          "price": "48.00 CHF"
+        },
+        {
+          "title": "Brouilly vieilles vignes Magnum",
+          "source": "Trallala Weine",
+          "price": "65.00 CHF"
+        },
+        {
+          "title": "Brouilly AOP Château des Tours",
+          "source": "thewineilove.com",
+          "price": "14.23 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:2156229353292098712,gpcid:16458188027185354247,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brouilly Tradition Red",
+          "source": "thewineilove.com",
+          "price": "14.88 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:14063080976036797047,gpcid:7383644751178047590,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brouilly AC Joseph Drouhin – Vin Rouge",
+          "source": "Edvin Weine",
+          "price": "17.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:17282419316681218451,gpcid:6609887077151067591,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Jean-Claude Lapalu Brouilly Cuvée des Fous",
+          "source": "iDealwine",
+          "price": "55.79 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:5550405296351293722,gpcid:6812503181001219,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Domaine de La Grand'Cour Brouilly Vieilles Vignes",
+          "source": "iDealwine",
+          "price": "26.03 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:2389964592931344096,gpcid:3037627634497774117,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brouilly Red 2016 - Famille Descombe",
+          "source": "thewineilove.com",
+          "price": "10.23 CHF"
+        },
+        {
+          "title": "Chateau des Tours Brouilly",
+          "source": "thewineilove.com",
+          "price": "14.23 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:6847568333737917374,gpcid:12060244002268650802,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brouilly Georges Descombes (Domaine) 2022",
+          "source": "iDealwine",
+          "price": "40.91 CHF"
+        },
+        {
+          "title": "Côte de Brouilly - Rouge - Domaine Ruet",
+          "source": "Le Coin des Épicuriens",
+          "price": "15.99 CHF"
+        },
+        {
+          "title": "Domaine Les Garçons Brouilly",
+          "source": "iDealwine",
+          "price": "20.45 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:3441556293658459885,gpcid:7167295773151730798,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brouilly Red 2023",
+          "source": "thewineilove.com",
+          "price": "9.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:8593492425050638466,gpcid:942804753592377129,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Jean-Claude Lapalu Côte de Brouilly",
+          "source": "iDealwine",
+          "price": "18.60 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:9278630217134545273,gpcid:15479851185581055352,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Cuvée des Fous Brouilly",
+          "source": "Trallala Weine",
+          "price": "45.00 CHF"
+        },
+        {
+          "title": "Brouilly Georges Descombes (Domaine) 2023",
+          "source": "iDealwine",
+          "price": "14.88 CHF"
+        },
+        {
+          "title": "Côte de Brouilly AOC Bio",
+          "source": "Vivino",
+          "price": "45.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:16814229067064835305,gpcid:4375640174017179778,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Domaine Descombes Brouilly - 75cl / 2023",
+          "source": "Beat Heuberger",
+          "price": "28.00 CHF"
+        },
+        {
+          "title": "Côte de Brouilly AOC Bio",
+          "source": "Vivino",
+          "price": "47.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:16814229067064835305,gpcid:4375640174017179778,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Côte de Brouilly Cuvée La Chapelle Château Thivin 2024",
+          "source": "iDealwine",
+          "price": "25.10 CHF"
+        },
+        {
+          "title": "Côte De Brouilly Cuvée Pater Red 2022 - La Côte Etoilée - Côte-de-brouilly",
+          "source": "thewineilove.com",
+          "price": "14.32 CHF"
+        },
+        {
+          "title": "Côte de Brouilly AOC Bio",
+          "source": "Vinothek Wäspi",
+          "price": "48.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:10983023247322336219,gpcid:234783245981236146,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Chateau Thivin Cote de Brouilly La Chapelle 2024",
+          "source": "XtraWine",
+          "price": "36.00 CHF"
+        },
+        {
+          "title": "Chateau Thivin Cote de Brouilly La Chapelle 2024",
+          "source": "XtraWine",
+          "price": "36.00 CHF"
+        },
+        {
+          "title": "Alex Foillard Côte de Brouilly",
+          "source": "Culinaries",
+          "price": "23.24 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:6063041827899673793,gpcid:13808119218430606326,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brouilly Tradition Red 2023 - Maison Colin Seguin",
+          "source": "thewineilove.com",
+          "price": "11.06 CHF"
+        },
+        {
+          "title": "Vin 2021 CHÂTEAU THIVIN Côte de Brouilly Le Clos 2021, idée cadeau 5 ans. Vin anniversaire",
+          "source": "SoDivin.fr",
+          "price": "46.49 CHF"
+        },
+        {
+          "title": "Côte de Brouilly Brulhié Hadrien Brissaud 2024",
+          "source": "iDealwine",
+          "price": "32.54 CHF"
+        },
+        {
+          "title": "Jean-Claude Lapalu Brouilly La Croix des Rameaux",
+          "source": "iDealwine",
+          "price": "20.45 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:18308645833032008329,gpcid:1015670838011914798,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brouilly Red 2023",
+          "source": "thewineilove.com",
+          "price": "9.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:8593492425050638466,gpcid:942804753592377129,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vin 2019 CHÂTEAU THIVIN Côte de Brouilly Les Griottes de Brulhie 2019, idée cadeau 7 ans. Vin anniversaire",
+          "source": "SoDivin.fr",
+          "price": "32.54 CHF"
+        },
+        {
+          "title": "Brouilly AOC Whole Lotta Love L'Épicurieux – Vin Rouge",
+          "source": "coop.ch",
+          "price": "20.05 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:687908940703314223,gpcid:16453866949558141953,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brouilly Red 2023",
+          "source": "thewineilove.com",
+          "price": "9.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:8593492425050638466,gpcid:942804753592377129,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brouilly AC Joseph Drouhin – Vin Rouge",
+          "source": "coop.ch",
+          "price": "17.90 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Vuril+Brouilly&prds=localAnnotatedOfferId:1,catalogid:17282419316681218451,gpcid:6609887077151067591,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Brouilly AC Joseph Drouhin (2022) – Vin Rouge, France (0.75l)",
+          "source": "coop.ch",
+          "price": "17.90 CHF"
+        }
+      ]
+    }
+  },
+  "819120138fd2fdda7a66ddf9": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Autre cuvée et autre vin (Whole Lotta Love, L'Épicurieux), pas le Lieu-dit Vuril de Jean-Louis Dutraive.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Brouilly de la maison Joseph Drouhin, autre producteur et autre cuvée que le Lieu-dit Vuril de Dutraive.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Brouilly Joseph Drouhin millésime 2022, autre producteur, autre cuvée et autre millésime que le Vuril 2024.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "6a11750134496a19296c2949": {
+    "resume": "shopping : Lieu dit Vuril 2024 75cl",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "1 x Yves Cuilleron : Lieu-dit Digue 2024 - Flasche",
+          "source": "Millesima CHD",
+          "price": "28.90 CHF"
+        },
+        {
+          "title": "Bordeaux Rosé, Closerie de l'Amiral, 2024, 75cl",
+          "source": "DistriQual",
+          "price": "35.00 CHF"
+        }
+      ]
+    }
+  },
+  "ab60231152c20b7b228fa187": {
+    "resume": "web : Lieu-dit Vuril 2024, Brouilly, Jean-Louis Dutraive, 75 cl",
+    "reponse": {
+      "organic": [
+        {
+          "title": "Jean-Louis Dutraive (Domaine de la Grand'Cour) Fleurie & Brouilly 2022",
+          "link": "https://www.qoqa.ch/fr/offers/53839?srsltid=AY6E961Cbfb3BddF21DNIYYnPnVSfNmmRj7XO9_8D_Athlzg9J4151sA"
+        },
+        {
+          "title": "Jean-Louis Dutraive - Grand Cour Archives",
+          "link": "https://thesourceimports.com/product-category/france/beaujolais/dutraive/"
+        },
+        {
+          "title": "Jean-Louis Dutraive Domaine de la Grand'Cour Brouilly Coteaux de Vuril",
+          "link": "https://www.wine-searcher.com/find/jean+louis+dutraive+dom+de+la+grand+cour+coteaux+vuril+brouilly+beaujolais+france/1/usa--y?srsltid=AY6E962QHSLJcUsCL9gBFjRpJJx8t1sczqBkQDzDGrfhrsUVvnGxOBCa"
+        },
+        {
+          "title": "Dutraive (Grand'Cour)",
+          "link": "https://www.polanerselections.com/producers/dutraive-grandcour/"
+        },
+        {
+          "title": "Beaujolais - BROUILLY: From the Middle of the Road to Heaven on Earth",
+          "link": "https://www.stuartpigott.com/beaujolais-brouilly-from-the-middle-of-the-road-to-heaven-on-earth/"
+        },
+        {
+          "title": "Famille Dutraive",
+          "link": "https://vinnatur.se/bonde/famille-dutraive/"
+        },
+        {
+          "title": "Jean-Louis Dutraive",
+          "link": "https://pariswinecompany.com/producer/jean-louis-dutraive/"
+        },
+        {
+          "title": "Jean-Louis Dutraive (Domaine de la Grand'Cour)",
+          "link": "https://download.qoqa.ch/fr/offers/86222.pdf"
+        },
+        {
+          "title": "2024 Jean-Louis Dutraive Domaine de la Grand'Cour Brouilly Coteaux ...",
+          "link": "https://www.wine-searcher.com/find/jean+louis+dutraive+dom+de+la+grand+cour+coteaux+vuril+brouilly+beaujolais+france/2024?srsltid=AY6E961FwTR-NUVeMx_DjSC0dcRkydHoCXNH1VTPu65t0300yB-1H76v"
+        },
+        {
+          "title": "Jean-Louis Dutraive - Grand Cour",
+          "link": "https://thesourceimports.com/producers/dutraive/"
+        }
+      ]
+    }
+  },
+  "50d523ab43a6ea9775ed37f3": {
+    "resume": "shopping : Dutraive Tous Ensemble",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "LBO Ensemble de Survetement Cargo 0128",
+          "source": "LaBoutiqueOfficielle.com",
+          "price": "65.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Tous+Ensemble&prds=localAnnotatedOfferId:1,catalogid:12954777744957028489,gpcid:10937706960395311962,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Totatuit Ensemble Femme 2 Pièces Sweatshirt Col Rond Manches Longues | Haut et Pantalon, Style Décontracté, Tenue Quotidienne, Confortable, Ensemble",
+          "source": "Amazon.fr - Seller",
+          "price": "30.19 CHF"
+        },
+        {
+          "title": "Survêtement Wicked One Dvsn",
+          "source": "Wicked One",
+          "price": "90.47 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Tous+Ensemble&prds=localAnnotatedOfferId:1,catalogid:3711757589364816523,gpcid:17392512790779140934,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "LBO Ensemble de Survêtement 0228",
+          "source": "LaBoutiqueOfficielle.com",
+          "price": "65.07 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Tous+Ensemble&prds=localAnnotatedOfferId:1,catalogid:4133955326661426284,gpcid:9037280981582486505,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Jeu d’ambiance Goliath Tug Trivia",
+          "source": "Amazon.fr",
+          "price": "11.27 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Tous+Ensemble&prds=localAnnotatedOfferId:1,catalogid:3899960788741539746,gpcid:2172471266775229544,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "adidas Sportswear Combinaison d'entraînement »DAYREADY« 2 pièces",
+          "source": "LaBoutiqueOfficielle.com",
+          "price": "69.72 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Dutraive+Tous+Ensemble&prds=localAnnotatedOfferId:1,catalogid:4020485759305906867,gpcid:7158785771081183419,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Totatuit Ensemble Femme Jogging Survêtement 2 Pièces Décontractée | Tenue Sport, Coupe Confortable, Usage Quotidien, Style Sportif, Facile à Associer",
+          "source": "Amazon.fr - Seller",
+          "price": "22.31 CHF"
+        }
+      ]
+    }
+  },
+  "cde663f1882e6c06aa64e325": {
+    "resume": "shopping : Tous Ensemble 2024 75cl",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "6 x Domaine Anne Gros & Jean-Paul Tollot : Les Combettes 2024 - Bouteille",
+          "source": "Millesima CHF",
+          "price": "119.00 CHF"
+        }
+      ]
+    }
+  },
+  "1b6f7172591d35543f91c1ce": {
+    "resume": "web : Tous Ensemble 2024, Jean-Louis Dutraive, 75 cl",
+    "reponse": {
+      "organic": [
+        {
+          "title": "Jean-Louis Dutraive (Domaine de la Grand'Cour) Fleurie & Brouilly 2024 ...",
+          "link": "https://www.qoqa.ch/fr/offers/102300?srsltid=AY6E9614zfJE68D_eFeX1-80rojkGPByqlDyJIQHcuKR4AdBRBL8wBgS"
+        },
+        {
+          "title": "May 2025 Newsletter",
+          "link": "https://thesourceimports.com/may-2025-newsletter/"
+        },
+        {
+          "title": "2024 Domaine de la Grand'Cour (Jean Louis Dutraive) Fleurie Tous ...",
+          "link": "https://thecellardor.com/domaine-de-la-grand-cour-jean-louis-dutraive-fleurie-tous-ensemble-cuvee-vieilles-vignes-2024-750ml/?srsltid=AY6E962knhAyOKrY0s5zd2JD4oQOV2ibFT30Nq2avI8KehRbaySYWQKB"
+        },
+        {
+          "title": "Dutraive (Grand'Cour)",
+          "link": "https://www.polanerselections.com/producers/dutraive-grandcour/"
+        },
+        {
+          "title": "Jean Louis Dutraive Fleurie Tous Ensemble Domaine de La Grand ...",
+          "link": "https://www.enosearcher.fr/bouteille/bouteille-jean-louis-dutraive-fleurie-tous-ensemble-domaine-de-la-grand-cour-2024/"
+        },
+        {
+          "title": "Domaine de la Grand 'Cour Fleurie Tous ensemble 2016",
+          "link": "https://www.demainlesvins.com/jean-louis-dutraive-dans-la-cour-des-tres-grands-beaujolais-/3902-domaine-foillard-morgon-2012.html"
+        },
+        {
+          "title": "2024 Fleurie Cuvée Tous Ensemble",
+          "link": "https://vinous.com/wines/domaine-de-la-grand-cour-jean-louis-dutraive-fleurie-cuvee-tous-ensemble/2024"
+        },
+        {
+          "title": "Jean-Louis Dutraive Domaine de la Grand'Cour Fleurie 'Cuvee Vieilles ...",
+          "link": "https://www.wine-searcher.com/find/jean+louis+dutraive+dom+de+la+grand+cour+cuvee+vieilles+vigne+tous+ensemble+fleurie+beaujolais?srsltid=AY6E961N1EDeKYmvBsLCRpAXOl0n8eGTsAT1MFP-89Xw_5F_xdlHJPgQ"
+        },
+        {
+          "title": "Domaine de la Grand Cour, Fleurie Tous Ensemble 2024",
+          "link": "https://domainebrandis.dk/shop/308-domaine-de-la-grand-cour-jean-louis-dutraive/6499-domaine-de-la-grand-cour-fleurie-tous-ensemble-2024/"
+        },
+        {
+          "title": "Jean Louis Dutraive Fleurie Cuvée Vieilles Vignes \"Tous Ensemble\"",
+          "link": "https://www.vivino.com/fr/domaine-de-la-grand-cour-jean-louis-dutraive-fleurie-cuvee-vieilles-vignes-tous-ensemble-fleurie/w/5938290?srsltid=AY6E96111yurODDLGBMU0aC5ALxTcGmQ-A1d-0x04PICUxciqrpW5Kbu"
+        }
+      ]
+    }
+  },
+  "218cd5201ee9487af814324b": {
+    "resume": "shopping : Clos de la Grand'Cour",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "Porto Cruz 30 Anos",
+          "source": "bringts.ch",
+          "price": "88.85 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:2296648310501784377,gpcid:13106630056895111522,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Château Lafon-Rochet Red",
+          "source": "iDealwine",
+          "price": "32.54 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:17231126746218363161,gpcid:3949709140013397556,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sauvignon Quarz 2024 (600 cl), Terlan, Vin blanc, Sauvignon Blanc",
+          "source": "Casa del Vino SA",
+          "price": "745.00 CHF"
+        },
+        {
+          "title": "Draaiboek Wines Kinkel Chardonnay 2023 / 0,75 l",
+          "source": "Kapweine",
+          "price": "24.90 CHF"
+        },
+        {
+          "title": "Louis Roederer Cristal Champagne",
+          "source": "Premium Grands Crus",
+          "price": "235.65 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:3982071253361123660,gpcid:7274866376800301213,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vin de 1988 - Ingenheimer Venusbuckel Kerner Auslese 1988",
+          "source": "historia.net",
+          "price": "124.00 CHF"
+        },
+        {
+          "title": "Vin de France Ilarria (Domaine) 2021",
+          "source": "iDealwine",
+          "price": "17.67 CHF"
+        },
+        {
+          "title": "Blandy's 10 Anos Bual 0.75l",
+          "source": "Uncork Wines - Garrafeira Online",
+          "price": "43.14 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:2665747274073236639,gpcid:7659925172637890645,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Viladequinta Red 2019",
+          "source": "thewineilove.com",
+          "price": "29.43 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:315135299844393478,gpcid:534262737016109481,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Château L'Hospitalet Grand Vin rouge La Clape",
+          "source": "thewineilove.com",
+          "price": "34.29 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:11597542185436320371,gpcid:13786714573187915149,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Et Mon Vin... Tu L'aimes Mon Vin ? Cuvée Margaux Chatelier",
+          "source": "thewineilove.com",
+          "price": "12.09 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:13622717060586988426,gpcid:9896115955250499534,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Chardonnay Hess Collection 75cl",
+          "source": "flaschenpost.ch",
+          "price": "23.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:11182641272371965790,gpcid:7988705294237698571,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Dom Bella Tinto",
+          "source": "1001 Vinhos",
+          "price": "21.04 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:6351564787157124494,gpcid:4175131305458023032,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vinnae Ribolla Gialla Venezia Giulia IGT 37.5 CL - 37.5 CL / 2025",
+          "source": "Matasci Vini",
+          "price": "12.72 CHF"
+        },
+        {
+          "title": "Séric Cabernet Franc VdF Château Clos Séric - 2022 - Bordeaux, France",
+          "source": "flaschenpost.ch",
+          "price": "21.95 CHF"
+        },
+        {
+          "title": "Brunello di Montalcino DOCG",
+          "source": "Italian Wine Selection",
+          "price": "40.91 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:5320679339062035449,gpcid:3364901575245240401,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Pieropan Ruberpan Valpolicella Superiore DOC Bio",
+          "source": "Yum Biltong",
+          "price": "25.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:17646062194569223917,gpcid:8333267988019412729,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "VANZINI Pinot Nero Spumante TEUCRO",
+          "source": "Wine Shop IT",
+          "price": "12.61 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:14705095750587073164,gpcid:7033186075659157443,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Sancerre Blanc Pascal Jolivet",
+          "source": "12bouteilles",
+          "price": "23.89 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:12309146339868660647,gpcid:18262162658199699798,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Anforti Paolo Conterno",
+          "source": "flaschenpost.ch",
+          "price": "19.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:15772045223163433662,gpcid:13008189360527679564,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Casa Lupo Amarone della Valpolicella 2020",
+          "source": "Wine Shop IT",
+          "price": "37.84 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:9771920383313810698,gpcid:10066379792544848198,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Georges Vernay Condrieu Les Terrasses de L'Empire",
+          "source": "Le-meilleur-du-vin",
+          "price": "66.94 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:12714712378695934163,gpcid:3204208779019083677,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Oddbird Spumante",
+          "source": "by Vinello.ch",
+          "price": "13.75 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:1059314284354318559,gpcid:81711218398450521,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Peter Michael Les Pavots",
+          "source": "Baur au Lac Vins",
+          "price": "249.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:6762100464259087249,gpcid:14220131895545981104,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "William Deutz Millésimé 2014 Magnum",
+          "source": "Premium Grands Crus",
+          "price": "266.49 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:4503088848132519262,gpcid:16991537072055200873,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Domaine Michel Juillot Mercurey",
+          "source": "vinsetprivileges.com",
+          "price": "17.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:11892485176363674681,gpcid:874093927470468414,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "João Portugal Ramos Loureiro 2021",
+          "source": "Wine & Stuff",
+          "price": "5.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:270891180366875501,gpcid:10004718787376047220,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Valais Fully La Petite Grange Marie-Thérèse Chappaz 2022",
+          "source": "iDealwine",
+          "price": "54.86 CHF"
+        },
+        {
+          "title": "Magnum Vin de France Ardeche Romaneaux Destezet 2019 Hervé Souhaut",
+          "source": "Arcana Cabinet",
+          "price": "105.99 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:7792012622236832102,gpcid:12612292288710970530,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Madeira Vintners Madeira Vintners Medium Dry",
+          "source": "Portugal Vineyards",
+          "price": "10.10 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:14975608395444485397,gpcid:9209754876165147138,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Tre Saggi Montepulciano d'Abruzzo DOC",
+          "source": "coop.ch",
+          "price": "16.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:1049263542268807434,gpcid:9863030552538475288,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Arvad Arvad Sauvignon Blanc Blanc 2024",
+          "source": "Uncork Wines - Garrafeira Online",
+          "price": "14.94 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:11845143122963254921,gpcid:14840547750068926953,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Miss Fié White 2023 - Domaine Des Tabourelles - Vin De Pays Du Loir Et Cher",
+          "source": "thewineilove.com",
+          "price": "19.53 CHF"
+        },
+        {
+          "title": "Château Ormes de Pez Red Jean-michel Cazes",
+          "source": "Millesima CHF",
+          "price": "32.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:1641224755115006371,gpcid:14016851076784746157,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Poliziano Nobile di Montepulciano DOCG 2023 (BIO) MAGNUM",
+          "source": "Superiore.de",
+          "price": "38.29 CHF"
+        },
+        {
+          "title": "Château Montrose Vin Rouge St. Estèphe 2e Grand Cru Classé",
+          "source": "coop.ch",
+          "price": "125.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:13172787655279645748,gpcid:16852245661937323401,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Carmes de Rieussec 2011 - Caisse de 6 Bouteilles",
+          "source": "12bouteilles",
+          "price": "153.41 CHF"
+        },
+        {
+          "title": "Genese Terroir Alvarinho",
+          "source": "Uncork Wines - Garrafeira Online",
+          "price": "15.48 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:17708648140016599012,gpcid:13716219453388811216,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vin de 1957 - Graves-Supérieures Grands Chais Girondais 1957",
+          "source": "historia.net",
+          "price": "354.00 CHF"
+        },
+        {
+          "title": "Cascina Luisin Barbaresco Rabaja 2021",
+          "source": "Divo",
+          "price": "39.50 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Clos+de+la+Grand'Cour&prds=localAnnotatedOfferId:1,catalogid:16116393676804264478,gpcid:13568365891996667939,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "b54f0be9d9e022d81bac8fb0": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Porto Cruz 30 Anos est un porto, pas un Fleurie de Jean-Louis Dutraive.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Chardonnay Hess Collection est un vin blanc d'un autre domaine et d'un autre cépage.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Cabernet Franc de Bordeaux (Château Clos Séric, 2022) : autre appellation, autre producteur et autre millésime.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Anforti Paolo Conterno est un vin d'un autre producteur et d'une autre appellation.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Oddbird Spumante est un vin effervescent, d'un autre type et d'un autre producteur.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Montepulciano d'Abruzzo DOC (Tre Saggi) est d'une autre région, d'un autre cépage et d'un autre producteur.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Château Montrose, Saint-Estèphe 2e grand cru classé, est un bordeaux d'une autre appellation et d'un autre domaine.\"}]}"
+          }
+        }
+      ]
+    }
+  }
+}
