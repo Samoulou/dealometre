@@ -53,3 +53,20 @@ describe("exploration d'un site officiel", () => {
     expect(await explorerSite("https://r.ch/", lecteur, 2)).toHaveLength(2);
   });
 });
+
+describe("exploration avec les pages trouvées par Google", () => {
+  it("lit aussi les autres pages du même site renvoyées par la recherche (réservation), pas celles d'un autre site", async () => {
+    const lues: string[] = [];
+    const lecteur = {
+      lire: async (u: string) => {
+        lues.push(u);
+        return { url: u, texte: "", liens: [{ url: "https://n.ch/fr/events/x", texte: "Événement" }] };
+      },
+    };
+    await explorerSite("https://n.ch/fr/lounge", lecteur, 3, ["https://n.ch/fr/booking/roche", "https://autre.ch/booking"]);
+    expect(lues[0]).toBe("https://n.ch/fr/lounge");
+    expect(lues).toContain("https://n.ch/fr/booking/roche");
+    expect(lues).not.toContain("https://autre.ch/booking");
+    expect(lues).toHaveLength(3);
+  });
+});

@@ -333,8 +333,10 @@ async function verifierExperience(offre: ContenuOffreQoqa, outils: Outils, maint
   const couvert = (variante: string, e: ElementPrestation) => sejours.get(variante)?.sejour?.couverts.includes(e) ?? false;
   const resteAChercher = sejours.size === 0 || ex.prestations.some((p) => p.elements.some((e) => e.valeur === null && !couvert(p.variante, e)));
 
-  const site = resteAChercher ? siteOfficiel(await outils.web.chercher(ex.requete ?? ex.etablissement ?? offre.name)) : null;
-  const pages = site ? await explorerSite(site.lien, outils.lecteur, PAGES_PAR_ETABLISSEMENT) : [];
+  const resultatsSite = resteAChercher ? await outils.web.chercher(ex.requete ?? ex.etablissement ?? offre.name) : [];
+  const site = siteOfficiel(resultatsSite);
+  const memeSite = site ? resultatsSite.map((r) => r.lien).filter((u) => u !== site.lien && hote(u) === hote(site.lien)) : [];
+  const pages = site ? await explorerSite(site.lien, outils.lecteur, PAGES_PAR_ETABLISSEMENT, memeSite) : [];
 
   // Chaque élément à chercher une seule fois, même s'il revient dans plusieurs variantes.
   const articles: { description: string; unite: string | null }[] = [];
