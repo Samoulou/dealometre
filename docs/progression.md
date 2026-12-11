@@ -9,7 +9,7 @@ maj: 2026-12-11
 
 ## Où on en est
 - **11.12.2026 :** gabarit posé à partir du repo EnCave (agents, règles, skills, CI) et référence produit écrite (`docs/produit/reference.md`).
-- **11.12.2026, premier thread :** fichiers copiés d'EnCave adaptés (D-003), agent `chasseur-bons-plans` créé, pile technique confirmée (D-004), socle posé : une page « Dealomètre », 4 tests Vitest, 2 parcours Playwright à 390 px, CI, `vercel.json`. Le site est fermé aux moteurs de recherche (D-005). Rien n'est déployé.
+- **11.12.2026, premier thread :** fichiers copiés d'EnCave adaptés (D-003), agent `chasseur-bons-plans` créé, pile technique confirmée (D-004), socle posé : une page « Dealomètre », 5 tests Vitest, 2 parcours Playwright à 390 px, CI, `vercel.json`. Le site est fermé aux moteurs de recherche (D-005). Rien n'est déployé.
 
 ## Prochaines actions
 1. Trancher comment l'application obtient les prix du marché en production (décision à écrire, avant E2).
