@@ -65,6 +65,11 @@ describe("verdict d'un produit", () => {
     expect(v).toMatchObject({ couleur: "vert", confiance: "haute", reference: 165 });
   });
 
+  it("une version proche à peine moins chère ne retire pas le vert si QoQa reste 15 % en dessous", () => {
+    const v = verdictProduit("marque", 119, [preuve("galaxus.ch", 191), preuve("Zalando.ch", 260), { ...preuve("BIRKENSTOCK", 185, "proche"), officiel: true }]);
+    expect(v.couleur).toBe("vert");
+  });
+
   it("le seul prix de la boutique officielle ne donne pas de vert", () => {
     const v = verdictProduit("marque", 119, [{ ...preuve("BIRKENSTOCK", 185), officiel: true }]);
     expect(v.couleur).toBe("jaune");
