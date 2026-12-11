@@ -9,3 +9,4 @@ maj: 2026-12-11
 
 | Date | Tâche | Outil | Appels | Coût USD | Accord de Sam |
 |---|---|---|---|---|---|
+| 11.12.2026 | Choisir la source des prix (D-006) | Treg `serper.google.serp.shopping` | 1 | 0.002 | |

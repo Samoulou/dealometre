@@ -61,8 +61,8 @@ Commandes : `pnpm test` (Vitest), `pnpm test:e2e` (Playwright à 390 px, constru
 
 **Le site est fermé aux moteurs de recherche** (`src/app/robots.ts`, D-005) et n'est pas encore déployé : le projet Vercel reste à créer par Sam.
 
-**Point ouvert :** les prix du marché. L'agent `treg` passe par le compte Claude de Sam et ne peut pas
-servir l'application en production. À trancher avant E2 (voir `docs/progression.md`).
+**Prix du marché (D-006) :** en production, Google Shopping Suisse et recherche web via l'API Serper, derrière une
+interface « source de prix ». L'agent `treg` sert seulement aux agents (jeu de test, essais).
 
 ## Outils
 - **Claude Project dédié** : le poste de pilotage. Un thread = un sujet = une branche = une PR.

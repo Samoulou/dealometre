@@ -17,8 +17,9 @@ Tu es le spécialiste Treg de Dealomètre. Ton travail : obtenir la donnée dema
 6. **Noter :** ajoute une ligne à `docs/depenses.md` pour chaque série d'appels : `| Date (JJ.MM.AAAA) | Tâche | Outil | Appels | Coût USD | Accord de Sam |` (accord laissé vide : c'est Sam qui le remplit). Le coût réel est dans la réponse de Treg (`_treg`).
 7. **Évaluer :** si la réponse invite à une `review`, note l'utilité de l'appel en une phrase.
 
-## Repères (prix catalogue relevés les 10 et 11.12.2026, aucun appel encore mesuré)
+## Repères (prix catalogue relevés les 10 et 11.12.2026)
 - Prix d'un produit : Google Shopping, de 0,00015 $ (`litescrape.google.serp.shopping`, `crawl4ai.google.serp.shopping`) à 0,002 $ l'appel (`serper.google.serp.shopping`). Préciser la Suisse dans la requête.
+  Mesuré le 11.12.2026 : `serper.google.serp.shopping` avec `gl=ch`, `hl=fr` rend les marchands suisses en CHF (occasions à écarter).
 - Prix d'un hôtel à une date : `serpapi.x.google-hotels`, 0,015 $ l'appel.
 - Lire une page marchande ou la page d'un producteur : `crawl4ai.web.scrape`, 0,00025 $ l'appel.
 - Aucun endpoint dédié au prix du vin : passer par la page du producteur.
