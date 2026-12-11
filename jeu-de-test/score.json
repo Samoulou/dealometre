@@ -1,0 +1,680 @@
+{
+  "score": 38.8,
+  "couleursTrouvees": 6,
+  "couleursAttendues": 15,
+  "fauxRouges": 3,
+  "fauxVerts": 4,
+  "modele": "anthropic/claude-haiku-5.5",
+  "lignes": [
+    {
+      "offre": "99942",
+      "produit": "165288",
+      "nom": "Sabots Boston en cuir velours, largeur étroite – Unisexe",
+      "attendu": "vert",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 0,
+      "classe": "manque"
+    },
+    {
+      "offre": "99942",
+      "produit": "165289",
+      "nom": "Sabots Boston en cuir velours, largeur normale – Unisexe",
+      "attendu": "vert",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 0,
+      "classe": "manque"
+    },
+    {
+      "offre": "101613",
+      "produit": "171581",
+      "nom": "SkyDiver Date Automatic Limited Edition 42mm",
+      "attendu": "blanc",
+      "obtenu": "jaune",
+      "reference": 908,
+      "points": -1,
+      "classe": "erreur"
+    },
+    {
+      "offre": "101613",
+      "produit": "171582",
+      "nom": "SkyDiver Date Automatic 38mm",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": 688,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101613",
+      "produit": "171583",
+      "nom": "SkyDiver Date Automatic Gold PVD 38mm",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "100647",
+      "produit": "167504",
+      "nom": "Casque de ski Obex MIPS – Unisexe",
+      "attendu": "blanc",
+      "obtenu": "vert",
+      "reference": 167.25,
+      "points": -2,
+      "classe": "faux_vert"
+    },
+    {
+      "offre": "100647",
+      "produit": "167505",
+      "nom": "Masque de ski Zonula Clarity",
+      "attendu": "jaune",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 0,
+      "classe": "manque"
+    },
+    {
+      "offre": "100646",
+      "produit": "167506",
+      "nom": "Protection dorsale - Spine VPD Air Vest - Homme",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "100646",
+      "produit": "167507",
+      "nom": "Protection dorsale - Spine VPD Air Vest - Femme",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101179",
+      "produit": "169167",
+      "nom": "Gants de ski Hevon Zero",
+      "attendu": "jaune",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 0,
+      "classe": "manque"
+    },
+    {
+      "offre": "101179",
+      "produit": "169168",
+      "nom": "Moufle de ski Hevon Zero",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101179",
+      "produit": "169169",
+      "nom": "Gants de ski Tyton Zero",
+      "attendu": "rouge",
+      "obtenu": "rouge",
+      "reference": 61.2,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101107",
+      "produit": "168732",
+      "nom": "WooWind",
+      "attendu": "vert",
+      "obtenu": "vert",
+      "reference": 65.95,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "100934",
+      "produit": "168788",
+      "nom": "Appareil photo C1 Zoo Friends - dès 3 ans ",
+      "attendu": "vert",
+      "obtenu": "vert",
+      "reference": 74.9,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "100934",
+      "produit": "168789",
+      "nom": "Appareil photo C5 Urban Zoo - dès 5 ans",
+      "attendu": "vert",
+      "obtenu": "vert",
+      "reference": 93.9,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101422",
+      "produit": "169959",
+      "nom": "Veste de ski Last Tracks III – Homme",
+      "attendu": "blanc",
+      "obtenu": "vert",
+      "reference": 240,
+      "points": -2,
+      "classe": "faux_vert"
+    },
+    {
+      "offre": "101422",
+      "produit": "169960",
+      "nom": "Veste de ski Snowy Summit – Femme",
+      "attendu": "vert",
+      "obtenu": "vert",
+      "reference": 220,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101422",
+      "produit": "169961",
+      "nom": "Pantalon de ski Shafer Canyon II – Homme",
+      "attendu": "vert",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 0,
+      "classe": "manque"
+    },
+    {
+      "offre": "97435",
+      "produit": "157404",
+      "nom": "Chemise Smoke Trail Cord – Homme",
+      "attendu": "jaune",
+      "obtenu": "rouge",
+      "reference": 47.9,
+      "points": -3,
+      "classe": "faux_rouge"
+    },
+    {
+      "offre": "97435",
+      "produit": "157405",
+      "nom": "Chemise Let It Go Cord – Femme",
+      "attendu": "vert",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 0,
+      "classe": "manque"
+    },
+    {
+      "offre": "101413",
+      "produit": "169900",
+      "nom": "Fraise à neige à batterie",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101413",
+      "produit": "169901",
+      "nom": "Fraise à neige à essence",
+      "attendu": "jaune",
+      "obtenu": "jaune",
+      "reference": 949,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101799",
+      "produit": "171503",
+      "nom": "Aspirateur robot – Saros 20 Sonic Complete",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101799",
+      "produit": "171504",
+      "nom": "Aspirateur robot - Saros 20X",
+      "attendu": "jaune",
+      "obtenu": "blanc",
+      "reference": 643.08,
+      "points": 0,
+      "classe": "manque"
+    },
+    {
+      "offre": "101799",
+      "produit": "171505",
+      "nom": "Aspirateur robot – Qrevo 2 ProX",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": 299.95,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101978",
+      "produit": "172856",
+      "nom": "Balance connectée Body Scan",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101978",
+      "produit": "172857",
+      "nom": "Balance connectée Body Comp",
+      "attendu": "jaune",
+      "obtenu": "vert",
+      "reference": 159.95,
+      "points": -2,
+      "classe": "faux_vert"
+    },
+    {
+      "offre": "101978",
+      "produit": "172335",
+      "nom": "BPM Connect",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101448",
+      "produit": "170014",
+      "nom": "Brasero avec couvercle",
+      "attendu": "blanc",
+      "obtenu": "vert",
+      "reference": 248,
+      "points": -2,
+      "classe": "faux_vert"
+    },
+    {
+      "offre": "101448",
+      "produit": "170011",
+      "nom": "Panier à bûches",
+      "attendu": "blanc",
+      "obtenu": "jaune",
+      "reference": 90,
+      "points": -1,
+      "classe": "erreur"
+    },
+    {
+      "offre": "101448",
+      "produit": "170012",
+      "nom": "Set d'accessoires pour cheminée",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "100782",
+      "produit": "167975",
+      "nom": "Lit boxspring N°4",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "100782",
+      "produit": "167976",
+      "nom": "Lit boxspring N°4 avec matelas intégré double confort 19cm",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "100782",
+      "produit": "167977",
+      "nom": "Lit boxspring N°4 avec 2 matelas Twin connectables double confort 19cm",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101426",
+      "produit": "170412",
+      "nom": "Menu d'Antan - bon pour 2 personnes",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101426",
+      "produit": "170413",
+      "nom": "Menu Dégustation - bon pour 2 personnes ",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101433",
+      "produit": "169943",
+      "nom": "Six Senses Crans-Montana",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101901",
+      "produit": "171870",
+      "nom": "Grand Prix d'Italie 2027 de F1 à Monza",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101584",
+      "produit": "172384",
+      "nom": "QoQa Anniversary Special: Bon de réduction de CHF 5’000.– pour un vélo électrique T1 Pro (speed pedelec)",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101691",
+      "produit": "172491",
+      "nom": "Mug Loutre 5dl",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101902",
+      "produit": "171816",
+      "nom": "Découverte",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101902",
+      "produit": "171817",
+      "nom": "Classiques belges",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101902",
+      "produit": "171818",
+      "nom": "Bières maltées ",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "98679",
+      "produit": "160981",
+      "nom": "Grande Réserve Champagne AOC 75cl",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": 115,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "98679",
+      "produit": "160982",
+      "nom": "Grand Rosé Champagne AOC 75cl",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": 68,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "98679",
+      "produit": "160984",
+      "nom": "Dégustation",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101817",
+      "produit": "171399",
+      "nom": " Chianti Classico Riserva DOCG 2020",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101848",
+      "produit": "171678",
+      "nom": "Tres Naris Riesling trocken 2025",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101848",
+      "produit": "171679",
+      "nom": "Bärlay GG Riesling trocken 2024",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101848",
+      "produit": "171680",
+      "nom": "Dégustation",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101854",
+      "produit": "171769",
+      "nom": "Barolo Annunziata 2006 75cl",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101854",
+      "produit": "171770",
+      "nom": "Barolo Annunziata 2005 75cl",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101854",
+      "produit": "171771",
+      "nom": "Dégustation 75cl",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "102104",
+      "produit": "172481",
+      "nom": "Trocla Nera 2024 75cl",
+      "attendu": "blanc",
+      "obtenu": "rouge",
+      "reference": 39,
+      "points": -3,
+      "classe": "faux_rouge"
+    },
+    {
+      "offre": "102104",
+      "produit": "172482",
+      "nom": "Monolith 2024 75cl",
+      "attendu": "blanc",
+      "obtenu": "rouge",
+      "reference": 61.95,
+      "points": -3,
+      "classe": "faux_rouge"
+    },
+    {
+      "offre": "102104",
+      "produit": "172484",
+      "nom": " Monolith 2024 150cl",
+      "attendu": "blanc",
+      "obtenu": "jaune",
+      "reference": 150.8,
+      "points": -1,
+      "classe": "erreur"
+    },
+    {
+      "offre": "100508",
+      "produit": "167047",
+      "nom": "Gayuma",
+      "attendu": "blanc",
+      "obtenu": "jaune",
+      "reference": 66.9,
+      "points": -1,
+      "classe": "erreur"
+    },
+    {
+      "offre": "102147",
+      "produit": "172871",
+      "nom": " Black Art Propheta 19 yo 70cl",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "100005",
+      "produit": "165570",
+      "nom": "Tapis Calais 501",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "100005",
+      "produit": "165571",
+      "nom": "Tapis Calais 503",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "100005",
+      "produit": "165572",
+      "nom": "Tapis Chalet 703",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101567",
+      "produit": "172115",
+      "nom": "Boucles d'oreilles Giorgia Murano acier",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": 160,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101567",
+      "produit": "172116",
+      "nom": "Boucles d'oreilles Giorgia Murano acier doré",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": 160,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101567",
+      "produit": "172117",
+      "nom": "Boucles d'oreilles Giorgia Murano acier rosé",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101664",
+      "produit": "171964",
+      "nom": "Magicube 3Shapes Animals - 9pcs",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101664",
+      "produit": "171965",
+      "nom": "Magicube 3Shapes Starter Set - 6pcs",
+      "attendu": "blanc",
+      "obtenu": "jaune",
+      "reference": 17.5,
+      "points": -1,
+      "classe": "erreur"
+    },
+    {
+      "offre": "101664",
+      "produit": "171966",
+      "nom": "Magicube Blocks Stacking - 6pcs",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    }
+  ]
+}

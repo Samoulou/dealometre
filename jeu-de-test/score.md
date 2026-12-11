@@ -5,7 +5,7 @@
 - **Score : 38.8 %** (juste +1, ⚪ au lieu d'une couleur 0, mauvaise couleur −1, 🟢 à tort −2, 🔴 à tort −3)
 - **Couleurs trouvées : 6 sur 15** (produits où l'on attend 🟢 🟡 ou 🔴)
 - Faux 🔴 : 3 · faux 🟢 : 4
-- Modèle IA : anthropic/claude-haiku-5.5 · produits notés : 67 · offres sans réponses enregistrées : 100782
+- Modèle IA : anthropic/claude-haiku-5.5 · produits notés : 67
 
 | Offre | Produit | Attendu | Moteur | Réf. CHF | |
 |---|---|---|---|---|---|

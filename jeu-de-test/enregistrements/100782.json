@@ -1,0 +1,295 @@
+{
+  "8d17422b8b6f88831a412aa2": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"type\": \"marque\", \"marque\": \"Bed Republic\", \"produits\": [{\"id\": \"167975\", \"requete\": \"Bed Republic Boxspring N°4\", \"description\": \"Bed Republic Boxspring N°4, lit avec deux coffres, sans matelas\", \"bonus\": null}, {\"id\": \"167976\", \"requete\": \"Bed Republic Boxspring N°4\", \"description\": \"Bed Republic Boxspring N°4 avec matelas intégré double confort 19 cm (Silence, réversible)\", \"bonus\": null}, {\"id\": \"167977\", \"requete\": \"Bed Republic Boxspring N°4\", \"description\": \"Bed Republic Boxspring N°4 avec 2 matelas Twin connectables double confort 19 cm\", \"bonus\": null}]}"
+          }
+        }
+      ]
+    }
+  },
+  "cd9344fcc569a17a44b86366": {
+    "resume": "shopping : Bed Republic Boxspring N°4",
+    "reponse": {
+      "shopping": [
+        {
+          "title": "vidaXL Cadre de lit avec matelas tissu",
+          "source": "xios.ch",
+          "price": "388.24 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:13816704268270381828,gpcid:5472671133298567012,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mørteens Lit capitonné KARELIA 200cm Velours Ravi",
+          "source": "home24.ch",
+          "price": "799.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:12374456230519924036,gpcid:5887031178869511204,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Relaxdays Lit enfant cygne",
+          "source": "Profiwerkzeug24.ch",
+          "price": "159.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:9757090095461164560,gpcid:11639590697619072053,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Beliani BOISSET Lit",
+          "source": "Manor.ch",
+          "price": "440.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:1892312769514788440,gpcid:9280058159803921177,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vente-unique Lit modulable 140 x 190/200 cm avec rangements Coloris",
+          "source": "Amazon.fr",
+          "price": "229.32 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:13723447186142336962,gpcid:12161302727555962872,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Müller Small Living Lit empilable",
+          "source": "Mooris.ch",
+          "price": "2'837.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:11436768354440898712,gpcid:4743196038206684824,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vente-unique Lits superposés DUOTIS II 2",
+          "source": "galaxus.ch",
+          "price": "252.94 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:4684234942947739734,gpcid:13665031269856683597,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lit boxspring Brimfield",
+          "source": "xxxlutz.ch",
+          "price": "2'099.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:13449074469535063389,gpcid:272186855719467345,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vente-unique Lit coffre VANARI",
+          "source": "Amazon.fr - Seller",
+          "price": "420.81 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:15348520201242764943,gpcid:13531013469070844135,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "vidaXL Sommier à lattes de lit avec matelas",
+          "source": "xios.ch",
+          "price": "664.32 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:10885574679099748633,gpcid:1630605731578041035,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Hasena Lit boxspring Stefania grey/naturel tissu/bois/bois 200 cm",
+          "source": "Livique",
+          "price": "1'839.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:13370368094284917890,gpcid:14156619662323774624,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Livetastic lit mezzanine 90/200 cm multicolore Blanc bois pin entièrement massif",
+          "source": "xxxlutz.ch",
+          "price": "359.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:6668367888938884483,gpcid:9621010191948322478,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Hasena Lit boxspring Cecilia grey/naturel tissu/bois/bois 200 cm",
+          "source": "Livique",
+          "price": "1'999.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:10027147039058450505,gpcid:7483243991128011261,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lit capitonné 90 x 200 cm avec 2 tiroirs Tissu en peluche",
+          "source": "Amazon.fr - Seller",
+          "price": "125.51 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:16311660822335523602,gpcid:3015404481467701493,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "La Redoute Lit avec sommier",
+          "source": "Manor.ch",
+          "price": "855.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:123278913205767495,gpcid:234291162403633258,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Mørteens Lit capitonné Wynkoop 140 x 200cm Tissu mélangé Gris",
+          "source": "home24.ch",
+          "price": "449.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:4873683020485827884,gpcid:7945247230275731001,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Beliani GENAS Lit",
+          "source": "home24.ch",
+          "price": "450.99 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:3247768843125578022,gpcid:14264637892201136465,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Kids literie Lit Panama + coffre",
+          "source": "Amazon.fr - Seller",
+          "price": "444.98 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:532941103864546266,gpcid:6441211824901476510,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Furnlux Lit simple enfant Nordic Dream Blanc 209 x 99 x 65 cm",
+          "source": "home24.ch",
+          "price": "458.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:11851515258203660562,gpcid:2867889019939814277,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Beliani Lit AMBASSADOR",
+          "source": "home24.ch",
+          "price": "440.99 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:18107492876175118354,gpcid:13041515640153555787,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Boxspring SWISS HOME STYLE AMBER",
+          "source": "Conforama.ch",
+          "price": "1'279.96 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:6022642825019979788,gpcid:12406929993543192025,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lit 140x190 tête de Lit chevet 1 tiroir",
+          "source": "Amazon.fr - Seller",
+          "price": "204.28 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:13292562710368487292,gpcid:4031883835039881290,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Esposa LIT Rembourré 140/200 cm, in bleu foncé, sommier à lattes, coffre à literie, , textile, pin, entièrement massif, 140x200 cm, FSC Mix, coffre à",
+          "source": "xxxlutz.ch",
+          "price": "933.75 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:18017581332832593274,gpcid:6813933545874785606,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "loftscape Lit capitonné Jonsberg 200cm Cuir synthétique",
+          "source": "home24.ch",
+          "price": "679.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:17380117155103875410,gpcid:5445619105638121808,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "tectake Lit capitonné pour Matelas 120x200 avec sommier en Bois, Cadre en Acier laqué époxy, Tête de lit, LED réglable & Coffre Rangement pour",
+          "source": "Amazon.fr - Seller",
+          "price": "241.44 CHF"
+        },
+        {
+          "title": "Studio Copenhagen Lit capitonné Kinx 200cm Tissu",
+          "source": "home24.ch",
+          "price": "1'349.95 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:9636551461982901384,gpcid:10379521527031998231,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lit simple bas en bois pour enfants avec sommier TILA 7 Montessori",
+          "source": "Amazon.fr - Seller",
+          "price": "194.15 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:13231387259547457111,gpcid:16404105149024899342,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "vidaXL Lit boxspring",
+          "source": "xios.ch",
+          "price": "361.04 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:15084050142264065266,gpcid:14253319561517891439,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Furnlux Classic Lit mezzanine Pino 149 x 190 x 209cm Blanc",
+          "source": "xxxlutz.ch",
+          "price": "1'107.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:3504707176513415051,gpcid:12813589337572620528,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lit superposé TED",
+          "source": "home24.ch",
+          "price": "754.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:16128848704764377157,gpcid:4326964280876873041,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Hasena Lit Sassari chêne massif chêne sauvage Bois massif 200 cm",
+          "source": "Livique",
+          "price": "639.20 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:12485896236513068393,gpcid:385627558060863251,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vente-unique Lit avec chevets 160 x 200 cm",
+          "source": "Manor.ch",
+          "price": "684.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:16085982532602244419,gpcid:6984854586750143565,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "IKEA HEMNES Lit banquette 2p",
+          "source": "anibis",
+          "price": "200.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:6846696891237732377,gpcid:6834712637586827140,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "QMTXBYJ Lit Double 140x190, Cadre de Lits avec 4 tiroirs et sommier à Lattes, Lits rembourré 140x190 avec Rangement, Tête de lit avec 2 Port USB de",
+          "source": "Amazon.fr - Seller",
+          "price": "104.04 CHF"
+        },
+        {
+          "title": "loftscape Mid.you Lit boxspring",
+          "source": "xxxlutz.ch",
+          "price": "1'189.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:4745787369016052666,gpcid:18013380411369871620,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "vidaXL Sommier à lattes de lit avec matelas LED",
+          "source": "home24.ch",
+          "price": "418.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:11072354126371039687,gpcid:2904583079857102058,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Idmarket Lit double CHARLOTTE avec tête de Lit et sommier PVC",
+          "source": "Amazon.fr - Seller",
+          "price": "106.82 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:3357992710939740962,gpcid:167790548815443250,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Vente-unique Lits superposés triple",
+          "source": "Manor.ch",
+          "price": "821.00 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:5329736661976648392,gpcid:1774133369642427620,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Hom`in LIT Rembourré tête rembourrée sommier à lattes",
+          "source": "xxxlutz.ch",
+          "price": "809.25 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:6005840694956038424,gpcid:11257804490222379027,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        },
+        {
+          "title": "Lit coffre BILBAO + sommier chêne blanchi",
+          "source": "Amazon.fr - Seller",
+          "price": "269.31 CHF",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bed+Republic+Boxspring+N%C2%B04&prds=localAnnotatedOfferId:1,catalogid:12761483982298240813,gpcid:3666481436038009666,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2"
+        }
+      ]
+    }
+  },
+  "1a2b29249f1224c89ac7b82c": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\":[{\"index\":0,\"correspondance\":\"autre\",\"raison\":\"Marque vidaXL, cadre de lit vendu avec matelas, alors que le produit est un boxspring Bed Republic sans matelas.\"},{\"index\":1,\"correspondance\":\"autre\",\"raison\":\"Marque Mørteens et lit capitonné Karelia, sans lien avec le boxspring Bed Republic N°4.\"},{\"index\":2,\"correspondance\":\"autre\",\"raison\":\"Lit enfant en forme de cygne de la marque Relaxdays, type de produit différent.\"},{\"index\":3,\"correspondance\":\"autre\",\"raison\":\"Marque Beliani, modèle Boisset, différent du Bed Republic N°4.\"},{\"index\":4,\"correspondance\":\"autre\",\"raison\":\"Lit empilable Müller Small Living, type et marque différents.\"},{\"index\":5,\"correspondance\":\"autre\",\"raison\":\"Lits superposés Duotis de Vente-unique, produit et marque différents.\"},{\"index\":6,\"correspondance\":\"autre\",\"raison\":\"Lit boxspring Brimfield d'une autre marque (xxxlutz), pas Bed Republic.\"},{\"index\":7,\"correspondance\":\"autre\",\"raison\":\"Sommier à lattes avec matelas vidaXL, marque et configuration différentes.\"},{\"index\":8,\"correspondance\":\"autre\",\"raison\":\"Lit mezzanine Livetastic, type de produit différent.\"},{\"index\":9,\"correspondance\":\"autre\",\"raison\":\"Lit avec sommier La Redoute, marque et modèle différents.\"},{\"index\":10,\"correspondance\":\"autre\",\"raison\":\"Lit capitonné Mørteens Wynkoop, marque et modèle différents.\"},{\"index\":11,\"correspondance\":\"autre\",\"raison\":\"Lit Beliani Genas, marque et modèle différents.\"},{\"index\":12,\"correspondance\":\"autre\",\"raison\":\"Lit simple enfant Furnlux Nordic Dream, type et marque différents.\"},{\"index\":13,\"correspondance\":\"autre\",\"raison\":\"Lit Beliani Ambassador, marque et modèle différents.\"},{\"index\":14,\"correspondance\":\"autre\",\"raison\":\"Boxspring Swiss Home Style Amber, autre marque que Bed Republic.\"},{\"index\":15,\"correspondance\":\"autre\",\"raison\":\"Lit rembourré Esposa avec coffre à literie, marque différente du Bed Republic N°4.\"},{\"index\":16,\"correspondance\":\"autre\",\"raison\":\"Lit capitonné loftscape Jonsberg en cuir synthétique, marque et modèle différents.\"},{\"index\":17,\"correspondance\":\"autre\",\"raison\":\"Lit capitonné Studio Copenhagen Kinx, marque et modèle différents.\"},{\"index\":18,\"correspondance\":\"autre\",\"raison\":\"Lit boxspring vidaXL, marque différente et titre générique.\"},{\"index\":19,\"correspondance\":\"autre\",\"raison\":\"Lit mezzanine Furnlux Pino, type et marque différents.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "c6bde686f97d0bde3108e6d9": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Marque vidaXL, pas Bed Republic, et il s'agit d'un cadre de lit avec matelas en tissu, sans modèle Boxspring N°4 identifiable.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Lit capitonné Mørteens KARELIA, autre marque et autre modèle que le Boxspring N°4 de Bed Republic.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Lit enfant en forme de cygne Relaxdays, sans rapport avec le boxspring Bed Republic.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Lit Beliani BOISSET, marque et modèle différents du Boxspring N°4.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Lit empilable Müller Small Living, autre produit et autre marque.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Lits superposés Vente-unique DUOTIS, type de produit et marque différents.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Lit boxspring Brimfield, de marque XXXLutz et d'un modèle différent, sans indication Bed Republic.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Sommier à lattes vidaXL avec matelas, autre marque et construction différente.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Lit mezzanine Livetastic en bois de pin, autre type de produit et autre marque.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Lit avec sommier La Redoute, marque et modèle différents du Boxspring N°4.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Lit capitonné Mørteens Wynkoop en tissu, autre marque et autre modèle.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Lit Beliani GENAS, autre marque et autre modèle.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Lit simple enfant Furnlux Nordic Dream, produit pour enfant et marque différente.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Lit Beliani AMBASSADOR, autre marque et autre modèle.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Boxspring SWISS HOME STYLE AMBER : même type de produit, mais marque et modèle différents de Bed Republic N°4.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"Lit rembourré Esposa en bois massif avec coffre, autre marque et autre modèle.\"}, {\"index\": 16, \"correspondance\": \"autre\", \"raison\": \"Lit capitonné loftscape Jonsberg en cuir synthétique, autre marque et autre modèle.\"}, {\"index\": 17, \"correspondance\": \"autre\", \"raison\": \"Lit capitonné Studio Copenhagen Kinx, autre marque et autre modèle.\"}, {\"index\": 18, \"correspondance\": \"autre\", \"raison\": \"Lit boxspring vidaXL, marque différente et modèle non identifiable comme le N°4 de Bed Republic.\"}, {\"index\": 19, \"correspondance\": \"autre\", \"raison\": \"Lit mezzanine Furnlux Classic Pino, autre type de produit et autre marque.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "6dcb971a81e9ccf97a1a15e1": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"autre\", \"raison\": \"Marque vidaXL différente et cadre de lit avec matelas en tissu, pas le boxspring Bed Republic N°4.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Marque Mørteens, lit capitonné en velours, sans rapport avec le boxspring Bed Republic.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Lit enfant en forme de cygne d'une autre marque, produit différent.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Marque Beliani, lit générique sans indication de boxspring ni de modèle N°4.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Lit empilable Müller Small Living, autre marque et type de produit.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Lits superposés Vente-unique, autre marque et autre type de produit.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Lit boxspring Brimfield, marque différente de Bed Republic, donc pas le même modèle.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Sommier à lattes vidaXL, autre marque et type de produit.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"Lit mezzanine Livetastic en bois de pin, produit et marque différents.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Lit avec sommier La Redoute, marque et modèle différents.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"Lit capitonné Mørteens en tissu gris, marque et modèle différents.\"}, {\"index\": 11, \"correspondance\": \"autre\", \"raison\": \"Lit Beliani GENAS, marque et modèle différents du boxspring Bed Republic.\"}, {\"index\": 12, \"correspondance\": \"autre\", \"raison\": \"Lit simple enfant Furnlux Nordic Dream, autre marque et autre type de produit.\"}, {\"index\": 13, \"correspondance\": \"autre\", \"raison\": \"Lit Beliani AMBASSADOR, marque et modèle différents.\"}, {\"index\": 14, \"correspondance\": \"autre\", \"raison\": \"Boxspring SWISS HOME STYLE AMBER : marque différente, donc pas le même modèle.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"Lit rembourré Esposa en pin massif, marque et modèle différents.\"}, {\"index\": 16, \"correspondance\": \"autre\", \"raison\": \"Lit capitonné loftscape en cuir synthétique, marque et modèle différents.\"}, {\"index\": 17, \"correspondance\": \"autre\", \"raison\": \"Lit capitonné Studio Copenhagen, marque et modèle différents.\"}, {\"index\": 18, \"correspondance\": \"autre\", \"raison\": \"Lit boxspring vidaXL, marque différente de Bed Republic, donc pas le même modèle.\"}, {\"index\": 19, \"correspondance\": \"autre\", \"raison\": \"Lit mezzanine Furnlux Classic en blanc, marque et type de produit différents.\"}]}"
+          }
+        }
+      ]
+    }
+  }
+}
