@@ -26,5 +26,6 @@ describe("page d'accueil", () => {
     expect(titres).not.toContain("Exemple offre terminée");
     expect(screen.getAllByRole("link", { name: "L'offre sur QoQa" })[0]).toHaveAttribute("href", "https://www.qoqa.ch/fr/offers/900001");
     expect(screen.getByText(/Ailleurs dès 199.00 CHF/)).toBeInTheDocument();
+    expect(screen.getByText(/Ailleurs dès 57.90 CHF/)).toBeInTheDocument(); // gants : produit rouge, offre rouge
   });
 });
