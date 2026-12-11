@@ -215,17 +215,21 @@ async function prixSejour(
   if (tarifs.length === 0) return { sejour: null, reserve: "Google Hotels ne donne pas de tarif par chambre pour cet établissement." };
 
   // L'IA dit quelles chambres sont la même que celle du bon, une fois pour toutes les dates.
-  const chambres = [...new Set(tarifs.map((t) => t.chambre))];
-  // Les sites de réservation traduisent et abrègent les noms (« Terrace Room » devient « Terrasse ») : on le dit à l'IA.
+  // Une chambre par site de réservation : chacun la nomme à sa façon (« Terrace Room » devient « Terrasse » chez l'un,
+  // « Chambre, terrasse » chez l'autre). L'IA voit toutes les chambres d'un même site, triées par prix, pour s'y retrouver.
+  const cle = (t: TarifHotel) => `${t.source}|${t.chambre}`;
+  const chambres = [...new Map(tarifs.map((t) => [cle(t), t])).values()]
+    .map((t) => ({ source: t.source, chambre: t.chambre, prix: Math.min(...tarifs.filter((x) => cle(x) === cle(t)).map((x) => x.prix)) }))
+    .sort((a, b) => a.source.localeCompare(b.source) || a.prix - b.prix);
   const jugements = await outils.juge.juger(
-    `Chambre « ${nuit.libelle} » de l'hôtel ${etablissement}, pour ${nombre} adultes. Les résultats sont les chambres de ce même hôtel sur des sites de réservation, qui traduisent ou abrègent souvent le nom de la chambre.`,
-    chambres.map((c) => ({ titre: `${etablissement}, chambre « ${c} »`, marchand: "Google Hotels", prix: Math.min(...tarifs.filter((t) => t.chambre === c).map((t) => t.prix)), lien: null })),
+    `Chambre « ${nuit.libelle} » de l'hôtel ${etablissement}, pour ${nombre} adultes. Les résultats sont les chambres de ce même hôtel sur des sites de réservation : chacun traduit ou abrège le nom à sa façon. Compare chaque chambre aux autres chambres du même site.`,
+    chambres.map((c) => ({ titre: `chambre « ${c.chambre} »`, marchand: c.source, prix: c.prix, lien: null })),
   );
-  const memes = new Set(jugements.filter((j) => j.correspondance === "meme").map((j) => chambres[j.index]));
+  const memes = new Set(jugements.filter((j) => j.correspondance === "meme").map((j) => `${chambres[j.index].source}|${chambres[j.index].chambre}`));
 
   const preuves: Preuve[] = [];
   for (const d of dates) {
-    const candidats = tarifs.filter((t) => t.arrivee === d && memes.has(t.chambre) && t.petitDejeuner === avecPetitDejeuner);
+    const candidats = tarifs.filter((t) => t.arrivee === d && memes.has(cle(t)) && t.petitDejeuner === avecPetitDejeuner);
     if (candidats.length === 0) continue;
     const t = candidats.reduce((a, b) => (b.prix < a.prix ? b : a));
     const jour = new Date(`${d}T00:00:00Z`).toLocaleDateString("fr-CH", { weekday: "short", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
