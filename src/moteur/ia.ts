@@ -82,7 +82,7 @@ On te donne une offre et ses produits. Réponds en JSON seulement :
 - producteur : vin ou produit alimentaire vendu surtout par son producteur.
 - experience : hôtel, séjour, restaurant, spa, activité, concert.
 - non_comparable : bon de réduction, lot créé pour l'offre, produit introuvable ailleurs.
-- requete : marque + modèle exact, sans couleur ni taille, comme un acheteur la taperait (ex. « Leki Hevon Zero gants »).
+- requete : marque + nom du modèle, en 2 à 4 mots, comme un acheteur la taperait. Sans couleur, taille, matière ni type de produit, sauf s'ils font partie du nom du modèle (ex. « Leki Hevon Zero », « Birkenstock Boston », pas « Birkenstock Boston sabot cuir velours »). Une requête trop longue ne trouve plus le produit.
 - description : marque, modèle, génération, contenance ou quantité, sans les accessoires offerts en plus.
 - bonus : accessoires ou consommables que QoQa ajoute gratuitement au produit (ex. « 3 sacs et 10 flacons de nettoyant »), sinon null.
 Pour une expérience ou un produit non comparable, renvoie "produits": [].`;
