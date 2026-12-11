@@ -318,11 +318,15 @@ describe("recherche par catégorie : requête de secours et deuxième vendeur", 
     expect(v.produits[0].verdict).toMatchObject({ couleur: "jaune", reference: 64.4 });
   });
 
-  it("la boutique suisse de la marque n'est pas un vendeur indépendant : un 🟢 sur elle seule devient 🟡", async () => {
-    const s = source({ "Leki Hevon Zero": { shopping: [{ title: "Leki Gants Hevon Zero", source: "Leki Switzerland", price: "99.00 CHF" }] } });
-    const v = await verifierOffre(unProduit("Leki Hevon Zero", 59.9), { source: s, juge: jugeMarque("Leki Hevon Zero", "Leki Hevon Zero gants", "Leki") }, maintenant);
-    expect(v.produits[0].preuves[0].officiel).toBe(true);
-    expect(v.produits[0].verdict.couleur).toBe("jaune");
+  it("la boutique suisse de la marque n'est pas un vendeur indépendant : on cherche un deuxième prix ailleurs", async () => {
+    const s = source({ "Leki Hevon Zero": { shopping: [{ title: "Leki Gants Hevon Zero", source: "Leki Switzerland", price: "99.00 CHF" }, { title: "Leki Gants Hevon Zero", source: "Manor.ch", price: "99.00 CHF" }] } });
+    const web: RechercheWeb = { chercher: vi.fn(async () => []) };
+    const lecteur: Lecteur = { lire: vi.fn(async () => null) };
+    const j = jugeMarque("Leki Hevon Zero", "Leki Hevon Zero gants", "Leki");
+    j.lirePrix = vi.fn(async () => []);
+    const v = await verifierOffre(unProduit("Leki Hevon Zero", 59.9), { source: s, juge: j, web, lecteur }, maintenant);
+    expect(v.produits[0].preuves.find((p) => p.marchand === "Leki Switzerland")?.officiel).toBe(true);
+    expect(web.chercher).toHaveBeenCalledTimes(1);
   });
 
   it("une vraie affaire sur un seul vendeur : on lit les pages des marchands pour un deuxième prix", async () => {
