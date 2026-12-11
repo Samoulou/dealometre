@@ -2,6 +2,7 @@
 //   (sans option)   rejoue le moteur sur les réponses enregistrées, gratuitement, et écrit le score.
 //   --enregistrer   appelle Serper et OpenRouter pour les seules réponses manquantes (clés requises).
 //   --verifier      échoue si le score recule par rapport à jeu-de-test/score.json.
+import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { jugeOpenRouter, MODELE_PAR_DEFAUT } from "../src/moteur/ia.ts";
@@ -37,7 +38,10 @@ if (enregistrer && (!cleSerper || !cleIa)) {
 const modele = process.env.MODELE_IA || MODELE_PAR_DEFAUT;
 const sansPause = async () => {};
 
-const { cas } = lire<{ cas: CasAttendu[] }>(join(RACINE, "attendus.json"));
+const texteAttendus = readFileSync(join(RACINE, "attendus.json"), "utf8");
+/** Empreinte des attendus : si Sam les corrige, l'ancien score ne sert plus de référence. */
+const empreinte = createHash("sha256").update(texteAttendus).digest("hex").slice(0, 12);
+const { cas } = JSON.parse(texteAttendus) as { cas: CasAttendu[] };
 const dossierCassettes = join(RACINE, "enregistrements");
 mkdirSync(dossierCassettes, { recursive: true });
 
@@ -93,7 +97,9 @@ const lignes = [
 ];
 
 const cheminScore = join(RACINE, "score.json");
-const ancien = existsSync(cheminScore) ? lire<Score>(cheminScore) : null;
+const precedent = existsSync(cheminScore) ? lire<Score & { attendus?: string }>(cheminScore) : null;
+const ancien = precedent && precedent.attendus === empreinte ? precedent : null;
+if (precedent && !ancien) console.log("Attendus modifiés : le score repart comme nouvelle référence.");
 const resume = `Score ${score.score} % · couleurs trouvées ${score.couleursTrouvees}/${score.couleursAttendues} · faux 🔴 ${score.fauxRouges} · faux 🟢 ${score.fauxVerts}`;
 console.log(resume);
 if (enregistrer) console.log(`Nouveaux appels enregistrés : ${nouveauxAppels}.`);
@@ -109,7 +115,7 @@ if (manquantes.length > 0) {
   process.exit(1);
 } else {
   const { lignes: details, ...chiffres } = score;
-  ecrire(cheminScore, { ...chiffres, modele, lignes: details });
+  ecrire(cheminScore, { ...chiffres, modele, attendus: empreinte, lignes: details });
 }
 // Pas de fichier de cassette orphelin : une offre retirée des attendus perd ses réponses.
 for (const fichier of readdirSync(dossierCassettes)) {

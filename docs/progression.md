@@ -20,18 +20,20 @@ maj: 2026-12-11
 0. Premier passage réel fait le 11.12.2026 (32 offres) : 1 🔴, 7 🟡, 0 🟢, 24 ⚪ (dont 4 expériences et 3 non comparables). Sur les produits de marque, 62 % de ⚪ : H-01 visait moins d'un tiers. Pistes : distinguer « variante » (même modèle, autre finition) de « proche » (autre modèle) pour ne plus retirer un 🟢 à cause d'un modèle inférieur moins cher ; élargir les marchands suisses reconnus ; seuils à recaler quand il y aura une centaine de verdicts.
    Fait le 11.12 (D-010, après la remarque de Sam sur les Birkenstock Boston) : titre abrégé = même produit, autre matière ou autre type = « autre », revendeurs écartés, verdicts recalculés. Reste : élargir les marchands suisses, recaler les seuils.
    Suivis notés par le vérificateur : variantes de contenance dans une même offre, verdict jamais recalculé, mesure du coût réel (H-05), push du bot si `main` devient protégée.
-1. **En cours, thread « Construire le jeu de test des verdicts »** : 30 offres avec verdict attendu, réponses Serper et IA enregistrées pour rejouer gratuitement, un score. Plan validé par Sam le 11.12 : mesurer d'abord, puis optimiser (requêtes multiples, référence fabricant, second avis d'un modèle plus fort sur les 🟢 et 🔴, tous les produits d'une offre, cache des prix).
+1. **Jeu de test en place (D-012, 11.12)** : 30 offres réelles, verdicts attendus proposés par `chasseur-bons-plans`, réponses Serper et IA enregistrées, `pnpm jeu-de-test` rejoue gratuitement. **Score de départ : 38,8 %, couleurs trouvées 6 sur 15, 3 faux 🔴, 4 faux 🟢** (détail : `jeu-de-test/score.md`). Erreurs à corriger en premier : vins vendus par lot comparés à la bouteille (Obrecht, deux faux 🔴), variante comparée à un autre modèle (Quiksilver Smoke Trail, faux 🔴), Columbia Last Tracks III et casque POC Obex en 🟢 sans référence sûre, Birkenstock Boston ⚪ au lieu de 🟢 (le jugement de l'IA varie). Prochaine étape, prévue par le thread « Préparer le MVP » : requêtes multiples, référence fabricant, double jugement, mesurées sur ce score.
 2. **En cours, thread « Vérifier vins, lots et restaurants »** : lots découpés en articles, prix des domaines et cavistes, menus et nuitées sur les sites officiels avec la valeur des avantages QoQa (22 ⚪ sur 33 viennent de là).
-3. Suspect à vérifier dans le jeu de test : Edox SkyDiver 🟢 à −63 % sur un seul marchand (inoxy.ch).
+3. Edox SkyDiver vérifié : inoxy.ch affiche le prix catalogue Edox (1890 CHF), pas un prix de marché. Attendu ⚪.
 4. Plus tard : un RAG n'est pas utile maintenant (pas de base à interroger) ; l'historique des verdicts pourra servir quand il y en aura.
 
 ## À trancher par Sam
 - **dealometre.vercel.app ouvert à qui a le lien, ou protégé ?** (garde-fou 6, question posée le 11.12.)
 - Plus tard : le paquet Serper à 50 $ quand les 2 500 crédits offerts seront épuisés (environ 5 semaines au rythme prévu).
-- Le lien du masque de ski vérifié à la main, premier cas du jeu de test.
+- Le lien du masque de ski vérifié à la main, à ajouter au jeu de test.
+- Valider les verdicts attendus du jeu de test (`jeu-de-test/attendus.json`, résumé dans la PR du 11.12). Points à trancher : DuPeyrou mis ⚪ (bon non relu) alors que la carte donne −20 à −32 % ; Leki Tyton Zero 🔴 sur un écart de 2,8 %.
 - Activer ou non la relecture Claude des PR sur GitHub (`docs/relecture-pr.md`) : sans le secret, le job reste inerte.
 
 ## Journal des sessions
+- **11.12.2026 — thread jeu de test.** D-012 : 30 offres, attendus, rejeu, score de départ 38,8 %. Dépense : environ 120 appels Serper (crédits gratuits) et une soixantaine d'appels Haiku, moins de 0,50 $.
 - **11.12.2026 — premier thread.** Gabarit adapté à Dealomètre, agent `chasseur-bons-plans`, socle Next.js avec tests et CI. Décisions D-003 à D-005. Non fait : le choix de la source de prix en production, reporté avant E2.
 - **11.12.2026 — deuxième thread.** D-006 (prix du marché via Serper), H-06, étude des sources. Dépense : 0,002 $ via Treg.
 - **11.12.2026 — deuxième thread, suite.** MVP (D-007, D-008) codé, premier passage réel, corrections D-009 et D-010 (PR 4 à 10). Site en ligne sur Vercel. Deux threads ouverts : jeu de test, et vins/lots/restaurants. Dépenses Treg : 0,008 $ au total. Modèle IA : `anthropic/claude-haiku-5.5`.

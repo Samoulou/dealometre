@@ -5,6 +5,7 @@
   "fauxRouges": 3,
   "fauxVerts": 4,
   "modele": "anthropic/claude-haiku-5.5",
+  "attendus": "4a49c576356b",
   "lignes": [
     {
       "offre": "99942",
