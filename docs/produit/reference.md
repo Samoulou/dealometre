@@ -62,5 +62,5 @@ Premier cas à ajouter : le masque de ski que Sam a vérifié à la main (lien �
 - Pas de marque tierce dans le nom du produit.
 
 ## 8. Questions ouvertes pour Sam
-2. Le modèle de revenus (affiliation, formule annuelle, ou rien au début).
-3. Le moment de la première mise en ligne publique.
+1. Le modèle de revenus (affiliation, formule annuelle, ou rien au début).
+2. Le moment de la première mise en ligne publique.
