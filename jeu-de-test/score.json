@@ -1,9 +1,9 @@
 {
-  "score": 68.7,
+  "score": 70.1,
   "couleursTrouvees": 15,
   "couleursAttendues": 21,
   "fauxRouges": 0,
-  "fauxVerts": 5,
+  "fauxVerts": 4,
   "modele": "anthropic/claude-haiku-5.5",
   "attendus": "aa14632f45c6",
   "lignes": [
@@ -672,10 +672,10 @@
       "produit": "171966",
       "nom": "Magicube Blocks Stacking - 6pcs",
       "attendu": "blanc",
-      "obtenu": "vert",
+      "obtenu": "jaune",
       "reference": 15.9,
-      "points": -2,
-      "classe": "faux_vert"
+      "points": -1,
+      "classe": "erreur"
     }
   ]
 }

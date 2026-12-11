@@ -2,9 +2,9 @@
 
 > Écrit par `pnpm jeu-de-test`. Ne pas modifier à la main.
 
-- **Score : 68.7 %** (juste +1, ⚪ au lieu d'une couleur 0, mauvaise couleur −1, 🟢 à tort −2, 🔴 à tort −3)
+- **Score : 70.1 %** (juste +1, ⚪ au lieu d'une couleur 0, mauvaise couleur −1, 🟢 à tort −2, 🔴 à tort −3)
 - **Couleurs trouvées : 15 sur 21** (produits où l'on attend 🟢 🟡 ou 🔴)
-- Faux 🔴 : 0 · faux 🟢 : 5
+- Faux 🔴 : 0 · faux 🟢 : 4
 - Modèle IA : anthropic/claude-haiku-5.5 · produits notés : 67
 
 | Offre | Produit | Attendu | Moteur | Réf. CHF | |
@@ -75,4 +75,4 @@
 | Liliflo Bijoux Swiss Made au look interc | Boucles d'oreilles Giorgia Murano acier  | ⚪ | ⚪ | 270 | ✅ |
 | Geomag Jeux de constructions magnétiques | Magicube 3Shapes Animals - 9pcs | ⚪ | ⚪ | 19.9 | ✅ |
 | Geomag Jeux de constructions magnétiques | Magicube 3Shapes Starter Set - 6pcs | ⚪ | ⚪ | 30.5 | ✅ |
-| Geomag Jeux de constructions magnétiques | Magicube Blocks Stacking - 6pcs | ⚪ | 🟢 | 15.9 | ❌ faux 🟢 |
+| Geomag Jeux de constructions magnétiques | Magicube Blocks Stacking - 6pcs | ⚪ | 🟡 | 15.9 | ❌ |
