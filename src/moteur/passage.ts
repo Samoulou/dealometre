@@ -3,9 +3,9 @@ import { ErreurAcces } from "./http.ts";
 import { datesDeSejour, lireValidite, memeEtablissement, plusJours, type SourceHotels, type TarifHotel } from "./hotels.ts";
 import { CONSIGNE_CHAMBRE, contenance, varianteComparee, type AnalyseExperience, type Composant, type ElementPrestation, type Juge } from "./ia.ts";
 import type { Lecteur, Page } from "./lecteur.ts";
-import { estRetenu, statutMarchand } from "./marchands.ts";
+import { estRetenu, societe, statutMarchand } from "./marchands.ts";
 import type { SourcePrix } from "./serper.ts";
-import { PRODUITS_PAR_OFFRE } from "./seuils.ts";
+import { MARCHANDS_CONFIANCE_HAUTE, PRODUITS_PAR_OFFRE, SEUIL_VERT } from "./seuils.ts";
 import type { ComposantVerifie, ContenuOffreQoqa, OffreQoqa, OffreVerifiee, Preuve, ProduitQoqa, ProduitVerifie, TypeOffre, Verdict } from "./types.ts";
 import { verdictComposants, verdictOffre, verdictProduit } from "./verdict.ts";
 import { explorerSite, hote, pagesMarchandsSuisses, siteOfficiel, type RechercheWeb } from "./web.ts";
@@ -67,9 +67,32 @@ async function lirePages(urls: string[], lecteur: Lecteur): Promise<Page[]> {
   return pages;
 }
 
-/** Prix d'un article : Google Shopping d'abord ; s'il ne trouve pas le même produit, les pages des marchands suisses. */
-async function prixComposant(c: Composant, prixUnitaireQoqa: number | null, marque: string | null, outils: Outils): Promise<ComposantVerifie> {
-  const resultats = await outils.source.chercher(c.requete);
+/** Nom QoQa du produit, raccourci, précédé de la marque : « Leki Gants de ski Hevon Zero ». */
+export function requeteSecours(nom: string | null, marque: string | null): string | null {
+  if (!nom) return null;
+  const court = nom.split(/\s[–—-]\s|[,(|]/)[0].trim();
+  if (court.length < 3) return null;
+  const avecMarque = marque && !court.toLowerCase().includes(marque.toLowerCase()) ? `${marque} ${court}` : court;
+  return avecMarque.split(/\s+/).slice(0, 7).join(" ");
+}
+
+/** La marque elle-même vend-elle ? Son prix public n'est pas un prix de marché (D-007). */
+function estBoutiqueMarque(marchand: string, marque: string | null): boolean {
+  if (statutMarchand(marchand) !== "suisse") return true;
+  if (!marque || marque.trim().length < 3) return false;
+  const n = marchand.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ");
+  const m = marque.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  return ` ${n} `.includes(` ${m} `);
+}
+
+/** Sociétés distinctes, hors boutique de la marque, qui vendent le même produit. */
+function vendeursIndependants(preuves: Preuve[]): number {
+  return new Set(preuves.filter((p) => p.correspondance === "meme" && !p.officiel).map((p) => societe(p.marchand))).size;
+}
+
+/** Résultats Google Shopping d'une requête, jugés par l'IA. */
+async function preuvesShopping(requete: string, c: Composant, prixUnitaireQoqa: number | null, marque: string | null, outils: Outils): Promise<{ preuves: Preuve[]; ecartes: number }> {
+  const resultats = await outils.source.chercher(requete);
   const vus = new Set<string>();
   const retenus = resultats
     .filter((r) => estRetenu(r.marchand, marque))
@@ -87,7 +110,7 @@ async function prixComposant(c: Composant, prixUnitaireQoqa: number | null, marq
   for (const j of jugements) {
     if (j.correspondance === "autre") continue;
     const r = retenus[j.index];
-    let preuve: Preuve = { ...r, officiel: statutMarchand(r.marchand) !== "suisse", correspondance: j.correspondance, raison: j.raison, source: "shopping" };
+    let preuve: Preuve = { ...r, officiel: estBoutiqueMarque(r.marchand, marque), correspondance: j.correspondance, raison: j.raison, source: "shopping" };
     // Un vin ou un spiritueux sans contenance dans le titre peut être une demi-bouteille ou un magnum : pas une référence.
     const volumeTitre = contenance(r.titre);
     if (volume !== null && preuve.correspondance === "meme" && (volumeTitre === null || Math.abs(volumeTitre - volume) > 1)) {
@@ -95,9 +118,29 @@ async function prixComposant(c: Composant, prixUnitaireQoqa: number | null, marq
     }
     preuves.push(suspect(preuve, prixUnitaireQoqa));
   }
-  let ecartes = resultats.length - preuves.length;
+  return { preuves, ecartes: resultats.length - preuves.length };
+}
 
-  if (!preuves.some((p) => p.correspondance === "meme") && outils.web && outils.lecteur && outils.juge.lirePrix) {
+/**
+ * Prix d'un article : Google Shopping d'abord, puis une deuxième requête avec le nom QoQa
+ * (« Leki Hevon Zero » trouve des bâtons, « Leki Gants de ski Hevon Zero » des gants) ;
+ * enfin les pages des marchands suisses, si rien n'est trouvé ou si un seul vendeur ferait une vraie affaire.
+ */
+async function prixComposant(c: Composant, prixUnitaireQoqa: number | null, marque: string | null, outils: Outils, secours: string | null = null): Promise<ComposantVerifie> {
+  let { preuves, ecartes } = await preuvesShopping(c.requete, c, prixUnitaireQoqa, marque, outils);
+  let requete = c.requete;
+  const memes = () => preuves.filter((p) => p.correspondance === "meme");
+  if (memes().length === 0 && secours && secours.toLowerCase() !== c.requete.toLowerCase()) {
+    const second = await preuvesShopping(secours, c, prixUnitaireQoqa, marque, outils);
+    if (second.preuves.some((p) => p.correspondance === "meme")) requete = secours;
+    preuves = [...preuves, ...second.preuves];
+    ecartes += second.ecartes;
+  }
+  // Une vraie affaire sur la foi d'un seul vendeur : on cherche un deuxième prix sur les pages des marchands.
+  const plusBas = memes().length > 0 ? Math.min(...memes().map((p) => p.prix)) : null;
+  const vraieAffaireAConfirmer = plusBas !== null && prixUnitaireQoqa !== null && prixUnitaireQoqa <= plusBas * (1 - SEUIL_VERT) && vendeursIndependants(preuves) < MARCHANDS_CONFIANCE_HAUTE;
+
+  if ((memes().length === 0 || vraieAffaireAConfirmer) && outils.web && outils.lecteur && outils.juge.lirePrix) {
     const urls = pagesMarchandsSuisses(await outils.web.chercher(c.description), PAGES_PAR_ARTICLE);
     const pages = await lirePages(urls, outils.lecteur);
     const lus = await outils.juge.lirePrix([{ description: c.description, unite: c.unite }], pages, null);
@@ -110,12 +153,13 @@ async function prixComposant(c: Composant, prixUnitaireQoqa: number | null, marq
       if (deja.has(`${marchand}|${prix}`)) continue;
       deja.add(`${marchand}|${prix}`);
       const raison = lu.unites > 1 ? `${lu.prix} CHF les ${lu.unites}. ${lu.raison}` : lu.raison;
-      preuves.push(suspect({ titre: lu.titre || c.description, marchand, prix, lien: page.url, correspondance: lu.correspondance, raison, source: "web", citation: lu.citation, unitesPrix: lu.unites }, prixUnitaireQoqa));
+      if (preuves.some((p) => p.correspondance === "meme" && societe(p.marchand) === societe(marchand) && Math.abs(p.prix - prix) < 0.01)) continue;
+      preuves.push(suspect({ titre: lu.titre || c.description, marchand, prix, lien: page.url, officiel: estBoutiqueMarque(marchand, marque), correspondance: lu.correspondance, raison, source: "web", citation: lu.citation, unitesPrix: lu.unites }, prixUnitaireQoqa));
     }
     ecartes += Math.max(0, urls.length - lus.length);
   }
   preuves.sort((x, y) => x.prix - y.prix);
-  return { description: c.description, quantite: c.quantite, unite: c.unite, requete: c.requete, preuves, ecartes };
+  return { description: c.description, quantite: c.quantite, unite: c.unite, requete, preuves, ecartes };
 }
 
 /** Un produit de marque ou de producteur : la variante comparée, découpée en articles (D-011). */
@@ -136,7 +180,8 @@ async function verifierProduit(
   for (const c of a.composants) {
     // Un article présent dans plusieurs produits (bouteille seule et dégustation) n'est cherché qu'une fois.
     const cle = `${c.requete.toLowerCase()}|${c.description.toLowerCase()}`;
-    if (!cache.has(cle)) cache.set(cle, prixComposant(c, prixUnitaire, marque, outils));
+    const secours = a.composants.length === 1 ? requeteSecours(produit.name, marque) : null;
+    if (!cache.has(cle)) cache.set(cle, prixComposant(c, prixUnitaire, marque, outils, secours));
     const trouve = await (cache.get(cle) as Promise<ComposantVerifie>);
     // Un prix par caisse plus grande que ce que vend QoQa (6 bouteilles contre 3) n'est pas le même achat.
     const preuves = trouve.preuves.map((x) =>

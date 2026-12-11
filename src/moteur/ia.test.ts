@@ -57,6 +57,9 @@ describe("lots et quantités (D-011)", () => {
     expect(quantiteVariante("Couleur: Beige - Dimensions tapis (cm): 80x150cm")).toBeNull();
     expect(quantiteVariante("80 x 150 cm")).toBeNull();
     expect(quantiteVariante(null)).toBeNull();
+    // Roborock (jeu de test) : le lot désigne les accessoires offerts, pas trois robots.
+    expect(quantiteVariante("Noir – Lot de 3 sacs à poussière et 10 flacons de liquide nettoyant inclus")).toBeNull();
+    expect(quantiteVariante("3 bouteilles + 1 verre offert")).toBe(3);
   });
 
   it("lit une contenance en centilitres", () => {

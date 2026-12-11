@@ -45,6 +45,11 @@ export function sansCle(url: string): string {
 }
 
 function reduire(url: string, brut: unknown): unknown {
+  if (url.includes("serper.dev/search")) {
+    // Recherche web (D-011) : seuls le titre et l'adresse servent au moteur.
+    const r = brut as { organic?: { title?: string; link?: string }[] };
+    return { organic: (r.organic ?? []).map(({ title, link }) => ({ title, link })) };
+  }
   if (url.includes("serper.dev")) {
     const r = brut as { shopping?: { title: string; source: string; price?: string; link?: string }[] };
     return { shopping: (r.shopping ?? []).map(({ title, source, price, link }) => ({ title, source, price, link })) };
@@ -64,7 +69,7 @@ function resumer(url: string, corps: string): string {
   }
   try {
     const c = JSON.parse(corps) as { q?: string; messages?: { content: string }[] };
-    if (c.q) return `shopping : ${c.q}`;
+    if (c.q) return `${url.includes("/search") ? "web" : "shopping"} : ${c.q}`;
     const consigne = c.messages?.[0]?.content ?? "";
     return consigne.includes("vérifie si une offre") ? "ia : analyse de l'offre" : "ia : jugement même produit";
   } catch {
@@ -91,7 +96,9 @@ export function fetchEnregistre(
     const cle = cleAppel(url, corps);
     utilises.add(cle);
     const connu = cassette[cle];
-    if (connu) return rejouer(connu);
+    // Avant le 11.12.2026, la recherche web était enregistrée sans ses résultats : on la réenregistre.
+    const webIncomplet = mode === "enregistrer" && url.includes("serper.dev/search") && !(connu?.reponse as { organic?: unknown } | undefined)?.organic;
+    if (connu && !webIncomplet) return rejouer(connu);
     if (mode === "rejeu") {
       manquants.add(cle);
       throw new ReponseManquante(`réponse non enregistrée (${resumer(url, corps)})`);

@@ -43,6 +43,17 @@ describe("cassette", () => {
     expect(cassette[cle]).toEqual({ resume: "shopping : Leki Hevon Zero", reponse: { shopping: [{ title: "T", source: "S", price: "CHF 10", link: "https://l" }] } });
   });
 
+  it("garde les résultats d'une recherche web, et réenregistre une recherche web enregistrée sans eux", async () => {
+    const url = "https://google.serper.dev/search";
+    const corps = JSON.stringify({ q: "Leki Hevon Zero", gl: "ch", hl: "fr", num: 10 });
+    const cassette: Cassette = { [cleAppel(url, corps)]: { resume: "shopping : Leki Hevon Zero", reponse: { shopping: [] } } };
+    const vrai = vi.fn(async () => Response.json({ organic: [{ title: "Gants", link: "https://www.bergfreunde.ch/x", snippet: "…" }] }));
+    const f = fetchEnregistre(cassette, "enregistrer", new Set(), vrai as unknown as typeof fetch);
+    await (await f(url, { method: "POST", body: corps })).json();
+    expect(vrai).toHaveBeenCalledTimes(1);
+    expect(cassette[cleAppel(url, corps)]).toEqual({ resume: "web : Leki Hevon Zero", reponse: { organic: [{ title: "Gants", link: "https://www.bergfreunde.ch/x" }] } });
+  });
+
   it("enregistre et rejoue une page HTML telle quelle", async () => {
     const vrai = vi.fn(async () => new Response("<html>CHF 49.90</html>", { headers: { "Content-Type": "text/html; charset=utf-8" } }));
     const cassette: Cassette = {};

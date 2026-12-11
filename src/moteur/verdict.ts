@@ -173,6 +173,13 @@ export function verdictComposants(type: TypeOffre, prixQoqa: number | null, part
     }
   }
 
+  // Une « vraie affaire » se prouve par deux vendeurs : un seul prix haut peut être un prix catalogue,
+  // une fiche périmée ou une erreur (faux 🟢 du jeu de test, 11.12.2026).
+  if (couleur === "vert" && confiance !== "haute") {
+    couleur = "jaune";
+    reserves.push("Moins cher que le seul prix trouvé, mais aucun deuxième vendeur ne le confirme : pas de « vraie affaire » sans preuve.");
+  }
+
   return { couleur, confiance, reference, ecart, reserves };
 }
 

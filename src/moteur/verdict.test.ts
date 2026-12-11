@@ -38,6 +38,12 @@ describe("verdict d'un produit", () => {
     expect(v.confiance).toBe("moyenne");
   });
 
+  it("un seul vendeur ne suffit pas pour une vraie affaire : jaune, avec la raison", () => {
+    const v = verdictProduit("marque", 149, [preuve("galaxus.ch", 257)]);
+    expect(v).toMatchObject({ couleur: "jaune", confiance: "moyenne", reference: 257 });
+    expect(v.reserves.join(" ")).toMatch(/deuxième vendeur/);
+  });
+
   it("deux enseignes d'une même société comptent pour un seul marchand", () => {
     expect(verdictProduit("marque", 99, [preuve("digitec.ch", 100), preuve("galaxus.ch", 100)])).toMatchObject({ couleur: "blanc" });
     expect(verdictProduit("marque", 80, [preuve("Interdiscount", 100), preuve("Fust", 100)]).confiance).toBe("moyenne");

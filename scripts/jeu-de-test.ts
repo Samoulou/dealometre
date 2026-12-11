@@ -90,6 +90,7 @@ for (const c of cas) {
   }
 }
 
+if (process.env.JEU_DETAILS) ecrire(process.env.JEU_DETAILS, resultats);
 const score = calculerScore(cas, produitsDuJeu, resultats, PRODUITS_NOTES);
 const EMOJI: Record<Couleur, string> = { vert: "🟢", jaune: "🟡", rouge: "🔴", blanc: "⚪" };
 const MARQUE: Record<string, string> = { juste: "✅", manque: "·", faux_rouge: "❌ faux 🔴", faux_vert: "❌ faux 🟢", erreur: "❌" };

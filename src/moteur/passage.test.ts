@@ -14,7 +14,7 @@ import type { Lecteur, Page } from "./lecteur";
 import type { RechercheWeb } from "./web";
 import { ErreurAcces } from "./http";
 import type { Juge } from "./ia";
-import { lancerPassage, prixDuProduit, verifierOffre } from "./passage";
+import { lancerPassage, prixDuProduit, requeteSecours, verifierOffre } from "./passage";
 import { lireReponseSerper, type SourcePrix } from "./serper";
 import type { ContenuOffreQoqa, OffreQoqa, ProduitQoqa } from "./types";
 
@@ -98,7 +98,8 @@ describe("vérification d'une offre", () => {
     const verifiee = await verifierOffre(gants as ContenuOffreQoqa, { source: s, juge: juge() }, maintenant);
     expect(verifiee.produits).toHaveLength(4);
     expect(verifiee.produitsNonVerifies).toBe(gants.products.length - 4);
-    expect(s.chercher).toHaveBeenCalledTimes(4);
+    // Une requête par produit, plus la requête de secours (nom QoQa) quand le nom diffère de la requête.
+    expect(vi.mocked(s.chercher).mock.calls.length).toBeLessThanOrEqual(8);
   });
 
   it("un « même produit » vendu à moins de 40 % du prix QoQa devient « proche »", async () => {
@@ -200,8 +201,8 @@ describe("vins, lots et cartons (D-011)", () => {
     expect(p2.verdict.reference).toBe(124);
     expect(pDuo.verdict.reference).toBe(100);
     expect(pDuo.verdict.couleur).toBe("jaune");
-    // Chaque vin est cherché une seule fois, même s'il revient dans la dégustation.
-    expect(s.chercher).toHaveBeenCalledTimes(2);
+    // Chaque vin est cherché une seule fois (requête et requête de secours), même s'il revient dans la dégustation.
+    expect(s.chercher).toHaveBeenCalledTimes(4);
     expect(web.chercher).toHaveBeenCalledTimes(2);
   });
 
@@ -285,5 +286,53 @@ describe("restaurant : le même menu sur le site officiel (D-011)", () => {
     const v = await verifierOffre(offre, outils(false), maintenant);
     expect(v.verdict.couleur).toBe("blanc");
     expect(v.produits[0].verdict.reserves[0]).toMatch(/introuvable/);
+  });
+});
+
+describe("recherche par catégorie : requête de secours et deuxième vendeur", () => {
+  const unProduit = (nom: string, prix: number): ContenuOffreQoqa =>
+    ({ ...(gants as ContenuOffreQoqa), products: [{ ...gants.products[0], name: nom, variants: gants.products[0].variants.map((v) => ({ ...v, name: "Taille 8", price: prix })) }] }) as ContenuOffreQoqa;
+  const jugeMarque = (requete: string, description: string, marque: string): Juge => ({
+    analyser: vi.fn(async (_o: ContenuOffreQoqa, produits: ProduitQoqa[]) => ({
+      type: "marque" as const,
+      marque,
+      produits: produits.map((p) => ({ id: p.id, composants: [{ requete, description, quantite: 1, unite: null }], bonus: null })),
+    })),
+    juger: vi.fn(async (_d: string, resultats) => resultats.map((r: { titre: string }, index: number) => ({ index, correspondance: /gants hevon zero/i.test(r.titre) ? ("meme" as const) : ("autre" as const), raison: "" }))),
+  });
+
+  it("raccourcit le nom QoQa et y met la marque", () => {
+    expect(requeteSecours("Gants de ski Hevon Zero", "Leki")).toBe("Leki Gants de ski Hevon Zero");
+    expect(requeteSecours("Sabots Boston en cuir velours, largeur étroite – Unisexe", "Birkenstock")).toBe("Birkenstock Sabots Boston en cuir velours");
+    expect(requeteSecours("Leki Tyton Zero", "Leki")).toBe("Leki Tyton Zero");
+    expect(requeteSecours(null, "Leki")).toBeNull();
+  });
+
+  it("« Leki Hevon Zero » trouve des bâtons : la requête avec le nom QoQa trouve les gants", async () => {
+    const s = source({
+      "Leki Hevon Zero": { shopping: [{ title: "Leki Bâtons Sherpa", source: "galaxus.ch", price: "158.00 CHF" }] },
+      "Leki Gants de ski Hevon Zero": { shopping: [{ title: "Leki Gants Hevon Zero", source: "galaxus.ch", price: "64.40 CHF" }, { title: "Leki Gants Hevon Zero", source: "Bergfreunde.ch", price: "69.00 CHF" }] },
+    });
+    const v = await verifierOffre(unProduit("Gants de ski Hevon Zero", 59.9), { source: s, juge: jugeMarque("Leki Hevon Zero", "Leki Hevon Zero gants", "Leki") }, maintenant);
+    expect(v.produits[0].requete).toBe("Leki Gants de ski Hevon Zero");
+    expect(v.produits[0].verdict).toMatchObject({ couleur: "jaune", reference: 64.4 });
+  });
+
+  it("la boutique suisse de la marque n'est pas un vendeur indépendant : un 🟢 sur elle seule devient 🟡", async () => {
+    const s = source({ "Leki Hevon Zero": { shopping: [{ title: "Leki Gants Hevon Zero", source: "Leki Switzerland", price: "99.00 CHF" }] } });
+    const v = await verifierOffre(unProduit("Leki Hevon Zero", 59.9), { source: s, juge: jugeMarque("Leki Hevon Zero", "Leki Hevon Zero gants", "Leki") }, maintenant);
+    expect(v.produits[0].preuves[0].officiel).toBe(true);
+    expect(v.produits[0].verdict.couleur).toBe("jaune");
+  });
+
+  it("une vraie affaire sur un seul vendeur : on lit les pages des marchands pour un deuxième prix", async () => {
+    const s = source({ "Leki Hevon Zero": { shopping: [{ title: "Leki Gants Hevon Zero", source: "galaxus.ch", price: "99.00 CHF" }] } });
+    const web: RechercheWeb = { chercher: vi.fn(async () => [{ titre: "", lien: "https://www.bergfreunde.ch/hevon" }]) };
+    const lecteur: Lecteur = { lire: vi.fn(async (u: string) => ({ url: u, texte: "Leki Hevon Zero 95.00 CHF", liens: [] })) };
+    const j = jugeMarque("Leki Hevon Zero", "Leki Hevon Zero gants", "Leki");
+    j.lirePrix = vi.fn(async (): Promise<PrixLu[]> => [{ article: 0, page: 0, titre: "Leki Hevon Zero", prix: 95, unites: 1, correspondance: "meme", raison: "", citation: "95.00 CHF" }]);
+    const v = await verifierOffre(unProduit("Leki Hevon Zero", 59.9), { source: s, juge: j, web, lecteur }, maintenant);
+    expect(web.chercher).toHaveBeenCalledTimes(1);
+    expect(v.produits[0].verdict).toMatchObject({ couleur: "vert", confiance: "haute", reference: 95 });
   });
 });

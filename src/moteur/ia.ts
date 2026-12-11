@@ -111,6 +111,8 @@ export function contenance(texte: string): number | null {
 /** Quantité lue dans le nom d'une variante : « 3 bouteilles », « Lot de 2 », « 6 x 75 cl ». */
 export function quantiteVariante(nom: string | null): number | null {
   if (!nom) return null;
+  // « Lot de 3 sacs à poussière … inclus » : le lot désigne des accessoires offerts, pas le produit.
+  if (/\b(inclus|incluses?|offerts?|offertes?|en plus|avec)\b|\+/i.test(nom) && !/^\s*\d/.test(nom)) return null;
   const m =
     /^\s*(\d{1,3})\s*(bouteilles?|btl\.?|flacons?|canettes?|boîtes?|paires?|pi[eè]ces?|pcs|unit[ée]s?|x\b|×)/i.exec(nom) ??
     /\blot de (\d{1,3})\b/i.exec(nom) ??

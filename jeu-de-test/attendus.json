@@ -35,24 +35,19 @@
       "id": "100647",
       "titre": "POC Casque Obex MIPS ou masque Zonula",
       "lien": "https://www.qoqa.ch/fr/offers/100647",
-      "attendu": "jaune",
+      "attendu": "blanc",
       "confiance": "moyenne",
       "piege": "variante",
-      "raison": "Masque Zonula Clarity à 149 CHF contre 159 CHF chez Galaxus (−6 %). Le casque Obex MIPS a des références contradictoires (110 à 229 CHF).",
-      "reference": {
-        "marchand": "galaxus.ch",
-        "prix": 159,
-        "lien": "https://www.galaxus.ch/en/s3/product/poc-zonula-skibrille-ski-goggles-64919820",
-        "produit": "POC Zonula"
-      },
+      "raison": "Obex MIPS : le prix de 110 CHF n'est confirmé nulle part ; les prix suisses vont de 162 à 249 CHF (Intersport 199.20 lu), sans deuxième source lue sous 165. Zonula Clarity : fourchette suisse de 174.95 (Blue Tomato, autre coloris) à 269 CHF, le 159 de Galaxus n'est pas confirmé. Réaudit du 11.12.2026.",
+      "reference": null,
       "produits": {
         "167504": {
           "attendu": "blanc",
-          "note": "références contradictoires : 110 CHF (moteur) contre 179 à 229 CHF"
+          "note": "162 à 249 CHF, pas de 110 ; vert plausible si xspo 167.25 est confirmé (réaudit chasseur-bons-plans du 11.12.2026 (thread « Fiabiliser le moteur par catégorie »))"
         },
         "167505": {
-          "attendu": "jaune",
-          "note": "149 contre 159, −6 %"
+          "attendu": "blanc",
+          "note": "174.95 à 269 CHF selon le coloris, aucun prix daté sur le même masque (réaudit chasseur-bons-plans du 11.12.2026 (thread « Fiabiliser le moteur par catégorie »))"
         }
       }
     },
@@ -135,7 +130,7 @@
       "attendu": "vert",
       "confiance": "moyenne",
       "piege": "variante",
-      "raison": "Snowy Summit à 139.90 CHF contre 194 CHF chez Galaxus ; Shafer Canyon II à 89.90 CHF contre 154.90 CHF. Last Tracks III introuvable (seule la II existe).",
+      "raison": "Snowy Summit à 139.90 CHF contre 194 CHF chez Galaxus ; Shafer Canyon II à 89.90 CHF contre 154.90 CHF. Last Tracks III : elle existe bien (Boozt, Bergzeit, Manor 240 CHF), vert à confiance moyenne.",
       "reference": {
         "marchand": "galaxus.ch",
         "prix": 194,
@@ -144,8 +139,8 @@
       },
       "produits": {
         "169959": {
-          "attendu": "blanc",
-          "note": "Last Tracks III introuvable"
+          "attendu": "vert",
+          "note": "la III existe : Manor et Columbia CH 240 CHF, Boozt 220 EUR (réaudit chasseur-bons-plans du 11.12.2026 (thread « Fiabiliser le moteur par catégorie »))"
         },
         "169960": {
           "attendu": "vert",
@@ -214,7 +209,7 @@
       "attendu": "jaune",
       "confiance": "basse",
       "piege": "lot",
-      "raison": "Saros 20X à 659 CHF contre 699 CHF (−6 %). Saros 20 Sonic Complete et Qrevo 2 ProX sans référence sûre.",
+      "raison": "Saros 20X : références contradictoires (Galaxus 643.08, Digitec 949, attendu passé 699 sans source). Qrevo 2 ProX : risque de confusion avec le Qrevo Curv 2 ProX. Le lot QoQa ajoute 3 sacs et 10 flacons.",
       "reference": {
         "marchand": "Interdiscount / Galaxus",
         "prix": 699,
@@ -227,8 +222,8 @@
           "note": "lot Complete, pas la même chose que le Sonic seul"
         },
         "171504": {
-          "attendu": "jaune",
-          "note": "659 contre 699, −6 %"
+          "attendu": "blanc",
+          "note": "643 à 949 CHF selon la source, contradictoire (réaudit chasseur-bons-plans du 11.12.2026 (thread « Fiabiliser le moteur par catégorie »))"
         },
         "171505": {
           "attendu": "blanc",
@@ -469,7 +464,7 @@
       "attendu": "blanc",
       "confiance": "basse",
       "piege": "variante",
-      "raison": "Geomag Magicube recyclé : prix en EUR et GBP seulement.",
+      "raison": "Prix en CHF chez Galaxus, CeDe et Manor, mais version recyclée ou non et pièces (6 ou 8) à confirmer : ⚪ tant que deux sources lues ne concordent pas. Réaudit du 11.12.2026.",
       "reference": null,
       "produits": {}
     }
