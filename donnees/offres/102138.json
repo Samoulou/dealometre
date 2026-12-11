@@ -18,27 +18,78 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 42,
+      "ecartes": 77,
       "composants": [
         {
-          "description": "French Bloom Le Blanc, effervescent sans alcool 0.0%, Limoux, bio, 75 cl",
+          "description": "French Bloom Le Blanc, effervescent sans alcool 0.0%, bio, Limoux, 75cl",
           "quantite": 3,
-          "unite": "bouteilles",
+          "unite": "bouteille",
           "requete": "French Bloom Le Blanc",
           "preuves": [
+            {
+              "titre": "French Bloom Le Blanc",
+              "marchand": "Globus.ch",
+              "prix": 20,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Blanc&prds=localAnnotatedOfferId:1,catalogid:14904145760951634004,gpcid:12819371673434998049,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit, French Bloom Le Blanc ; le titre abrège la description sans changer le modèle.",
+              "source": "shopping"
+            },
+            {
+              "titre": "French Bloom Le Blanc",
+              "marchand": "flaschenpost.ch",
+              "prix": 20.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Blanc&prds=localAnnotatedOfferId:1,catalogid:14904145760951634004,gpcid:12819371673434998049,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit, French Bloom Le Blanc ; le titre abrège la description sans changer le modèle.",
+              "source": "shopping"
+            },
+            {
+              "titre": "French Bloom Le Blanc",
+              "marchand": "Decantalo.ch",
+              "prix": 25.32,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Blanc&prds=localAnnotatedOfferId:1,catalogid:17635863144749652386,gpcid:11906729219827636142,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit, French Bloom Le Blanc, chez le même marchand que le résultat 0 à un prix légèrement différent.",
+              "source": "shopping"
+            },
+            {
+              "titre": "French Bloom Le Blanc",
+              "marchand": "Decantalo.ch",
+              "prix": 25.36,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Blanc&prds=localAnnotatedOfferId:1,catalogid:17635863144749652386,gpcid:11906729219827636142,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit, French Bloom Le Blanc ; le titre ne précise pas la mention sans alcool ni le format, mais le modèle est identique.",
+              "source": "shopping"
+            },
+            {
+              "titre": "French Bloom Le Blanc",
+              "marchand": "by Vinello.ch",
+              "prix": 27.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Blanc&prds=localAnnotatedOfferId:1,catalogid:6865407587860980085,gpcid:8881389524583232404,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit, French Bloom Le Blanc ; le titre est simplement plus court que la description du produit.",
+              "source": "shopping"
+            },
             {
               "titre": "French Bloom : Le Blanc",
               "marchand": "fr.millesima.ch",
               "prix": 28.9,
               "lien": "https://fr.millesima.ch/producteur-french-bloom.html",
+              "officiel": false,
               "correspondance": "meme",
-              "raison": "Même cuvée French Bloom Le Blanc en 75 cl, vendue à l'unité au prix de 28.90 CHF par bouteille.",
+              "raison": "Même cuvée Le Blanc sans alcool en bouteille de 75 cl, prix à l'unité affiché.",
               "source": "web",
-              "citation": "1 Bouteille (75cL) - 28.90 CHF",
+              "citation": "1 Bouteille (75cL) - 28.90 CHF Un carton de 6 Bouteilles (75cl) - 165.00 CHF",
               "unitesPrix": 1
             }
           ],
-          "ecartes": 42
+          "ecartes": 77
         }
       ],
       "verdict": {
@@ -60,38 +111,90 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 41,
+      "ecartes": 76,
       "composants": [
         {
-          "description": "French Bloom Le Rosé, effervescent sans alcool 0.0%, Limoux, bio, 75 cl",
+          "description": "French Bloom Le Rosé, effervescent sans alcool 0.0%, bio, Limoux, 75cl",
           "quantite": 3,
-          "unite": "bouteilles",
+          "unite": "bouteille",
           "requete": "French Bloom Le Rosé",
           "preuves": [
+            {
+              "titre": "French Bloom Le Rose",
+              "marchand": "Globus.ch",
+              "prix": 22,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:4906764434845885857,gpcid:8166808133828254567,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit French Bloom Le Rose chez Globus, l'absence d'accent ne change pas le modèle.",
+              "source": "shopping"
+            },
+            {
+              "titre": "French Bloom Le Rose",
+              "marchand": "flaschenpost.ch",
+              "prix": 22.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:4906764434845885857,gpcid:8166808133828254567,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit French Bloom Le Rose chez Flaschenpost, sans accent.",
+              "source": "shopping"
+            },
+            {
+              "titre": "French Bloom Le Rosé",
+              "marchand": "Decantalo.ch",
+              "prix": 28.16,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:9570353185462653932,gpcid:202276655485363710,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit French Bloom Le Rosé chez Decantalo, seul le prix diffère.",
+              "source": "shopping"
+            },
+            {
+              "titre": "French Bloom Le Rosé",
+              "marchand": "Decantalo.ch",
+              "prix": 28.2,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:9570353185462653932,gpcid:202276655485363710,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit French Bloom Le Rosé chez Decantalo, même nom sans précision de format.",
+              "source": "shopping"
+            },
             {
               "titre": "French Bloom Le Rosé Organic French Bubbly sans Alcool 75cl",
               "marchand": "drinks.ch",
               "prix": 30.9,
               "lien": "https://www.drinks.ch/fr/french-bloom-le-rose-organic-french-bubbly-sans-alcool-75cl.html",
+              "officiel": false,
               "correspondance": "meme",
-              "raison": "Même produit (French Bloom Le Rosé sans alcool, 75 cl, bio) avec un prix affiché par bouteille ; la page indique toutefois « Rupture de stock ».",
+              "raison": "Même cuvée French Bloom Le Rosé sans alcool, 75 cl, prix par bouteille.",
               "source": "web",
               "citation": "CHF 30.90 Incl. TVA plus Frais de livraison",
               "unitesPrix": 1
             },
             {
-              "titre": "French Bloom rosé sans alcool AOC-AOP Champagne Bio - 75 cl",
+              "titre": "French Bloom Le Rosé",
+              "marchand": "galaxus.ch",
+              "prix": 37,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:9570353185462653932,gpcid:202276655485363710,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit French Bloom Le Rosé chez Galaxus.",
+              "source": "shopping"
+            },
+            {
+              "titre": "French Bloom rosé sans alcool AOC-AOP Champagne Bio",
               "marchand": "amstein.ch",
               "prix": 37.64,
-              "lien": "https://www.amstein.ch/fr/Vins/French-Bloom-rose-sans-alcool--AOC-AOP-Champagne-Bio.html?srsltid=AY6E9623FSyw5QM7s25oUbOk8x6nXE8DjhNixhrABOp0WckYM1BXYPOB",
+              "lien": "https://www.amstein.ch/fr/Vins/French-Bloom-rose-sans-alcool--AOC-AOP-Champagne-Bio.html?srsltid=AY6E963YsicZnvgagNm_KxbQJJM2zafzTVeRMNrEDkhA6nF6uv29EF7a",
+              "officiel": false,
               "correspondance": "meme",
-              "raison": "Même produit (French Bloom rosé sans alcool, 75 cl, bio) avec un prix par bouteille de 37.64 CHF, soit 50.19 CHF le litre.",
+              "raison": "Même marque, même cuvée rosé sans alcool, 75 cl, prix par bouteille ; la page indique toutefois l'appellation Champagne AOC, alors que l'article indique Limoux.",
               "source": "web",
               "citation": "CHF 37.64 CHF 50.19 /Litre",
               "unitesPrix": 1
             }
           ],
-          "ecartes": 41
+          "ecartes": 76
         }
       ],
       "verdict": {
@@ -113,58 +216,161 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 83,
+      "ecartes": 153,
       "composants": [
         {
-          "description": "French Bloom Le Blanc, effervescent sans alcool 0.0%, Limoux, bio, 75 cl",
+          "description": "French Bloom Le Blanc, effervescent sans alcool 0.0%, bio, Limoux, 75cl",
           "quantite": 1,
           "unite": "bouteille",
           "requete": "French Bloom Le Blanc",
           "preuves": [
             {
+              "titre": "French Bloom Le Blanc",
+              "marchand": "Globus.ch",
+              "prix": 20,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Blanc&prds=localAnnotatedOfferId:1,catalogid:14904145760951634004,gpcid:12819371673434998049,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit, French Bloom Le Blanc ; le titre abrège la description sans changer le modèle.",
+              "source": "shopping"
+            },
+            {
+              "titre": "French Bloom Le Blanc",
+              "marchand": "flaschenpost.ch",
+              "prix": 20.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Blanc&prds=localAnnotatedOfferId:1,catalogid:14904145760951634004,gpcid:12819371673434998049,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit, French Bloom Le Blanc ; le titre abrège la description sans changer le modèle.",
+              "source": "shopping"
+            },
+            {
+              "titre": "French Bloom Le Blanc",
+              "marchand": "Decantalo.ch",
+              "prix": 25.32,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Blanc&prds=localAnnotatedOfferId:1,catalogid:17635863144749652386,gpcid:11906729219827636142,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit, French Bloom Le Blanc, chez le même marchand que le résultat 0 à un prix légèrement différent.",
+              "source": "shopping"
+            },
+            {
+              "titre": "French Bloom Le Blanc",
+              "marchand": "Decantalo.ch",
+              "prix": 25.36,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Blanc&prds=localAnnotatedOfferId:1,catalogid:17635863144749652386,gpcid:11906729219827636142,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit, French Bloom Le Blanc ; le titre ne précise pas la mention sans alcool ni le format, mais le modèle est identique.",
+              "source": "shopping"
+            },
+            {
+              "titre": "French Bloom Le Blanc",
+              "marchand": "by Vinello.ch",
+              "prix": 27.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Blanc&prds=localAnnotatedOfferId:1,catalogid:6865407587860980085,gpcid:8881389524583232404,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit, French Bloom Le Blanc ; le titre est simplement plus court que la description du produit.",
+              "source": "shopping"
+            },
+            {
               "titre": "French Bloom : Le Blanc",
               "marchand": "fr.millesima.ch",
               "prix": 28.9,
               "lien": "https://fr.millesima.ch/producteur-french-bloom.html",
+              "officiel": false,
               "correspondance": "meme",
-              "raison": "Même cuvée French Bloom Le Blanc en 75 cl, vendue à l'unité au prix de 28.90 CHF par bouteille.",
+              "raison": "Même cuvée Le Blanc sans alcool en bouteille de 75 cl, prix à l'unité affiché.",
               "source": "web",
-              "citation": "1 Bouteille (75cL) - 28.90 CHF",
+              "citation": "1 Bouteille (75cL) - 28.90 CHF Un carton de 6 Bouteilles (75cl) - 165.00 CHF",
               "unitesPrix": 1
             }
           ],
-          "ecartes": 42
+          "ecartes": 77
         },
         {
-          "description": "French Bloom Le Rosé, effervescent sans alcool 0.0%, Limoux, bio, 75 cl",
+          "description": "French Bloom Le Rosé, effervescent sans alcool 0.0%, bio, Limoux, 75cl",
           "quantite": 1,
           "unite": "bouteille",
           "requete": "French Bloom Le Rosé",
           "preuves": [
             {
+              "titre": "French Bloom Le Rose",
+              "marchand": "Globus.ch",
+              "prix": 22,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:4906764434845885857,gpcid:8166808133828254567,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit French Bloom Le Rose chez Globus, l'absence d'accent ne change pas le modèle.",
+              "source": "shopping"
+            },
+            {
+              "titre": "French Bloom Le Rose",
+              "marchand": "flaschenpost.ch",
+              "prix": 22.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:4906764434845885857,gpcid:8166808133828254567,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit French Bloom Le Rose chez Flaschenpost, sans accent.",
+              "source": "shopping"
+            },
+            {
+              "titre": "French Bloom Le Rosé",
+              "marchand": "Decantalo.ch",
+              "prix": 28.16,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:9570353185462653932,gpcid:202276655485363710,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit French Bloom Le Rosé chez Decantalo, seul le prix diffère.",
+              "source": "shopping"
+            },
+            {
+              "titre": "French Bloom Le Rosé",
+              "marchand": "Decantalo.ch",
+              "prix": 28.2,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:9570353185462653932,gpcid:202276655485363710,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit French Bloom Le Rosé chez Decantalo, même nom sans précision de format.",
+              "source": "shopping"
+            },
+            {
               "titre": "French Bloom Le Rosé Organic French Bubbly sans Alcool 75cl",
               "marchand": "drinks.ch",
               "prix": 30.9,
               "lien": "https://www.drinks.ch/fr/french-bloom-le-rose-organic-french-bubbly-sans-alcool-75cl.html",
+              "officiel": false,
               "correspondance": "meme",
-              "raison": "Même produit (French Bloom Le Rosé sans alcool, 75 cl, bio) avec un prix affiché par bouteille ; la page indique toutefois « Rupture de stock ».",
+              "raison": "Même cuvée French Bloom Le Rosé sans alcool, 75 cl, prix par bouteille.",
               "source": "web",
               "citation": "CHF 30.90 Incl. TVA plus Frais de livraison",
               "unitesPrix": 1
             },
             {
-              "titre": "French Bloom rosé sans alcool AOC-AOP Champagne Bio - 75 cl",
+              "titre": "French Bloom Le Rosé",
+              "marchand": "galaxus.ch",
+              "prix": 37,
+              "lien": "https://www.google.com/search?ibp=oshop&q=French+Bloom+Le+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:9570353185462653932,gpcid:202276655485363710,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même produit French Bloom Le Rosé chez Galaxus.",
+              "source": "shopping"
+            },
+            {
+              "titre": "French Bloom rosé sans alcool AOC-AOP Champagne Bio",
               "marchand": "amstein.ch",
               "prix": 37.64,
-              "lien": "https://www.amstein.ch/fr/Vins/French-Bloom-rose-sans-alcool--AOC-AOP-Champagne-Bio.html?srsltid=AY6E9623FSyw5QM7s25oUbOk8x6nXE8DjhNixhrABOp0WckYM1BXYPOB",
+              "lien": "https://www.amstein.ch/fr/Vins/French-Bloom-rose-sans-alcool--AOC-AOP-Champagne-Bio.html?srsltid=AY6E963YsicZnvgagNm_KxbQJJM2zafzTVeRMNrEDkhA6nF6uv29EF7a",
+              "officiel": false,
               "correspondance": "meme",
-              "raison": "Même produit (French Bloom rosé sans alcool, 75 cl, bio) avec un prix par bouteille de 37.64 CHF, soit 50.19 CHF le litre.",
+              "raison": "Même marque, même cuvée rosé sans alcool, 75 cl, prix par bouteille ; la page indique toutefois l'appellation Champagne AOC, alors que l'article indique Limoux.",
               "source": "web",
               "citation": "CHF 37.64 CHF 50.19 /Litre",
               "unitesPrix": 1
             }
           ],
-          "ecartes": 41
+          "ecartes": 76
         }
       ],
       "verdict": {
@@ -188,5 +394,5 @@
       "Trouvé à 86.70 CHF au total, mais avec un seul marchand pour une partie : pas assez de sources pour conclure."
     ]
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

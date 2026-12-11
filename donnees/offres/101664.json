@@ -15,18 +15,18 @@
       "prixQoqa": 23.9,
       "prixBarreQoqa": null,
       "variante": "Magicube 3Shapes Animals - 9pcs",
-      "requete": "Geomag Magicube 3Shapes Animals",
+      "requete": "Magicube 3Shapes Animals",
       "bonus": null,
       "preuves": [],
-      "ecartes": 42,
+      "ecartes": 83,
       "composants": [
         {
-          "description": "Geomag Magicube 3Shapes Animals, 9 pièces magnétiques",
+          "description": "Geomag Magicube 3Shapes Animals, jeu de construction magnétique, 9 pièces",
           "quantite": 1,
           "unite": "article",
-          "requete": "Geomag Magicube 3Shapes Animals",
+          "requete": "Magicube 3Shapes Animals",
           "preuves": [],
-          "ecartes": 42
+          "ecartes": 83
         }
       ],
       "verdict": {
@@ -47,25 +47,67 @@
       "variante": "Magicube 3Shapes Starter Set - 6pcs",
       "requete": "Geomag Magicube 3Shapes Starter Set",
       "bonus": null,
-      "preuves": [],
-      "ecartes": 43,
+      "preuves": [
+        {
+          "titre": "Invento Geomag Magicube Shapes Starter.6.507005",
+          "marchand": "galaxus.ch",
+          "prix": 17.5,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Geomag Magicube Shapes Starter, 6 pièces, même modèle, la référence distributeur Invento ne change pas le produit.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Geomag Magicube Kit de Démarrage 6 Pièces",
+          "marchand": "CeDe.ch",
+          "prix": 30.5,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Starter+Set&prds=localAnnotatedOfferId:1,catalogid:2317659716451726294,gpcid:8306311729291530117,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Magicube Kit de Démarrage 6 pièces : titre abrégé sans le nom 3Shapes, mais même gamme, même contenance et équivalent du starter set.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 36,
       "composants": [
         {
-          "description": "Geomag Magicube 3Shapes Starter Set, 6 pièces magnétiques",
+          "description": "Geomag Magicube 3Shapes Starter Set, jeu de construction magnétique, 6 pièces",
           "quantite": 1,
           "unite": "article",
           "requete": "Geomag Magicube 3Shapes Starter Set",
-          "preuves": [],
-          "ecartes": 43
+          "preuves": [
+            {
+              "titre": "Invento Geomag Magicube Shapes Starter.6.507005",
+              "marchand": "galaxus.ch",
+              "prix": 17.5,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Geomag Magicube Shapes Starter, 6 pièces, même modèle, la référence distributeur Invento ne change pas le produit.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Geomag Magicube Kit de Démarrage 6 Pièces",
+              "marchand": "CeDe.ch",
+              "prix": 30.5,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Geomag+Magicube+3Shapes+Starter+Set&prds=localAnnotatedOfferId:1,catalogid:2317659716451726294,gpcid:8306311729291530117,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Magicube Kit de Démarrage 6 pièces : titre abrégé sans le nom 3Shapes, mais même gamme, même contenance et équivalent du starter set.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 36
         }
       ],
       "verdict": {
-        "couleur": "blanc",
-        "confiance": null,
-        "reference": null,
-        "ecart": null,
+        "couleur": "jaune",
+        "confiance": "haute",
+        "reference": 17.5,
+        "ecart": 0.034285714285714364,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
         ]
       }
     },
@@ -75,27 +117,249 @@
       "prixQoqa": 12.9,
       "prixBarreQoqa": null,
       "variante": "Magicube Blocks Stacking - 6pcs",
-      "requete": "Geomag Magicube Blocks Stacking",
+      "requete": "Magicube Blocks Stacking",
       "bonus": null,
-      "preuves": [],
-      "ecartes": 42,
+      "preuves": [
+        {
+          "titre": "Geomag Magicube Blocks Stacking",
+          "marchand": "galaxus.ch",
+          "prix": 10.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:15402614789617199188,gpcid:9723841661753010364,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Magicube Blocks Stacking sans précision de lot, c'est le même produit.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Geomag Magicube Blocks Stacking",
+          "marchand": "2volpini.ch",
+          "prix": 11.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:15402614789617199188,gpcid:9723841661753010364,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Magicube Blocks Stacking sans précision de lot, c'est le même produit.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Geomag 061 Magicube Blocks RE Stacking 8",
+          "marchand": "galaxus.ch",
+          "prix": 13.9,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même gamme Stacking avec 8 pièces et une référence RE différente, donc un lot différent.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Geomag Magicube Blocks Safari",
+          "marchand": "4mybaby.ch",
+          "prix": 14.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:9693274650192393323,gpcid:153260385142388542,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Magicube Blocks avec le thème Safari, lot différent du Stacking.",
+          "source": "shopping"
+        },
+        {
+          "titre": "GEOMAG Magicube Blocks Stacking",
+          "marchand": "4mybaby.ch",
+          "prix": 15.2,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:3230812689957008002,gpcid:7843441679378606180,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Magicube Blocks Stacking sans autre précision, c'est le même produit.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Geomag Magicube Blocks Safari",
+          "marchand": "galaxus.ch",
+          "prix": 15.7,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:9693274650192393323,gpcid:153260385142388542,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Magicube Blocks avec le thème Safari, sans mention du Stacking ni du nombre de pièces.",
+          "source": "shopping"
+        },
+        {
+          "titre": "GEOMAG Magicube Blocks Stacking",
+          "marchand": "galaxus.ch",
+          "prix": 15.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:3230812689957008002,gpcid:7843441679378606180,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Magicube Blocks Stacking sans précision de lot, c'est le même produit.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Geomag Magicube Blocks Stacking",
+          "marchand": "Manor.ch",
+          "prix": 16.4,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:15402614789617199188,gpcid:9723841661753010364,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Magicube Blocks Stacking sans précision de lot, c'est le même produit.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Geomag Magicube Blocks Stacking Jungle 8 Teile",
+          "marchand": "galaxus.ch",
+          "prix": 17.5,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:14870203791313374787,gpcid:1323716326186535609,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même gamme Magicube Blocks Stacking, mais thème Jungle et 8 pièces au lieu de 6 demi-sphères.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Geomag Magicube Blocks Stacking Jungle 8 Teile",
+          "marchand": "Brack",
+          "prix": 17.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:14870203791313374787,gpcid:1323716326186535609,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même gamme Stacking avec le thème Jungle en 8 pièces, lot différent.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Geomag Magicube Blocks Stacking Safari 16 Teile",
+          "marchand": "galaxus.ch",
+          "prix": 24.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:9830039908695911658,gpcid:13297323044951587074,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même gamme avec le thème Safari et 16 pièces, donc un lot différent.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 29,
       "composants": [
         {
-          "description": "Geomag Magicube Blocks Stacking, 6 demi-sphères magnétiques",
+          "description": "Geomag Magicube Blocks Stacking, jeu de construction magnétique, 6 demi-sphères",
           "quantite": 1,
           "unite": "article",
-          "requete": "Geomag Magicube Blocks Stacking",
-          "preuves": [],
-          "ecartes": 42
+          "requete": "Magicube Blocks Stacking",
+          "preuves": [
+            {
+              "titre": "Geomag Magicube Blocks Stacking",
+              "marchand": "galaxus.ch",
+              "prix": 10.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:15402614789617199188,gpcid:9723841661753010364,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Magicube Blocks Stacking sans précision de lot, c'est le même produit.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Geomag Magicube Blocks Stacking",
+              "marchand": "2volpini.ch",
+              "prix": 11.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:15402614789617199188,gpcid:9723841661753010364,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Magicube Blocks Stacking sans précision de lot, c'est le même produit.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Geomag 061 Magicube Blocks RE Stacking 8",
+              "marchand": "galaxus.ch",
+              "prix": 13.9,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même gamme Stacking avec 8 pièces et une référence RE différente, donc un lot différent.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Geomag Magicube Blocks Safari",
+              "marchand": "4mybaby.ch",
+              "prix": 14.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:9693274650192393323,gpcid:153260385142388542,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Magicube Blocks avec le thème Safari, lot différent du Stacking.",
+              "source": "shopping"
+            },
+            {
+              "titre": "GEOMAG Magicube Blocks Stacking",
+              "marchand": "4mybaby.ch",
+              "prix": 15.2,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:3230812689957008002,gpcid:7843441679378606180,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Magicube Blocks Stacking sans autre précision, c'est le même produit.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Geomag Magicube Blocks Safari",
+              "marchand": "galaxus.ch",
+              "prix": 15.7,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:9693274650192393323,gpcid:153260385142388542,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Magicube Blocks avec le thème Safari, sans mention du Stacking ni du nombre de pièces.",
+              "source": "shopping"
+            },
+            {
+              "titre": "GEOMAG Magicube Blocks Stacking",
+              "marchand": "galaxus.ch",
+              "prix": 15.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:3230812689957008002,gpcid:7843441679378606180,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Magicube Blocks Stacking sans précision de lot, c'est le même produit.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Geomag Magicube Blocks Stacking",
+              "marchand": "Manor.ch",
+              "prix": 16.4,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:15402614789617199188,gpcid:9723841661753010364,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Magicube Blocks Stacking sans précision de lot, c'est le même produit.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Geomag Magicube Blocks Stacking Jungle 8 Teile",
+              "marchand": "galaxus.ch",
+              "prix": 17.5,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:14870203791313374787,gpcid:1323716326186535609,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même gamme Magicube Blocks Stacking, mais thème Jungle et 8 pièces au lieu de 6 demi-sphères.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Geomag Magicube Blocks Stacking Jungle 8 Teile",
+              "marchand": "Brack",
+              "prix": 17.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:14870203791313374787,gpcid:1323716326186535609,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même gamme Stacking avec le thème Jungle en 8 pièces, lot différent.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Geomag Magicube Blocks Stacking Safari 16 Teile",
+              "marchand": "galaxus.ch",
+              "prix": 24.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Magicube+Blocks+Stacking&prds=localAnnotatedOfferId:1,catalogid:9830039908695911658,gpcid:13297323044951587074,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même gamme avec le thème Safari et 16 pièces, donc un lot différent.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 29
         }
       ],
       "verdict": {
-        "couleur": "blanc",
-        "confiance": null,
-        "reference": null,
-        "ecart": null,
+        "couleur": "rouge",
+        "confiance": "haute",
+        "reference": 10.9,
+        "ecart": -0.18348623853211007,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
         ]
       }
     },
@@ -105,18 +369,18 @@
       "prixQoqa": 39.9,
       "prixBarreQoqa": null,
       "variante": "Magicube Blocks Crystal - 24pcs",
-      "requete": "Geomag Magicube Blocks Crystal",
+      "requete": "Magicube Blocks Crystal",
       "bonus": null,
       "preuves": [],
-      "ecartes": 42,
+      "ecartes": 83,
       "composants": [
         {
-          "description": "Geomag Magicube Blocks Crystal, 24 pièces magnétiques",
+          "description": "Geomag Magicube Blocks Crystal, jeu de construction magnétique, 24 pièces",
           "quantite": 1,
           "unite": "article",
-          "requete": "Geomag Magicube Blocks Crystal",
+          "requete": "Magicube Blocks Crystal",
           "preuves": [],
-          "ecartes": 42
+          "ecartes": 83
         }
       ],
       "verdict": {
@@ -132,13 +396,14 @@
   ],
   "produitsNonVerifies": 19,
   "verdict": {
-    "couleur": "blanc",
-    "confiance": null,
+    "couleur": "jaune",
+    "confiance": "haute",
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Aucun marchand suisse sérieux ne vend ce produit."
+      "2 produit(s) de l'offre invérifiable(s).",
+      "Les produits de l'offre n'ont pas tous le même verdict."
     ]
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

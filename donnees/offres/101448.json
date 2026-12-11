@@ -15,48 +15,49 @@
       "prixQoqa": 199,
       "prixBarreQoqa": 280,
       "variante": "Brasero avec couvercle",
-      "requete": "Livlig brasero couvercle",
+      "requete": "Livlig Brasero",
       "bonus": null,
       "preuves": [
         {
           "titre": "Livlig Brasero avec couvercle",
           "marchand": "bloomling.ch",
           "prix": 248,
-          "lien": "https://www.google.com/search?ibp=oshop&q=brasero+couvercle+Livlig&prds=localAnnotatedOfferId:1,catalogid:13015763464345567284,gpcid:11890756376331079204,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "lien": "https://www.google.com/search?ibp=oshop&q=Livlig+Brasero+*+*&prds=localAnnotatedOfferId:1,catalogid:13015763464345567284,gpcid:11890756376331079204,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
           "officiel": false,
           "correspondance": "meme",
-          "raison": "Même marque LIVLIG et même brasero avec couvercle ; le titre ne précise pas l'acier ni les dimensions, mais correspond au modèle.",
+          "raison": "Même marque et même modèle de brasero avec couvercle ; seule la matière n'est pas précisée dans le titre.",
           "source": "shopping"
         }
       ],
-      "ecartes": 39,
+      "ecartes": 36,
       "composants": [
         {
-          "description": "LIVLIG Brasero avec couvercle, acier inoxydable 304 thermolaqué, double paroi, pour 2 à 6 personnes",
+          "description": "LIVLIG Brasero avec couvercle, acier inoxydable thermolaqué",
           "quantite": 1,
           "unite": "article",
-          "requete": "Livlig brasero couvercle",
+          "requete": "Livlig Brasero",
           "preuves": [
             {
               "titre": "Livlig Brasero avec couvercle",
               "marchand": "bloomling.ch",
               "prix": 248,
-              "lien": "https://www.google.com/search?ibp=oshop&q=brasero+couvercle+Livlig&prds=localAnnotatedOfferId:1,catalogid:13015763464345567284,gpcid:11890756376331079204,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "lien": "https://www.google.com/search?ibp=oshop&q=Livlig+Brasero+*+*&prds=localAnnotatedOfferId:1,catalogid:13015763464345567284,gpcid:11890756376331079204,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Même marque LIVLIG et même brasero avec couvercle ; le titre ne précise pas l'acier ni les dimensions, mais correspond au modèle.",
+              "raison": "Même marque et même modèle de brasero avec couvercle ; seule la matière n'est pas précisée dans le titre.",
               "source": "shopping"
             }
           ],
-          "ecartes": 39
+          "ecartes": 36
         }
       ],
       "verdict": {
-        "couleur": "vert",
-        "confiance": "moyenne",
+        "couleur": "blanc",
+        "confiance": null,
         "reference": 248,
         "ecart": 0.1975806451612903,
         "reserves": [
+          "Trouvé à 248.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
           "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
           "Un seul marchand suisse vend ce produit."
         ]
@@ -68,60 +69,44 @@
       "prixQoqa": 69.9,
       "prixBarreQoqa": 95.9,
       "variante": "Anthracite",
-      "requete": "Livlig panier à bûches",
+      "requete": "Livlig Panier à bûches",
       "bonus": null,
       "preuves": [
         {
-          "titre": "Livlig Panier à bois de Cheminée",
+          "titre": "Livlig Panier à Bois de Cheminée",
           "marchand": "bloomling.ch",
           "prix": 69,
-          "lien": "https://www.google.com/search?ibp=oshop&q=b%C3%BBches+Livlig+panier+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:10468305858782577197,gpcid:4408864435909566329,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "lien": "https://www.bloomling.ch/fr-CH/livlig/panier-a-bois-de-cheminee",
           "officiel": false,
           "correspondance": "meme",
-          "raison": "Même marque Livlig et même type de produit (panier à bois de cheminée) ; le titre est abrégé et ne précise ni la forme ronde ni la contenance.",
-          "source": "shopping"
-        },
-        {
-          "titre": "Livlig Panier à bois de Cheminée",
-          "marchand": "Livlig",
-          "prix": 90,
-          "lien": "https://www.google.com/search?ibp=oshop&q=b%C3%BBches+Livlig+panier+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:10468305858782577197,gpcid:4408864435909566329,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": true,
-          "correspondance": "meme",
-          "raison": "Même marque Livlig et même type de produit (panier à bois de cheminée), vendu directement par la marque ; titre abrégé sans contenance précisée.",
-          "source": "shopping"
+          "raison": "Même produit Livlig, contenance de 28 litres et forme ronde (Ø36 cm), prix affiché pour un article.",
+          "source": "web",
+          "citation": "CHF 69.00 (Prix TTC dont 8,1% de TVA - Hors frais d'envoi",
+          "unitesPrix": 1
         }
       ],
-      "ecartes": 38,
+      "ecartes": 1,
       "composants": [
         {
-          "description": "LIVLIG Panier à bûches rond, 28 L, charge maximale 18,5 kg",
+          "description": "LIVLIG Panier à bûches rond 28 L",
           "quantite": 1,
           "unite": "article",
-          "requete": "Livlig panier à bûches",
+          "requete": "Livlig Panier à bûches",
           "preuves": [
             {
-              "titre": "Livlig Panier à bois de Cheminée",
+              "titre": "Livlig Panier à Bois de Cheminée",
               "marchand": "bloomling.ch",
               "prix": 69,
-              "lien": "https://www.google.com/search?ibp=oshop&q=b%C3%BBches+Livlig+panier+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:10468305858782577197,gpcid:4408864435909566329,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "lien": "https://www.bloomling.ch/fr-CH/livlig/panier-a-bois-de-cheminee",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Même marque Livlig et même type de produit (panier à bois de cheminée) ; le titre est abrégé et ne précise ni la forme ronde ni la contenance.",
-              "source": "shopping"
-            },
-            {
-              "titre": "Livlig Panier à bois de Cheminée",
-              "marchand": "Livlig",
-              "prix": 90,
-              "lien": "https://www.google.com/search?ibp=oshop&q=b%C3%BBches+Livlig+panier+%C3%A0&prds=localAnnotatedOfferId:1,catalogid:10468305858782577197,gpcid:4408864435909566329,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": true,
-              "correspondance": "meme",
-              "raison": "Même marque Livlig et même type de produit (panier à bois de cheminée), vendu directement par la marque ; titre abrégé sans contenance précisée.",
-              "source": "shopping"
+              "raison": "Même produit Livlig, contenance de 28 litres et forme ronde (Ø36 cm), prix affiché pour un article.",
+              "source": "web",
+              "citation": "CHF 69.00 (Prix TTC dont 8,1% de TVA - Hors frais d'envoi",
+              "unitesPrix": 1
             }
           ],
-          "ecartes": 38
+          "ecartes": 1
         }
       ],
       "verdict": {
@@ -130,7 +115,7 @@
         "reference": 69,
         "ecart": -0.013043478260869648,
         "reserves": [
-          "Trouvé à 69.00 CHF chez un seul vendeur ; les autres sont plus chers que QoQa : à confirmer avant de conclure."
+          "Trouvé à 69.00 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
         ]
       }
     },
@@ -139,76 +124,160 @@
       "nom": "Set d'accessoires pour cheminée",
       "prixQoqa": 99.9,
       "prixBarreQoqa": 151.9,
-      "variante": "Anthracite",
-      "requete": "Livlig set accessoires cheminée",
+      "variante": "Menthe",
+      "requete": "Livlig set cheminée",
       "bonus": null,
       "preuves": [
         {
-          "titre": "Ensemble d’accessoires pour cheminée 4 pièces en acier avec manches en bois – Incl. support, balayette, pelle et tisonnier",
+          "titre": "Ensemble d’accessoires pour cheminée 4 pièces en acier avec manches en bois – Pour cheminées fermées et ouvertes / barbecues-cheminées – Incl. support",
           "marchand": "casativo.ch",
           "prix": 64.95,
           "lien": "https://www.casativo.ch/fr/set-de-cheminee-4-pieces-acier-support-de-garniture-de-cheminee-balai-pelle-et-tisonnier-chx2964.html",
+          "officiel": false,
           "correspondance": "proche",
-          "raison": "Même type de kit (support, pelle, balayette, tisonnier) mais marque et modèle différents de LIVLIG, sans mention de LIVLIG sur la page.",
+          "raison": "Ensemble de 4 pièces identique (support, balayette, pelle, tisonnier), mais d'une autre marque que LIVLIG.",
           "source": "web",
-          "citation": "CHF 64.95 Livraison GRATUITE - à partir de CHF 55.–",
+          "citation": "CHF 64.95 Livraison GRATUITE - à partir de CHF 55.– | N° d’art .: CHX2964",
           "unitesPrix": 1
         },
         {
-          "titre": "Livlig Accessoires de Cheminée, beige",
+          "titre": "Livlig Accessoires de Cheminée",
           "marchand": "bloomling.ch",
           "prix": 129,
-          "lien": "https://www.bloomling.ch/fr-CH/livlig/accessoires-de-cheminee-1",
+          "lien": "https://www.google.com/search?ibp=oshop&q=LIVLIG+Set+d'accessoires+pour+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:14056295824749801363,gpcid:268543693457295360,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même marque LIVLIG et titre générique d'accessoires de cheminée, sans modèle ni composition précisés, donc identité non confirmée.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Livlig Accessoires de Cheminée",
+          "marchand": "bloomling.ch",
+          "prix": 129,
+          "lien": "https://www.bloomling.ch/fr-CH/livlig/accessoires-de-cheminee-1?sai=43717",
+          "officiel": false,
           "correspondance": "meme",
-          "raison": "Même marque LIVLIG, même ensemble pelle, balai et tisonnier rangés sur un support, pour un kit ; le produit est indiqué en rupture de stock.",
+          "raison": "Même marque LIVLIG et même ensemble (pelle, balai, tisonnier, avec support), vendu en un kit.",
           "source": "web",
           "citation": "Livlig Accessoires de Cheminée CHF 129.00",
           "unitesPrix": 1
+        },
+        {
+          "titre": "Livlig Accessoires de Cheminée",
+          "marchand": "Livlig",
+          "prix": 146,
+          "lien": "https://www.google.com/search?ibp=oshop&q=LIVLIG+Set+d'accessoires+pour+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:14056295824749801363,gpcid:268543693457295360,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même marque LIVLIG et titre générique d'accessoires de cheminée, sans modèle ni composition précisés, donc identité non confirmée.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Ensemble de cheminée moderne avec serviteur et panier à bûches | LIVLIG Menthe / Mint",
+          "marchand": "Livlig",
+          "prix": 190,
+          "lien": null,
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même gamme LIVLIG avec serviteur et panier, mais composition et coloris Menthe/Mint différents de l'ensemble recherché.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Modernes Kaminset 3-teilig: Besteck, Korb & Eimer | LIVLIG Anthrazit / Anthrazit / Mint",
+          "marchand": "Livlig",
+          "prix": 262,
+          "lien": null,
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même gamme LIVLIG avec outils de cheminée, mais ensemble de 3 pièces avec corbeille et seau, composition différente et coloris Anthracite/Mint.",
+          "source": "shopping"
         }
       ],
-      "ecartes": 41,
+      "ecartes": 76,
       "composants": [
         {
-          "description": "LIVLIG Set d'accessoires pour cheminée (support avec pelle, balayette et tisonnier)",
+          "description": "LIVLIG Set d'accessoires pour cheminée (support, pelle, balayette, tisonnier)",
           "quantite": 1,
-          "unite": "article",
-          "requete": "Livlig set accessoires cheminée",
+          "unite": "set",
+          "requete": "Livlig set cheminée",
           "preuves": [
             {
-              "titre": "Ensemble d’accessoires pour cheminée 4 pièces en acier avec manches en bois – Incl. support, balayette, pelle et tisonnier",
+              "titre": "Ensemble d’accessoires pour cheminée 4 pièces en acier avec manches en bois – Pour cheminées fermées et ouvertes / barbecues-cheminées – Incl. support",
               "marchand": "casativo.ch",
               "prix": 64.95,
               "lien": "https://www.casativo.ch/fr/set-de-cheminee-4-pieces-acier-support-de-garniture-de-cheminee-balai-pelle-et-tisonnier-chx2964.html",
+              "officiel": false,
               "correspondance": "proche",
-              "raison": "Même type de kit (support, pelle, balayette, tisonnier) mais marque et modèle différents de LIVLIG, sans mention de LIVLIG sur la page.",
+              "raison": "Ensemble de 4 pièces identique (support, balayette, pelle, tisonnier), mais d'une autre marque que LIVLIG.",
               "source": "web",
-              "citation": "CHF 64.95 Livraison GRATUITE - à partir de CHF 55.–",
+              "citation": "CHF 64.95 Livraison GRATUITE - à partir de CHF 55.– | N° d’art .: CHX2964",
               "unitesPrix": 1
             },
             {
-              "titre": "Livlig Accessoires de Cheminée, beige",
+              "titre": "Livlig Accessoires de Cheminée",
               "marchand": "bloomling.ch",
               "prix": 129,
-              "lien": "https://www.bloomling.ch/fr-CH/livlig/accessoires-de-cheminee-1",
+              "lien": "https://www.google.com/search?ibp=oshop&q=LIVLIG+Set+d'accessoires+pour+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:14056295824749801363,gpcid:268543693457295360,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même marque LIVLIG et titre générique d'accessoires de cheminée, sans modèle ni composition précisés, donc identité non confirmée.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Livlig Accessoires de Cheminée",
+              "marchand": "bloomling.ch",
+              "prix": 129,
+              "lien": "https://www.bloomling.ch/fr-CH/livlig/accessoires-de-cheminee-1?sai=43717",
+              "officiel": false,
               "correspondance": "meme",
-              "raison": "Même marque LIVLIG, même ensemble pelle, balai et tisonnier rangés sur un support, pour un kit ; le produit est indiqué en rupture de stock.",
+              "raison": "Même marque LIVLIG et même ensemble (pelle, balai, tisonnier, avec support), vendu en un kit.",
               "source": "web",
               "citation": "Livlig Accessoires de Cheminée CHF 129.00",
               "unitesPrix": 1
+            },
+            {
+              "titre": "Livlig Accessoires de Cheminée",
+              "marchand": "Livlig",
+              "prix": 146,
+              "lien": "https://www.google.com/search?ibp=oshop&q=LIVLIG+Set+d'accessoires+pour+chemin%C3%A9e&prds=localAnnotatedOfferId:1,catalogid:14056295824749801363,gpcid:268543693457295360,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": true,
+              "correspondance": "proche",
+              "raison": "Même marque LIVLIG et titre générique d'accessoires de cheminée, sans modèle ni composition précisés, donc identité non confirmée.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Ensemble de cheminée moderne avec serviteur et panier à bûches | LIVLIG Menthe / Mint",
+              "marchand": "Livlig",
+              "prix": 190,
+              "lien": null,
+              "officiel": true,
+              "correspondance": "proche",
+              "raison": "Même gamme LIVLIG avec serviteur et panier, mais composition et coloris Menthe/Mint différents de l'ensemble recherché.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Modernes Kaminset 3-teilig: Besteck, Korb & Eimer | LIVLIG Anthrazit / Anthrazit / Mint",
+              "marchand": "Livlig",
+              "prix": 262,
+              "lien": null,
+              "officiel": true,
+              "correspondance": "proche",
+              "raison": "Même gamme LIVLIG avec outils de cheminée, mais ensemble de 3 pièces avec corbeille et seau, composition différente et coloris Anthracite/Mint.",
+              "source": "shopping"
             }
           ],
-          "ecartes": 41
+          "ecartes": 76
         }
       ],
       "verdict": {
-        "couleur": "jaune",
-        "confiance": "moyenne",
+        "couleur": "blanc",
+        "confiance": null,
         "reference": 129,
         "ecart": 0.22558139534883717,
         "reserves": [
+          "Trouvé à 129.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
           "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
-          "Un seul marchand suisse vend ce produit.",
-          "Une version proche est vendue 64.95 CHF chez casativo.ch."
+          "Un seul marchand suisse vend ce produit."
         ]
       }
     },
@@ -218,82 +287,84 @@
       "prixQoqa": 54.9,
       "prixBarreQoqa": 61.9,
       "variante": "Beige",
-      "requete": "Livlig poubelle à cendres",
+      "requete": "Livlig poubelle cendres",
       "bonus": null,
       "preuves": [
         {
-          "titre": "Livlig Seau à cendres",
-          "marchand": "bloomling.ch",
-          "prix": 49.5,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+%C3%A0+cendres&prds=localAnnotatedOfferId:1,catalogid:4518563328455034652,gpcid:17363444480821668900,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "proche",
-          "raison": "Même marque LIVLIG et même type de produit, mais le titre n'indique ni contenance ni modèle, donc identité du modèle incertaine.",
-          "source": "shopping"
-        },
-        {
-          "titre": "Livlig Seau à Cendres",
+          "titre": "Seau à Cendres, beige",
           "marchand": "bloomling.ch",
           "prix": 49.5,
           "lien": "https://www.bloomling.ch/fr-CH/livlig/seau-a-cendres-1",
+          "officiel": false,
           "correspondance": "meme",
-          "raison": "Même seau à cendres Livlig de 10 L en métal thermolaqué, vendu à l'unité (1 pcs).",
+          "raison": "Même seau à cendres Livlig beige de 10 L, article vendu à l'unité (contenu : 1 pcs).",
           "source": "web",
-          "citation": "CHF 49.50\n(Prix TTC dont 8,1% de TVA - Hors frais d'envoi",
+          "citation": "Livlig Seau à Cendres CHF 49.50",
           "unitesPrix": 1
+        },
+        {
+          "titre": "Livlig Seau à cendres",
+          "marchand": "Livlig",
+          "prix": 56,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:4518563328455034652,gpcid:17363444480821668900,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même marque LIVLIG, seau à cendres, mais contenance et présence du couvercle non précisées, donc modèle probablement voisin sans certitude.",
+          "source": "shopping"
         },
         {
           "titre": "Livlig Seau Métallique avec Couvercle 12L",
           "marchand": "techstudio.ch",
           "prix": 102,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+%C3%A0+cendres&prds=localAnnotatedOfferId:1,catalogid:16083710586166190602,gpcid:1070254874950420077,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "lien": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:10902713258193063295,gpcid:1070254874950420077,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
           "officiel": false,
           "correspondance": "proche",
-          "raison": "Même marque et même type de produit, mais contenance de 12 L au lieu de 10 L.",
+          "raison": "Même marque et même type de seau métallique avec couvercle, mais contenance de 12 L au lieu de 10 L.",
           "source": "shopping"
         }
       ],
-      "ecartes": 25,
+      "ecartes": 37,
       "composants": [
         {
-          "description": "LIVLIG Poubelle à cendres avec couvercle, 10 L, métal thermolaqué",
+          "description": "LIVLIG Poubelle à cendres avec couvercle 10 L",
           "quantite": 1,
           "unite": "article",
-          "requete": "Livlig poubelle à cendres",
+          "requete": "Livlig poubelle cendres",
           "preuves": [
             {
-              "titre": "Livlig Seau à cendres",
-              "marchand": "bloomling.ch",
-              "prix": 49.5,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+%C3%A0+cendres&prds=localAnnotatedOfferId:1,catalogid:4518563328455034652,gpcid:17363444480821668900,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": false,
-              "correspondance": "proche",
-              "raison": "Même marque LIVLIG et même type de produit, mais le titre n'indique ni contenance ni modèle, donc identité du modèle incertaine.",
-              "source": "shopping"
-            },
-            {
-              "titre": "Livlig Seau à Cendres",
+              "titre": "Seau à Cendres, beige",
               "marchand": "bloomling.ch",
               "prix": 49.5,
               "lien": "https://www.bloomling.ch/fr-CH/livlig/seau-a-cendres-1",
+              "officiel": false,
               "correspondance": "meme",
-              "raison": "Même seau à cendres Livlig de 10 L en métal thermolaqué, vendu à l'unité (1 pcs).",
+              "raison": "Même seau à cendres Livlig beige de 10 L, article vendu à l'unité (contenu : 1 pcs).",
               "source": "web",
-              "citation": "CHF 49.50\n(Prix TTC dont 8,1% de TVA - Hors frais d'envoi",
+              "citation": "Livlig Seau à Cendres CHF 49.50",
               "unitesPrix": 1
+            },
+            {
+              "titre": "Livlig Seau à cendres",
+              "marchand": "Livlig",
+              "prix": 56,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:4518563328455034652,gpcid:17363444480821668900,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": true,
+              "correspondance": "proche",
+              "raison": "Même marque LIVLIG, seau à cendres, mais contenance et présence du couvercle non précisées, donc modèle probablement voisin sans certitude.",
+              "source": "shopping"
             },
             {
               "titre": "Livlig Seau Métallique avec Couvercle 12L",
               "marchand": "techstudio.ch",
               "prix": 102,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+%C3%A0+cendres&prds=localAnnotatedOfferId:1,catalogid:16083710586166190602,gpcid:1070254874950420077,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "lien": "https://www.google.com/search?ibp=oshop&q=Livlig+poubelle+cendres&prds=localAnnotatedOfferId:1,catalogid:10902713258193063295,gpcid:1070254874950420077,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": false,
               "correspondance": "proche",
-              "raison": "Même marque et même type de produit, mais contenance de 12 L au lieu de 10 L.",
+              "raison": "Même marque et même type de seau métallique avec couvercle, mais contenance de 12 L au lieu de 10 L.",
               "source": "shopping"
             }
           ],
-          "ecartes": 25
+          "ecartes": 37
         }
       ],
       "verdict": {
@@ -309,14 +380,15 @@
   ],
   "produitsNonVerifies": 0,
   "verdict": {
-    "couleur": "jaune",
-    "confiance": "moyenne",
-    "reference": null,
-    "ecart": null,
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 248,
+    "ecart": 0.1975806451612903,
     "reserves": [
-      "2 produit(s) de l'offre invérifiable(s).",
-      "Les produits de l'offre n'ont pas tous le même verdict."
+      "Trouvé à 248.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+      "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+      "Un seul marchand suisse vend ce produit."
     ]
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

@@ -21,7 +21,7 @@
       "ecartes": 41,
       "composants": [
         {
-          "description": "Cascina del Monastero Barolo Annunziata 2006 DOCG, 75 cl",
+          "description": "Cascina del Monastero Barolo Annunziata 2006, 75 cl",
           "quantite": 1,
           "unite": "bouteille",
           "requete": "Barolo Annunziata 2006",
@@ -55,14 +55,14 @@
           "lien": null,
           "officiel": false,
           "correspondance": "proche",
-          "raison": "Le titre reprend le nom Annunziata sans indiquer le producteur ni le millésime, ce qui laisse un doute sur le vin exact.",
+          "raison": "Contenance non indiquée chez le marchand. Le titre est moins précis (pas de producteur ni de millésime), mais il nomme le même modèle, Barolo Annunziata.",
           "source": "shopping"
         }
       ],
-      "ecartes": 24,
+      "ecartes": 64,
       "composants": [
         {
-          "description": "Cascina del Monastero Barolo Annunziata 2005 DOCG, 75 cl",
+          "description": "Cascina del Monastero Barolo Annunziata 2005, 75 cl",
           "quantite": 1,
           "unite": "bouteille",
           "requete": "Barolo Annunziata 2005",
@@ -74,11 +74,11 @@
               "lien": null,
               "officiel": false,
               "correspondance": "proche",
-              "raison": "Le titre reprend le nom Annunziata sans indiquer le producteur ni le millésime, ce qui laisse un doute sur le vin exact.",
+              "raison": "Contenance non indiquée chez le marchand. Le titre est moins précis (pas de producteur ni de millésime), mais il nomme le même modèle, Barolo Annunziata.",
               "source": "shopping"
             }
           ],
-          "ecartes": 24
+          "ecartes": 64
         }
       ],
       "verdict": {
@@ -100,10 +100,10 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 65,
+      "ecartes": 105,
       "composants": [
         {
-          "description": "Cascina del Monastero Barolo Annunziata 2006 DOCG, 75 cl",
+          "description": "Cascina del Monastero Barolo Annunziata 2006, 75 cl",
           "quantite": 1,
           "unite": "bouteille",
           "requete": "Barolo Annunziata 2006",
@@ -111,7 +111,7 @@
           "ecartes": 41
         },
         {
-          "description": "Cascina del Monastero Barolo Annunziata 2005 DOCG, 75 cl",
+          "description": "Cascina del Monastero Barolo Annunziata 2005, 75 cl",
           "quantite": 1,
           "unite": "bouteille",
           "requete": "Barolo Annunziata 2005",
@@ -123,11 +123,11 @@
               "lien": null,
               "officiel": false,
               "correspondance": "proche",
-              "raison": "Le titre reprend le nom Annunziata sans indiquer le producteur ni le millésime, ce qui laisse un doute sur le vin exact.",
+              "raison": "Contenance non indiquée chez le marchand. Le titre est moins précis (pas de producteur ni de millésime), mais il nomme le même modèle, Barolo Annunziata.",
               "source": "shopping"
             }
           ],
-          "ecartes": 24
+          "ecartes": 64
         }
       ],
       "verdict": {
@@ -136,7 +136,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Pas de prix sûr pour : Cascina del Monastero Barolo Annunziata 2006 DOCG, 75 cl ; Cascina del Monastero Barolo Annunziata 2005 DOCG, 75 cl."
+          "Pas de prix sûr pour : Cascina del Monastero Barolo Annunziata 2006, 75 cl ; Cascina del Monastero Barolo Annunziata 2005, 75 cl."
         ]
       }
     }
@@ -151,5 +151,5 @@
       "Aucun marchand suisse sérieux ne vend ce produit."
     ]
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

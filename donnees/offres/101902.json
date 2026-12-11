@@ -18,36 +18,37 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 41,
+      "ecartes": 47,
       "composants": [
         {
-          "description": "Viven bière belge 33cl, assortiment Découverte",
+          "description": "Viven, bière belge 33cl, assortiment mixte (styles non précisés dans l'offre)",
           "quantite": 6,
           "unite": "bouteille",
-          "requete": "Viven bière belge",
+          "requete": "Viven bière 33cl",
           "preuves": [
             {
               "titre": "VIVEN NADA IPA, sans alcool",
               "marchand": "leshoplebelge.ch",
               "prix": 4.2,
               "lien": "https://www.leshoplebelge.ch/etiquette-produit/brasserie-viven/",
-              "correspondance": "proche",
-              "raison": "Même brasserie et contenance de 33 cl, mais il s'agit d'une seule bière sans alcool, et non de l'assortiment Découverte.",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même brasserie Viven et même contenance de 33 cl ; c'est une bière sans alcool (0.3%), l'article ne précisant pas de style.",
               "source": "web",
-              "citation": "VIVEN NADA IPA, sans alcool 33 CL – 0.3% Alc. CHF 4.20",
+              "citation": "33 CL – 0.3% Alc. CHF 4.20 Ajouter au panier",
               "unitesPrix": 1
             }
           ],
-          "ecartes": 41
+          "ecartes": 47
         }
       ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
-        "reference": null,
-        "ecart": null,
+        "reference": 25.2,
+        "ecart": -0.06746031746031743,
         "reserves": [
-          "Pas de prix sûr pour : Viven bière belge 33cl, assortiment Découverte."
+          "Trouvé à 25.20 CHF au total, mais avec un seul marchand pour une partie : pas assez de sources pour conclure."
         ]
       }
     },
@@ -60,15 +61,15 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 24,
+      "ecartes": 42,
       "composants": [
         {
-          "description": "Viven bière belge classique 33cl",
+          "description": "Viven, bière belge classique 33cl, assortiment mixte (styles non précisés dans l'offre)",
           "quantite": 6,
           "unite": "bouteille",
-          "requete": "Viven bière belge",
+          "requete": "Viven bière 33cl",
           "preuves": [],
-          "ecartes": 24
+          "ecartes": 42
         }
       ],
       "verdict": {
@@ -77,7 +78,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Pas de prix sûr pour : Viven bière belge classique 33cl."
+          "Pas de prix sûr pour : Viven, bière belge classique 33cl, assortiment mixte (styles non précisés dans l'offre)."
         ]
       }
     },
@@ -90,27 +91,28 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 40,
+      "ecartes": 82,
       "composants": [
         {
-          "description": "Viven bière maltée 33cl",
+          "description": "Viven, bière maltée 33cl, assortiment mixte (styles non précisés dans l'offre)",
           "quantite": 6,
           "unite": "bouteille",
-          "requete": "Viven bière maltée",
+          "requete": "Viven bière 33cl",
           "preuves": [
             {
               "titre": "VIVEN NADA IPA, sans alcool",
               "marchand": "leshoplebelge.ch",
               "prix": 4.2,
               "lien": "https://www.leshoplebelge.ch/etiquette-produit/brasserie-viven/",
+              "officiel": false,
               "correspondance": "proche",
-              "raison": "Même brasserie et même contenance (33 cl), mais il s'agit d'une IPA sans alcool (0.3%) et non d'une bière maltée.",
+              "raison": "Même marque Viven et même contenance de 33 cl, mais il s'agit d'une IPA sans alcool, et non d'une bière maltée de l'assortiment mixte.",
               "source": "web",
-              "citation": "CHF 4.20 Ajouter au panier",
+              "citation": "33 CL – 0.3% Alc. CHF 4.20",
               "unitesPrix": 1
             }
           ],
-          "ecartes": 40
+          "ecartes": 82
         }
       ],
       "verdict": {
@@ -119,7 +121,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Pas de prix sûr pour : Viven bière maltée 33cl."
+          "Pas de prix sûr pour : Viven, bière maltée 33cl, assortiment mixte (styles non précisés dans l'offre)."
         ]
       }
     }
@@ -128,11 +130,11 @@
   "verdict": {
     "couleur": "blanc",
     "confiance": null,
-    "reference": null,
-    "ecart": null,
+    "reference": 25.2,
+    "ecart": -0.06746031746031743,
     "reserves": [
-      "Pas de prix sûr pour : Viven bière belge 33cl, assortiment Découverte."
+      "Trouvé à 25.20 CHF au total, mais avec un seul marchand pour une partie : pas assez de sources pour conclure."
     ]
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

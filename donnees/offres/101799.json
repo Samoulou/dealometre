@@ -16,49 +16,107 @@
       "prixBarreQoqa": 1114.4,
       "variante": "Blanc – Lot de 3 sacs à poussière et 10 flacons de liquide nettoyant inclus",
       "requete": null,
-      "bonus": "3 sacs à poussière et 10 flacons de liquide nettoyant pour sols",
+      "bonus": "Lot de 3 sacs à poussière et 10 flacons de liquide nettoyant pour sols",
       "preuves": [],
-      "ecartes": 38,
+      "ecartes": 120,
       "composants": [
         {
           "description": "Roborock Saros 20 Sonic Complete, aspirateur robot laveur",
-          "quantite": 3,
+          "quantite": 1,
           "unite": "article",
           "requete": "Roborock Saros 20 Sonic",
           "preuves": [
             {
-              "titre": "Roborock Saros 20 Sonic Aspirateur Robot",
-              "marchand": "galaxus.ch",
-              "prix": 551.65,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+Saros+20+Sonic&prds=localAnnotatedOfferId:1,catalogid:12152311478554609919,gpcid:4961296622004014758,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "titre": "Roborock Saros 20 Sonic Complete",
+              "marchand": "digitec.ch",
+              "prix": 649,
+              "lien": "https://www.digitec.ch/fr/s1/producttype/aspirateur-robot-174/brand/roborock-66123/compare/saros-20-vs-20x-vs-20-sonic-complete-15768",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Même modèle Roborock Saros 20 Sonic aspirateur robot ; le titre est abrégé sans la mention « Complete ».",
-              "source": "shopping"
-            },
+              "raison": "Même modèle, la page affiche 649.– CHF dans le comparatif, juste avant le nom « Roborock Saros 20 Sonic Complete ».",
+              "source": "web",
+              "citation": "CHF 649.– Roborock Saros 20 Sonic Complete 36000 Pa, Tampon d'essuyage (vibrant)",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 42
+        },
+        {
+          "description": "Sacs à poussière Roborock pour robot aspirateur",
+          "quantite": 3,
+          "unite": "sac",
+          "requete": "Roborock sac poussière",
+          "preuves": [
             {
-              "titre": "Roborock Saros 20 Sonic Aspirateur Robot",
-              "marchand": "Interdiscount",
-              "prix": 649.95,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+Saros+20+Sonic&prds=localAnnotatedOfferId:1,catalogid:12152311478554609919,gpcid:4961296622004014758,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "titre": "Roborock Sac aspirateur 8.02.0239",
+              "marchand": "nettoshop.ch",
+              "prix": 35.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+sac+poussi%C3%A8re&prds=localAnnotatedOfferId:1,catalogid:18039548449483425034,gpcid:10463913695400639989,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Même modèle Roborock Saros 20 Sonic aspirateur robot ; le titre omet seulement la mention « Complete ».",
+              "raison": "Sac aspirateur Roborock, même marque, avec une référence de sac Roborock qui correspond au produit recherché.",
               "source": "shopping"
             }
           ],
-          "ecartes": 38
+          "ecartes": 39
+        },
+        {
+          "description": "Liquide de nettoyage des sols Roborock 200 ml",
+          "quantite": 10,
+          "unite": "flacon",
+          "requete": "Roborock liquide nettoyage sol",
+          "preuves": [
+            {
+              "titre": "Roborock Liquide de nettoyage sols",
+              "marchand": "Fust",
+              "prix": 12.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+liquide+nettoyage+sol&prds=localAnnotatedOfferId:1,catalogid:6380682682316367407,gpcid:13369664716319809473,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même marque et même produit, titre équivalent (« sols » sans « des »), le volume n'est pas indiqué.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Roborock Liquide de nettoyage des sols",
+              "marchand": "digitec.ch",
+              "prix": 19.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+liquide+nettoyage+sol&prds=localAnnotatedOfferId:1,catalogid:18407221329016629131,gpcid:7856922570254266539,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même marque et même produit, le titre est identique à la description ; le volume n'est pas indiqué mais rien ne laisse penser à un autre format.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Roborock Nettoyant pour sols",
+              "marchand": "Conforama.ch",
+              "prix": 24.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+liquide+nettoyage+sol&prds=localAnnotatedOfferId:1,catalogid:13832753803986316332,gpcid:3957194218601993772,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même marque et même type de produit, mais le titre ne précise ni la gamme ni le volume, et le prix (24.95 CHF) laisse douter de la contenance.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Roborock Liquide de nettoyage des sols",
+              "marchand": "digitec.ch",
+              "prix": 41.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+liquide+nettoyage+sol&prds=localAnnotatedOfferId:1,catalogid:18407221329016629131,gpcid:7856922570254266539,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même titre, mais le prix (41.9 CHF) est nettement plus élevé que les autres offres, ce qui suggère un lot ou un format différent.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 39
         }
       ],
       "verdict": {
-        "couleur": "vert",
-        "confiance": "haute",
-        "reference": 1654.95,
-        "ecart": 0.5776307441312426,
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
         "reserves": [
-          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
-          "Référence : 3 × 551.65 CHF (Roborock Saros 20 Sonic Complete, aspirateur robot laveur).",
-          "QoQa inclut en plus : 3 sacs à poussière et 10 flacons de liquide nettoyant pour sols."
+          "Pas de prix sûr pour : Liquide de nettoyage des sols Roborock 200 ml."
         ]
       }
     },
@@ -69,17 +127,85 @@
       "prixBarreQoqa": 1114.4,
       "variante": "Noir – Lot de 3 sacs à poussière et 10 flacons de liquide nettoyant inclus",
       "requete": null,
-      "bonus": "3 sacs à poussière et 10 flacons de liquide nettoyant pour sols",
+      "bonus": "Lot de 3 sacs à poussière et 10 flacons de liquide nettoyant pour sols",
       "preuves": [],
-      "ecartes": 43,
+      "ecartes": 121,
       "composants": [
         {
           "description": "Roborock Saros 20X, aspirateur robot laveur",
-          "quantite": 3,
+          "quantite": 1,
           "unite": "article",
           "requete": "Roborock Saros 20X",
           "preuves": [],
           "ecartes": 43
+        },
+        {
+          "description": "Sacs à poussière Roborock pour robot aspirateur",
+          "quantite": 3,
+          "unite": "sac",
+          "requete": "Roborock sac poussière",
+          "preuves": [
+            {
+              "titre": "Roborock Sac aspirateur 8.02.0239",
+              "marchand": "nettoshop.ch",
+              "prix": 35.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+sac+poussi%C3%A8re&prds=localAnnotatedOfferId:1,catalogid:18039548449483425034,gpcid:10463913695400639989,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Sac aspirateur Roborock, même marque, avec une référence de sac Roborock qui correspond au produit recherché.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 39
+        },
+        {
+          "description": "Liquide de nettoyage des sols Roborock 200 ml",
+          "quantite": 10,
+          "unite": "flacon",
+          "requete": "Roborock liquide nettoyage sol",
+          "preuves": [
+            {
+              "titre": "Roborock Liquide de nettoyage sols",
+              "marchand": "Fust",
+              "prix": 12.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+liquide+nettoyage+sol&prds=localAnnotatedOfferId:1,catalogid:6380682682316367407,gpcid:13369664716319809473,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même marque et même produit, titre équivalent (« sols » sans « des »), le volume n'est pas indiqué.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Roborock Liquide de nettoyage des sols",
+              "marchand": "digitec.ch",
+              "prix": 19.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+liquide+nettoyage+sol&prds=localAnnotatedOfferId:1,catalogid:18407221329016629131,gpcid:7856922570254266539,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même marque et même produit, le titre est identique à la description ; le volume n'est pas indiqué mais rien ne laisse penser à un autre format.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Roborock Nettoyant pour sols",
+              "marchand": "Conforama.ch",
+              "prix": 24.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+liquide+nettoyage+sol&prds=localAnnotatedOfferId:1,catalogid:13832753803986316332,gpcid:3957194218601993772,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même marque et même type de produit, mais le titre ne précise ni la gamme ni le volume, et le prix (24.95 CHF) laisse douter de la contenance.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Roborock Liquide de nettoyage des sols",
+              "marchand": "digitec.ch",
+              "prix": 41.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+liquide+nettoyage+sol&prds=localAnnotatedOfferId:1,catalogid:18407221329016629131,gpcid:7856922570254266539,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même titre, mais le prix (41.9 CHF) est nettement plus élevé que les autres offres, ce qui suggère un lot ou un format différent.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 39
         }
       ],
       "verdict": {
@@ -88,7 +214,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Pas de prix sûr pour : Roborock Saros 20X, aspirateur robot laveur."
+          "Pas de prix sûr pour : Roborock Saros 20X, aspirateur robot laveur ; Liquide de nettoyage des sols Roborock 200 ml."
         ]
       }
     },
@@ -99,65 +225,150 @@
       "prixBarreQoqa": 564.4,
       "variante": "Blanc – Lot de 3 sacs à poussière et 10 flacons de liquide nettoyant inclus",
       "requete": null,
-      "bonus": "3 sacs à poussière et 10 flacons de liquide nettoyant pour sols",
+      "bonus": "Lot de 3 sacs à poussière et 10 flacons de liquide nettoyant pour sols",
       "preuves": [],
-      "ecartes": 41,
+      "ecartes": 117,
       "composants": [
         {
           "description": "Roborock Qrevo 2 ProX, aspirateur robot laveur",
-          "quantite": 3,
+          "quantite": 1,
           "unite": "article",
           "requete": "Roborock Qrevo 2 ProX",
           "preuves": [
+            {
+              "titre": "aspirateur Robot Roborock Qrevo 2 ProX",
+              "marchand": "galaxus.ch",
+              "prix": 299,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+Qrevo+2+ProX&prds=localAnnotatedOfferId:1,catalogid:8476958061933047394,gpcid:3760701363399100004,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Roborock Qrevo 2 ProX, aspirateur robot laveur.",
+              "source": "shopping"
+            },
+            {
+              "titre": "aspirateur Robot Roborock Qrevo 2 ProX",
+              "marchand": "Interdiscount",
+              "prix": 299.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+Qrevo+2+ProX&prds=localAnnotatedOfferId:1,catalogid:8476958061933047394,gpcid:3760701363399100004,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Roborock Qrevo 2 ProX, aspirateur robot laveur.",
+              "source": "shopping"
+            },
             {
               "titre": "ROBOROCK Aspirateur robot Qrevo 2 ProX",
               "marchand": "conforama.ch",
               "prix": 449.95,
               "lien": "https://www.conforama.ch/fr/aspirateur-robot-roborock-q2px02-00/product/647430",
+              "officiel": false,
               "correspondance": "meme",
-              "raison": "Même modèle Roborock Qrevo 2 ProX (réf. 647430) avec le prix d'un seul aspirateur robot affiché dans la fiche produit.",
+              "raison": "Même modèle Roborock Qrevo 2 ProX, neuf, vendu à l'unité.",
               "source": "web",
-              "citation": "ROBOROCK Aspirateur robot 449.95 Ajouter au panier",
+              "citation": "ROBOROCK Aspirateur robot\n449.95",
               "unitesPrix": 1
             },
             {
-              "titre": "Roborock Qrevo Curv 2 ProX",
-              "marchand": "digitec.ch",
-              "prix": 799,
-              "lien": "https://www.digitec.ch/fr/s1/producttype/aspirateur-robot-174/brand/roborock-66123/compare/qrevo-curv-vs-curvx-vs-curv-2-prox-15661",
-              "correspondance": "proche",
-              "raison": "Même gamme Curv 2 ProX à 25000 Pa, mais nommée « Qrevo Curv 2 ProX » et référence différente (QC2PX02-00) ; le prix affiché est 799.–.",
-              "source": "web",
-              "citation": "CHF 799.– Roborock Qrevo Curv 2 ProX",
-              "unitesPrix": 1
+              "titre": "aspirateur Robot Roborock Qrevo 2 ProX",
+              "marchand": "Fust",
+              "prix": 479,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+Qrevo+2+ProX&prds=localAnnotatedOfferId:1,catalogid:8476958061933047394,gpcid:3760701363399100004,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Roborock Qrevo 2 ProX, au prix plus élevé mais identique.",
+              "source": "shopping"
             }
           ],
-          "ecartes": 41
+          "ecartes": 39
+        },
+        {
+          "description": "Sacs à poussière Roborock pour robot aspirateur",
+          "quantite": 3,
+          "unite": "sac",
+          "requete": "Roborock sac poussière",
+          "preuves": [
+            {
+              "titre": "Roborock Sac aspirateur 8.02.0239",
+              "marchand": "nettoshop.ch",
+              "prix": 35.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+sac+poussi%C3%A8re&prds=localAnnotatedOfferId:1,catalogid:18039548449483425034,gpcid:10463913695400639989,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Sac aspirateur Roborock, même marque, avec une référence de sac Roborock qui correspond au produit recherché.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 39
+        },
+        {
+          "description": "Liquide de nettoyage des sols Roborock 200 ml",
+          "quantite": 10,
+          "unite": "flacon",
+          "requete": "Roborock liquide nettoyage sol",
+          "preuves": [
+            {
+              "titre": "Roborock Liquide de nettoyage sols",
+              "marchand": "Fust",
+              "prix": 12.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+liquide+nettoyage+sol&prds=localAnnotatedOfferId:1,catalogid:6380682682316367407,gpcid:13369664716319809473,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même marque et même produit, titre équivalent (« sols » sans « des »), le volume n'est pas indiqué.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Roborock Liquide de nettoyage des sols",
+              "marchand": "digitec.ch",
+              "prix": 19.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+liquide+nettoyage+sol&prds=localAnnotatedOfferId:1,catalogid:18407221329016629131,gpcid:7856922570254266539,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même marque et même produit, le titre est identique à la description ; le volume n'est pas indiqué mais rien ne laisse penser à un autre format.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Roborock Nettoyant pour sols",
+              "marchand": "Conforama.ch",
+              "prix": 24.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+liquide+nettoyage+sol&prds=localAnnotatedOfferId:1,catalogid:13832753803986316332,gpcid:3957194218601993772,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même marque et même type de produit, mais le titre ne précise ni la gamme ni le volume, et le prix (24.95 CHF) laisse douter de la contenance.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Roborock Liquide de nettoyage des sols",
+              "marchand": "digitec.ch",
+              "prix": 41.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Roborock+liquide+nettoyage+sol&prds=localAnnotatedOfferId:1,catalogid:18407221329016629131,gpcid:7856922570254266539,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même titre, mais le prix (41.9 CHF) est nettement plus élevé que les autres offres, ce qui suggère un lot ou un format différent.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 39
         }
       ],
       "verdict": {
-        "couleur": "vert",
-        "confiance": "moyenne",
-        "reference": 1349.85,
-        "ecart": 0.7533059228803201,
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
         "reserves": [
-          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
-          "Un seul marchand pour : Roborock Qrevo 2 ProX, aspirateur robot laveur.",
-          "Référence : 3 × 449.95 CHF (Roborock Qrevo 2 ProX, aspirateur robot laveur).",
-          "QoQa inclut en plus : 3 sacs à poussière et 10 flacons de liquide nettoyant pour sols."
+          "Pas de prix sûr pour : Liquide de nettoyage des sols Roborock 200 ml."
         ]
       }
     }
   ],
   "produitsNonVerifies": 0,
   "verdict": {
-    "couleur": "vert",
-    "confiance": "moyenne",
+    "couleur": "blanc",
+    "confiance": null,
     "reference": null,
     "ecart": null,
     "reserves": [
-      "1 produit(s) de l'offre invérifiable(s)."
+      "Pas de prix sûr pour : Liquide de nettoyage des sols Roborock 200 ml."
     ]
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

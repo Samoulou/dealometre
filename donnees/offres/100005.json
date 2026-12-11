@@ -23,19 +23,20 @@
           "marchand": "bloomingloft.ch",
           "prix": 111.2,
           "lien": "https://bloomingloft.ch/fr/products/hochwertiger-designer-teppich-calais-501-beige",
+          "officiel": false,
           "correspondance": "meme",
-          "raison": "Même tapis Pierre Cardin Calais 501 beige, affiché dans la taille 80 x 150 cm, au prix de vente (prix habituel barré de 139.00 CHF ignoré).",
+          "raison": "Même tapis Pierre Cardin Calais 501 beige, dimensions 80 x 150 cm, vendu à l'unité.",
           "source": "web",
           "citation": "Prix ​​de vente 111.20 CHF",
           "unitesPrix": 1
         }
       ],
-      "ecartes": 42,
+      "ecartes": 50,
       "composants": [
         {
-          "description": "Tapis Pierre Cardin Calais 501, 80x150 cm, beige",
+          "description": "Tapis Pierre Cardin Calais 501, beige, 80x150 cm",
           "quantite": 1,
-          "unite": "tapis",
+          "unite": "article",
           "requete": "Pierre Cardin Calais 501",
           "preuves": [
             {
@@ -43,22 +44,24 @@
               "marchand": "bloomingloft.ch",
               "prix": 111.2,
               "lien": "https://bloomingloft.ch/fr/products/hochwertiger-designer-teppich-calais-501-beige",
+              "officiel": false,
               "correspondance": "meme",
-              "raison": "Même tapis Pierre Cardin Calais 501 beige, affiché dans la taille 80 x 150 cm, au prix de vente (prix habituel barré de 139.00 CHF ignoré).",
+              "raison": "Même tapis Pierre Cardin Calais 501 beige, dimensions 80 x 150 cm, vendu à l'unité.",
               "source": "web",
               "citation": "Prix ​​de vente 111.20 CHF",
               "unitesPrix": 1
             }
           ],
-          "ecartes": 42
+          "ecartes": 50
         }
       ],
       "verdict": {
-        "couleur": "vert",
-        "confiance": "moyenne",
+        "couleur": "blanc",
+        "confiance": null,
         "reference": 111.2,
         "ecart": 0.4613309352517986,
         "reserves": [
+          "Trouvé à 111.20 CHF chez un seul vendeur : pas assez de sources pour conclure.",
           "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
           "Un seul marchand suisse vend ce produit."
         ]
@@ -73,15 +76,15 @@
       "requete": "Pierre Cardin Calais 503",
       "bonus": null,
       "preuves": [],
-      "ecartes": 42,
+      "ecartes": 83,
       "composants": [
         {
-          "description": "Tapis Pierre Cardin Calais 503, 80x150 cm, argent",
+          "description": "Tapis Pierre Cardin Calais 503, argent, 80x150 cm",
           "quantite": 1,
-          "unite": "tapis",
+          "unite": "article",
           "requete": "Pierre Cardin Calais 503",
           "preuves": [],
-          "ecartes": 42
+          "ecartes": 83
         }
       ],
       "verdict": {
@@ -103,15 +106,15 @@
       "requete": "Pierre Cardin Chalet 703",
       "bonus": null,
       "preuves": [],
-      "ecartes": 23,
+      "ecartes": 58,
       "composants": [
         {
-          "description": "Tapis Pierre Cardin Chalet 703, 80x150 cm, beige/argent",
+          "description": "Tapis Pierre Cardin Chalet 703, beige/argent, 80x150 cm",
           "quantite": 1,
-          "unite": "tapis",
+          "unite": "article",
           "requete": "Pierre Cardin Chalet 703",
           "preuves": [],
-          "ecartes": 23
+          "ecartes": 58
         }
       ],
       "verdict": {
@@ -132,16 +135,42 @@
       "variante": "Couleur: Beige/Argent - Dimensions tapis (cm): 80x150cm",
       "requete": "Pierre Cardin Chalet 704",
       "bonus": null,
-      "preuves": [],
-      "ecartes": 2,
+      "preuves": [
+        {
+          "titre": "Tapis design de qualité supérieure « Chalet 705 », argent/beige - 80 x 150 cm",
+          "marchand": "bloomingloft.ch",
+          "prix": 111.2,
+          "lien": "https://bloomingloft.ch/fr/collections/pierre-cardin",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même collection Chalet, même format 80 x 150 cm et mêmes couleurs argent/beige, mais référence 705 au lieu de 704.",
+          "source": "web",
+          "citation": "« Chalet 705 », argent/beige - 80 x 150 cm Prix ​​de vente 111.20 CHF",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 80,
       "composants": [
         {
-          "description": "Tapis Pierre Cardin Chalet 704, 80x150 cm, beige/argent",
+          "description": "Tapis Pierre Cardin Chalet 704, beige/argent, 80x150 cm",
           "quantite": 1,
-          "unite": "tapis",
+          "unite": "article",
           "requete": "Pierre Cardin Chalet 704",
-          "preuves": [],
-          "ecartes": 2
+          "preuves": [
+            {
+              "titre": "Tapis design de qualité supérieure « Chalet 705 », argent/beige - 80 x 150 cm",
+              "marchand": "bloomingloft.ch",
+              "prix": 111.2,
+              "lien": "https://bloomingloft.ch/fr/collections/pierre-cardin",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même collection Chalet, même format 80 x 150 cm et mêmes couleurs argent/beige, mais référence 705 au lieu de 704.",
+              "source": "web",
+              "citation": "« Chalet 705 », argent/beige - 80 x 150 cm Prix ​​de vente 111.20 CHF",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 80
         }
       ],
       "verdict": {
@@ -150,20 +179,22 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
         ]
       }
     }
   ],
   "produitsNonVerifies": 18,
   "verdict": {
-    "couleur": "vert",
-    "confiance": "moyenne",
-    "reference": null,
-    "ecart": null,
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 111.2,
+    "ecart": 0.4613309352517986,
     "reserves": [
-      "3 produit(s) de l'offre invérifiable(s)."
+      "Trouvé à 111.20 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+      "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+      "Un seul marchand suisse vend ce produit."
     ]
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

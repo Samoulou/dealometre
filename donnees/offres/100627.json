@@ -7,7 +7,7 @@
   "prixMax": 95,
   "debut": "2026-12-11T12:00:00.000+01:00",
   "fin": "2026-12-13T12:15:00.000+01:00",
-  "type": "producteur",
+  "type": "marque",
   "produits": [
     {
       "id": "167387",
@@ -16,9 +16,9 @@
       "prixBarreQoqa": null,
       "variante": "6x44cl",
       "requete": null,
-      "bonus": "1 canette d'Artezan offerte",
+      "bonus": "1 canette Artezan offerte",
       "preuves": [],
-      "ecartes": 124,
+      "ecartes": 162,
       "composants": [
         {
           "description": "Funky Fluid Free Gelato Berries & Cream, Pastry Sour 0.5%, canette 44cl",
@@ -31,19 +31,21 @@
               "marchand": "hopfnung.ch",
               "prix": 5.9,
               "lien": "https://hopfnung.ch/Funky-Fluid-Free-Gelato-Berries-Cream-Fruited-Sour-non-alcoholic",
+              "officiel": false,
               "correspondance": "proche",
-              "raison": "Même bière sans alcool de Funky Fluid, mais la page indique 50 cl au lieu de 44 cl.",
+              "raison": "Même bière sans alcool, mais la canette fait 50 cl au lieu de 44 cl.",
               "source": "web",
-              "citation": "CHF 5.90 incl. 2,6% VAT",
+              "citation": "CHF 5.90 incl. 2,6% VAT , plus shipping costs",
               "unitesPrix": 1
             },
             {
-              "titre": "Free Gelato: Berries & Cream von Funky Fluid",
+              "titre": "Free Gelato: Berries & Cream",
               "marchand": "icderladen.ch",
               "prix": 6.9,
-              "lien": "https://icderladen.ch/biere/funkyfluid-freegelato-berries-cream-craftbeer?srsltid=AY6E9627oGUCziVZhqBYbuFsRRszmPmTuwKSM85SoU1EJ2SsdlH8seu_",
+              "lien": "https://icderladen.ch/biere/funkyfluid-freegelato-berries-cream-craftbeer?srsltid=AY6E963ujl5nJzC7TV07KXXsCmWl6ar_dABHdP61V4qyZB-mAM-5BwDN",
+              "officiel": false,
               "correspondance": "proche",
-              "raison": "Même bière Funky Fluid à 0.5% d'alcool, mais la page indique 50 cl au lieu de 44 cl.",
+              "raison": "Même bière sans alcool, mais le contenant indiqué fait 50 cl au lieu de 44 cl.",
               "source": "web",
               "citation": "CHF 6.90 pro Stück",
               "unitesPrix": 1
@@ -52,12 +54,12 @@
           "ecartes": 40
         },
         {
-          "description": "Funky Fluid Free California Love, West Coast IPA 0.5%, canette 44cl",
+          "description": "Funky Fluid Free California Love, West Coast India Pale Ale 0.5%, canette 44cl",
           "quantite": 1,
           "unite": "canette",
           "requete": "Funky Fluid California Love",
           "preuves": [],
-          "ecartes": 2
+          "ecartes": 40
         },
         {
           "description": "Funky Fluid Free Gelato Tropical Cheesecake, Pastry Sour 0.5%, canette 44cl",
@@ -69,15 +71,16 @@
               "titre": "Free Gelato: Tropical Cheesecake",
               "marchand": "icderladen.ch",
               "prix": 6.9,
-              "lien": "https://icderladen.ch/biere/funkyfluid-freegelato-tropicalcheesecake-craftbeer?srsltid=AY6E962K3jYfovGRJ7AacVwfh_7iqSpjTRZVsgNmTobT-ccuQBher9uY",
+              "lien": "https://icderladen.ch/biere/funkyfluid-freegelato-tropicalcheesecake-craftbeer?srsltid=AY6E962_d_CcCgK0AbusQmL0ajLxKAjRcKhQdheLx29Rznv6FFqwlgwc",
+              "officiel": false,
               "correspondance": "proche",
-              "raison": "Même producteur et même cuvée, mais la contenance est de 50 cl au lieu de 44 cl ; le prix est affiché par pièce.",
+              "raison": "Même bière (Free Gelato Tropical Cheesecake, 0.5%), mais contenance de 50 cl au lieu de 44 cl.",
               "source": "web",
-              "citation": "CHF 6.90\npro Stück",
+              "citation": "CHF 6.90 pro Stück",
               "unitesPrix": 1
             }
           ],
-          "ecartes": 1
+          "ecartes": 0
         },
         {
           "description": "Funky Fluid Free Gelato Triple Scoop, Pastry Sour 0.5%, canette 44cl",
@@ -90,8 +93,9 @@
               "marchand": "hopfnung.ch",
               "prix": 5.9,
               "lien": "https://hopfnung.ch/Funky-Fluid-Free-Gelato-Berries-Cream-Fruited-Sour-non-alcoholic",
+              "officiel": false,
               "correspondance": "proche",
-              "raison": "Même gamme Free Gelato sans alcool, mais la page vend une canette de 50 cl au style Fruited Sour, et non une canette de 44 cl Pastry Sour.",
+              "raison": "Même brasseur, sans alcool et même gamme Gelato, mais canette de 50 cl au lieu de 44 cl et style fruited sour, pas pastry sour.",
               "source": "web",
               "citation": "CHF 5.90 incl. 2,6% VAT , plus shipping costs",
               "unitesPrix": 1
@@ -105,10 +109,10 @@
           "unite": "canette",
           "requete": "Funky Fluid Lovebird",
           "preuves": [],
-          "ecartes": 41
+          "ecartes": 42
         },
         {
-          "description": "Funky Fluid Free Cloudy, New England IPA 0.5%, canette 44cl",
+          "description": "Funky Fluid Free Cloudy, New England India Pale Ale 0.5%, canette 44cl",
           "quantite": 1,
           "unite": "canette",
           "requete": "Funky Fluid Cloudy",
@@ -118,19 +122,21 @@
               "marchand": "hopfnung.ch",
               "prix": 5.6,
               "lien": "https://hopfnung.ch/Funky-Fluid-Free-Cloudy-New-England-IPA-non-alcoholic",
+              "officiel": false,
               "correspondance": "proche",
-              "raison": "Même producteur et même bière, mais la canette est de 50 cl au lieu de 44 cl.",
+              "raison": "Même bière et même type sans alcool, mais la contenance affichée est de 50 cl au lieu de 44 cl.",
               "source": "web",
-              "citation": "CHF 5.60 incl. 2,6% VAT , plus shipping costs",
+              "citation": "CHF 5.60 incl. 2,6% VAT",
               "unitesPrix": 1
             },
             {
-              "titre": "Free Cloudy",
+              "titre": "Free Cloudy 0.5% Hazy IPA von Funky Fluid",
               "marchand": "icderladen.ch",
               "prix": 6.9,
-              "lien": "https://icderladen.ch/biere/funkyfluid-freecloudy-craftbeer?srsltid=AY6E963xgHYVKEYuBxGfkAQFoCis6VOHasl3piQ8ACbtE52pie7D3gPo",
+              "lien": "https://icderladen.ch/biere/funkyfluid-freecloudy-craftbeer?srsltid=AY6E961t1VX9X4ze4pVXfjKuKqn2yt0nNhn8Bxkf4uRoyqoZbfw6sfAX",
+              "officiel": false,
               "correspondance": "proche",
-              "raison": "Même producteur et même bière (0.5 %), mais le contenant est de 50 cl au lieu de 44 cl ; le prix est indiqué pour une pièce.",
+              "raison": "Même bière à 0.5 % d'alcool, mais la contenance affichée est de 50 cl au lieu de 44 cl ; prix par pièce.",
               "source": "web",
               "citation": "CHF 6.90 pro Stück",
               "unitesPrix": 1
@@ -145,7 +151,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Pas de prix sûr pour : Funky Fluid Free Gelato Berries & Cream, Pastry Sour 0.5%, canette 44cl ; Funky Fluid Free California Love, West Coast IPA 0.5%, canette 44cl ; Funky Fluid Free Gelato Tropical Cheesecake, Pastry Sour 0.5%, canette 44cl ; Funky Fluid Free Gelato Triple Scoop, Pastry Sour 0.5%, canette 44cl ; Funky Fluid Free Jungle Juice Lovebird, Pastry Sour 0.5%, canette 44cl ; Funky Fluid Free Cloudy, New England IPA 0.5%, canette 44cl."
+          "Pas de prix sûr pour : Funky Fluid Free Gelato Berries & Cream, Pastry Sour 0.5%, canette 44cl ; Funky Fluid Free California Love, West Coast India Pale Ale 0.5%, canette 44cl ; Funky Fluid Free Gelato Tropical Cheesecake, Pastry Sour 0.5%, canette 44cl ; Funky Fluid Free Gelato Triple Scoop, Pastry Sour 0.5%, canette 44cl ; Funky Fluid Free Jungle Juice Lovebird, Pastry Sour 0.5%, canette 44cl ; Funky Fluid Free Cloudy, New England India Pale Ale 0.5%, canette 44cl."
         ]
       }
     }
@@ -157,8 +163,8 @@
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Pas de prix sûr pour : Funky Fluid Free Gelato Berries & Cream, Pastry Sour 0.5%, canette 44cl ; Funky Fluid Free California Love, West Coast IPA 0.5%, canette 44cl ; Funky Fluid Free Gelato Tropical Cheesecake, Pastry Sour 0.5%, canette 44cl ; Funky Fluid Free Gelato Triple Scoop, Pastry Sour 0.5%, canette 44cl ; Funky Fluid Free Jungle Juice Lovebird, Pastry Sour 0.5%, canette 44cl ; Funky Fluid Free Cloudy, New England IPA 0.5%, canette 44cl."
+      "Pas de prix sûr pour : Funky Fluid Free Gelato Berries & Cream, Pastry Sour 0.5%, canette 44cl ; Funky Fluid Free California Love, West Coast India Pale Ale 0.5%, canette 44cl ; Funky Fluid Free Gelato Tropical Cheesecake, Pastry Sour 0.5%, canette 44cl ; Funky Fluid Free Gelato Triple Scoop, Pastry Sour 0.5%, canette 44cl ; Funky Fluid Free Jungle Juice Lovebird, Pastry Sour 0.5%, canette 44cl ; Funky Fluid Free Cloudy, New England India Pale Ale 0.5%, canette 44cl."
     ]
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

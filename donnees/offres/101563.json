@@ -7,7 +7,7 @@
   "prixMax": 124,
   "debut": "2026-12-09T20:00:00.000+01:00",
   "fin": "2026-12-11T20:15:00.000+01:00",
-  "type": "producteur",
+  "type": "marque",
   "produits": [
     {
       "id": "170531",
@@ -48,7 +48,7 @@
       "requete": "Théobroma Lucky Star n°2",
       "bonus": null,
       "preuves": [],
-      "ecartes": 43,
+      "ecartes": 12,
       "composants": [
         {
           "description": "Coffret de soins Théobroma Lucky Star n°2",
@@ -56,7 +56,7 @@
           "unite": "coffret",
           "requete": "Théobroma Lucky Star n°2",
           "preuves": [],
-          "ecartes": 43
+          "ecartes": 12
         }
       ],
       "verdict": {
@@ -76,9 +76,9 @@
       "prixBarreQoqa": 145,
       "variante": "Coffret de soins Théobroma Rituel Complet Jour & Nuit",
       "requete": "Théobroma Rituel Complet Jour Nuit",
-      "bonus": "Lait Corps 150 ml offert",
+      "bonus": "Lait Corps 150 ml",
       "preuves": [],
-      "ecartes": 43,
+      "ecartes": 61,
       "composants": [
         {
           "description": "Coffret de soins Théobroma Rituel Complet Jour & Nuit",
@@ -86,7 +86,7 @@
           "unite": "coffret",
           "requete": "Théobroma Rituel Complet Jour Nuit",
           "preuves": [],
-          "ecartes": 43
+          "ecartes": 61
         }
       ],
       "verdict": {
@@ -108,7 +108,7 @@
       "requete": "Théobroma Trio Cacao Nourrissant",
       "bonus": null,
       "preuves": [],
-      "ecartes": 41,
+      "ecartes": 25,
       "composants": [
         {
           "description": "Coffret de soins Théobroma Trio Cacao Nourrissant",
@@ -116,7 +116,7 @@
           "unite": "coffret",
           "requete": "Théobroma Trio Cacao Nourrissant",
           "preuves": [],
-          "ecartes": 41
+          "ecartes": 25
         }
       ],
       "verdict": {
@@ -140,5 +140,5 @@
       "Aucun marchand suisse sérieux ne vend ce produit."
     ]
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

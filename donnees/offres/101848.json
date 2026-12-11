@@ -6,7 +6,7 @@
   "prixMin": 42,
   "prixMax": 309,
   "debut": "2026-12-11T12:00:00.000+01:00",
-  "fin": "2026-12-12T20:15:00.000+01:00",
+  "fin": "2026-12-12T12:15:00.000+01:00",
   "type": "producteur",
   "produits": [
     {
@@ -21,7 +21,7 @@
       "ecartes": 40,
       "composants": [
         {
-          "description": "Weingut Axel Pauly Tres Naris Riesling trocken 2025",
+          "description": "Weingut Axel Pauly Tres Naris Riesling trocken 2025, 75 cl",
           "quantite": 3,
           "unite": "bouteilles",
           "requete": "Pauly Tres Naris Riesling",
@@ -35,7 +35,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Pas de prix sûr pour : Weingut Axel Pauly Tres Naris Riesling trocken 2025."
+          "Pas de prix sûr pour : Weingut Axel Pauly Tres Naris Riesling trocken 2025, 75 cl."
         ]
       }
     },
@@ -48,15 +48,15 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 40,
+      "ecartes": 55,
       "composants": [
         {
-          "description": "Weingut Axel Pauly Bärlay GG Riesling trocken 2024",
+          "description": "Weingut Axel Pauly Bärlay GG Riesling trocken 2024, 75 cl",
           "quantite": 3,
           "unite": "bouteilles",
           "requete": "Pauly Bärlay GG Riesling",
           "preuves": [],
-          "ecartes": 40
+          "ecartes": 55
         }
       ],
       "verdict": {
@@ -65,7 +65,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Pas de prix sûr pour : Weingut Axel Pauly Bärlay GG Riesling trocken 2024."
+          "Pas de prix sûr pour : Weingut Axel Pauly Bärlay GG Riesling trocken 2024, 75 cl."
         ]
       }
     },
@@ -78,10 +78,10 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 80,
+      "ecartes": 95,
       "composants": [
         {
-          "description": "Weingut Axel Pauly Tres Naris Riesling trocken 2025",
+          "description": "Weingut Axel Pauly Tres Naris Riesling trocken 2025, 75 cl",
           "quantite": 1,
           "unite": "bouteille",
           "requete": "Pauly Tres Naris Riesling",
@@ -89,12 +89,12 @@
           "ecartes": 40
         },
         {
-          "description": "Weingut Axel Pauly Bärlay GG Riesling trocken 2024",
+          "description": "Weingut Axel Pauly Bärlay GG Riesling trocken 2024, 75 cl",
           "quantite": 1,
           "unite": "bouteille",
           "requete": "Pauly Bärlay GG Riesling",
           "preuves": [],
-          "ecartes": 40
+          "ecartes": 55
         }
       ],
       "verdict": {
@@ -103,7 +103,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Pas de prix sûr pour : Weingut Axel Pauly Tres Naris Riesling trocken 2025 ; Weingut Axel Pauly Bärlay GG Riesling trocken 2024."
+          "Pas de prix sûr pour : Weingut Axel Pauly Tres Naris Riesling trocken 2025, 75 cl ; Weingut Axel Pauly Bärlay GG Riesling trocken 2024, 75 cl."
         ]
       }
     }
@@ -115,8 +115,8 @@
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Pas de prix sûr pour : Weingut Axel Pauly Tres Naris Riesling trocken 2025."
+      "Pas de prix sûr pour : Weingut Axel Pauly Tres Naris Riesling trocken 2025, 75 cl."
     ]
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

@@ -19,48 +19,265 @@
       "bonus": null,
       "preuves": [
         {
-          "titre": "The Zoofamily Appareil photo pour enfants C1 - Zoo Friends - Licorne",
-          "marchand": "manor.ch",
-          "prix": 74.95,
-          "lien": "https://www.manor.ch/fr/p/10003947106?srsltid=AY6E9625pB52eQXfwh1_LIJ68wXID2jHtaw71ViSO4BaRKPj4en8sQu-",
+          "titre": "The Zoofamily Zoo Friends C1 Kinderkamera",
+          "marchand": "Geschenkkörbe.ch",
+          "prix": 73.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Zoo+Friends+C1+Zoofamily&prds=localAnnotatedOfferId:1,catalogid:15212740785185385512,gpcid:13212390593061381263,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
           "correspondance": "meme",
-          "raison": "Même appareil photo C1 Zoo Friends, coque Licorne (Unicorn), vendu à l'unité, prix affiché à 74.95 CHF.",
-          "source": "web",
-          "citation": "CHF 74.95 The Zoofamily Appareil photo pour enfants C1 - Zoo Friends - Licorne",
-          "unitesPrix": 1
+          "raison": "Même modèle C1 Zoo Friends, coque non précisée, prix légèrement inférieur.",
+          "source": "shopping"
+        },
+        {
+          "titre": "The Zoofamily Appareil photo Zoo Friends",
+          "marchand": "Orchestra CH",
+          "prix": 74.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Zoo+Friends+C1+Zoofamily&prds=localAnnotatedOfferId:1,catalogid:5983833956266551328,gpcid:10745480630619750203,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même appareil Zoo Friends C1 sans précision de coque, le titre ne contredit pas le produit.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Kamera C1 Zoo Friends Zoofamily",
+          "marchand": "Orchestra CH",
+          "prix": 74.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Zoo+Friends+C1+Zoofamily&prds=localAnnotatedOfferId:1,catalogid:18039464423794049147,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle C1 Zoo Friends, coque non précisée.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Appareil photo C1 Zoo Friends Zoofamily",
+          "marchand": "Orchestra CH",
+          "prix": 74.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Zoo+Friends+C1+Zoofamily&prds=localAnnotatedOfferId:1,catalogid:18039464423794049147,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle C1 Zoo Friends, coque non précisée.",
+          "source": "shopping"
+        },
+        {
+          "titre": "The Zoofamily Zoo Friends C1 Koala Appareil photo pour enfants",
+          "marchand": "Orchestra CH",
+          "prix": 74.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Zoo+Friends+C1+Zoofamily&prds=localAnnotatedOfferId:1,catalogid:10097419074211368843,gpcid:4755345863977492600,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même appareil C1 avec une coque Koala au lieu de la coque Unicorn.",
+          "source": "shopping"
+        },
+        {
+          "titre": "The Zoofamily Appareil photo Zoo Friends",
+          "marchand": "Manor.ch",
+          "prix": 74.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Zoo+Friends+C1+Zoofamily&prds=localAnnotatedOfferId:1,catalogid:6659670944899394254,gpcid:9936711700279992410,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle C1 Zoo Friends, coque non précisée, prix quasi identique.",
+          "source": "shopping"
+        },
+        {
+          "titre": "The Zoofamily - Fotocamera per bambini C1 - Zoo Friends - Volpe, Arancione",
+          "marchand": "Manor.ch",
+          "prix": 74.95,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même appareil C1 avec une coque renard orange (Volpe, Arancione) au lieu de la licorne.",
+          "source": "shopping"
+        },
+        {
+          "titre": "C1 Kids' Camera - Zoo Friends Unicorn",
+          "marchand": "Stadtlandkind.ch",
+          "prix": 75,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle C1 avec la coque Unicorn, exactement le produit recherché.",
+          "source": "shopping"
+        },
+        {
+          "titre": "C1 Kids' Camera - Zoo Friends: Deer",
+          "marchand": "Stadtlandkind.ch",
+          "prix": 75,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même appareil C1 mais avec une coque Deer au lieu de la coque Unicorn, variante qu'un acheteur pourrait accepter.",
+          "source": "shopping"
+        },
+        {
+          "titre": "C1 Kids' Camera - Zoo Friends Raccoon",
+          "marchand": "Stadtlandkind.ch",
+          "prix": 75,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même appareil C1 avec une coque Raccoon au lieu de la coque Unicorn.",
+          "source": "shopping"
+        },
+        {
+          "titre": "C1 Kids' Camera - Zoo Friends Owl",
+          "marchand": "Stadtlandkind.ch",
+          "prix": 75,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même appareil C1 avec une coque Owl au lieu de la coque Unicorn.",
+          "source": "shopping"
+        },
+        {
+          "titre": "C1 Kids' Camera - Zoo Friends Cat",
+          "marchand": "Stadtlandkind.ch",
+          "prix": 75,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même appareil C1 avec une coque Cat au lieu de la coque Unicorn.",
+          "source": "shopping"
         }
       ],
-      "ecartes": 42,
+      "ecartes": 31,
       "composants": [
         {
-          "description": "Zoofamily Zoo Friends C1, appareil photo enfant dès 3 ans, coque Unicorn",
+          "description": "Zoofamily Zoo Friends C1, appareil photo et vidéo pour enfants dès 3 ans, coque silicone Unicorn",
           "quantite": 1,
           "unite": "article",
           "requete": "Zoofamily Zoo Friends C1",
           "preuves": [
             {
-              "titre": "The Zoofamily Appareil photo pour enfants C1 - Zoo Friends - Licorne",
-              "marchand": "manor.ch",
-              "prix": 74.95,
-              "lien": "https://www.manor.ch/fr/p/10003947106?srsltid=AY6E9625pB52eQXfwh1_LIJ68wXID2jHtaw71ViSO4BaRKPj4en8sQu-",
+              "titre": "The Zoofamily Zoo Friends C1 Kinderkamera",
+              "marchand": "Geschenkkörbe.ch",
+              "prix": 73.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Zoo+Friends+C1+Zoofamily&prds=localAnnotatedOfferId:1,catalogid:15212740785185385512,gpcid:13212390593061381263,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
               "correspondance": "meme",
-              "raison": "Même appareil photo C1 Zoo Friends, coque Licorne (Unicorn), vendu à l'unité, prix affiché à 74.95 CHF.",
-              "source": "web",
-              "citation": "CHF 74.95 The Zoofamily Appareil photo pour enfants C1 - Zoo Friends - Licorne",
-              "unitesPrix": 1
+              "raison": "Même modèle C1 Zoo Friends, coque non précisée, prix légèrement inférieur.",
+              "source": "shopping"
+            },
+            {
+              "titre": "The Zoofamily Appareil photo Zoo Friends",
+              "marchand": "Orchestra CH",
+              "prix": 74.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Zoo+Friends+C1+Zoofamily&prds=localAnnotatedOfferId:1,catalogid:5983833956266551328,gpcid:10745480630619750203,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même appareil Zoo Friends C1 sans précision de coque, le titre ne contredit pas le produit.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Kamera C1 Zoo Friends Zoofamily",
+              "marchand": "Orchestra CH",
+              "prix": 74.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Zoo+Friends+C1+Zoofamily&prds=localAnnotatedOfferId:1,catalogid:18039464423794049147,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle C1 Zoo Friends, coque non précisée.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Appareil photo C1 Zoo Friends Zoofamily",
+              "marchand": "Orchestra CH",
+              "prix": 74.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Zoo+Friends+C1+Zoofamily&prds=localAnnotatedOfferId:1,catalogid:18039464423794049147,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle C1 Zoo Friends, coque non précisée.",
+              "source": "shopping"
+            },
+            {
+              "titre": "The Zoofamily Zoo Friends C1 Koala Appareil photo pour enfants",
+              "marchand": "Orchestra CH",
+              "prix": 74.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Zoo+Friends+C1+Zoofamily&prds=localAnnotatedOfferId:1,catalogid:10097419074211368843,gpcid:4755345863977492600,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même appareil C1 avec une coque Koala au lieu de la coque Unicorn.",
+              "source": "shopping"
+            },
+            {
+              "titre": "The Zoofamily Appareil photo Zoo Friends",
+              "marchand": "Manor.ch",
+              "prix": 74.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Zoo+Friends+C1+Zoofamily&prds=localAnnotatedOfferId:1,catalogid:6659670944899394254,gpcid:9936711700279992410,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle C1 Zoo Friends, coque non précisée, prix quasi identique.",
+              "source": "shopping"
+            },
+            {
+              "titre": "The Zoofamily - Fotocamera per bambini C1 - Zoo Friends - Volpe, Arancione",
+              "marchand": "Manor.ch",
+              "prix": 74.95,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même appareil C1 avec une coque renard orange (Volpe, Arancione) au lieu de la licorne.",
+              "source": "shopping"
+            },
+            {
+              "titre": "C1 Kids' Camera - Zoo Friends Unicorn",
+              "marchand": "Stadtlandkind.ch",
+              "prix": 75,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle C1 avec la coque Unicorn, exactement le produit recherché.",
+              "source": "shopping"
+            },
+            {
+              "titre": "C1 Kids' Camera - Zoo Friends: Deer",
+              "marchand": "Stadtlandkind.ch",
+              "prix": 75,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même appareil C1 mais avec une coque Deer au lieu de la coque Unicorn, variante qu'un acheteur pourrait accepter.",
+              "source": "shopping"
+            },
+            {
+              "titre": "C1 Kids' Camera - Zoo Friends Raccoon",
+              "marchand": "Stadtlandkind.ch",
+              "prix": 75,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même appareil C1 avec une coque Raccoon au lieu de la coque Unicorn.",
+              "source": "shopping"
+            },
+            {
+              "titre": "C1 Kids' Camera - Zoo Friends Owl",
+              "marchand": "Stadtlandkind.ch",
+              "prix": 75,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même appareil C1 avec une coque Owl au lieu de la coque Unicorn.",
+              "source": "shopping"
+            },
+            {
+              "titre": "C1 Kids' Camera - Zoo Friends Cat",
+              "marchand": "Stadtlandkind.ch",
+              "prix": 75,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même appareil C1 avec une coque Cat au lieu de la coque Unicorn.",
+              "source": "shopping"
             }
           ],
-          "ecartes": 42
+          "ecartes": 31
         }
       ],
       "verdict": {
         "couleur": "vert",
-        "confiance": "moyenne",
-        "reference": 74.95,
-        "ecart": 0.20080053368912612,
+        "confiance": "haute",
+        "reference": 73.9,
+        "ecart": 0.18944519621109615,
         "reserves": [
-          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
-          "Un seul marchand suisse vend ce produit."
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
         ]
       }
     },
@@ -74,69 +291,190 @@
       "bonus": null,
       "preuves": [
         {
-          "titre": "The Zoofamily digitale Kinderkamera C5 Urban Zoo Deer (Reh)",
+          "titre": "The Zoofamily Urban Zoo C5 Kinderkamera",
+          "marchand": "bebeparadies.ch",
+          "prix": 89.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Zoofamily+Urban+Zoo+C5&prds=localAnnotatedOfferId:1,catalogid:6660876972477466469,gpcid:5259262347022607039,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Urban Zoo C5 Kinderkamera, même modèle et même génération.",
+          "source": "shopping"
+        },
+        {
+          "titre": "THE ZOOFAMILY - Kinder-Kamera C5 - Urban Zoo, Bear",
+          "marchand": "Geschenkkörbe.ch",
+          "prix": 93.9,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Kinder-Kamera C5 Urban Zoo ; seul le coloris (Bear) diffère.",
+          "source": "shopping"
+        },
+        {
+          "titre": "THE ZOOFAMILY - Kinder-Kamera C5 - Urban Zoo Racoon",
+          "marchand": "Geschenkkörbe.ch",
+          "prix": 93.9,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Kinder-Kamera C5 Urban Zoo ; seul le coloris (Racoon) diffère.",
+          "source": "shopping"
+        },
+        {
+          "titre": "The Zoofamily Appareil photo Urban Zoo",
+          "marchand": "Orchestra CH",
+          "prix": 94.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Zoofamily+Urban+Zoo+C5&prds=localAnnotatedOfferId:1,catalogid:3997354061789522670,gpcid:556402728019850008,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Appareil photo de la gamme Urban Zoo, mais le modèle C5 n'est pas nommé : titre abrégé probablement du même produit.",
+          "source": "shopping"
+        },
+        {
+          "titre": "The Zoofamily digitale Kinderkamera C5 Urban Zoo Einhorn",
           "marchand": "trouvaillekids.ch",
           "prix": 94.9,
-          "lien": "https://www.trouvaillekids.ch/products/the-zoofamily-digitale-kinderkamera-c5-urban-zoo-deer-reh",
-          "correspondance": "proche",
-          "raison": "Même appareil photo C5 pour enfants, mais avec la coque Deer (Reh) au lieu de la coque Unicorn.",
+          "lien": "https://www.trouvaillekids.ch/products/the-zoofamily-digitale-kinderkamera-c5-urban-zoo-einhorn",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même appareil photo C5 Urban Zoo Einhorn (licorne), prix à l'unité.",
           "source": "web",
-          "citation": "Angebot SFr. 94.90 SKU: C5-Deer",
+          "citation": "Angebot SFr. 94.90",
           "unitesPrix": 1
         },
         {
-          "titre": "Appareil photo pour enfants C5 - Urban Zoo Koala",
-          "marchand": "stadtlandkind.ch",
+          "titre": "C5 Kids' Camera - Urban Zoo Unicorn",
+          "marchand": "Stadtlandkind.ch",
           "prix": 95,
-          "lien": "https://www.stadtlandkind.ch/fr/products/camera-pour-enfants-c5-urban-zoo-koala-blanc",
-          "correspondance": "proche",
-          "raison": "Même appareil photo C5 pour enfants, mais avec la coque Koala au lieu de la coque Unicorn.",
-          "source": "web",
-          "citation": "Prix de vente CHF 95.00",
-          "unitesPrix": 1
+          "lien": null,
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "C5 Kids' Camera Urban Zoo, version Unicorn identique au produit recherché.",
+          "source": "shopping"
+        },
+        {
+          "titre": "C5 Kids' Camera - Urban Zoo Fox",
+          "marchand": "Stadtlandkind.ch",
+          "prix": 95,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "C5 Kids' Camera Urban Zoo ; seul le coloris (Fox) diffère.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Kinder-Kamera C5 - Urban Zoo Fuchs",
+          "marchand": "Stadtlandkind.ch",
+          "prix": 95,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Kinder-Kamera C5 Urban Zoo Fuchs ; même modèle, seul le coloris diffère.",
+          "source": "shopping"
         }
       ],
-      "ecartes": 41,
+      "ecartes": 34,
       "composants": [
         {
-          "description": "Zoofamily Urban Zoo C5, appareil photo enfant dès 5 ans, coque Unicorn",
+          "description": "Zoofamily Urban Zoo C5, appareil photo et vidéo pour enfants dès 5 ans, coque silicone Unicorn",
           "quantite": 1,
           "unite": "article",
           "requete": "Zoofamily Urban Zoo C5",
           "preuves": [
             {
-              "titre": "The Zoofamily digitale Kinderkamera C5 Urban Zoo Deer (Reh)",
+              "titre": "The Zoofamily Urban Zoo C5 Kinderkamera",
+              "marchand": "bebeparadies.ch",
+              "prix": 89.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Zoofamily+Urban+Zoo+C5&prds=localAnnotatedOfferId:1,catalogid:6660876972477466469,gpcid:5259262347022607039,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Urban Zoo C5 Kinderkamera, même modèle et même génération.",
+              "source": "shopping"
+            },
+            {
+              "titre": "THE ZOOFAMILY - Kinder-Kamera C5 - Urban Zoo, Bear",
+              "marchand": "Geschenkkörbe.ch",
+              "prix": 93.9,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Kinder-Kamera C5 Urban Zoo ; seul le coloris (Bear) diffère.",
+              "source": "shopping"
+            },
+            {
+              "titre": "THE ZOOFAMILY - Kinder-Kamera C5 - Urban Zoo Racoon",
+              "marchand": "Geschenkkörbe.ch",
+              "prix": 93.9,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Kinder-Kamera C5 Urban Zoo ; seul le coloris (Racoon) diffère.",
+              "source": "shopping"
+            },
+            {
+              "titre": "The Zoofamily Appareil photo Urban Zoo",
+              "marchand": "Orchestra CH",
+              "prix": 94.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Zoofamily+Urban+Zoo+C5&prds=localAnnotatedOfferId:1,catalogid:3997354061789522670,gpcid:556402728019850008,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Appareil photo de la gamme Urban Zoo, mais le modèle C5 n'est pas nommé : titre abrégé probablement du même produit.",
+              "source": "shopping"
+            },
+            {
+              "titre": "The Zoofamily digitale Kinderkamera C5 Urban Zoo Einhorn",
               "marchand": "trouvaillekids.ch",
               "prix": 94.9,
-              "lien": "https://www.trouvaillekids.ch/products/the-zoofamily-digitale-kinderkamera-c5-urban-zoo-deer-reh",
-              "correspondance": "proche",
-              "raison": "Même appareil photo C5 pour enfants, mais avec la coque Deer (Reh) au lieu de la coque Unicorn.",
+              "lien": "https://www.trouvaillekids.ch/products/the-zoofamily-digitale-kinderkamera-c5-urban-zoo-einhorn",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même appareil photo C5 Urban Zoo Einhorn (licorne), prix à l'unité.",
               "source": "web",
-              "citation": "Angebot SFr. 94.90 SKU: C5-Deer",
+              "citation": "Angebot SFr. 94.90",
               "unitesPrix": 1
             },
             {
-              "titre": "Appareil photo pour enfants C5 - Urban Zoo Koala",
-              "marchand": "stadtlandkind.ch",
+              "titre": "C5 Kids' Camera - Urban Zoo Unicorn",
+              "marchand": "Stadtlandkind.ch",
               "prix": 95,
-              "lien": "https://www.stadtlandkind.ch/fr/products/camera-pour-enfants-c5-urban-zoo-koala-blanc",
-              "correspondance": "proche",
-              "raison": "Même appareil photo C5 pour enfants, mais avec la coque Koala au lieu de la coque Unicorn.",
-              "source": "web",
-              "citation": "Prix de vente CHF 95.00",
-              "unitesPrix": 1
+              "lien": null,
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "C5 Kids' Camera Urban Zoo, version Unicorn identique au produit recherché.",
+              "source": "shopping"
+            },
+            {
+              "titre": "C5 Kids' Camera - Urban Zoo Fox",
+              "marchand": "Stadtlandkind.ch",
+              "prix": 95,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "C5 Kids' Camera Urban Zoo ; seul le coloris (Fox) diffère.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Kinder-Kamera C5 - Urban Zoo Fuchs",
+              "marchand": "Stadtlandkind.ch",
+              "prix": 95,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Kinder-Kamera C5 Urban Zoo Fuchs ; même modèle, seul le coloris diffère.",
+              "source": "shopping"
             }
           ],
-          "ecartes": 41
+          "ecartes": 34
         }
       ],
       "verdict": {
-        "couleur": "blanc",
-        "confiance": null,
-        "reference": null,
-        "ecart": null,
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 89.9,
+        "ecart": 0.22246941045606228,
         "reserves": [
-          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte."
         ]
       }
     }
@@ -144,12 +482,10 @@
   "produitsNonVerifies": 0,
   "verdict": {
     "couleur": "vert",
-    "confiance": "moyenne",
+    "confiance": "haute",
     "reference": null,
     "ecart": null,
-    "reserves": [
-      "1 produit(s) de l'offre invérifiable(s)."
-    ]
+    "reserves": []
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

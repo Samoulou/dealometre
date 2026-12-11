@@ -6,8 +6,8 @@
   "prixMin": 69,
   "prixMax": 249,
   "debut": "2026-12-11T12:00:00.000+01:00",
-  "fin": "2026-12-11T20:15:00.000+01:00",
-  "type": "marque",
+  "fin": "2026-12-12T12:15:00.000+01:00",
+  "type": "producteur",
   "produits": [
     {
       "id": "171399",
@@ -18,15 +18,15 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 41,
+      "ecartes": 82,
       "composants": [
         {
-          "description": "Castello di Cacchiano Chianti Classico Riserva DOCG 2020, bouteille 75 cl",
+          "description": "Castello di Cacchiano Chianti Classico Riserva DOCG 2020, 75 cl",
           "quantite": 3,
-          "unite": "bouteilles",
-          "requete": "Cacchiano Chianti Classico Riserva",
+          "unite": "bouteille",
+          "requete": "Castello di Cacchiano Riserva",
           "preuves": [],
-          "ecartes": 41
+          "ecartes": 82
         }
       ],
       "verdict": {
@@ -35,7 +35,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Pas de prix sûr pour : Castello di Cacchiano Chianti Classico Riserva DOCG 2020, bouteille 75 cl."
+          "Pas de prix sûr pour : Castello di Cacchiano Chianti Classico Riserva DOCG 2020, 75 cl."
         ]
       }
     }
@@ -47,8 +47,8 @@
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Pas de prix sûr pour : Castello di Cacchiano Chianti Classico Riserva DOCG 2020, bouteille 75 cl."
+      "Pas de prix sûr pour : Castello di Cacchiano Chianti Classico Riserva DOCG 2020, 75 cl."
     ]
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

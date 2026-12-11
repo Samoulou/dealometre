@@ -15,51 +15,74 @@
       "prixQoqa": 699,
       "prixBarreQoqa": null,
       "variante": "Bleu",
-      "requete": "Edox SkyDiver Date Automatic",
+      "requete": "Edox SkyDiver Date Automatic Limited Edition 42mm",
       "bonus": "bracelet supplémentaire",
       "preuves": [
+        {
+          "titre": "Edox Skydiver",
+          "marchand": "inoxy.ch",
+          "prix": 1890,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Edox+Edition+Limited+42mm+Date+SkyDiver+Automatic&prds=localAnnotatedOfferId:1,catalogid:11901696270581479036,gpcid:17924474409761342955,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même marque et même modèle SkyDiver ; le titre est plus court et ne mentionne ni l'édition limitée ni la taille, ce qui est un abrègement courant.",
+          "source": "shopping"
+        },
         {
           "titre": "Edox SkyDiver Date Automatic Limited Edition",
           "marchand": "uhrenschmuck24.ch",
           "prix": 1950,
-          "lien": "https://www.uhrenschmuck24.ch/fr/edox-skydiver-date-automatic-limited-edition-80126-357rnm-buidr.html?srsltid=AY6E963YW7L2dQ7or7hsOHhMoenV_PZJrWvcGfucTZzmcAZnYpUWGBGc",
-          "correspondance": "meme",
-          "raison": "Même référence 80126 357RNM BUIDR, édition limitée à 600 exemplaires, prix unitaire affiché en CHF.",
+          "lien": "https://www.uhrenschmuck24.ch/fr/marken/edox/skydiver.html?srsltid=AY6E960BLd3GbYN4MVFxDBgNJBfHCJglCc_Z1HoDfpZDhkKBewlO2Iql",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même modèle 42 mm (réf. 80126 357RNM) en édition limitée, mais la référence NIRB correspond à un cadran gris selon la page 0, alors que l'article demande un cadran bleu.",
           "source": "web",
-          "citation": "CHF 1'950.00 TVA incluse et livraison gratuite",
+          "citation": "80126 357RNM NIRB 1 Avis CHF 1'950.00",
           "unitesPrix": 1
         }
       ],
-      "ecartes": 42,
+      "ecartes": 81,
       "composants": [
         {
-          "description": "Edox SkyDiver Date Automatic Limited Edition 42mm, cadran bleu, calibre 80 (base Sellita SW 200), édition limitée à 600 pièces",
+          "description": "Edox SkyDiver Date Automatic Limited Edition 42mm (cadran bleu)",
           "quantite": 1,
           "unite": "montre",
-          "requete": "Edox SkyDiver Date Automatic",
+          "requete": "Edox SkyDiver Date Automatic Limited Edition 42mm",
           "preuves": [
+            {
+              "titre": "Edox Skydiver",
+              "marchand": "inoxy.ch",
+              "prix": 1890,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Edox+Edition+Limited+42mm+Date+SkyDiver+Automatic&prds=localAnnotatedOfferId:1,catalogid:11901696270581479036,gpcid:17924474409761342955,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même marque et même modèle SkyDiver ; le titre est plus court et ne mentionne ni l'édition limitée ni la taille, ce qui est un abrègement courant.",
+              "source": "shopping"
+            },
             {
               "titre": "Edox SkyDiver Date Automatic Limited Edition",
               "marchand": "uhrenschmuck24.ch",
               "prix": 1950,
-              "lien": "https://www.uhrenschmuck24.ch/fr/edox-skydiver-date-automatic-limited-edition-80126-357rnm-buidr.html?srsltid=AY6E963YW7L2dQ7or7hsOHhMoenV_PZJrWvcGfucTZzmcAZnYpUWGBGc",
-              "correspondance": "meme",
-              "raison": "Même référence 80126 357RNM BUIDR, édition limitée à 600 exemplaires, prix unitaire affiché en CHF.",
+              "lien": "https://www.uhrenschmuck24.ch/fr/marken/edox/skydiver.html?srsltid=AY6E960BLd3GbYN4MVFxDBgNJBfHCJglCc_Z1HoDfpZDhkKBewlO2Iql",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même modèle 42 mm (réf. 80126 357RNM) en édition limitée, mais la référence NIRB correspond à un cadran gris selon la page 0, alors que l'article demande un cadran bleu.",
               "source": "web",
-              "citation": "CHF 1'950.00 TVA incluse et livraison gratuite",
+              "citation": "80126 357RNM NIRB 1 Avis CHF 1'950.00",
               "unitesPrix": 1
             }
           ],
-          "ecartes": 42
+          "ecartes": 81
         }
       ],
       "verdict": {
-        "couleur": "vert",
-        "confiance": "moyenne",
-        "reference": 1950,
-        "ecart": 0.6415384615384615,
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 1890,
+        "ecart": 0.6301587301587301,
         "reserves": [
-          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Trouvé à 1890.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
           "Un seul marchand suisse vend ce produit.",
           "QoQa inclut en plus : bracelet supplémentaire."
         ]
@@ -71,89 +94,95 @@
       "prixQoqa": 690,
       "prixBarreQoqa": null,
       "variante": "Rose",
-      "requete": "Edox SkyDiver Date Automatic",
+      "requete": "Edox SkyDiver Date Automatic 38mm",
       "bonus": null,
       "preuves": [
         {
-          "titre": "homme Edox SkyDiver Date Automatic",
-          "marchand": "Chrono24.ch",
-          "prix": 688,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Edox+SkyDiver+Date+Automatic&prds=localAnnotatedOfferId:1,catalogid:12833499119252633726,gpcid:8421005662327192019,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "titre": "Edox Skydiver Automatic 38mm 80131-357RNRM-VIO",
+          "marchand": "inoxy.ch",
+          "prix": 1890,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Edox+SkyDiver+Date+Automatic+38mm&prds=localAnnotatedOfferId:1,catalogid:8946464453394567905,gpcid:6626971730158658230,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
           "officiel": false,
           "correspondance": "meme",
-          "raison": "Même modèle SkyDiver Date Automatic, titre moins précis sans référence ni couleur, mais le modèle est identique.",
-          "source": "shopping"
-        },
-        {
-          "titre": "homme Edox SkyDiver Date Automatic",
-          "marchand": "Chrono24.ch",
-          "prix": 831,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Edox+SkyDiver+Date+Automatic&prds=localAnnotatedOfferId:1,catalogid:2989302053536124225,gpcid:1023735843724125217,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "meme",
-          "raison": "Même modèle SkyDiver Date Automatic, titre moins précis sans référence ni couleur, mais le modèle est identique.",
+          "raison": "Même marque, même modèle Skydiver Automatic 38mm ; seul le suffixe de référence (VIO) suggère une couleur de cadran différente, ce qui est acceptable pour une correspondance « meme ».",
           "source": "shopping"
         },
         {
           "titre": "Edox Skydiver Automatic 38mm 80131-3NM-NDRO",
           "marchand": "inoxy.ch",
           "prix": 1890,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Edox+SkyDiver+Date+Automatic&prds=localAnnotatedOfferId:1,catalogid:6596936256374214249,gpcid:5344172316304779302,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "lien": "https://www.google.com/search?ibp=oshop&q=Edox+SkyDiver+Date+Automatic+38mm&prds=localAnnotatedOfferId:1,catalogid:6596936256374214249,gpcid:5344172316304779302,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
           "officiel": false,
           "correspondance": "meme",
-          "raison": "Même modèle, même référence 80131-3NM-NDRO, même Date Automatic 38 mm.",
+          "raison": "Même marque, même modèle et même taille 38mm ; le suffixe de référence (NDRO) laisse penser à une variante de cadran, sans changement de génération ni de type de produit.",
           "source": "shopping"
+        },
+        {
+          "titre": "Edox SkyDiver Date Automatic Special Edition Ø 38mm",
+          "marchand": "uhrenschmuck24.ch",
+          "prix": 1890,
+          "lien": "https://www.uhrenschmuck24.ch/fr/edox-skydiver-date-automatic-special-edition-o-38mm-80131-3nc-ndro.html?srsltid=AY6E961SmnLvUHfbXDAWspCEKaanp1NfwuOsS3Yp1ld-rmmJe6lAeh_B",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même modèle SkyDiver Date Automatic 38 mm au cadran rose, mais présenté comme édition spéciale (référence 80131 3NC NDRO).",
+          "source": "web",
+          "citation": "CHF 1'890.00 TVA incluse et livraison gratuite",
+          "unitesPrix": 1
         }
       ],
-      "ecartes": 37,
+      "ecartes": 72,
       "composants": [
         {
-          "description": "Edox SkyDiver Date Automatic 38mm, cadran rose, réf. 80131 3NM NDRO, calibre 80 (base Sellita SW 200)",
+          "description": "Edox SkyDiver Date Automatic 38mm (cadran rose)",
           "quantite": 1,
           "unite": "montre",
-          "requete": "Edox SkyDiver Date Automatic",
+          "requete": "Edox SkyDiver Date Automatic 38mm",
           "preuves": [
             {
-              "titre": "homme Edox SkyDiver Date Automatic",
-              "marchand": "Chrono24.ch",
-              "prix": 688,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Edox+SkyDiver+Date+Automatic&prds=localAnnotatedOfferId:1,catalogid:12833499119252633726,gpcid:8421005662327192019,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "titre": "Edox Skydiver Automatic 38mm 80131-357RNRM-VIO",
+              "marchand": "inoxy.ch",
+              "prix": 1890,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Edox+SkyDiver+Date+Automatic+38mm&prds=localAnnotatedOfferId:1,catalogid:8946464453394567905,gpcid:6626971730158658230,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Même modèle SkyDiver Date Automatic, titre moins précis sans référence ni couleur, mais le modèle est identique.",
-              "source": "shopping"
-            },
-            {
-              "titre": "homme Edox SkyDiver Date Automatic",
-              "marchand": "Chrono24.ch",
-              "prix": 831,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Edox+SkyDiver+Date+Automatic&prds=localAnnotatedOfferId:1,catalogid:2989302053536124225,gpcid:1023735843724125217,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": false,
-              "correspondance": "meme",
-              "raison": "Même modèle SkyDiver Date Automatic, titre moins précis sans référence ni couleur, mais le modèle est identique.",
+              "raison": "Même marque, même modèle Skydiver Automatic 38mm ; seul le suffixe de référence (VIO) suggère une couleur de cadran différente, ce qui est acceptable pour une correspondance « meme ».",
               "source": "shopping"
             },
             {
               "titre": "Edox Skydiver Automatic 38mm 80131-3NM-NDRO",
               "marchand": "inoxy.ch",
               "prix": 1890,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Edox+SkyDiver+Date+Automatic&prds=localAnnotatedOfferId:1,catalogid:6596936256374214249,gpcid:5344172316304779302,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "lien": "https://www.google.com/search?ibp=oshop&q=Edox+SkyDiver+Date+Automatic+38mm&prds=localAnnotatedOfferId:1,catalogid:6596936256374214249,gpcid:5344172316304779302,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Même modèle, même référence 80131-3NM-NDRO, même Date Automatic 38 mm.",
+              "raison": "Même marque, même modèle et même taille 38mm ; le suffixe de référence (NDRO) laisse penser à une variante de cadran, sans changement de génération ni de type de produit.",
               "source": "shopping"
+            },
+            {
+              "titre": "Edox SkyDiver Date Automatic Special Edition Ø 38mm",
+              "marchand": "uhrenschmuck24.ch",
+              "prix": 1890,
+              "lien": "https://www.uhrenschmuck24.ch/fr/edox-skydiver-date-automatic-special-edition-o-38mm-80131-3nc-ndro.html?srsltid=AY6E961SmnLvUHfbXDAWspCEKaanp1NfwuOsS3Yp1ld-rmmJe6lAeh_B",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même modèle SkyDiver Date Automatic 38 mm au cadran rose, mais présenté comme édition spéciale (référence 80131 3NC NDRO).",
+              "source": "web",
+              "citation": "CHF 1'890.00 TVA incluse et livraison gratuite",
+              "unitesPrix": 1
             }
           ],
-          "ecartes": 37
+          "ecartes": 72
         }
       ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
-        "reference": 688,
-        "ecart": -0.0029069767441860465,
+        "reference": 1890,
+        "ecart": 0.6349206349206349,
         "reserves": [
-          "Trouvé à 688.00 CHF chez un seul vendeur ; les autres sont plus chers que QoQa : à confirmer avant de conclure."
+          "Trouvé à 1890.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
         ]
       }
     },
@@ -170,28 +199,47 @@
           "titre": "Edox Skydiver Automatic 38mm 80131-357RNRM-VIO",
           "marchand": "inoxy.ch",
           "prix": 1890,
-          "lien": "https://www.google.com/search?ibp=oshop&q=PVD+Edox+Gold+SkyDiver&prds=localAnnotatedOfferId:1,catalogid:8946464453394567905,gpcid:6626971730158658230,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "lien": "https://www.google.com/search?ibp=oshop&q=Gold+SkyDiver+PVD+Edox&prds=localAnnotatedOfferId:1,catalogid:8946464453394567905,gpcid:6626971730158658230,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
           "officiel": false,
           "correspondance": "proche",
-          "raison": "Même famille 80131 et même modèle Skydiver Automatic 38mm, mais le suffixe de référence diffère et « VIO » suggère un cadran violet, donc une variante de couleur qui pourrait ne pas être la finition n",
+          "raison": "Même famille de référence 80131 et même boîtier 38mm, mais le titre omet la fonction Date et le traitement PVD doré, et le suffixe VIO suggère un cadran violet.",
           "source": "shopping"
         },
         {
-          "titre": "Edox SkyDiver Date Automatic Special Edition Ø 38mm",
-          "marchand": "uhrenschmuck24.ch",
-          "prix": 1950,
-          "lien": "https://www.uhrenschmuck24.ch/fr/edox-skydiver-date-automatic-special-edition-o-38mm-80131-37rnc-ni.html?srsltid=AY6E962E_PFCHP1wpTx8ywZxhYEGoe9xeymOjV4EIzytaMuct6AEiv1E",
+          "titre": "Edox Skydiver Automatic 38mm 80131-3NM-NDRO",
+          "marchand": "inoxy.ch",
+          "prix": 1890,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Gold+SkyDiver+PVD+Edox&prds=localAnnotatedOfferId:1,catalogid:6596936256374214249,gpcid:5344172316304779302,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
           "correspondance": "proche",
-          "raison": "Même modèle, 38 mm, calibre 80 (SW 200) et cadran noir, mais la référence est 80131 37RNC NI au lieu de 80131 37RNM NI et le boîtier est en PVD rose.",
-          "source": "web",
-          "citation": "CHF 1'950.00 TVA incluse et livraison gratuite",
-          "unitesPrix": 1
+          "raison": "Même famille de référence 80131 et même boîtier 38mm, le suffixe NDRO évoque noir/doré, mais le titre omet la fonction Date et le traitement PVD, ce qui laisse un doute sur le modèle exact.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Edox Skydiver Automatic 38mm 80131-357RNRM-VIO",
+          "marchand": "inoxy.ch",
+          "prix": 1890,
+          "lien": "https://www.google.com/search?ibp=oshop&q=PVD+SkyDiver+Date+Edox+38mm+Gold+Automatic&prds=localAnnotatedOfferId:1,catalogid:8946464453394567905,gpcid:6626971730158658230,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même famille Skydiver Automatic 38mm, mais le titre ne mentionne ni « Date » ni le traitement PVD doré, et la référence (suffixe VIO) suggère un cadran de couleur différente.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Edox Skydiver Automatic 38mm 80131-3NM-NDRO",
+          "marchand": "inoxy.ch",
+          "prix": 1890,
+          "lien": "https://www.google.com/search?ibp=oshop&q=PVD+SkyDiver+Date+Edox+38mm+Gold+Automatic&prds=localAnnotatedOfferId:1,catalogid:6596936256374214249,gpcid:5344172316304779302,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même famille Skydiver Automatic 38mm et une référence qui pourrait correspondre au coloris noir/doré, mais le titre ne mentionne pas « Date » ni le PVD, la version exacte reste donc incertaine.",
+          "source": "shopping"
         }
       ],
       "ecartes": 29,
       "composants": [
         {
-          "description": "Edox SkyDiver Date Automatic Gold PVD 38mm, cadran noir/doré, réf. 80131 37 RNM NI, calibre 80 (base Sellita SW 200)",
+          "description": "Edox SkyDiver Date Automatic Gold PVD 38mm (noir/doré)",
           "quantite": 1,
           "unite": "montre",
           "requete": "Edox SkyDiver Gold PVD",
@@ -200,22 +248,41 @@
               "titre": "Edox Skydiver Automatic 38mm 80131-357RNRM-VIO",
               "marchand": "inoxy.ch",
               "prix": 1890,
-              "lien": "https://www.google.com/search?ibp=oshop&q=PVD+Edox+Gold+SkyDiver&prds=localAnnotatedOfferId:1,catalogid:8946464453394567905,gpcid:6626971730158658230,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "lien": "https://www.google.com/search?ibp=oshop&q=Gold+SkyDiver+PVD+Edox&prds=localAnnotatedOfferId:1,catalogid:8946464453394567905,gpcid:6626971730158658230,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": false,
               "correspondance": "proche",
-              "raison": "Même famille 80131 et même modèle Skydiver Automatic 38mm, mais le suffixe de référence diffère et « VIO » suggère un cadran violet, donc une variante de couleur qui pourrait ne pas être la finition n",
+              "raison": "Même famille de référence 80131 et même boîtier 38mm, mais le titre omet la fonction Date et le traitement PVD doré, et le suffixe VIO suggère un cadran violet.",
               "source": "shopping"
             },
             {
-              "titre": "Edox SkyDiver Date Automatic Special Edition Ø 38mm",
-              "marchand": "uhrenschmuck24.ch",
-              "prix": 1950,
-              "lien": "https://www.uhrenschmuck24.ch/fr/edox-skydiver-date-automatic-special-edition-o-38mm-80131-37rnc-ni.html?srsltid=AY6E962E_PFCHP1wpTx8ywZxhYEGoe9xeymOjV4EIzytaMuct6AEiv1E",
+              "titre": "Edox Skydiver Automatic 38mm 80131-3NM-NDRO",
+              "marchand": "inoxy.ch",
+              "prix": 1890,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Gold+SkyDiver+PVD+Edox&prds=localAnnotatedOfferId:1,catalogid:6596936256374214249,gpcid:5344172316304779302,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
               "correspondance": "proche",
-              "raison": "Même modèle, 38 mm, calibre 80 (SW 200) et cadran noir, mais la référence est 80131 37RNC NI au lieu de 80131 37RNM NI et le boîtier est en PVD rose.",
-              "source": "web",
-              "citation": "CHF 1'950.00 TVA incluse et livraison gratuite",
-              "unitesPrix": 1
+              "raison": "Même famille de référence 80131 et même boîtier 38mm, le suffixe NDRO évoque noir/doré, mais le titre omet la fonction Date et le traitement PVD, ce qui laisse un doute sur le modèle exact.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Edox Skydiver Automatic 38mm 80131-357RNRM-VIO",
+              "marchand": "inoxy.ch",
+              "prix": 1890,
+              "lien": "https://www.google.com/search?ibp=oshop&q=PVD+SkyDiver+Date+Edox+38mm+Gold+Automatic&prds=localAnnotatedOfferId:1,catalogid:8946464453394567905,gpcid:6626971730158658230,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même famille Skydiver Automatic 38mm, mais le titre ne mentionne ni « Date » ni le traitement PVD doré, et la référence (suffixe VIO) suggère un cadran de couleur différente.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Edox Skydiver Automatic 38mm 80131-3NM-NDRO",
+              "marchand": "inoxy.ch",
+              "prix": 1890,
+              "lien": "https://www.google.com/search?ibp=oshop&q=PVD+SkyDiver+Date+Edox+38mm+Gold+Automatic&prds=localAnnotatedOfferId:1,catalogid:6596936256374214249,gpcid:5344172316304779302,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même famille Skydiver Automatic 38mm et une référence qui pourrait correspondre au coloris noir/doré, mais le titre ne mentionne pas « Date » ni le PVD, la version exacte reste donc incertaine.",
+              "source": "shopping"
             }
           ],
           "ecartes": 29
@@ -234,13 +301,16 @@
   ],
   "produitsNonVerifies": 0,
   "verdict": {
-    "couleur": "vert",
-    "confiance": "moyenne",
-    "reference": null,
-    "ecart": null,
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 1890,
+    "ecart": 0.6301587301587301,
     "reserves": [
-      "2 produit(s) de l'offre invérifiable(s)."
+      "Trouvé à 1890.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+      "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+      "Un seul marchand suisse vend ce produit.",
+      "QoQa inclut en plus : bracelet supplémentaire."
     ]
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

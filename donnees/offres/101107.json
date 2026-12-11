@@ -17,78 +17,38 @@
       "variante": "Ventus Race Mini Bike Pump",
       "requete": "Woowind Ventus Race",
       "bonus": null,
-      "preuves": [
-        {
-          "titre": "Woowind Mini pompe à vélo Ventus Race",
-          "marchand": "Conrad.ch",
-          "prix": 65.95,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Woowind+Race+Ventus&prds=localAnnotatedOfferId:1,catalogid:6666632250504225289,gpcid:5843172339880098390,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "meme",
-          "raison": "Même marque, même modèle Ventus Race, avec un titre en français équivalent.",
-          "source": "shopping"
-        },
-        {
-          "titre": "Woowind Ventus Race Elektrische Velopumpe 120 PSI 8.27 bar Mini Kompressor 120 g Presta Schrader",
-          "marchand": "pandaloo.ch",
-          "prix": 100,
-          "lien": null,
-          "officiel": false,
-          "correspondance": "meme",
-          "raison": "Le titre nomme la même marque et le même modèle Ventus Race ; la mention allemande et les caractéristiques supplémentaires ne changent pas le produit.",
-          "source": "shopping"
-        }
-      ],
-      "ecartes": 22,
+      "preuves": [],
+      "ecartes": 81,
       "composants": [
         {
-          "description": "Woowind Ventus Race Mini Bike Pump, mini pompe à vélo",
+          "description": "Woowind Ventus Race Mini Bike Pump",
           "quantite": 1,
           "unite": "article",
           "requete": "Woowind Ventus Race",
-          "preuves": [
-            {
-              "titre": "Woowind Mini pompe à vélo Ventus Race",
-              "marchand": "Conrad.ch",
-              "prix": 65.95,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Woowind+Race+Ventus&prds=localAnnotatedOfferId:1,catalogid:6666632250504225289,gpcid:5843172339880098390,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": false,
-              "correspondance": "meme",
-              "raison": "Même marque, même modèle Ventus Race, avec un titre en français équivalent.",
-              "source": "shopping"
-            },
-            {
-              "titre": "Woowind Ventus Race Elektrische Velopumpe 120 PSI 8.27 bar Mini Kompressor 120 g Presta Schrader",
-              "marchand": "pandaloo.ch",
-              "prix": 100,
-              "lien": null,
-              "officiel": false,
-              "correspondance": "meme",
-              "raison": "Le titre nomme la même marque et le même modèle Ventus Race ; la mention allemande et les caractéristiques supplémentaires ne changent pas le produit.",
-              "source": "shopping"
-            }
-          ],
-          "ecartes": 22
+          "preuves": [],
+          "ecartes": 81
         }
       ],
       "verdict": {
-        "couleur": "vert",
-        "confiance": "haute",
-        "reference": 65.95,
-        "ecart": 0.24336618650492803,
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
         "reserves": [
-          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
+          "Aucun marchand suisse sérieux ne vend ce produit."
         ]
       }
     }
   ],
   "produitsNonVerifies": 0,
   "verdict": {
-    "couleur": "vert",
-    "confiance": "haute",
+    "couleur": "blanc",
+    "confiance": null,
     "reference": null,
     "ecart": null,
-    "reserves": []
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

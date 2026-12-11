@@ -3,8 +3,8 @@
   "titre": "Stan Wawrinka à Palexpo Billet pour sa soirée d'adieux \"One Last Backhand\"",
   "univers": "Expériences",
   "lien": "https://www.qoqa.ch/fr/offers/101915",
-  "prixMin": 130,
-  "prixMax": 520,
+  "prixMin": null,
+  "prixMax": null,
   "debut": "2026-12-11T14:21:00.000+01:00",
   "fin": "2026-12-11T20:00:00.000+01:00",
   "type": "experience",
@@ -12,7 +12,7 @@
     {
       "id": "173743",
       "nom": "Billet – ONE LAST BACKHAND - Stan Wawrinka's farewell night",
-      "prixQoqa": 130,
+      "prixQoqa": null,
       "prixBarreQoqa": null,
       "requete": null,
       "preuves": [],
@@ -38,5 +38,5 @@
       "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
     ]
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

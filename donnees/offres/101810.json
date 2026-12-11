@@ -3,8 +3,8 @@
   "titre": "Moto Evasion - Triumph Tracker 400 Sur les chapeaux de roues pour nos 21 ans",
   "univers": "Brico, Jardin & Co",
   "lien": "https://www.qoqa.ch/fr/offers/101810",
-  "prixMin": 3499,
-  "prixMax": 3499,
+  "prixMin": null,
+  "prixMax": null,
   "debut": "2026-12-11T15:41:00.000+01:00",
   "fin": "2026-12-11T20:00:00.000+01:00",
   "type": "marque",
@@ -12,39 +12,41 @@
     {
       "id": "171853",
       "nom": "Triumph Tracker 400",
-      "prixQoqa": 3499,
-      "prixBarreQoqa": 7025,
-      "variante": "Couleur au choix : Aluminium silver, Racing yellow ou Phantom black ",
+      "prixQoqa": null,
+      "prixBarreQoqa": null,
+      "variante": null,
       "requete": "Triumph Tracker 400",
-      "bonus": null,
+      "bonus": "Mise en service par l'atelier Triumph Lausanne (préparation, contrôles, réglages, présentation des commandes), démarches d'immatriculation, livraison ",
       "preuves": [
         {
           "titre": "Nouvelle Tracker 400",
           "marchand": "triumphmotorcycles.ch",
           "prix": 6645,
           "lien": "https://www.triumphmotorcycles.ch/bikes/classic/tracker/tracker-400",
+          "officiel": false,
           "correspondance": "meme",
-          "raison": "Page officielle Triumph Suisse, même modèle Tracker 400, prix affiché « à partir de » pour une moto.",
+          "raison": "Page officielle Triumph Suisse pour la Tracker 400 de base, prix affiché comme point d'entrée de la gamme.",
           "source": "web",
           "citation": "À partir de 6 645.00 CHF",
           "unitesPrix": 1
         },
         {
-          "titre": "Triumph Tracker 400",
+          "titre": "Triumph élargit sa gamme 400 avec les Tracker 400 (et Thruxton 400)",
           "marchand": "acidmoto.ch",
           "prix": 6645,
           "lien": "https://acidmoto.ch/site/triumph-elargit-sa-gamme-400-avec-les-tracker-400-et-thruxton-400/",
+          "officiel": false,
           "correspondance": "meme",
-          "raison": "Page AcidMoto.ch confirmant le prix suisse de la Tracker 400 2026, une moto.",
+          "raison": "Article de presse suisse donnant le prix de la Tracker 400 proposée en Suisse, confirmé dans la fiche produit.",
           "source": "web",
           "citation": "En Suisse, la Tracker 400 sera proposée à CHF 6’645.–",
           "unitesPrix": 1
         }
       ],
-      "ecartes": 30,
+      "ecartes": 29,
       "composants": [
         {
-          "description": "Triumph Tracker 400 neuve, modèle de base, coloris au choix",
+          "description": "Triumph Tracker 400 neuve, modèle de base, monocylindre 398 cm³, 42 ch",
           "quantite": 1,
           "unite": "moto",
           "requete": "Triumph Tracker 400",
@@ -54,45 +56,49 @@
               "marchand": "triumphmotorcycles.ch",
               "prix": 6645,
               "lien": "https://www.triumphmotorcycles.ch/bikes/classic/tracker/tracker-400",
+              "officiel": false,
               "correspondance": "meme",
-              "raison": "Page officielle Triumph Suisse, même modèle Tracker 400, prix affiché « à partir de » pour une moto.",
+              "raison": "Page officielle Triumph Suisse pour la Tracker 400 de base, prix affiché comme point d'entrée de la gamme.",
               "source": "web",
               "citation": "À partir de 6 645.00 CHF",
               "unitesPrix": 1
             },
             {
-              "titre": "Triumph Tracker 400",
+              "titre": "Triumph élargit sa gamme 400 avec les Tracker 400 (et Thruxton 400)",
               "marchand": "acidmoto.ch",
               "prix": 6645,
               "lien": "https://acidmoto.ch/site/triumph-elargit-sa-gamme-400-avec-les-tracker-400-et-thruxton-400/",
+              "officiel": false,
               "correspondance": "meme",
-              "raison": "Page AcidMoto.ch confirmant le prix suisse de la Tracker 400 2026, une moto.",
+              "raison": "Article de presse suisse donnant le prix de la Tracker 400 proposée en Suisse, confirmé dans la fiche produit.",
               "source": "web",
               "citation": "En Suisse, la Tracker 400 sera proposée à CHF 6’645.–",
               "unitesPrix": 1
             }
           ],
-          "ecartes": 30
+          "ecartes": 29
         }
       ],
       "verdict": {
-        "couleur": "vert",
-        "confiance": "haute",
-        "reference": 6645,
-        "ecart": 0.47343867569601206,
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
         "reserves": [
-          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte."
+          "Le prix QoQa n'est pas public."
         ]
       }
     }
   ],
   "produitsNonVerifies": 0,
   "verdict": {
-    "couleur": "vert",
-    "confiance": "haute",
+    "couleur": "blanc",
+    "confiance": null,
     "reference": null,
     "ecart": null,
-    "reserves": []
+    "reserves": [
+      "Le prix QoQa n'est pas public."
+    ]
   },
-  "releveLe": "2026-12-11T17:13:10.512Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

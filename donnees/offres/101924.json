@@ -18,15 +18,15 @@
       "requete": "Diaïwaïe fleurs à semer",
       "bonus": null,
       "preuves": [],
-      "ecartes": 43,
+      "ecartes": 0,
       "composants": [
         {
-          "description": "Kit à semer Diaïwaïe fleurs des champs, boîte métal illustrée, 2 pastilles de terre compactée, sachet de graines, notice",
+          "description": "Diaïwaïe kit à semer fleurs des champs, boîte en métal illustrée avec message « J'irai où tu iras » (2 pastilles de terre, sachet de graines, notice)",
           "quantite": 1,
-          "unite": "boîte",
+          "unite": "article",
           "requete": "Diaïwaïe fleurs à semer",
           "preuves": [],
-          "ecartes": 43
+          "ecartes": 0
         }
       ],
       "verdict": {
@@ -48,15 +48,15 @@
       "requete": "Diaïwaïe trèfles à semer",
       "bonus": null,
       "preuves": [],
-      "ecartes": 13,
+      "ecartes": 40,
       "composants": [
         {
-          "description": "Kit à semer Diaïwaïe trèfles, boîte métal illustrée, 2 pastilles de terre compactée, sachet de graines, notice",
+          "description": "Diaïwaïe kit à semer trèfles, boîte en métal illustrée avec message « Cultive ton bonheur » (2 pastilles de terre, sachet de graines, notice)",
           "quantite": 1,
-          "unite": "boîte",
+          "unite": "article",
           "requete": "Diaïwaïe trèfles à semer",
           "preuves": [],
-          "ecartes": 13
+          "ecartes": 40
         }
       ],
       "verdict": {
@@ -75,18 +75,18 @@
       "prixQoqa": 19.9,
       "prixBarreQoqa": null,
       "variante": "Trèfle - Lass deine Träume wachsen",
-      "requete": "Diaïwaïe trèfles à semer",
+      "requete": "Diaïwaïe graines trèfle",
       "bonus": null,
       "preuves": [],
-      "ecartes": 13,
+      "ecartes": 80,
       "composants": [
         {
-          "description": "Kit à semer Diaïwaïe trèfles, boîte métal illustrée, 2 pastilles de terre compactée, sachet de graines, notice",
+          "description": "Diaïwaïe kit à semer trèfle, boîte en métal illustrée avec message « Lass deine Träume wachsen » (2 pastilles de terre, sachet de graines, notice)",
           "quantite": 1,
-          "unite": "boîte",
-          "requete": "Diaïwaïe trèfles à semer",
+          "unite": "article",
+          "requete": "Diaïwaïe graines trèfle",
           "preuves": [],
-          "ecartes": 13
+          "ecartes": 80
         }
       ],
       "verdict": {
@@ -110,5 +110,5 @@
       "Aucun marchand suisse sérieux ne vend ce produit."
     ]
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }

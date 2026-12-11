@@ -15,7 +15,7 @@
       "prixQoqa": 49.9,
       "prixBarreQoqa": 69,
       "variante": "Couleur: Dark Navy - Tailles universelles: XS",
-      "requete": "Quiksilver Smoke Trail Cord",
+      "requete": "Quiksilver Smoke Trail",
       "bonus": null,
       "preuves": [
         {
@@ -23,10 +23,11 @@
           "marchand": "fr.hardloop.ch",
           "prix": 65,
           "lien": "https://fr.hardloop.ch/produit/97316-quiksilver-smoke-trail-cord-chemise-homme",
+          "officiel": false,
           "correspondance": "meme",
-          "raison": "Même chemise Smoke Trail Cord de Quiksilver en velours côtelé coton pour homme, mais la page indique qu'elle n'est plus disponible.",
+          "raison": "Même modèle Smoke Trail Cord pour homme en 100 % coton, prix d'une seule chemise ; la page indique que le produit n'est plus disponible.",
           "source": "web",
-          "citation": "CHF 65,00\nTVA et douane inclus",
+          "citation": "Prix actuel CHF 65,00 TVA et douane inclus",
           "unitesPrix": 1
         },
         {
@@ -34,30 +35,32 @@
           "marchand": "fr.zalando.ch",
           "prix": 69,
           "lien": "https://fr.zalando.ch/quiksilver-smoke-trail-cord-chemise-cnw-qu121005x-o11.html?size=XXL",
+          "officiel": false,
           "correspondance": "meme",
-          "raison": "Même chemise Quiksilver Smoke Trail en velours côtelé 100 % coton pour homme ; le grammage de 170 g/m² n'est pas indiqué sur la page.",
+          "raison": "Même modèle Smoke Trail en coton velours côtelé, en coloris cnw, prix d'une seule chemise.",
           "source": "web",
-          "citation": "CHF 69.00\nTVA incluse",
+          "citation": "SMOKE TRAIL - Chemise - cnw CHF 69.00 TVA incluse",
           "unitesPrix": 1
         }
       ],
-      "ecartes": 41,
+      "ecartes": 81,
       "composants": [
         {
-          "description": "Chemise Quiksilver Smoke Trail Cord homme, velours côtelé en coton 170 g/m²",
+          "description": "Chemise Quiksilver Smoke Trail Cord, homme, velours côtelé en coton 170 g/m²",
           "quantite": 1,
           "unite": "article",
-          "requete": "Quiksilver Smoke Trail Cord",
+          "requete": "Quiksilver Smoke Trail",
           "preuves": [
             {
               "titre": "Smoke Trail Cord - Chemise homme",
               "marchand": "fr.hardloop.ch",
               "prix": 65,
               "lien": "https://fr.hardloop.ch/produit/97316-quiksilver-smoke-trail-cord-chemise-homme",
+              "officiel": false,
               "correspondance": "meme",
-              "raison": "Même chemise Smoke Trail Cord de Quiksilver en velours côtelé coton pour homme, mais la page indique qu'elle n'est plus disponible.",
+              "raison": "Même modèle Smoke Trail Cord pour homme en 100 % coton, prix d'une seule chemise ; la page indique que le produit n'est plus disponible.",
               "source": "web",
-              "citation": "CHF 65,00\nTVA et douane inclus",
+              "citation": "Prix actuel CHF 65,00 TVA et douane inclus",
               "unitesPrix": 1
             },
             {
@@ -65,14 +68,15 @@
               "marchand": "fr.zalando.ch",
               "prix": 69,
               "lien": "https://fr.zalando.ch/quiksilver-smoke-trail-cord-chemise-cnw-qu121005x-o11.html?size=XXL",
+              "officiel": false,
               "correspondance": "meme",
-              "raison": "Même chemise Quiksilver Smoke Trail en velours côtelé 100 % coton pour homme ; le grammage de 170 g/m² n'est pas indiqué sur la page.",
+              "raison": "Même modèle Smoke Trail en coton velours côtelé, en coloris cnw, prix d'une seule chemise.",
               "source": "web",
-              "citation": "CHF 69.00\nTVA incluse",
+              "citation": "SMOKE TRAIL - Chemise - cnw CHF 69.00 TVA incluse",
               "unitesPrix": 1
             }
           ],
-          "ecartes": 41
+          "ecartes": 81
         }
       ],
       "verdict": {
@@ -90,51 +94,54 @@
       "nom": "Chemise Let It Go Cord – Femme",
       "prixQoqa": 49.9,
       "prixBarreQoqa": 75,
-      "variante": "Couleur: Oil Green - Tailles universelles: S",
-      "requete": "Roxy Let It Go Cord",
+      "variante": "Couleur: Oil Green - Tailles universelles: XXL",
+      "requete": "Roxy Let It Go",
       "bonus": null,
       "preuves": [
         {
-          "titre": "Roxy Let It Go Cord - Chemise femme",
-          "marchand": "fr.hardloop.ch",
-          "prix": 52.78,
-          "lien": "https://fr.hardloop.ch/produit/89182-roxy-let-it-go-cord-chemise-femme",
+          "titre": "Roxy LET IT GO CORD - Chemise - anthracite",
+          "marchand": "fr.zalando.ch",
+          "prix": 53,
+          "lien": "https://fr.zalando.ch/roxy-let-it-go-cord-chemise-anthracite-ro521e08a-q11.html",
+          "officiel": false,
           "correspondance": "meme",
-          "raison": "Même chemise Roxy Let It Go Cord femme, prix actuel par article ; le produit est indiqué comme plus disponible sur la page.",
+          "raison": "Même chemise Roxy Let It Go Cord pour femme ; le prix est affiché « à partir de », car il dépend de la taille, et le prix barré de 75.00 CHF est ignoré.",
           "source": "web",
-          "citation": "Roxy Let It Go Cord - Chemise femme Prix actuel CHF 52,78",
+          "citation": "à partir de CHF 53.00",
           "unitesPrix": 1
         }
       ],
-      "ecartes": 42,
+      "ecartes": 82,
       "composants": [
         {
-          "description": "Chemise Roxy Let It Go Cord femme, coton velours côtelé 205 g/m²",
+          "description": "Chemise Roxy Let It Go Cord, femme, coton velours côtelé lourd 205 g/m²",
           "quantite": 1,
           "unite": "article",
-          "requete": "Roxy Let It Go Cord",
+          "requete": "Roxy Let It Go",
           "preuves": [
             {
-              "titre": "Roxy Let It Go Cord - Chemise femme",
-              "marchand": "fr.hardloop.ch",
-              "prix": 52.78,
-              "lien": "https://fr.hardloop.ch/produit/89182-roxy-let-it-go-cord-chemise-femme",
+              "titre": "Roxy LET IT GO CORD - Chemise - anthracite",
+              "marchand": "fr.zalando.ch",
+              "prix": 53,
+              "lien": "https://fr.zalando.ch/roxy-let-it-go-cord-chemise-anthracite-ro521e08a-q11.html",
+              "officiel": false,
               "correspondance": "meme",
-              "raison": "Même chemise Roxy Let It Go Cord femme, prix actuel par article ; le produit est indiqué comme plus disponible sur la page.",
+              "raison": "Même chemise Roxy Let It Go Cord pour femme ; le prix est affiché « à partir de », car il dépend de la taille, et le prix barré de 75.00 CHF est ignoré.",
               "source": "web",
-              "citation": "Roxy Let It Go Cord - Chemise femme Prix actuel CHF 52,78",
+              "citation": "à partir de CHF 53.00",
               "unitesPrix": 1
             }
           ],
-          "ecartes": 42
+          "ecartes": 82
         }
       ],
       "verdict": {
-        "couleur": "jaune",
-        "confiance": "moyenne",
-        "reference": 52.78,
-        "ecart": 0.05456612353164082,
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 53,
+        "ecart": 0.05849056603773588,
         "reserves": [
+          "Trouvé à 53.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
           "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
           "Un seul marchand suisse vend ce produit."
         ]
@@ -143,13 +150,13 @@
   ],
   "produitsNonVerifies": 0,
   "verdict": {
-    "couleur": "jaune",
-    "confiance": "moyenne",
+    "couleur": "vert",
+    "confiance": "haute",
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Les produits de l'offre n'ont pas tous le même verdict."
+      "1 produit(s) de l'offre invérifiable(s)."
     ]
   },
-  "releveLe": "2026-12-11T13:26:12.902Z"
+  "releveLe": "2026-12-11T18:47:51.270Z"
 }
