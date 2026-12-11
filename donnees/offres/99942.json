@@ -1,0 +1,99 @@
+{
+  "id": "99942",
+  "titre": "Birkenstock Sabot Boston en cuir velours",
+  "univers": "Mode",
+  "lien": "https://www.qoqa.ch/fr/offers/99942",
+  "prixMin": 119,
+  "prixMax": 129,
+  "debut": "2026-12-09T20:00:00.000+01:00",
+  "fin": "2026-12-11T20:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "165288",
+      "nom": "Sabots Boston en cuir velours, largeur étroite – Unisexe",
+      "prixQoqa": 119,
+      "prixBarreQoqa": 180,
+      "requete": "Birkenstock Boston",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Birkenstock Femme Boston Sabots",
+          "marchand": "BIRKENSTOCK",
+          "prix": 185,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston&prds=localAnnotatedOfferId:1,catalogid:1878904228484736935,gpcid:2605493248237030508,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même modèle Boston en sabots, mais libellé « Femme » alors que le produit recherché est unisexe."
+        },
+        {
+          "titre": "Birkenstock Boston",
+          "marchand": "galaxus.ch",
+          "prix": 191,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston&prds=localAnnotatedOfferId:1,catalogid:14414433793250151858,gpcid:160233718685666592,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Boston, titre abrégé sans précision de matière."
+        },
+        {
+          "titre": "Birkenstock Boston Soft Footbed-Suede Taupe EU 35",
+          "marchand": "Hypedstuff CH",
+          "prix": 199.9,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même modèle Boston en daim (velours), mais avec un footbed « Soft Footbed », variante de construction."
+        },
+        {
+          "titre": "Birkenstock Boston",
+          "marchand": "Hypedstuff CH",
+          "prix": 259.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Birkenstock+Boston&prds=localAnnotatedOfferId:1,catalogid:1497026037923708143,gpcid:8510488761031195684,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Boston, matière non précisée dans le titre, ce qui est une formulation abrégée."
+        }
+      ],
+      "ecartes": 36,
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 191,
+        "ecart": 0.3769633507853403,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
+        ]
+      }
+    },
+    {
+      "id": "165289",
+      "nom": "Sabots Boston en cuir velours, largeur normale – Unisexe",
+      "prixQoqa": 129,
+      "prixBarreQoqa": 195,
+      "requete": "Birkenstock Boston",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "vert",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "1 produit(s) de l'offre invérifiable(s)."
+    ]
+  },
+  "releveLe": "2026-12-11T11:42:48.457Z"
+}
