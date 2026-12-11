@@ -1,0 +1,42 @@
+{
+  "id": "900003",
+  "titre": "Exemple Hôtel Séjour d'une nuit",
+  "univers": "Expériences",
+  "lien": "https://www.qoqa.ch/fr/offers/900003",
+  "prixMin": 699.0,
+  "prixMax": 699.0,
+  "debut": null,
+  "fin": "2099-12-31T12:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "3",
+      "nom": "Séjour",
+      "prixQoqa": 699.0,
+      "prixBarreQoqa": 1090.0,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Expérience : la méthode de comparaison des séjours et prestations n'est pas encore en service."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Expérience : la méthode de comparaison des séjours et prestations n'est pas encore en service."
+    ]
+  },
+  "releveLe": "2026-12-11T11:30:00.000Z"
+}

@@ -23,3 +23,108 @@ h1 {
   margin: 0 0 1.5rem;
   font-size: 1.125rem;
 }
+
+a {
+  color: inherit;
+}
+
+.discret {
+  opacity: 0.75;
+  font-size: 0.9rem;
+}
+
+.offres {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.carte,
+.produit {
+  border: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+  border-left-width: 6px;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin: 0 0 1rem;
+}
+
+.carte h2,
+.produit h2 {
+  font-size: 1.1rem;
+  margin: 0.25rem 0;
+}
+
+.carte p {
+  margin: 0.25rem 0;
+}
+
+.vert { border-left-color: #1a9e4b; }
+.jaune { border-left-color: #d9a400; }
+.rouge { border-left-color: #d0362b; }
+.blanc { border-left-color: #9a9a9a; }
+
+.verdict {
+  font-weight: 600;
+}
+
+.verdict.grand {
+  font-size: 1.25rem;
+  margin: 1rem 0 0;
+}
+
+.titre-offre {
+  font-size: 1.5rem;
+}
+
+.liens {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.reserves {
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: minmax(7rem, 45%) 1fr;
+  gap: 0.25rem 1rem;
+  margin: 0.5rem 0;
+}
+
+dt {
+  opacity: 0.75;
+}
+
+dd {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+caption {
+  text-align: left;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+th,
+td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.35rem 0.25rem;
+  border-top: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+  overflow-wrap: anywhere;
+}
+
+footer {
+  margin-top: 2rem;
+  font-size: 0.85rem;
+  opacity: 0.75;
+}

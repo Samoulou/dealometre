@@ -7,6 +7,8 @@ on:
   pull_request:
   push:
     branches: [main]
+    # Les commits de verdicts du passage ne touchent pas au code.
+    paths-ignore: ["donnees/**"]
 
 concurrency:
   group: ci-${{ github.ref }}

@@ -28,6 +28,7 @@ maj: 2026-12-11
 **Statut :** active
 
 ## D-004 · 11.12.2026 · Pile technique : Next.js seul pour le socle, le reste au premier besoin
+> Précisée par D-008 pour le stockage et le passage quotidien du MVP.
 **Décision :** socle en Next.js 16, React 19 et TypeScript, tests Vitest et Playwright à 390 px, CI GitHub Actions, `vercel.json` (main seulement, Francfort). Postgres Neon avec Drizzle, Vercel Cron, Brevo et OpenRouter restent la cible, ajoutés chacun avec le premier epic qui en a besoin. Pas de Tailwind ni de design system pour l'instant : une feuille de style simple. La CI tourne sans base de données jusqu'à la première table.
 **Pourquoi :** même pile qu'EnCave, que les agents et Sam connaissent ; le plus simple qui fonctionne (garde-fou 7) interdit d'installer ce qui ne sert pas encore. Alternative écartée : copier tout le `package.json` d'EnCave (Stripe, GSAP, agendas), inutile ici.
 **Décidé par :** agent
@@ -49,4 +50,10 @@ maj: 2026-12-11
 **Décision :** une table par type d'offre (référence produit, section 3.1) fixe où chercher le prix : d'abord ce que QoQa inclut, puis le site officiel, puis les marchands suisses de la catégorie. Pour un produit de marque, la référence est le meilleur prix marchand, le site officiel ne donne que le prix conseillé. Occasions, petites annonces et marchands étrangers sont exclus. Tout passe par Serper (D-006) : Google Shopping pour les produits, recherche web pour trouver le site officiel.
 **Pourquoi :** Sam a proposé cet ordre le 11.12.2026 (site officiel, avantages QoQa, marketplaces, toppreise, Galaxus, Digitec). On le garde, avec un ajustement : le prix conseillé de la marque est souvent au-dessus du marché, et le prendre comme référence ferait passer de fausses affaires pour des vraies. Alternative écartée : toppreise.ch, qui bloque les serveurs (garde-fou 5) ; Digitec et Galaxus remontent déjà par Google Shopping.
 **Décidé par :** agent, sur la proposition de Sam
+**Statut :** active
+
+## D-008 · 11.12.2026 · Architecture du MVP : passage dans GitHub Actions, verdicts en fichiers JSON
+**Décision :** le passage quotidien tourne dans GitHub Actions (deux fois par jour, après les nouvelles offres de midi et du soir). Il lit les offres par l'API publique que QoQa ouvre aux agents (`api.qoqa.ch/v2/agents`, sans clé), cherche les prix (Serper, D-006), demande à l'IA de juger « même produit » (OpenRouter, modèle `anthropic/claude-haiku-5.5` par défaut), calcule le verdict, et enregistre le tout en fichiers JSON dans `donnees/`, sur `main`. Le site Next.js lit ces fichiers et se reconstruit à chaque passage : pages statiques, aucun appel externe à l'affichage. Pas de base de données ni de Vercel Cron pour le MVP. Les expériences (hôtel, restaurant, spa) reçoivent ⚪ tant que leur méthode n'est pas en service.
+**Pourquoi :** le plus simple qui fonctionne (garde-fou 7). Une trentaine d'offres vivent en même temps : des fichiers suffisent, et git garde l'historique des prix (E6) sans rien ajouter. Sam n'a que deux clés à poser dans les secrets GitHub, pas de compte Neon. L'API agents de QoQa est la lecture la plus polie possible (garde-fou 5). Remplace en partie D-004 : Neon, Drizzle et Vercel Cron attendent le jour où les fichiers ne suffisent plus. Alternatives écartées : Neon + Vercel Cron (deux comptes et une base pour 30 lignes par jour), lire les pages HTML de QoQa (moins poli, plus fragile).
+**Décidé par :** agent
 **Statut :** active

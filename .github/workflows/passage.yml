@@ -1,0 +1,64 @@
+# Passage quotidien (D-008) : lit les offres QoQa, cherche les prix, calcule les verdicts,
+# et enregistre les fichiers de donnees/ sur main. Vercel reconstruit alors le site.
+name: Passage
+
+on:
+  schedule:
+    # 12 h 30 et 20 h 30, heure d'hiver en Suisse (une heure plus tard en été) : après les nouvelles offres.
+    - cron: "30 11 * * *"
+    - cron: "30 19 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: passage
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  passage:
+    name: Verdicts des offres en cours
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      MODELE_IA: ${{ vars.MODELE_IA }}
+    steps:
+      - name: Clés présentes ?
+        id: cles
+        run: |
+          if [ -z "$SERPER_API_KEY" ] || [ -z "$OPENROUTER_API_KEY" ]; then
+            echo "::notice::Clés SERPER_API_KEY et OPENROUTER_API_KEY absentes des secrets : passage sauté."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.cles.outputs.ok == 'true'
+      - uses: pnpm/action-setup@v4
+        if: steps.cles.outputs.ok == 'true'
+      - uses: actions/setup-node@v4
+        if: steps.cles.outputs.ok == 'true'
+        with:
+          node-version: 22
+          cache: pnpm
+      - if: steps.cles.outputs.ok == 'true'
+        run: pnpm install --frozen-lockfile
+      - name: Passage
+        if: steps.cles.outputs.ok == 'true'
+        run: pnpm passage
+      - name: Enregistrer les verdicts
+        if: steps.cles.outputs.ok == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add donnees
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau."
+            exit 0
+          fi
+          git commit -m "Verdicts du $(TZ=Europe/Zurich date '+%d.%m.%Y %H:%M')"
+          git pull --rebase origin main
+          git push origin HEAD:main
