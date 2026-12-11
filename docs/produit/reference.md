@@ -54,7 +54,7 @@ y figurent déjà via Google Shopping.
 - 🟢 vraie affaire · 🟡 correct, sans plus · 🔴 moins cher ou équivalent ailleurs · ⚪ invérifiable.
 - Toujours avec : prix de l'offre, prix de référence, écart, sources, confiance (haute, moyenne, basse), réserves.
 - Expériences : deux chiffres, « prestation seule » et « forfait complet ». Une fourchette quand le prix varie selon la date.
-- Produit sans équivalent exact : ⚪ ; une version proche vendue moins cher retire le 🟢 (D-009).
+- Produit sans équivalent exact : ⚪ ; une version proche vendue moins cher retire le 🟢 si, comparé à elle, l'écart passe sous 15 % (D-009, D-010).
 - Dans le doute : ⚪. Seuils des couleurs à fixer avec le jeu de test (section 6).
 
 ## 5. Epics

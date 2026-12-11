@@ -72,8 +72,10 @@ export function verdictProduit(type: TypeOffre, prixQoqa: number | null, preuves
     reserves.push("Seul le prix public de la boutique de la marque a été trouvé : souvent plus haut que le marché.");
   }
 
-  // Une version proche vendue moins cher que la référence retire la « vraie affaire ».
-  const procheMoinsCher = proches.filter((p) => p.prix < reference).sort((a, b) => a.prix - b.prix)[0];
+  // Une version proche vendue moins cher retire la « vraie affaire » si, comparé à elle, QoQa n'est plus 15 % en dessous.
+  const procheMoinsCher = proches
+    .filter((p) => p.prix < reference && (p.prix - prixQoqa) / p.prix < SEUIL_VERT)
+    .sort((a, b) => a.prix - b.prix)[0];
   if (couleur === "vert" && procheMoinsCher) {
     couleur = "jaune";
     reserves.push(`Une version proche est vendue ${formatChf(procheMoinsCher.prix)} chez ${procheMoinsCher.marchand}.`);
