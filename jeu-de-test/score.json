@@ -1,11 +1,11 @@
 {
-  "score": 70.1,
-  "couleursTrouvees": 15,
-  "couleursAttendues": 21,
+  "score": 73.2,
+  "couleursTrouvees": 17,
+  "couleursAttendues": 22,
   "fauxRouges": 0,
   "fauxVerts": 4,
   "modele": "anthropic/claude-haiku-5.5",
-  "attendus": "aa14632f45c6",
+  "attendus": "64ff71adb883",
   "lignes": [
     {
       "offre": "99942",
@@ -352,10 +352,10 @@
       "produit": "170412",
       "nom": "Menu d'Antan - bon pour 2 personnes",
       "attendu": "vert",
-      "obtenu": "blanc",
-      "reference": null,
-      "points": 0,
-      "classe": "manque"
+      "obtenu": "vert",
+      "reference": 380,
+      "points": 1,
+      "classe": "juste"
     },
     {
       "offre": "101426",
@@ -676,6 +676,46 @@
       "reference": 15.9,
       "points": -1,
       "classe": "erreur"
+    },
+    {
+      "offre": "101687",
+      "produit": "171057",
+      "nom": "Nürburgring eSports Bar ",
+      "attendu": "vert",
+      "obtenu": "vert",
+      "reference": 85,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "102300",
+      "produit": "173570",
+      "nom": "Domaine de la Grand'Cour 2024 75cl",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "102300",
+      "produit": "173571",
+      "nom": "Lieu dit Vuril 2024 75cl",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "102300",
+      "produit": "173572",
+      "nom": "Tous Ensemble 2024 75cl",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": null,
+      "points": 1,
+      "classe": "juste"
     }
   ]
 }

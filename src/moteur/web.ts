@@ -79,7 +79,7 @@ export function siteOfficiel(resultats: ResultatWeb[]): ResultatWeb | null {
   return resultats.find((r) => estUnVendeur(r.lien)) ?? null;
 }
 
-const MOTS_UTILES = /carte|menu|tarif|prix|price|rates?\b|offres?\b|chambre|room|suite|spa\b|soins?\b|massage|forfait|package|s[ée]jour|bons?[-_ ]cadeaux?|gutschein|speisekarte|preise|zimmer/i;
+const MOTS_UTILES = /carte|menu|tarif|prix|price|rates?\b|booking|r[ée]serv|buchen|tickets?\b|offres?\b|chambre|room|suite|spa\b|soins?\b|massage|forfait|package|s[ée]jour|bons?[-_ ]cadeaux?|gutschein|speisekarte|preise|zimmer/i;
 const AUTRE_LANGUE = /(^|[/_-])(en|de|it|english|deutsch)([/_.-]|$)/i;
 const INUTILE = /\.(jpe?g|png|gif|webp|svg|zip|docx?|xlsx?)$|\/(wp-admin|admin|login|panier|cart|checkout|compte|account)\b|mailto:|tel:/i;
 
@@ -103,8 +103,10 @@ export function interetLien(url: string, texte: string): number {
 /**
  * Lit le site officiel d'un établissement : la page trouvée, l'accueil, puis les liens les plus utiles
  * (cartes, menus, tarifs), du même site seulement, au plus `budget` pages.
+ * `trouvees` : les autres pages du même site renvoyées par la recherche ; au plus 2 pages utiles
+ * (réservation, tarifs) sont lues en plus du budget.
  */
-export async function explorerSite(depart: string, lecteur: Lecteur, budget = 6): Promise<Page[]> {
+export async function explorerSite(depart: string, lecteur: Lecteur, budget = 6, trouvees: string[] = []): Promise<Page[]> {
   const h = hote(depart);
   const pages: Page[] = [];
   const vus = new Set<string>();
@@ -120,6 +122,10 @@ export async function explorerSite(depart: string, lecteur: Lecteur, budget = 6)
   } catch {
     // adresse illisible : seule la page de départ
   }
+  // Au plus 2 pages utiles (tarifs, réservation), en plus du budget : elles ne prennent pas la place de la carte.
+  const utiles = trouvees.filter((u) => hote(u) === h && u !== depart && interetLien(u, "") > 0).slice(0, 2);
+  for (const u of utiles) ajouter(u, 8);
+  budget += utiles.length;
   while (file.length > 0 && pages.length < budget) {
     file.sort((a, b) => b.score - a.score);
     const prochain = file.shift() as { url: string; score: number };

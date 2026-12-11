@@ -266,6 +266,23 @@ describe("restaurant : le même menu sur le site officiel (D-011)", () => {
     return { source: source({}), juge: j, web, lecteur };
   }
 
+  it("les conditions du bon accompagnent chaque verdict", async () => {
+    const o = outils();
+    o.juge.analyserExperience = vi.fn(async () => ({ ...analyse, conditions: ["Soir et samedi midi, du mardi au samedi", "Événements spéciaux exclus"] }));
+    const v = await verifierOffre(offre, o, maintenant);
+    expect(v.produits.every((p) => p.verdict.reserves.some((r) => r === "Conditions du bon : Soir et samedi midi, du mardi au samedi ; Événements spéciaux exclus."))).toBe(true);
+  });
+
+  it("une analyse sans prestation est relue une fois, avec un rappel", async () => {
+    const o = outils();
+    const vide: AnalyseExperience = { genre: "restaurant", etablissement: null, requete: null, prestations: [] };
+    o.juge.analyserExperience = vi.fn().mockResolvedValueOnce(vide).mockResolvedValueOnce(analyse);
+    const v = await verifierOffre(offre, o, maintenant);
+    expect(o.juge.analyserExperience).toHaveBeenCalledTimes(2);
+    expect(vi.mocked(o.juge.analyserExperience!).mock.calls[1][1]).toBe(true);
+    expect(v.verdict.couleur).toBe("vert");
+  });
+
   it("Menu d'Antan pour 2 à 189 CHF contre 2 × 140 CHF à la carte : vraie affaire, prouvée", async () => {
     const o = outils();
     const v = await verifierOffre(offre, o, maintenant);

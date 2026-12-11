@@ -313,7 +313,9 @@ async function verifierExperience(offre: ContenuOffreQoqa, outils: Outils, maint
   const sansMethode = () => ({ produits: offre.products.slice(0, PRODUITS_PAR_OFFRE).map((p) => produitBlanc(p, "experience")), nonVerifies: Math.max(0, offre.products.length - PRODUITS_PAR_OFFRE) });
   if (!outils.web || !outils.lecteur || !outils.juge.analyserExperience || !outils.juge.lirePrix) return sansMethode();
 
-  const ex: AnalyseExperience = await outils.juge.analyserExperience(offre);
+  let ex: AnalyseExperience = await outils.juge.analyserExperience(offre);
+  // L'analyse n'est pas toujours stable (Six Senses, 11.12.2026) : une seconde lecture si rien n'est reconnu.
+  if (ex.prestations.length === 0 && ex.genre !== "autre") ex = await outils.juge.analyserExperience(offre, true);
   if (ex.prestations.length === 0) {
     const raison = ex.genre === "autre" ? RAISON_AUTRE : "Aucune prestation à comparer n'a été reconnue dans l'offre.";
     return { produits: offre.products.slice(0, PRODUITS_PAR_OFFRE).map((p) => produitBlanc(p, "experience", blanc(raison))), nonVerifies: Math.max(0, offre.products.length - PRODUITS_PAR_OFFRE) };
@@ -331,8 +333,10 @@ async function verifierExperience(offre: ContenuOffreQoqa, outils: Outils, maint
   const couvert = (variante: string, e: ElementPrestation) => sejours.get(variante)?.sejour?.couverts.includes(e) ?? false;
   const resteAChercher = sejours.size === 0 || ex.prestations.some((p) => p.elements.some((e) => e.valeur === null && !couvert(p.variante, e)));
 
-  const site = resteAChercher ? siteOfficiel(await outils.web.chercher(ex.requete ?? ex.etablissement ?? offre.name)) : null;
-  const pages = site ? await explorerSite(site.lien, outils.lecteur, PAGES_PAR_ETABLISSEMENT) : [];
+  const resultatsSite = resteAChercher ? await outils.web.chercher(ex.requete ?? ex.etablissement ?? offre.name) : [];
+  const site = siteOfficiel(resultatsSite);
+  const memeSite = site ? resultatsSite.map((r) => r.lien).filter((u) => u !== site.lien && hote(u) === hote(site.lien)) : [];
+  const pages = site ? await explorerSite(site.lien, outils.lecteur, PAGES_PAR_ETABLISSEMENT, memeSite) : [];
 
   // Chaque élément à chercher une seule fois, même s'il revient dans plusieurs variantes.
   const articles: { description: string; unite: string | null }[] = [];
@@ -380,6 +384,7 @@ async function verifierExperience(offre: ContenuOffreQoqa, outils: Outils, maint
       ...p.elements.filter((x) => !couvert(p.variante, x)).map(composantElement),
     ];
     let verdict = verdictComposants("experience", variante.price, composants);
+    const conditions = ex.conditions && ex.conditions.length > 0 ? `Conditions du bon : ${ex.conditions.join(" ; ")}.` : null;
     if (pages.length === 0 && !sejour?.sejour) {
       verdict = blanc(site ? `Le site ${hote(site.lien)} n'a pas pu être lu (fermé aux robots ou illisible).` : "Site officiel de l'établissement introuvable.");
       if (sejour?.reserve) verdict.reserves.push(sejour.reserve);
@@ -387,6 +392,7 @@ async function verifierExperience(offre: ContenuOffreQoqa, outils: Outils, maint
       const pourquoi = sejour?.reserve ?? "Le prix d'une nuitée dépend de la date : le site officiel n'affiche pas de tarif fixe lisible.";
       verdict = { ...verdict, reserves: [...verdict.reserves, pourquoi] };
     }
+    if (conditions) verdict = { ...verdict, reserves: [...verdict.reserves, conditions] };
     produits.push({
       id: `${produit.id}-${variante.id}`,
       nom: produit.name?.trim() || offre.name,
