@@ -1,0 +1,53 @@
+{
+  "id": "101687",
+  "titre": "Nürburgring eSports Bar – 5 lieux au choix Simulateur de conduite automobile",
+  "univers": "Expériences",
+  "lien": "https://www.qoqa.ch/fr/offers/101687",
+  "prixMin": 49,
+  "prixMax": 49,
+  "debut": "2026-12-07T10:00:00.000+01:00",
+  "fin": "2026-12-14T10:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "171057-498e72b3-1b91-4161-beed-fdeb0fc542d1",
+      "nom": "Nürburgring eSports Bar",
+      "prixQoqa": 49,
+      "prixBarreQoqa": 85,
+      "variante": "1 session Green Hell Pro",
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "composants": [
+        {
+          "description": "Session Green Hell Pro (60 minutes de simulateur Full Motion)",
+          "quantite": 1,
+          "unite": "personne",
+          "requete": "Nürburgring eSports Bar Suisse site officiel Roche Meyrin Opfikon Kriens Lugano",
+          "preuves": [],
+          "ecartes": 0
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Session Green Hell Pro (60 minutes de simulateur Full Motion)."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Pas de prix sûr pour : Session Green Hell Pro (60 minutes de simulateur Full Motion)."
+    ]
+  },
+  "releveLe": "2026-12-11T17:13:10.512Z"
+}
