@@ -490,6 +490,33 @@
       "raison": "Prix en CHF chez Galaxus, CeDe et Manor, mais version recyclée ou non et pièces (6 ou 8) à confirmer : ⚪ tant que deux sources lues ne concordent pas. Réaudit du 11.12.2026.",
       "reference": null,
       "produits": {}
+    },
+    {
+      "id": "101687",
+      "titre": "Nürburgring eSports Bar – 5 lieux au choix Simulateur de conduite automobile",
+      "lien": "https://www.qoqa.ch/fr/offers/101687",
+      "attendu": "vert",
+      "confiance": "haute",
+      "piege": "forfait",
+      "raison": "1 session Green Hell Pro, 60 min, 1 personne, 49 CHF contre le forfait « Green Hell PRO » à 85 CHF sur la page de réservation officielle (« Race duration: 1h », lu à Roche et Zurich-Opfikon) : −42 %. Ne pas comparer aux 10 minutes à 25 CHF ni aux forfaits de groupe. Ajouté le 11.12.2026 (chasseur-bons-plans, sans regarder le moteur).",
+      "reference": {
+        "marchand": "Nürburgring eSports (site officiel)",
+        "prix": 85,
+        "lien": "https://www.nuerburgring-esports.com/fr/booking/roche-motorsport",
+        "produit": "Green Hell PRO, 60 min, 1 pilote"
+      },
+      "produits": {}
+    },
+    {
+      "id": "102300",
+      "titre": "Jean-Louis Dutraive (Domaine de la Grand'Cour) Fleurie & Brouilly 2024",
+      "lien": "https://www.qoqa.ch/fr/offers/102300",
+      "attendu": "blanc",
+      "confiance": "moyenne",
+      "piege": "marchand unique",
+      "raison": "Vin étranger : aucun marchand suisse ne vend les cuvées 2024 ; prix trouvés en USD ou d'un autre millésime (Gourmet Hunters 2022, hors TVA). Pas de référence sûre. Ajouté le 11.12.2026 (chasseur-bons-plans, sans regarder le moteur).",
+      "reference": null,
+      "produits": {}
     }
   ]
 }

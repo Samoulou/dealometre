@@ -146,6 +146,11 @@ describe("analyse d'une expérience (D-011)", () => {
     expect(ex.prestations).toEqual([{ produit: antan.id, variante: antan.variants[1].id, elements: [{ libelle: "Menu d'Antan", quantite: 2, unite: "personne", valeur: null }] }]);
   });
 
+  it("garde au plus 4 conditions du bon, en texte", () => {
+    const ex = validerExperience({ genre: "restaurant", conditions: ["Soir et samedi midi", "", 3, "Du mardi au samedi", "a", "b", "c"], prestations: [] }, offre);
+    expect(ex.conditions).toEqual(["Soir et samedi midi", "Du mardi au samedi", "a", "b"]);
+  });
+
   it("un forfait de voyage ou un concert n'a pas de prestation à comparer", () => {
     const ex = validerExperience({ genre: "autre", prestations: [{ produit: antan.id, variante: antan.variants[1].id, elements: [{ libelle: "x", quantite: 1 }] }] }, offre);
     expect(ex.prestations).toEqual([]);

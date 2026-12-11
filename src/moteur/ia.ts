@@ -52,6 +52,8 @@ export interface ElementPrestation {
 
 export interface AnalyseExperience {
   genre: GenreExperience;
+  /** Conditions du bon qui comptent pour l'acheteur (validité, horaires, exclusions), reprises de l'offre. */
+  conditions?: string[];
   etablissement: string | null;
   requete: string | null;
   prestations: { produit: string; variante: string; elements: ElementPrestation[] }[];
@@ -69,7 +71,8 @@ export interface Juge {
   juger(description: string, resultats: ResultatPrix[], consigne?: string): Promise<Jugement[]>;
   /** Lit sur des pages le prix des articles ; `etablissement` : seul le site de cet établissement compte. */
   lirePrix?(articles: ArticleAPrixer[], pages: Page[], etablissement: string | null): Promise<PrixLu[]>;
-  analyserExperience?(offre: ContenuOffreQoqa): Promise<AnalyseExperience>;
+  /** `relecture` : seconde lecture, quand la première n'a reconnu aucune prestation. */
+  analyserExperience?(offre: ContenuOffreQoqa, relecture?: boolean): Promise<AnalyseExperience>;
 }
 
 /** La variante que l'on compare : la moins chère encore en vente (sinon la moins chère tout court). */
@@ -225,8 +228,12 @@ Réponds en JSON seulement :
 {"genre": "restaurant" | "hotel" | "spa" | "activite" | "autre",
  "etablissement": "<nom exact de l'établissement>",
  "requete": "<recherche Google pour trouver son site officiel : nom et ville>",
- "prestations": [{"produit": "<id du produit>", "variante": "<id de la variante>", "elements": [{"libelle": "<élément, avec le nom exact du menu ou de la chambre>", "quantite": <nombre>, "unite": "personne" | "nuit" | "forfait" | "<autre>", "valeur": <valeur en CHF donnée par l'offre, ou null>}]}]}
-- Un menu pour 2 : un élément « Menu X (4 plats) », quantite 2, unite personne. L'accord mets-vins : un élément de plus, quantite 2. Ce qui est compris dans le menu sur le site (mignardises, amuse-bouche) n'est pas un élément à part.
+ "conditions": ["<condition du bon qui compte pour l'acheteur>"],
+ "prestations": [{"produit": "<id du produit>", "variante": "<id de la variante>", "elements": [{"libelle": "<élément, avec le nom exact du menu, de la chambre, du soin ou de l'activité>", "quantite": <nombre>, "unite": "personne" | "nuit" | "forfait" | "<autre>", "valeur": <valeur en CHF donnée par l'offre, ou null>}]}]}
+- Un menu pour 2 : un élément « Menu X (4 plats) », quantite 2, unite personne. L'accord mets-vins : un élément de plus, nommé d'après son menu (« Accord mets-vins du Menu X »), quantite 2. Ce qui est compris dans le menu sur le site (mignardises, amuse-bouche) n'est pas un élément à part.
+- Un soin ou un spa : un élément par soin, avec sa durée (« Massage aux huiles 60 min »), quantite = nombre de personnes ; une entrée au spa seule : « Entrée au spa, journée ». Une activité : « <activité> <durée ou nombre de tours> », quantite = nombre de participants.
+- Si le bon n'est valable qu'à un créneau plus étroit que les heures d'ouverture (midi seulement, semaine seulement, basse saison), ajoute-le au libellé (« Menu X, midi ») : on le comparera au prix de ce créneau.
+- conditions : au plus 4 phrases courtes, reprises de l'offre : validité, jours et horaires du bon, exclusions, ce qui n'est pas compris (boissons, suppléments). Rien d'inventé.
 - Un crédit ou un bon en francs compris dans l'offre (crédit de 180 CHF au spa) : un élément avec sa valeur. Tout le reste : valeur null.
 - N'ajoute pas ce qui est compris d'office dans le prix public de la prestation : accès au spa des clients de l'hôtel, parking ou wifi gratuits, petit-déjeuner si la chambre l'inclut déjà, mignardises du menu.
 - genre autre : concert, voyage, billets, forfait avec transport. Pour autre, renvoie "prestations": [].`;
@@ -280,7 +287,8 @@ export function validerExperience(brut: unknown, offre: ContenuOffreQoqa): Analy
     vues.add(variante.id);
     prestations.push({ produit: produit.id, variante: variante.id, elements });
   }
-  return { genre, etablissement: texte(o?.etablissement, 120), requete: texte(o?.requete, 150), prestations: genre === "autre" ? [] : prestations };
+  const conditions = (Array.isArray(o?.conditions) ? o.conditions : []).map((c) => texte(c, 160)).filter((c): c is string => c !== null).slice(0, 4);
+  return { genre, etablissement: texte(o?.etablissement, 120), requete: texte(o?.requete, 150), conditions, prestations: genre === "autre" ? [] : prestations };
 }
 
 function textePages(pages: Page[]): string {
@@ -326,12 +334,13 @@ export function jugeOpenRouter(cle: string, modele = MODELE_PAR_DEFAUT, options:
       const qui = etablissement ? `Établissement : ${etablissement}\n\n` : "";
       return validerPrixLus(await demander(consigne, `${qui}Articles :\n${liste}\n\nPages :\n${textePages(pages)}`), articles.length, pages);
     },
-    async analyserExperience(offre) {
+    async analyserExperience(offre, relecture = false) {
       const produits = offre.products
         .slice(0, 6)
         .map((p) => `- produit ${p.id} : ${p.name ?? "(sans nom)"}\n  Variantes : ${p.variants.map((v) => `${v.id} « ${v.name ?? "unique"} » ${v.price ?? "?"} CHF`).join(" ; ")}\n  ${(p.content_markdown ?? "").slice(0, 1200)}`)
         .join("\n");
-      const contenu = `Offre : ${offre.name}\n\nProduits :\n${produits}\n\nTexte de l'offre (extrait) :\n${offre.content_markdown.slice(0, 3000)}`;
+      const rappel = relecture ? "\n\nSeconde lecture : la première n'a reconnu aucune prestation. Relis le détail de chaque variante et décompose-la." : "";
+      const contenu = `Offre : ${offre.name}\n\nProduits :\n${produits}\n\nTexte de l'offre (extrait) :\n${offre.content_markdown.slice(0, 3000)}${rappel}`;
       return validerExperience(await demander(CONSIGNE_EXPERIENCE, contenu), offre);
     },
     async juger(description, resultats, consigne = CONSIGNE_JUGEMENT) {
