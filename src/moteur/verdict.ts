@@ -1,4 +1,5 @@
 // Verdict d'un produit et d'une offre : fonctions pures, sans IA (plan : docs/plans/mvp.md, étape 4).
+import { societe } from "./marchands.ts";
 import { MARCHANDS_CONFIANCE_HAUTE, SEUIL_ROUGE, SEUIL_VERT } from "./seuils.ts";
 import type { Confiance, Couleur, Preuve, TypeOffre, Verdict } from "./types.ts";
 
@@ -10,7 +11,7 @@ function blanc(reserve: string, reference: number | null = null, ecart: number |
 }
 
 function marchandsDistincts(preuves: Preuve[]): number {
-  return new Set(preuves.map((p) => p.marchand.toLowerCase())).size;
+  return new Set(preuves.map((p) => societe(p.marchand))).size;
 }
 
 function formatChf(n: number): string {

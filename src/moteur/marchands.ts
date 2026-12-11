@@ -11,7 +11,7 @@ const SUISSES = [
   "manor", "coop", "migros", "do it + garden", "doit+garden", "jumbo", "hornbach", "ochsner", "sportx", "sport x",
   "swisscom", "sunrise", "salt", "mobilezone", "steg", "foletti", "nettoshop", "conforama", "globus", "jelmoli",
   "flaschenpost", "mövenpick", "movenpick", "gerstl", "denner", "zalando.ch", "pkz", "transa", "bächli", "bachli",
-  "sportxx", "dosenbach", "landi", "qualipet", "pistor", "ackermann", "toppreise", "alltron", "techmania", "otto's",
+  "sportxx", "dosenbach", "landi", "qualipet", "pistor", "ackermann", "alltron", "techmania", "otto's",
 ];
 
 export type Statut = "suisse" | "occasion" | "etranger" | "inconnu";
@@ -37,4 +37,20 @@ export function statutMarchand(nom: string): Statut {
 
 export function estRetenu(nom: string): boolean {
   return statutMarchand(nom) === "suisse";
+}
+
+/** Enseignes d'une même société : elles comptent pour un seul marchand dans la confiance. */
+const GROUPES: Record<string, string[]> = {
+  "digitec galaxus": ["digitec", "galaxus"],
+  coop: ["coop", "interdiscount", "microspot", "fust", "jumbo", "nettoshop"],
+  migros: ["migros", "melectronics", "do it + garden", "doit+garden", "sportxx", "sport x", "sportx"],
+};
+
+/** Société derrière une enseigne ; le nom lui-même pour une enseigne indépendante. */
+export function societe(nom: string): string {
+  const n = normaliser(nom);
+  for (const [groupe, enseignes] of Object.entries(GROUPES)) {
+    if (enseignes.some((e) => contient(n, e))) return groupe;
+  }
+  return n;
 }

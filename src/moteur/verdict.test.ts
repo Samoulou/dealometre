@@ -8,22 +8,22 @@ function preuve(marchand: string, prix: number, correspondance: Preuve["correspo
 
 describe("verdict d'un produit", () => {
   it("vert quand QoQa est au moins 15 % moins cher, deux marchands : confiance haute", () => {
-    const v = verdictProduit("marque", 80, [preuve("digitec.ch", 100), preuve("Fust", 110)]);
+    const v = verdictProduit("marque", 80, [preuve("digitec.ch", 100), preuve("MediaMarkt Suisse", 110)]);
     expect(v).toMatchObject({ couleur: "vert", confiance: "haute", reference: 100 });
     expect(v.ecart).toBeCloseTo(0.2);
   });
 
   it("prend le prix le plus bas comme référence", () => {
-    expect(verdictProduit("marque", 80, [preuve("Fust", 110), preuve("digitec.ch", 90)]).reference).toBe(90);
+    expect(verdictProduit("marque", 80, [preuve("Brack", 110), preuve("digitec.ch", 90)]).reference).toBe(90);
   });
 
   it("jaune entre 3 et 15 %", () => {
-    expect(verdictProduit("marque", 90, [preuve("digitec.ch", 100), preuve("Fust", 100)]).couleur).toBe("jaune");
+    expect(verdictProduit("marque", 90, [preuve("digitec.ch", 100), preuve("Brack", 100)]).couleur).toBe("jaune");
   });
 
   it("rouge sous 3 % d'écart, en confiance haute", () => {
-    expect(verdictProduit("marque", 99, [preuve("digitec.ch", 100), preuve("Fust", 100)]).couleur).toBe("rouge");
-    expect(verdictProduit("marque", 120, [preuve("digitec.ch", 100), preuve("Fust", 100)]).couleur).toBe("rouge");
+    expect(verdictProduit("marque", 99, [preuve("digitec.ch", 100), preuve("Brack", 100)]).couleur).toBe("rouge");
+    expect(verdictProduit("marque", 120, [preuve("digitec.ch", 100), preuve("Brack", 100)]).couleur).toBe("rouge");
   });
 
   it("jamais rouge sans confiance haute : invérifiable, avec le prix trouvé en réserve", () => {
@@ -36,6 +36,11 @@ describe("verdict d'un produit", () => {
   it("deux offres du même marchand ne font pas une confiance haute", () => {
     const v = verdictProduit("marque", 80, [preuve("digitec.ch", 100), preuve("Digitec.ch", 101)]);
     expect(v.confiance).toBe("moyenne");
+  });
+
+  it("deux enseignes d'une même société comptent pour un seul marchand", () => {
+    expect(verdictProduit("marque", 99, [preuve("digitec.ch", 100), preuve("galaxus.ch", 100)])).toMatchObject({ couleur: "blanc" });
+    expect(verdictProduit("marque", 80, [preuve("Interdiscount", 100), preuve("Fust", 100)]).confiance).toBe("moyenne");
   });
 
   it("confiance basse avec seulement des produits proches, et au mieux jaune", () => {
