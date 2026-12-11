@@ -10,33 +10,102 @@
   "type": "experience",
   "produits": [
     {
-      "id": "169943",
+      "id": "169943-f396e941-1b11-4930-a5d0-944e82a71796",
       "nom": "Six Senses Crans-Montana",
       "prixQoqa": 699,
       "prixBarreQoqa": 900,
+      "variante": "Bon pour un séjour 1 nuit pour 2 personnes",
       "requete": null,
       "preuves": [],
       "ecartes": 0,
+      "composants": [
+        {
+          "description": "Chambre Terrace Room, petit-déjeuner compris pour 2",
+          "quantite": 1,
+          "unite": "nuit",
+          "requete": "Six Senses Crans-Montana",
+          "preuves": [
+            {
+              "titre": "Chambre, terrasse, 2 adultes, arrivée le mer., 28 avril 2027, petit-déjeuner compris, non remboursable",
+              "marchand": "Expedia.co.uk",
+              "prix": 548,
+              "lien": "https://www.sixsenses.com/en/hotels-resorts/europe/switzerland/crans-montana/",
+              "correspondance": "meme",
+              "raison": "Même chambre selon l'IA ; tarif le plus bas du jour sur Google Hotels.",
+              "source": "hotel",
+              "date": "2027-04-28"
+            },
+            {
+              "titre": "Terrasse, 2 adultes, arrivée le mer., 16 juin 2027, petit-déjeuner compris, non remboursable",
+              "marchand": "Booking.com",
+              "prix": 707,
+              "lien": "https://www.sixsenses.com/en/hotels-resorts/europe/switzerland/crans-montana/",
+              "correspondance": "meme",
+              "raison": "Même chambre selon l'IA ; tarif le plus bas du jour sur Google Hotels.",
+              "source": "hotel",
+              "date": "2027-06-16"
+            },
+            {
+              "titre": "Terrasse, 2 adultes, arrivée le mer., 11 août 2027, petit-déjeuner compris, non remboursable",
+              "marchand": "Booking.com",
+              "prix": 835,
+              "lien": "https://www.sixsenses.com/en/hotels-resorts/europe/switzerland/crans-montana/",
+              "correspondance": "meme",
+              "raison": "Même chambre selon l'IA ; tarif le plus bas du jour sur Google Hotels.",
+              "source": "hotel",
+              "date": "2027-08-11"
+            },
+            {
+              "titre": "Terrasse, 2 adultes, arrivée le mer., 29 septembre 2027, petit-déjeuner compris, non remboursable",
+              "marchand": "Booking.com",
+              "prix": 550,
+              "lien": "https://www.sixsenses.com/en/hotels-resorts/europe/switzerland/crans-montana/",
+              "correspondance": "meme",
+              "raison": "Même chambre selon l'IA ; tarif le plus bas du jour sur Google Hotels.",
+              "source": "hotel",
+              "date": "2027-09-29"
+            }
+          ],
+          "ecartes": 0
+        },
+        {
+          "description": "Crédit à utiliser au restaurant ou au spa",
+          "quantite": 1,
+          "unite": "forfait",
+          "requete": null,
+          "preuves": [
+            {
+              "titre": "Valeur indiquée dans l'offre",
+              "marchand": "QoQa",
+              "prix": 180,
+              "lien": null,
+              "correspondance": "meme",
+              "raison": "Crédit ou bon en francs compris dans l'offre, compté à sa valeur.",
+              "source": "qoqa"
+            }
+          ],
+          "ecartes": 0
+        }
+      ],
       "verdict": {
-        "couleur": "blanc",
-        "confiance": null,
-        "reference": null,
-        "ecart": null,
+        "couleur": "jaune",
+        "confiance": "moyenne",
+        "reference": 808.5,
+        "ecart": 0.13543599257884972,
         "reserves": [
-          "Aucune prestation à comparer n'a été reconnue dans l'offre."
+          "Prix de la chambre selon la date : de 548.00 CHF à 835.00 CHF la nuit (4 dates en semaine, Google Hotels, tarif le plus bas) ; la médiane est retenue.",
+          "Référence : 1 × 628.50 CHF (Chambre Terrace Room, petit-déjeuner compris pour 2) + 1 × 180.00 CHF (Crédit à utiliser au restaurant ou au spa)."
         ]
       }
     }
   ],
   "produitsNonVerifies": 0,
   "verdict": {
-    "couleur": "blanc",
-    "confiance": null,
+    "couleur": "jaune",
+    "confiance": "moyenne",
     "reference": null,
     "ecart": null,
-    "reserves": [
-      "Aucune prestation à comparer n'a été reconnue dans l'offre."
-    ]
+    "reserves": []
   },
-  "releveLe": "2026-12-11T17:13:10.512Z"
+  "releveLe": "2026-12-11T17:16:34.860Z"
 }

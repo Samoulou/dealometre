@@ -94,5 +94,16 @@
     "recherchesHotels": 0,
     "pagesLues": 6,
     "appelsIa": 6
+  },
+  {
+    "le": "2026-12-11T17:16:34.860Z",
+    "enCours": 34,
+    "nouvelles": 1,
+    "erreurs": [],
+    "recherchesPrix": 0,
+    "recherchesWeb": 0,
+    "recherchesHotels": 4,
+    "pagesLues": 0,
+    "appelsIa": 2
   }
 ]
