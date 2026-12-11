@@ -57,7 +57,11 @@ Une application Next.js 16 en TypeScript, prévue sur Vercel à Francfort. Ajout
 Postgres chez Neon avec Drizzle, Vercel Cron pour le passage quotidien, Brevo pour l'e-mail du matin,
 OpenRouter pour l'IA de l'application. Next.js 16 diffère de ce que tu connais : lis `AGENTS.md` avant d'écrire du code.
 
-Commandes : `pnpm test` (Vitest), `pnpm test:e2e` (Playwright à 390 px, construit l'application), `pnpm lint`, `pnpm typecheck`.
+Commandes : `pnpm test` (Vitest), `pnpm test:e2e` (Playwright à 390 px, construit l'application), `pnpm lint`, `pnpm typecheck`,
+`pnpm passage` (le passage, avec `SERPER_API_KEY` et `OPENROUTER_API_KEY`).
+
+**MVP (D-008) :** le passage tourne dans GitHub Actions (`.github/workflows/passage.yml`, 12 h 30 et 20 h 30) et écrit
+les verdicts en JSON dans `donnees/` ; le site les lit à la construction. Moteur : `src/moteur/`, plan : `docs/plans/mvp.md`.
 
 **Le site est fermé aux moteurs de recherche** (`src/app/robots.ts`, D-005) et n'est pas encore déployé : le projet Vercel reste à créer par Sam.
 

@@ -1,0 +1,98 @@
+import { describe, expect, it } from "vitest";
+import type { Preuve, Verdict } from "./types";
+import { verdictOffre, verdictProduit } from "./verdict";
+
+function preuve(marchand: string, prix: number, correspondance: Preuve["correspondance"] = "meme"): Preuve {
+  return { titre: "Produit", marchand, prix, lien: null, correspondance, raison: "" };
+}
+
+describe("verdict d'un produit", () => {
+  it("vert quand QoQa est au moins 15 % moins cher, deux marchands : confiance haute", () => {
+    const v = verdictProduit("marque", 80, [preuve("digitec.ch", 100), preuve("Fust", 110)]);
+    expect(v).toMatchObject({ couleur: "vert", confiance: "haute", reference: 100 });
+    expect(v.ecart).toBeCloseTo(0.2);
+  });
+
+  it("prend le prix le plus bas comme référence", () => {
+    expect(verdictProduit("marque", 80, [preuve("Fust", 110), preuve("digitec.ch", 90)]).reference).toBe(90);
+  });
+
+  it("jaune entre 3 et 15 %", () => {
+    expect(verdictProduit("marque", 90, [preuve("digitec.ch", 100), preuve("Fust", 100)]).couleur).toBe("jaune");
+  });
+
+  it("rouge sous 3 % d'écart, en confiance haute", () => {
+    expect(verdictProduit("marque", 99, [preuve("digitec.ch", 100), preuve("Fust", 100)]).couleur).toBe("rouge");
+    expect(verdictProduit("marque", 120, [preuve("digitec.ch", 100), preuve("Fust", 100)]).couleur).toBe("rouge");
+  });
+
+  it("jamais rouge sans confiance haute : invérifiable, avec le prix trouvé en réserve", () => {
+    const v = verdictProduit("marque", 120, [preuve("digitec.ch", 100)]);
+    expect(v.couleur).toBe("blanc");
+    expect(v.reference).toBe(100);
+    expect(v.reserves[0]).toMatch(/100\.00 CHF/);
+  });
+
+  it("deux offres du même marchand ne font pas une confiance haute", () => {
+    const v = verdictProduit("marque", 80, [preuve("digitec.ch", 100), preuve("Digitec.ch", 101)]);
+    expect(v.confiance).toBe("moyenne");
+  });
+
+  it("confiance basse avec seulement des produits proches, et au mieux jaune", () => {
+    const v = verdictProduit("marque", 50, [preuve("digitec.ch", 100, "proche"), preuve("Fust", 100, "proche")]);
+    expect(v).toMatchObject({ couleur: "jaune", confiance: "basse" });
+  });
+
+  it("ignore les proches quand le même produit est trouvé", () => {
+    const v = verdictProduit("marque", 80, [preuve("digitec.ch", 100), preuve("Fust", 60, "proche")]);
+    expect(v.reference).toBe(100);
+  });
+
+  it("invérifiable sans marchand retenu", () => {
+    expect(verdictProduit("marque", 80, [preuve("digitec.ch", 100, "autre")]).couleur).toBe("blanc");
+    expect(verdictProduit("marque", 80, []).couleur).toBe("blanc");
+  });
+
+  it("invérifiable pour une expérience, un bon, ou un prix non public", () => {
+    expect(verdictProduit("experience", 500, [preuve("digitec.ch", 900)]).couleur).toBe("blanc");
+    expect(verdictProduit("non_comparable", 500, [preuve("digitec.ch", 900)]).couleur).toBe("blanc");
+    expect(verdictProduit("marque", null, [preuve("digitec.ch", 900)]).couleur).toBe("blanc");
+  });
+
+  it("rappelle toujours que le port n'est pas compris chez les marchands", () => {
+    expect(verdictProduit("marque", 80, [preuve("digitec.ch", 100)]).reserves.join(" ")).toMatch(/frais de port/);
+  });
+});
+
+describe("verdict d'une offre", () => {
+  const v = (couleur: Verdict["couleur"], confiance: Verdict["confiance"] = "haute"): Verdict => ({
+    couleur,
+    confiance,
+    reference: null,
+    ecart: null,
+    reserves: [],
+  });
+
+  it("prend la couleur majoritaire", () => {
+    expect(verdictOffre([v("vert"), v("vert"), v("rouge")]).couleur).toBe("vert");
+  });
+
+  it("jaune en cas d'égalité", () => {
+    expect(verdictOffre([v("vert"), v("rouge")]).couleur).toBe("jaune");
+  });
+
+  it("ignore les produits invérifiables mais le signale", () => {
+    const o = verdictOffre([v("blanc", null), v("vert", "moyenne")]);
+    expect(o).toMatchObject({ couleur: "vert", confiance: "moyenne" });
+    expect(o.reserves.join(" ")).toMatch(/invérifiable/);
+  });
+
+  it("invérifiable si aucun produit n'est vérifié", () => {
+    expect(verdictOffre([v("blanc", null)]).couleur).toBe("blanc");
+    expect(verdictOffre([]).couleur).toBe("blanc");
+  });
+
+  it("garde la confiance la plus faible des produits de la couleur retenue", () => {
+    expect(verdictOffre([v("vert", "haute"), v("vert", "basse")]).confiance).toBe("basse");
+  });
+});

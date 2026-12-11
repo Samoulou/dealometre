@@ -1,0 +1,65 @@
+{
+  "id": "900001",
+  "titre": "Exemple Casque X5 à réduction de bruit",
+  "univers": "Tech & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/900001",
+  "prixMin": 149.0,
+  "prixMax": 149.0,
+  "debut": "2026-12-11T12:00:00.000+01:00",
+  "fin": "2099-12-31T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "1",
+      "nom": "Casque X5",
+      "prixQoqa": 149.0,
+      "prixBarreQoqa": 299.0,
+      "requete": "Exemple X5",
+      "preuves": [
+        {
+          "titre": "Casque Exemple X5",
+          "marchand": "digitec.ch",
+          "prix": 199.0,
+          "lien": "https://www.google.com/search?ibp=oshop&q=exemple",
+          "correspondance": "meme",
+          "raison": "Même modèle."
+        },
+        {
+          "titre": "Casque Exemple X5",
+          "marchand": "MediaMarkt Suisse",
+          "prix": 199.0,
+          "lien": "https://www.google.com/search?ibp=oshop&q=exemple",
+          "correspondance": "meme",
+          "raison": "Même modèle."
+        },
+        {
+          "titre": "Casque Exemple X5",
+          "marchand": "Fust",
+          "prix": 229.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=exemple",
+          "correspondance": "meme",
+          "raison": "Même modèle."
+        }
+      ],
+      "ecartes": 6,
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 199.0,
+        "ecart": 0.2513,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "vert",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": []
+  },
+  "releveLe": "2026-12-11T11:30:00.000Z"
+}

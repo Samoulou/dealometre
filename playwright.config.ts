@@ -9,6 +9,7 @@ export default defineConfig({
   projects: [{ name: "telephone", use: { ...devices["Desktop Chrome"], viewport: { width: 390, height: 844 } } }],
   webServer: {
     command: "pnpm build && pnpm start",
+    env: { DEALOMETRE_DONNEES: "tests/donnees-exemple" },
     url: "http://localhost:3000",
     reuseExistingServer: !process.env.CI,
     timeout: 180_000,

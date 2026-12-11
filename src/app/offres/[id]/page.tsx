@@ -1,0 +1,128 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { idsOffres, offre } from "@/site/donnees";
+import { chf, dateHeure, ecart, fourchette, LIBELLE, LIBELLE_CONFIANCE, LIBELLE_CORRESPONDANCE, PASTILLE } from "@/site/format";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return idsOffres().map((id) => ({ id }));
+}
+
+export async function generateMetadata(props: PageProps<"/offres/[id]">): Promise<Metadata> {
+  const { id } = await props.params;
+  const o = offre(id);
+  return { title: o ? `${o.titre} : ${LIBELLE[o.verdict.couleur]} · Dealomètre` : "Dealomètre" };
+}
+
+export default async function Preuves(props: PageProps<"/offres/[id]">) {
+  const { id } = await props.params;
+  const o = offre(id);
+  if (!o) notFound();
+
+  return (
+    <main>
+      <p>
+        <Link href="/">← Toutes les offres</Link>
+      </p>
+      <p className={`verdict grand ${o.verdict.couleur}`}>
+        <span aria-hidden="true">{PASTILLE[o.verdict.couleur]}</span> {LIBELLE[o.verdict.couleur]}
+      </p>
+      <h1 className="titre-offre">{o.titre}</h1>
+      <p>
+        Prix QoQa, livraison comprise : {fourchette(o.prixMin, o.prixMax)}
+        <br />
+        {o.verdict.confiance && <>{LIBELLE_CONFIANCE[o.verdict.confiance]} · </>}Relevé le {dateHeure(o.releveLe)}
+      </p>
+      {o.verdict.reserves.length > 0 && (
+        <ul className="reserves">
+          {o.verdict.reserves.map((r) => (
+            <li key={r}>{r}</li>
+          ))}
+        </ul>
+      )}
+      <p>
+        <a href={o.lien} rel="noopener">
+          Voir l&apos;offre sur QoQa
+        </a>
+      </p>
+
+      {o.produits.map((p) => (
+        <section key={p.id} className={`produit ${p.verdict.couleur}`}>
+          <h2>
+            <span aria-hidden="true">{PASTILLE[p.verdict.couleur]}</span> {p.nom}
+          </h2>
+          <dl>
+            <dt>Prix QoQa</dt>
+            <dd>{chf(p.prixQoqa)}</dd>
+            {p.prixBarreQoqa !== null && (
+              <>
+                <dt>Prix barré annoncé par QoQa</dt>
+                <dd>{chf(p.prixBarreQoqa)}</dd>
+              </>
+            )}
+            <dt>Prix de référence</dt>
+            <dd>{chf(p.verdict.reference)}</dd>
+            <dt>Écart</dt>
+            <dd>{ecart(p.verdict.ecart)}</dd>
+            <dt>Verdict</dt>
+            <dd>
+              {LIBELLE[p.verdict.couleur]}
+              {p.verdict.confiance && ` · ${LIBELLE_CONFIANCE[p.verdict.confiance]}`}
+            </dd>
+          </dl>
+          <ul className="reserves">
+            {p.verdict.reserves.map((r) => (
+              <li key={r}>{r}</li>
+            ))}
+          </ul>
+          {p.preuves.length > 0 && (
+            <table>
+              <caption>Prix relevés chez les marchands suisses</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Marchand</th>
+                  <th scope="col">Prix</th>
+                  <th scope="col">Produit</th>
+                </tr>
+              </thead>
+              <tbody>
+                {p.preuves.map((preuve, i) => (
+                  <tr key={i}>
+                    <td>{preuve.marchand}</td>
+                    <td>{chf(preuve.prix)}</td>
+                    <td>
+                      {preuve.lien ? (
+                        <a href={preuve.lien} rel="noopener nofollow">
+                          {preuve.titre}
+                        </a>
+                      ) : (
+                        preuve.titre
+                      )}
+                      <br />
+                      <span className="discret">{LIBELLE_CORRESPONDANCE[preuve.correspondance]}</span>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
+          {p.requete && (
+            <p className="discret">
+              Recherche « {p.requete} » sur Google Shopping Suisse ; {p.ecartes} résultat(s) écarté(s) : occasion,
+              marchand étranger ou inconnu, autre produit.
+            </p>
+          )}
+        </section>
+      ))}
+      {o.produitsNonVerifies > 0 && (
+        <p className="discret">{o.produitsNonVerifies} autre(s) produit(s) de l&apos;offre non vérifié(s).</p>
+      )}
+      <footer>
+        Verdict indicatif, calculé à partir des prix relevés à la date indiquée. Les prix changent : vérifie avant
+        d&apos;acheter.
+      </footer>
+    </main>
+  );
+}

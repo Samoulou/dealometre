@@ -1,0 +1,57 @@
+{
+  "id": "900002",
+  "titre": "Exemple Gants de ski Zero",
+  "univers": "Sport",
+  "lien": "https://www.qoqa.ch/fr/offers/900002",
+  "prixMin": 59.9,
+  "prixMax": 59.9,
+  "debut": null,
+  "fin": "2099-12-31T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "2",
+      "nom": "Gants Zero",
+      "prixQoqa": 59.9,
+      "prixBarreQoqa": 89.9,
+      "requete": "Exemple Zero gants",
+      "preuves": [
+        {
+          "titre": "Casque Exemple X5",
+          "marchand": "Ochsner Sport",
+          "prix": 57.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=exemple",
+          "correspondance": "meme",
+          "raison": "Même modèle."
+        },
+        {
+          "titre": "Casque Exemple X5",
+          "marchand": "SportX",
+          "prix": 59.0,
+          "lien": "https://www.google.com/search?ibp=oshop&q=exemple",
+          "correspondance": "meme",
+          "raison": "Même modèle."
+        }
+      ],
+      "ecartes": 3,
+      "verdict": {
+        "couleur": "rouge",
+        "confiance": "haute",
+        "reference": 57.9,
+        "ecart": -0.0345,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 2,
+  "verdict": {
+    "couleur": "rouge",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": []
+  },
+  "releveLe": "2026-12-11T11:30:00.000Z"
+}

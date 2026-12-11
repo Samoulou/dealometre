@@ -1,0 +1,21 @@
+{
+  "id": "900004",
+  "titre": "Exemple offre terminée",
+  "univers": "Maison",
+  "lien": "https://www.qoqa.ch/fr/offers/900004",
+  "prixMin": 10.0,
+  "prixMax": 10.0,
+  "debut": null,
+  "fin": "2020-01-01T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": []
+  },
+  "releveLe": "2020-01-01T11:30:00.000Z"
+}
