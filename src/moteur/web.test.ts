@@ -63,10 +63,10 @@ describe("exploration avec les pages trouvées par Google", () => {
         return { url: u, texte: "", liens: [{ url: "https://n.ch/fr/events/x", texte: "Événement" }] };
       },
     };
-    await explorerSite("https://n.ch/fr/lounge", lecteur, 3, ["https://n.ch/fr/booking/roche", "https://autre.ch/booking"]);
+    await explorerSite("https://n.ch/fr/lounge", lecteur, 2, ["https://n.ch/fr/booking/roche", "https://autre.ch/booking"]);
     expect(lues[0]).toBe("https://n.ch/fr/lounge");
     expect(lues).toContain("https://n.ch/fr/booking/roche");
     expect(lues).not.toContain("https://autre.ch/booking");
-    expect(lues).toHaveLength(4); // budget 3, plus la page de réservation
+    expect(lues).toHaveLength(3);
   });
 });
