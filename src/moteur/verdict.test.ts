@@ -43,14 +43,30 @@ describe("verdict d'un produit", () => {
     expect(verdictProduit("marque", 80, [preuve("Interdiscount", 100), preuve("Fust", 100)]).confiance).toBe("moyenne");
   });
 
-  it("confiance basse avec seulement des produits proches, et au mieux jaune", () => {
-    const v = verdictProduit("marque", 50, [preuve("digitec.ch", 100, "proche"), preuve("Fust", 100, "proche")]);
-    expect(v).toMatchObject({ couleur: "jaune", confiance: "basse" });
+  it("des produits proches seuls ne font pas de verdict", () => {
+    const v = verdictProduit("marque", 50, [preuve("digitec.ch", 100, "proche"), preuve("Brack", 100, "proche")]);
+    expect(v.couleur).toBe("blanc");
+    expect(v.reserves[0]).toMatch(/produits proches/);
   });
 
-  it("ignore les proches quand le même produit est trouvé", () => {
-    const v = verdictProduit("marque", 80, [preuve("digitec.ch", 100), preuve("Fust", 60, "proche")]);
+  it("la référence ne vient que du même produit", () => {
+    const v = verdictProduit("marque", 80, [preuve("digitec.ch", 100), preuve("Brack", 110), preuve("Fust", 120, "proche")]);
     expect(v.reference).toBe(100);
+  });
+
+  it("une version proche moins chère que la référence retire le vert", () => {
+    const v = verdictProduit("marque", 149, [preuve("Snowleader.ch", 257), preuve("galaxus.ch", 159, "proche")]);
+    expect(v.couleur).toBe("jaune");
+    expect(v.reserves.join(" ")).toMatch(/159\.00 CHF chez galaxus\.ch/);
+  });
+
+  it("des accessoires offerts par QoQa empêchent le rouge et sont signalés", () => {
+    const rouge = verdictProduit("marque", 333, [preuve("galaxus.ch", 299), preuve("Interdiscount", 299.95)], "3 sacs et 10 flacons");
+    expect(rouge.couleur).toBe("blanc");
+    expect(rouge.reserves[0]).toMatch(/3 sacs et 10 flacons/);
+    const vert = verdictProduit("marque", 80, [preuve("digitec.ch", 100), preuve("Brack", 100)], "un étui");
+    expect(vert.couleur).toBe("vert");
+    expect(vert.reserves.join(" ")).toMatch(/QoQa inclut en plus : un étui/);
   });
 
   it("invérifiable sans marchand retenu", () => {

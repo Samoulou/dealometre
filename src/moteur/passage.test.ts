@@ -22,7 +22,8 @@ function juge(type: "marque" | "experience" | "non_comparable" = "marque", reque
   return {
     analyser: vi.fn(async (_o: ContenuOffreQoqa, produits: ProduitQoqa[]) => ({
       type,
-      produits: produits.map((p) => ({ id: p.id, requete: requetes[p.id] ?? p.name ?? "", description: p.name ?? "" })),
+      marque: null,
+      produits: produits.map((p) => ({ id: p.id, requete: requetes[p.id] ?? p.name ?? "", description: p.name ?? "", bonus: null })),
     })),
     juger: vi.fn(async (description: string, resultats) =>
       resultats.map((r: { titre: string }, index: number) => ({
@@ -55,6 +56,13 @@ describe("vérification d'une offre", () => {
     expect(produit.verdict).toMatchObject({ couleur: "vert", confiance: "haute", reference: 199 });
     expect(verifiee.verdict.couleur).toBe("vert");
     expect(verifiee.releveLe).toBe(maintenant.toISOString());
+  });
+
+  it("garde une seule fois une annonce répétée", async () => {
+    const offre = { ...(gants as ContenuOffreQoqa), products: [{ ...gants.products[0], name: "Sony WH-1000XM5" }] } as ContenuOffreQoqa;
+    const doublon = { shopping: [...serperSony.shopping, serperSony.shopping[1]] };
+    const verifiee = await verifierOffre(offre, { source: source({ "Sony WH-1000XM5": doublon }), juge: juge() }, maintenant);
+    expect(verifiee.produits[0].preuves.filter((p) => p.marchand === "digitec.ch")).toHaveLength(1);
   });
 
   it("invérifiable quand aucun marchand suisse ne vend le même produit", async () => {
