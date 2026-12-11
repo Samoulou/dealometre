@@ -33,6 +33,8 @@ Ordre de lecture d'une offre : **1.** ce que QoQa inclut vraiment (port, accesso
 Le site officiel donne le prix conseillé ou le prix direct ; pour un produit de marque, la référence reste le meilleur prix
 d'un marchand suisse sérieux, car le prix conseillé est souvent au-dessus du marché.
 
+Les lignes se rattachent aux trois méthodes ci-dessus : produits de marque (électronique à spiritueux), producteur (vin, alimentaire), expérience (hôtel, restaurant, spa, activité).
+
 | Type d'offre | Référence | Où chercher | Pièges propres |
 |---|---|---|---|
 | Électronique, sport, maison | Meilleur prix marchand suisse | Google Shopping Suisse (Digitec, Galaxus, MediaMarkt, Interdiscount, Fust, Brack, SportX, Ochsner Sport) ; site de la marque pour le prix conseillé | Variante, génération précédente, lot |
@@ -40,12 +42,12 @@ d'un marchand suisse sérieux, car le prix conseillé est souvent au-dessus du m
 | Vin | Prix au domaine, par bouteille, port compris | Site du producteur ; sinon cavistes suisses (Flaschenpost, Mövenpick Wein, Gerstl) | Millésime, cuvée créée pour l'offre, 75 cl ou magnum |
 | Spiritueux (whisky, gin, fine) | Meilleur prix caviste suisse | Google Shopping Suisse et cavistes (Flaschenpost, Globus, Mövenpick Wein) ; site de la marque | Âge, 70 cl ou 50 cl, coffret, édition limitée |
 | Alimentaire de producteur | Prix direct, au kilo ou à la portion | Boutique du producteur | Lot exclusif, poids différent |
-| Hôtel, séjour | Prix direct de la même chambre et du même forfait, 3 ou 4 dates | Site officiel de l'hôtel ; Booking ou Google Hotels pour contrôler | Type de chambre, petit-déjeuner, dates exclues, taxe de séjour |
+| Hôtel, séjour | Prix direct de la même chambre et du même forfait, 3 ou 4 dates | Site officiel de l'hôtel ; Google Hotels pour contrôler, par un service payant ajouté seulement si le jeu de test le justifie (D-006) | Type de chambre, petit-déjeuner, dates exclues, taxe de séjour |
 | Restaurant, repas | Prix à la carte du même menu | Carte sur le site du restaurant | Menu créé pour l'offre (sans carte : ⚪), boissons |
 | Spa, activité | Prix direct de la même prestation | Site officiel du prestataire | Jours exclus, durée différente |
 
 Exclus partout : occasions et petites annonces (Ricardo, tutti, anibis, eBay) et marchands étrangers, car ce n'est pas
-le même achat. toppreise.ch bloque les serveurs : l'application ne le lit pas (garde-fou 5), mais Digitec et Galaxus
+le même achat. Les marchands cités sont des exemples, à confirmer avec le jeu de test. toppreise.ch bloque les serveurs : l'application ne le lit pas (garde-fou 5), mais Digitec et Galaxus
 y figurent déjà via Google Shopping.
 
 ## 4. Le verdict
