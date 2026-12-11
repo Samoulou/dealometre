@@ -1,0 +1,53 @@
+{
+  "id": "101817",
+  "public_identifier": "9b1e1220-49f5-4c8f-a903-70f34801c63e",
+  "name": "Castello di Cacchiano Chianti Classico Riserva 2020 jusqu'à 94/100",
+  "locale": "fr",
+  "universe": "Vins & Spiritueux",
+  "sub_universes": [
+    "Vins"
+  ],
+  "price_range_min": 69.0,
+  "price_range_max": 249.0,
+  "currency": "CHF",
+  "status": "live",
+  "started_at": "2026-12-11T12:00:00.000+01:00",
+  "ends_at": "2026-12-11T20:15:00.000+01:00",
+  "remaining_stock_percent": 49,
+  "discount": null,
+  "url": "https://www.qoqa.ch/fr/offers/101817",
+  "image_url": "https://public-storage.qoqa.ch/tuav6vuj1312m2muchqdk3xqeufc",
+  "content_markdown": "# Castello di Cacchiano Chianti Classico Riserva 2020 jusqu'à 94/100\n\n## Descriptions\n\n##### Quand la famille qui a écrit les règles du Chianti signe son Riserva 2020 sur les hauteurs de Gaiole, le sangiovese prend une tout autre dimension.\nPropriété du baron Giovanni Ricasoli-Firidolfi, descendant direct de Bettino Ricasoli qui a codifié la formule du Chianti au XIXe siècle, le Castello di Cacchiano veille depuis plus d'un millénaire sur les collines de Gaiole in Chianti, au cœur de l'appellation. La propriété s'étend sur 200 hectares dont 36 de vignes perchées entre 340 et 490 mètres d'altitude sur le plateau de Monti in Chianti, entourées de champs, de bois et d'oliviers. Ce terroir d'altitude orienté plein sud, riche en calcaire marneux et en grès calcarifères, confère au sangiovese une tension minérale et une élégance naturelle remarquables.\n\n\n- DOMAINE\n  Millénaire situé au cœur de l'U.G.A. (Unità Geografica Aggiuntiva) de Gaiole\n\n- PRESSE\n  94/100 Falstaff | 93/100 Wine Spectator | 92/100 James Suckling\n\n- ELEVAGE\n  14 mois en foudres & barriques\n\n\n### CHIANTI CLASSICO RISERVA 2020\n\nLe nez s'ouvre sur la cerise noire bien mûre, le cassis et la mûre sauvage, relevés de notes délicates d'épices douces, de vanille, de cacao et d'une pointe minérale typique des sols de Gaiole. En bouche, l'attaque est ample, riche et enveloppante, portée par une acidité vive qui étire la matière. Les tanins, fermes mais soyeux, encadrent une finale longue, sapide et persistante. Un grand classique toscan taillé pour la table et la garde.  \n  \n**Couleur**  \nRouge  \n  \n**Pays**  \nItalie  \n  \n**Région**  \nToscane  \n  \n**Appellation**  \nChianti Classico Riserva DOCG  \n  \n**Cépages**  \n95 % Sangiovese, 5 % Malvasia Nera et Colorino  \n  \n**Nature des sols**  \nSols limono-argileux riches en débris de calcaire marneux et de grès calcarifères (altitude 340 - 490 m, exposition sud)  \n  \n**Culture**  \nTraditionnelle  \n  \n**Vinification**  \nCo-fermentation du sangiovese et du colorino, vinification séparée de la malvasia nera. Fermentation alcoolique en cuves inox de 50 hl avec macération pelliculaire de 18 jours, suivie de la fermentation malolactique en cuves inox avant assemblage  \n  \n**Élevage**  \n14 mois en foudres de chêne de Slavonie et barrique de chêne français  \n  \n**Maturité**  \nDès aujourd'hui jusqu'à 2033+  \n  \n**Accord mets & vins**  \nBistecca alla Fiorentina - Pappardelle au ragoût de sanglier - Pecorino affiné  \n  \n**Service**  \n16 - 18 °C, carafage conseillé 1 heure avant le service  \n  \n**Contenance**  \n75 cl  \n  \n**Conditionnement**  \nCarton  \n  \n**Bouchage**  \nLiège  \n  \n**Degré alcoolique**  \n14 % vol.\n\n\n\n\n## Delivery\n\n### Transporteur: La Poste\n\n### Expédié au plus tard le: 2026-12-21\n\n### Delivery information details\n\n##### Type d’envoi colis\n\n##### Option de livraison\nL'option \"contre signature\" est gratuite pour tous les envois. Elle est sélectionnée automatiquement dès que la valeur dépasse 300.–\n##### Service \"Mes envois\" de la Poste\nInscris-toi sur le site de la Poste pour, par exemple:\n- Interdire le dépôt en cas d’absence\n- Faire livrer à l’étage\n- Faire livrer à un·e voisin·e\n\nEn cas de livraison manquée:\n- Prolonger le délai de retrait\n- Planifier un second passage gratuit\n\nPlus d’infos: [www.post.ch/fr/reception/suivi-des-envois](http://www.post.ch/fr/reception/suivi-des-envois)\n\n",
+  "products": [
+    {
+      "id": "171399",
+      "name": " Chianti Classico Riserva DOCG 2020",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/101817/products/171399",
+      "variants": [
+        {
+          "id": "050dc8ec-76f4-4fb3-82e3-ecb65e575645",
+          "name": "3 bouteilles",
+          "price": 69.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "a5b3ef2c-2583-4315-a909-22ba7babe60e",
+          "name": "6 bouteilles",
+          "price": 129.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "db172b87-bcc7-4d7d-9986-dc52fdf25ad9",
+          "name": "12 bouteilles",
+          "price": 249.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": ""
+    }
+  ]
+}

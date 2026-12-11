@@ -1,0 +1,56 @@
+{
+  "id": "101413",
+  "public_identifier": "23924ca9-14bc-46e1-b3c1-9757d926a351",
+  "name": "AL-KO Fraise à neige thermique ou électrique",
+  "locale": "fr",
+  "universe": "Brico, Jardin & Co",
+  "sub_universes": [
+    "Bricolage"
+  ],
+  "price_range_min": 319,
+  "price_range_max": 899,
+  "currency": "CHF",
+  "status": "over",
+  "started_at": "2026-12-09T12:00:00.000+01:00",
+  "ends_at": "2026-12-11T12:15:00.000+01:00",
+  "remaining_stock_percent": null,
+  "discount": null,
+  "url": "https://www.qoqa.ch/fr/offers/101413",
+  "image_url": "https://public-storage.qoqa.ch/pwiz2rdmfkn7fcpq0598p8k11efm",
+  "content_markdown": "# AL-KO Fraise à neige thermique ou électrique\n\n## Descriptions\n\nL'hiver dehors, c'est la neige sur les sommets, les descentes à ski, les batailles de boules de neige... Mais c'est aussi déneiger la cour ou le trottoir pour pouvoir circuler à pied ou en voiture. Et si à la première session de pelle à neige, tu te dis \"oh c'est une fois de temps en temps\", au bout de la 3ème chute de neige de la saison ça commence à peser sur le dos et sur les bras. Avec cette offre, on te propose d'inverser complètement la tendance, tu vas avoir hâte que les flocons tombent juste pour pouvoir sortir ta fraise et déneiger! À batterie ou à essence, tu as le choix, il ne manque plus que la neige.\n\n\n- Pratique\n  Un projecteur LED pour une visibilité maximale\n\n- Choix de l'énergie\n  Un modèle à batterie et un autre à essence\n\n- Modulable\n  Le canal d'éjection est réglable à 180° pour choisir où tu projettes la neige\n\n- Puissant\n  Moteur brushless ou thermique de 300cm³\n\n\n### AL-KO\n\nL’entreprise AL-KO (Alois Kober GmbH) a été fondée en 1931 en Allemagne comme une petite forge avant de devenir un groupe international reconnu. Elle est aujourd’hui spécialisée dans trois grands domaines: la technologie des véhicules (châssis, essieux, accessoires de remorques et caravanes), la technique du jardin et des espaces verts, ainsi que la technologie de l’air et du climat. Présente dans plus de 40 pays, AL-KO se distingue par son slogan _“Quality for Life”_, symbole de son engagement envers la qualité, la sécurité et le confort.\n\n\n\n\n## Delivery\n\n### Transporteur: Expédition par le partenaire\n\n### Expédié au plus tard le: 2026-12-18\n\n### Delivery information details\n\n**Type de prestation:** Trottoir ou étage selon l’article  \n  \n**Livraison standard par article**  \n\n- **À l’étage par DHL :** --\\> **Fraise à neige à batterie**\n- **Au trottoir par Planzer :** --\\> **Fraise à neige à essence**\n\n**Prestation incluse :** contact par email ou par téléphone pour Planzer  \n  \n**Conseils de loutre**  \n\n- Vérifie que ton numéro de téléphone et ton adresse e-mail dans ton compte QoQa soient corrects, afin que le transporteur puisse te joindre facilement.\n- Assure-toi bien également que le colis puisse être acheminé jusqu'à l'endroit souhaité.\n\n",
+  "products": [
+    {
+      "id": "169900",
+      "name": "Fraise à neige à batterie",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/101413/products/169900",
+      "variants": [
+        {
+          "id": "fc3f7904-5ecf-447a-9a13-3c49da86c2b1",
+          "name": "ST 4048, batterie (36 V, 8.0 Ah) & chargeur incl.",
+          "price": 319,
+          "regular_price": 356,
+          "stock_status": "sold_out"
+        }
+      ],
+      "content_markdown": "### Fraise à neige à batterie\n\nC'est décidé, la pelle à neige, c'est de l'histoire ancienne pour toi! Avec cette fraise à neige à batterie, tu vas pouvoir déneiger 300m2 sans effort (ou presque)!  \n  \nElle propose:  \n\n- Un faible poids pour une maniabilité maximale\n- Un projecteur LED pour voir la neige s'envoler\n- Une batterie 36V et 8Ah et un moteur brushless pour déneiger jusqu'à 300m2 en une charge\n- Un volume sonore moins élevé qu'un modèle thermique\n- Une évacuation de la neige jusqu'à 6 mètres (avec un canal réglable à 180°)\n- Une largeur de travail de 48cm pour une hauteur de 20cm\n\n\n### Spécifications\n\n**Numéro d'article**  \n11410260  \n  \n**Type de moteur**  \nMoteur électrique  \n  \n**Système de démarrage du moteur**  \nStarter E  \n  \n**Batterie**  \n36V 8.0Ah  \n  \n**Marque du moteur**  \nAL-KO  \n  \n**Largeur de nettoyage**  \n48cm  \n  \n**Hauteur d'introduction**  \n20cm  \n  \n**Réglage de l'éjection**  \nOui  \n  \n**Projecteur LED**  \nOui  \n  \n**Type de vis sans fin**  \n1 niveau  \n  \n**Niveau de puissance acoustique garanti (LWAg)**  \n90dB(A)  \n  \n**Dimensions**  \n52.5 x 54 x 57.5cm  \n  \n**Poids**  \n13.5kg  \n  \n**Pays de fabrication**  \nChine  \n  \n**Garantie**  \n2 ans  \n  \n**Inclus dans la livraison**  \n\n- Fraise à neige\n- Batterie B 800 Li (8.0 Ah)\n- Chargeur C130 Li (3.0 A)"
+    },
+    {
+      "id": "169901",
+      "name": "Fraise à neige à essence",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/101413/products/169901",
+      "variants": [
+        {
+          "id": "eec6ac9e-0016-43c6-a4bf-ce07483b4261",
+          "name": " 620.4 E III LED",
+          "price": 899,
+          "regular_price": 1090,
+          "stock_status": "sold_out"
+        }
+      ],
+      "content_markdown": "### Fraise à neige à essence\n\nSi tu recherches plus de puissance ou une autonomie sans limite, en gros si tu as **beaucoup** à déneiger et que c'est **souvent**, c'est l'option pour toi! Avec cette fraise thermique tu as une machine puissante et efficace.  \nElle propose:  \n\n- Un puissant moteur de 6.2kW avec une cylindrée de 302cm³\n- 6 vitesses avant + 2 vitesses arrière (que tu passes avec des leviers de commande ergonomiques)\n- Des poignées chauffantes\n- Un panneau LED pour une luminosité optimale devant et autour de la fraise à neige\n- Une manivelle de réglage améliorée et facile à utiliser pour régler la direction d'éjection de la neige\n- Des pneus à grosses galettes pour avancer sans difficulté\n- Une largeur de travail de 62cm pour une hauteur de 51cm\n\n\n### Spécifications\n\n**Numéro d'article**  \n11403660  \n  \n**Type de moteur**  \nMoteur à essence  \n  \n**Système de démarrage du moteur**  \nÉlectrique (Electro-Start) + Primer  \n  \n**Marque du moteur**  \nAL-KO  \n  \n**Largeur de nettoyage**  \n62cm  \n  \n**Hauteur d'introduction**  \n51cm  \n  \n**Réglage de l'éjection**  \nOui  \n  \n**Projecteur LED**  \nOui  \n  \n**Niveau de puissance acoustique garanti (LWAg)**  \n102dB(A)  \n  \n**Dimensions**  \n134 x 66 x 113cm  \n  \n**Poids**  \n96kg  \n  \n**Capacité du réservoir à essence**  \n4L  \n  \n**Cylindrée**  \n302cm³  \n  \n**Puissance**  \n6.2kW  \n  \n**Régime moteur**  \n2000U/min  \n  \n**Poignées chauffantes**  \nOui  \n  \n**Pays de fabrication**  \nChine  \n  \n**Garantie**  \n2 ans"
+    }
+  ],
+  "_note_jeu_de_test": "Offre terminée : l'API ne donne plus les prix. Prix QoQa repris du passage du moteur (donnees/offres, historique git), le prix le plus bas du produit sur chaque variante."
+}

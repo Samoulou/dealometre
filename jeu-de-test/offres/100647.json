@@ -1,0 +1,175 @@
+{
+  "id": "100647",
+  "public_identifier": "f3242122-2ad6-45f3-a826-3f99f7668fc6",
+  "name": "POC Casque Obex MIPS ou masque Zonula",
+  "locale": "fr",
+  "universe": "Sport",
+  "sub_universes": [
+    "Sports de montagne"
+  ],
+  "price_range_min": 139,
+  "price_range_max": 149,
+  "currency": "CHF",
+  "status": "over",
+  "started_at": "2026-12-09T12:00:00.000+01:00",
+  "ends_at": "2026-12-11T12:15:00.000+01:00",
+  "remaining_stock_percent": null,
+  "discount": null,
+  "url": "https://www.qoqa.ch/fr/offers/100647",
+  "image_url": "https://public-storage.qoqa.ch/4swiglegs5mnlhrfsnns2d3xybok",
+  "content_markdown": "# POC Casque Obex MIPS ou masque Zonula\n\n## Descriptions\n\nDécembre est là, les combis reprennent du service. Avant de filer en montagne, on vérifie l'essentiel: ce qu'on a sur la tête et devant les yeux. Le casque Obex MIPS de POC protège ta caboche grâce au système MIPS Evolve, reste léger du premier au dernier virage et s'ajuste tout autour de la tête. Le masque Zonula t'offre un champ de vision très large et des verres Clarity que tu changes en un clin d'œil. Les deux sont conçus pour aller ensemble, et ça se voit. À toi de composer ton duo!\n\n\n- Casque et masque conçus pour aller ensemble\n- Protection MIPS contre les chocs obliques\n- Verres Clarity interchangeables en un geste\n- Aérations réglables\n\n\n\n## Delivery\n\n### Transporteur: La Poste\n\n### Expédié au plus tard le: 2026-12-16\n\n### Delivery information details\n\n##### Type d’envoi colis\n\n##### Option de livraison\nL'option \"contre signature\" est gratuite pour tous les envois. Elle est sélectionnée automatiquement dès que la valeur dépasse 300.–\n##### Service \"Mes envois\" de la Poste\nInscris-toi sur le site de la Poste pour, par exemple:\n- Interdire le dépôt en cas d’absence\n- Choisir la date et l’heure de livraison (hors encombrant)\n- Faire acheminer ton colis à un automate My Post 24 ou une autre adresse\n\nEn cas de livraison manquée:\n- Prolonger le délai de retrait\n- Planifier un second passage gratuit\n\nPlus d’infos: [www.post.ch/fr/reception/suivi-des-envois](http://www.post.ch/fr/reception/suivi-des-envois)\n\n",
+  "products": [
+    {
+      "id": "167504",
+      "name": "Casque de ski Obex MIPS – Unisexe",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100647/products/167504",
+      "variants": [
+        {
+          "id": "57e87ea8-b137-4550-a84e-069684c463ba",
+          "name": "Couleur: Hydrogen White - Taille du casque (cm): 51-54cm",
+          "price": 139,
+          "regular_price": 249,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "66d2878f-4037-4271-8ba2-b162325ae3ce",
+          "name": "Couleur: Hydrogen White - Taille du casque (cm): 55-58cm",
+          "price": 139,
+          "regular_price": 249,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "6a533b69-6d5c-43af-bca9-b5ed06bec91d",
+          "name": "Couleur: Hydrogen White - Taille du casque (cm): 59-62cm",
+          "price": 139,
+          "regular_price": 249,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "4b6e1c6b-fc8a-4fba-a43c-0d90517fba08",
+          "name": "Couleur: Uranium Black Matt - Taille du casque (cm): 51-54cm",
+          "price": 139,
+          "regular_price": 249,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "cc63d24a-bbf3-4b90-833b-85787e65175d",
+          "name": "Couleur: Uranium Black Matt - Taille du casque (cm): 55-58cm",
+          "price": 139,
+          "regular_price": 249,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "0a125a73-e6ae-48f9-96ba-94ba44f772df",
+          "name": "Couleur: Uranium Black Matt - Taille du casque (cm): 59-62cm",
+          "price": 139,
+          "regular_price": 249,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "f39b12fe-7560-4936-9f22-f89f15c0264e",
+          "name": "Couleur: Pargasite Green Matt - Taille du casque (cm): 51-54cm",
+          "price": 139,
+          "regular_price": 249,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "00a9a9a1-fcec-41fc-a04e-03814ce3dde2",
+          "name": "Couleur: Pargasite Green Matt - Taille du casque (cm): 55-58cm",
+          "price": 139,
+          "regular_price": 249,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "bea60913-4cce-482a-97af-925d9082d0a7",
+          "name": "Couleur: Pargasite Green Matt - Taille du casque (cm): 59-62cm",
+          "price": 139,
+          "regular_price": 249,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "b73c7772-a75f-4462-9615-2bdbf376dac5",
+          "name": "Couleur: Apatite Navy Matt - Taille du casque (cm): 51-54cm",
+          "price": 139,
+          "regular_price": 249,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "de3211cf-0fb8-4b22-803f-f5d763eac744",
+          "name": "Couleur: Apatite Navy Matt - Taille du casque (cm): 55-58cm",
+          "price": 139,
+          "regular_price": 249,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "7a3b0d65-1fd0-42cf-a2b6-5500c2e98cbe",
+          "name": "Couleur: Apatite Navy Matt - Taille du casque (cm): 59-62cm",
+          "price": 139,
+          "regular_price": 249,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "e31453c1-65ab-4b39-a2df-e3889c84da42",
+          "name": "Couleur: Bronzite Brown Matt - Taille du casque (cm): 51-54cm",
+          "price": 139,
+          "regular_price": 249,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "08b268a1-2472-4b42-8ccd-50ea2e826c40",
+          "name": "Couleur: Bronzite Brown Matt - Taille du casque (cm): 55-58cm",
+          "price": 139,
+          "regular_price": 249,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "14c61e6b-7153-4e1e-b81c-5e23cc0b925f",
+          "name": "Couleur: Bronzite Brown Matt - Taille du casque (cm): 59-62cm",
+          "price": 139,
+          "regular_price": 249,
+          "stock_status": "sold_out"
+        }
+      ],
+      "content_markdown": "### Casque de ski Obex MIPS – Unisexe\n\nL'Obex MIPS, c'est le casque polyvalent de POC pour skier ou rider toute la journée, partout sur la montagne. Sous sa double coque (polycarbonate, avec une partie supérieure en ABS plus robuste) se cachent une doublure en EPS qui absorbe l'énergie des chocs et le système MIPS Evolve, conçu pour réduire les forces de rotation transmises à la tête lors d'un impact oblique.  \nCôté confort, le système de réglage à 360° fait le tour de la tête: tu trouves le bon maintien sans changer de mousses. Des volets coulissants règlent l'aération selon la température, et des cheminées à l'avant laissent s'échapper l'air chaud du masque pour limiter la buée. Les oreillettes s'enlèvent quand il fait plus doux.  \nÀ l'arrière, un clip garde ton masque bien en place. Le casque est compatible avec le kit de communication POC Aid (vendu séparément) et pensé pour s'accorder avec les masques POC, comme le Zonula de cette offre.\n\n\n### Spécifications\n\n**Champ d'utilisation**  \nSki et snowboard, all-mountain  \n  \n**Technologie MIPS**  \nOui, MIPS Evolve  \n  \n**Matières**  \n\n- Coque extérieure: polycarbonate (PC)\n- Partie supérieure de la coque: ABS\n- Doublure: EPS (polystyrène expansé)\n\n**Réglage**  \nSystème de réglage à 360°  \n  \n**Ventilation**  \n\n- Aérations réglables par volets coulissants\n- Cheminées d'évacuation pour le masque\n\n**Système d'attache**  \nJugulaire avec boucle  \n  \n**Détails**  \n\n- Clip pour masque à l'arrière\n- Oreillettes amovibles\n- Compatible avec le kit de communication POC Aid (non inclus)\n\n**Tailles disponibles**  \n\n- XS-S: 51-54cm\n- M-L: 55-58cm\n- XL-XXL: 59-62cm\n\n**Poids**  \n\n- XS-S: 460g\n- M-L: 500g\n- XL-XXL: 550g\n\n**Certifications**  \nEN 1077 classe B, ASTM F2040, UKCA  \n  \n**Pays de fabrication**  \nChine\n\n\n### Technologie MIPS\n\nMIPS signifie Multi-directional Impact Protection System. Lors d'une chute, la tête heurte rarement le sol à la verticale: le choc arrive souvent en biais et provoque un mouvement de rotation.  \n  \n**Une couche qui glisse**  \nDans un casque MIPS, une couche à faible friction sépare la coque de la doublure. En cas d'impact oblique, elle permet au casque de bouger légèrement par rapport à la tête, afin de réduire les forces de rotation transmises au cerveau."
+    },
+    {
+      "id": "167505",
+      "name": "Masque de ski Zonula Clarity",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100647/products/167505",
+      "variants": [
+        {
+          "id": "0567d234-0c5b-4b2a-aa4c-21d6c9ac5f15",
+          "name": "Uranium Black/Partly Sunny Orange",
+          "price": 149,
+          "regular_price": 269,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "e92e7c65-c923-4b96-bfdd-14599eb9f099",
+          "name": "Hydrogen White/Partly Sunny Orange",
+          "price": 149,
+          "regular_price": 269,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "abbcc3fa-92fc-4b8e-9d05-46b4e97ecd15",
+          "name": "Apatite Navy/Partly Sunny Blue",
+          "price": 149,
+          "regular_price": 269,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "0cd42dca-a5d8-44d5-8291-de12320854bf",
+          "name": "Pargasite Green/Partly Sunny Forest Green",
+          "price": 149,
+          "regular_price": 269,
+          "stock_status": "sold_out"
+        }
+      ],
+      "content_markdown": "### Masque de ski Zonula\n\nLe Zonula mise sur un champ de vision particulièrement large et des verres toriques qui limitent les distorsions: tu repères plus tôt les bosses, les changements de neige et les autres personnes sur la piste. Ses verres profitent de la technologie Clarity de POC, qui offre une perception plus naturelle des couleurs pour lire plus facilement les détails et le relief de la neige.  \nChanger de verre est un jeu d'enfant: il suffit de presser les stabilisateurs souples de la monture, sans toucher l'écran. Un deuxième verre Clarity Intense Cloudy Coral est fourni pour les journées plus grises. Les verres sont traités anti-buée à l'intérieur, anti-rayures à l'extérieur, et reçoivent le traitement Ri-Pel, qui repousse l'eau, la sueur, la saleté et la graisse.  \nLa mousse triple couche épouse les contours du visage et des grippers en silicone, à l'intérieur de la sangle, maintiennent le masque sur ton casque. La monture et la sangle sont composées à 47% (en poids) de matériaux biosourcés.\n\n\n### Spécifications\n\n**Verre monté selon le coloris**  \n\n- Uranium Black et Hydrogen White: Clarity Partly Sunny Orange\n- Apatite Navy: Clarity Partly Sunny Blue\n- Pargasite Green: Clarity Partly Sunny Forest Green\n\n**Catégorie**  \n2  \n  \n**Transmission lumineuse (VLT)**  \n22%  \n  \n**Verre supplémentaire inclus**  \nClarity Intense Cloudy Coral, pour temps couvert (cat.1)  \n  \n**Forme des verres**  \nTorique  \n  \n**Traitements des verres**  \n\n- Ri-Pel hydrophobe et oléophobe\n- Anti-rayures à l'extérieur\n- Anti-buée à l'intérieur\n\n**Protection UV**  \n100% UVA/UVB (UV400)  \n  \n**Matières**  \n\n- Verre: polycarbonate (PC)\n- Monture: PC/ABS et matériaux biosourcés\n- Sangle: nylon, caoutchouc, polyester\n- Mousse: polyuréthane, triple couche\n- Monture et sangle: 47% de matériaux biosourcés (en poids)\n\n**Changement de verre**  \nStabilisateurs souples à presser, sans toucher le verre  \n  \n**Maintien**  \nGrippers en silicone à l'intérieur de la sangle  \n  \n**Dimensions du cadre (L × H)**  \n200 × 150mm  \n  \n**Poids**  \n172g  \n  \n**Contenu de la livraison**  \n\n- Masque avec verre monté\n- Verre supplémentaire Clarity Intense Cloudy Coral (cat.1)\n- Pochette souple, utilisable comme chiffon de nettoyage\n\n**Normes**  \nCE EN 174:2001, ASTM F659  \n  \n**Pays de fabrication**  \nChine"
+    }
+  ],
+  "_note_jeu_de_test": "Offre terminée : l'API ne donne plus les prix. Prix QoQa repris du passage du moteur (donnees/offres, historique git), le prix le plus bas du produit sur chaque variante."
+}

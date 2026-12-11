@@ -1,0 +1,53 @@
+{
+  "id": "100508",
+  "public_identifier": "ca8ec224-9165-4883-b6e6-a17555f10f98",
+  "name": "Don Papa Rum Gayuma",
+  "locale": "fr",
+  "universe": "Vins & Spiritueux",
+  "sub_universes": [
+    "Spiritueux"
+  ],
+  "price_range_min": 59.0,
+  "price_range_max": 165.0,
+  "currency": "CHF",
+  "status": "live",
+  "started_at": "2026-12-10T12:00:00.000+01:00",
+  "ends_at": "2026-12-12T12:15:00.000+01:00",
+  "remaining_stock_percent": 13,
+  "discount": null,
+  "url": "https://www.qoqa.ch/fr/offers/100508",
+  "image_url": "https://public-storage.qoqa.ch/yinxdbb2pwpec24xqcsf7xhpr4fc",
+  "content_markdown": "# Don Papa Rum Gayuma\n\n## Descriptions\n\n##### Gayuma est distillé et issu de cannes à sucre de l'île de Negros au pied du volcan Kanlaon.\nCe rhum vieillit d'abord pendant trois ans dans des fûts d'ex-bourbon merveilleusement aromatiques, puis subit une double finition en fûts: six mois dans des fûts d'ex-Rioja fortement toastés, puis trois mois supplémentaires dans des fûts de whisky d'Islay tourbés pour obtenir sa note fumée. Il en résulte un rhum parfaitement équilibré, aux notes fumées, complexes et aromatiques, richement fruité et doté d'une profondeur et d'un caractère solide. Don Papa Gayuma a une couleur ambre foncée et un arôme de tourbe prononcé. Sa note de vanille douce et délicate est accompagnée de légères touches d'écorce d'orange, de cacao profond ainsi que d’un soupçon de clou de girofle et de menthe.\n\n\n- FINISH\n  3 mois en fûts de Rioja et 3 mois en fûts de Whisky Islay\n\n- Cannes à sucre de l'île de Negros \n- Édition annuelle limitée\n\n### DON PAPA GAYUMA\n\n##### PHILLIPINE\n**Type**  \nMélasse  \n  \n**Élevage**  \n3 ans en fût de Bourbon, 6 mois en fûts de Rioja, 3 mois en fûts de Whisky Islay  \n  \n**Vieillissement**  \nTropical  \n  \n**Degré Alcoolique**  \n40% vol  \n  \n**Contenance**  \n70cl  \n  \n**Conditionnement**  \nÉtuis carton  \n  \n**Supplément**  \nSelon données à disposition publique : contient des colorants et sucres\n\n\n\n\n## Delivery\n\n### Transporteur: La Poste\n\n### Expédié au plus tard le: 2026-12-16\n\n### Delivery information details\n\n##### Type d’envoi colis\n\n##### Option de livraison\nL'option \"contre signature\" est gratuite pour tous les envois. Elle est sélectionnée automatiquement dès que la valeur dépasse 300.–\n##### Service \"Mes envois\" de la Poste\nInscris-toi sur le site de la Poste pour, par exemple:\n- Interdire le dépôt en cas d’absence\n- Choisir la date et l’heure de livraison (hors encombrant)\n- Faire acheminer ton colis à un automate My Post 24 ou une autre adresse\n\nEn cas de livraison manquée:\n- Prolonger le délai de retrait\n- Planifier un second passage gratuit\n\nPlus d’infos: [www.post.ch/fr/reception/suivi-des-envois](http://www.post.ch/fr/reception/suivi-des-envois)\n\n",
+  "products": [
+    {
+      "id": "167047",
+      "name": "Gayuma",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100508/products/167047",
+      "variants": [
+        {
+          "id": "fc0e2fc8-a486-487e-abad-ba2641308520",
+          "name": "1 bouteille",
+          "price": 59.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "2344785c-ed4b-4c74-9fd7-229c4c14e5d9",
+          "name": "2 bouteilles",
+          "price": 115.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "f63f50c6-88d7-45c2-8c78-679259e45095",
+          "name": "3 bouteilles",
+          "price": 165.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": ""
+    }
+  ]
+}

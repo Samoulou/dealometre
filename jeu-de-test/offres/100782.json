@@ -1,0 +1,445 @@
+{
+  "id": "100782",
+  "public_identifier": "19e67007-b393-4bd7-9d83-3647e4a62015",
+  "name": "Bed Republic Boxspring N°4",
+  "locale": "fr",
+  "universe": "Maison",
+  "sub_universes": [
+    "Meubles"
+  ],
+  "price_range_min": 999,
+  "price_range_max": 1499,
+  "currency": "CHF",
+  "status": "over",
+  "started_at": "2026-12-09T12:00:00.000+01:00",
+  "ends_at": "2026-12-11T12:15:00.000+01:00",
+  "remaining_stock_percent": null,
+  "discount": null,
+  "url": "https://www.qoqa.ch/fr/offers/100782",
+  "image_url": "https://public-storage.qoqa.ch/pri1hz3u4xt2qu1ouaov01rbzhcx",
+  "content_markdown": "# Bed Republic Boxspring N°4\n\n## Descriptions\n\nDans chaque chambre, il y a un coin qui déborde: la pile de plaids sur la chaise, la valise perchée sur l'armoire, la couette d'été qui attend son tour. Le lit boxspring N°4 de Bed Republic fait tout disparaître sous le couchage, dans deux grands coffres qui se soulèvent sans effort grâce à des vérins à gaz. Côté style, passepoil façon couture et tête de lit tapissée, parfaite pour lire au lit. Et le confort, c'est toi qui choisis: la base seule, un matelas réversible 2 places ou deux matelas séparés pour que chacun·e dorme à sa façon. Place nette, nuits douces!\n\n\n- Rangement caché\n  Deux coffres de 28cm de profondeur, sur vérins à gaz\n\n- Couchage à la carte\n  Sans matelas, avec matelas 2 places ou 2 matelas séparés\n\n- Matelas réversible\n  Ressorts ensachés 7 zones, une face mémoire de forme, une face plus tonique\n\n- Finitions couture\n  Tête de lit tapissée de 120cm et passepoil décoratif\n\n\n### Bed Republic\n\nBed Republic, c'est l'histoire de quatre amis qui cherchaient un bon matelas sans y laisser leurs économies. Forts de plus de 15 ans d'expérience dans la grande distribution et le meuble, ils lancent leur marque de literie à Paris en 2018.  \nMatelas, lits, oreillers, couettes et linge de lit: tout est fabriqué en Europe, chez des partenaires choisis pour leur savoir-faire. Sommiers tapissiers et têtes de lit à Bordeaux, matelas et oreillers à Valence, linge de lit à Porto, et lits et meubles à Wroclaw, en Pologne, d'où vient ce boxspring, fabriqué à la commande.\n\n\n### Fabrication à la commande \n\nImpossible d'annuler après l'achat: ce lit est fabriqué spécialement pour toi\n\n\n\n\n## Delivery\n\n### Transporteur: Duperrex Frères\n\n### Expédié au plus tard le: 2027-02-17\n\n### Delivery information details\n\n**Type de prestation:** Livraison trottoir  \n  \n**Prestation incluse:** Prise de rendez-vous par téléphone, à partir du 03.02  \n  \n**Options de livraison**  \nÀ sélectionner dans la partie \"Service de livraison\" de l'offre:  \n\n- Livraison à l’étage, dans la pièce de ton choix\n\nSi aucune option n'est sélectionnée, la livraison se fera sur le trottoir.  \n  \nSur demande préalable auprès du transporteur lors de la prise de rendez-vous:  \n\n- Reprise de l'ancien (CHF 80.– en cash au chauffeur)\n\n**Dernière date d'expédition différée possible:** 03.03.2027  \n  \n**Conseils de loutre**  \n\n- Vérifie que ton numéro de téléphone et ton adresse e-mail dans ton compte QoQa soient corrects, afin que le transporteur puisse te joindre facilement.\n- Assure-toi bien également que le colis puisse être acheminé jusqu'à l'endroit souhaité, sans quoi il sera livré sur le trottoir.\n\n",
+  "products": [
+    {
+      "id": "167975",
+      "name": "Lit boxspring N°4",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100782/products/167975",
+      "variants": [
+        {
+          "id": "3b72ee7b-05f0-4a0e-950a-3b1ee7379e76",
+          "name": "Couleur: Gris foncé - Dimensions matelas (cm): 140x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "34991b58-494e-4dfb-8ea8-43d59f77bcca",
+          "name": "Couleur: Gris clair - Dimensions matelas (cm): 140x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "776672be-8fc7-4bd5-b33f-1b15bbf17dd2",
+          "name": "Couleur: Bleu nuit - Dimensions matelas (cm): 140x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "e350b5c9-c224-4e50-bcfd-a4fadb6125af",
+          "name": "Couleur: Vert Anglais - Dimensions matelas (cm): 140x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "956c512e-62f4-4d8f-8b2b-126aa005f36d",
+          "name": "Couleur: Terre brûlée - Dimensions matelas (cm): 140x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "13396b38-b311-4f8e-b879-8d687bfe3787",
+          "name": "Couleur: Gris foncé - Dimensions matelas (cm): 160x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "13af70e9-2584-442a-b603-b710d6bd5ec1",
+          "name": "Couleur: Beige - Dimensions matelas (cm): 160x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "5f7384a1-f9f0-4f90-81dc-b70ad6678519",
+          "name": "Couleur: Gris clair - Dimensions matelas (cm): 160x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "f24d8f3d-1503-4bf8-b855-d8f75bd14d3e",
+          "name": "Couleur: Bleu nuit - Dimensions matelas (cm): 160x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "d77d86e4-41b4-4182-83d3-a97d8b705d77",
+          "name": "Couleur: Vert Anglais - Dimensions matelas (cm): 160x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "95b8394b-fc71-4e73-8e42-3f15c56598fc",
+          "name": "Couleur: Terre brûlée - Dimensions matelas (cm): 160x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "cd180519-c372-4a95-9dcf-3af4479880d7",
+          "name": "Couleur: Gris foncé - Dimensions matelas (cm): 180x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "85724e4b-f879-48e2-9cf6-ab93c43ab9dc",
+          "name": "Couleur: Beige - Dimensions matelas (cm): 180x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "c4bbf80d-9271-4683-bf3c-85dec058d4c7",
+          "name": "Couleur: Gris clair - Dimensions matelas (cm): 180x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "23e7d460-7772-4abd-a272-bf10b12f286c",
+          "name": "Couleur: Bleu nuit - Dimensions matelas (cm): 180x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "e2d32875-2244-412e-a5bb-2df57422b150",
+          "name": "Couleur: Vert Anglais - Dimensions matelas (cm): 180x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "625fadf1-b209-4eb9-81e5-f7f97e48761a",
+          "name": "Couleur: Terre brûlée - Dimensions matelas (cm): 180x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "f5cb1b0c-a71b-4083-9176-764ced745083",
+          "name": "Couleur: Beige - Dimensions matelas (cm): 140x200cm",
+          "price": 999,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        }
+      ],
+      "content_markdown": "### Lit boxspring N°4\n\nLe lit boxspring N°4, c'est d'abord une silhouette: tissu Perfect Harmony doux au toucher, passepoil décoratif qui souligne les contours de la tête de lit et de la base, et une poignée arrondie à l'avant de chaque caisson pour ouvrir le coffre. Sa tête de lit tapissée de 12cm d'épaisseur fait un dossier tout trouvé pour bouquiner au lit.  \nSous le couchage, deux caissons cachent chacun un coffre d'environ 28cm de profondeur. Ils se soulèvent par l'avant, sans effort, grâce aux vérins à gaz: couettes d'hiver, linge de lit et sacs de voyage trouvent enfin leur place. Le tout repose sur des pieds discrets de 1.5cm, avec tampons anti-rayures pour ton parquet.  \nVendu sans matelas, il accueille celui que tu as déjà ou celui que tu choisiras, sur une base plane et stable. Pratique si tu as déjà trouvé LE matelas qui te va!\n\n\n### Spécifications\n\n**Dimensions de couchage**  \n\n- 140 × 200cm\n- 160 × 200cm\n- 180 × 200cm\n\n**Dimensions hors tout (l × L × h)**  \n\n- 140 × 200cm: 148 × 215 × 120cm\n- 160 × 200cm: 168 × 215 × 120cm\n- 180 × 200cm: 188 × 215 × 120cm\n\n**Hauteur de couchage**  \n35cm sans matelas, à compléter avec la hauteur de ton matelas  \n  \n**Tête de lit**  \n\n- Tapissée, avec passepoil décoratif\n- Hauteur: 120cm\n- Épaisseur: 12cm\n\n**Structure**  \n\n- Bois massif et panneaux multiplis\n- 2 caissons tapissés: 2 × 70 × 200cm, 2 × 80 × 200cm ou 2 × 90 × 200cm selon la taille\n\n**Revêtement**  \n\n- Tissu Perfect Harmony (Davis)\n- 100% polyester\n- Grammage: 410g/m2 (±10%)\n- Résistance à l'abrasion: 50'000 cycles Martindale (EN ISO 12947-2)\n- Résistance au boulochage: 4 à 5 sur 5\n- Résistance à la cigarette: EN 1021-1\n\n**Rangement**  \n\n- 2 coffres intégrés\n- Volume théorique: 784L (140 × 200cm), 896L (160 × 200cm), 1'008L (180 × 200cm)\n- Profondeur utile: 28cm\n- Ouverture frontale indépendante pour chaque coffre\n- Vérins à gaz (750N)\n- Poids max du matelas conseillé: 60kg au total\n- Une poignée arrondie à l'avant de chaque caisson\n\n**Pieds**  \n\n- Hauteur: 1.5cm\n- Tampons en plastique antidérapants et anti-rayures\n\n**Matelas**  \nNon inclus  \n  \n**Matelas compatibles**  \n\n- 140 × 200cm: 1 matelas 140 × 200cm ou 2 matelas 70 × 200cm\n- 160 × 200cm: 1 matelas 160 × 200cm ou 2 matelas 80 × 200cm\n- 180 × 200cm: 1 matelas 180 × 200cm ou 2 matelas 90 × 200cm\n\n**Charge max**  \n\n- Lit: 300kg au total\n- Coffres: 7kg par côté (charge répartie sur toute la surface)\n\n**Poids net**  \n\n- 140 × 200cm: 106kg\n- 160 × 200cm: 113kg\n- 180 × 200cm: 122kg\n\n**Livraison**  \n4 colis  \n  \n**Montage**  \n\n- Caissons livrés montés\n- Tête de lit à fixer\n- [Notice de montage](https://qo.qa/2026-12-bedrepublic-boxspring4-noticedemontage)\n\n**Entretien**  \n\n- Aérer régulièrement les coffres\n- Nettoyer l'intérieur des coffres avec un chiffon doux et humide\n\n**Fabrication à la commande**  \nImpossible d'annuler après l'achat: ce lit est fabriqué spécialement pour toi  \n  \n**Vente**  \nMatelas non vendus séparément: lit seul ou lit avec matelas  \n  \n**Certifications**  \n\n- Oeko-Tex Standard 100\n- Conforme REACH\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nPologne"
+    },
+    {
+      "id": "167976",
+      "name": "Lit boxspring N°4 avec matelas intégré double confort 19cm",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100782/products/167976",
+      "variants": [
+        {
+          "id": "42244f14-3893-444e-8742-244d83a42a23",
+          "name": "Couleur: Beige - Dimensions matelas (cm): 140x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "a1bda79d-5b69-4780-a356-12f19a21d98c",
+          "name": "Couleur: Bleu nuit - Dimensions matelas (cm): 140x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "7a33e1af-d48a-4d6c-a55e-c0d7a4166c16",
+          "name": "Couleur: Beige - Dimensions matelas (cm): 160x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "c4c90dcf-692d-45e6-b3b3-237666085f81",
+          "name": "Couleur: Bleu nuit - Dimensions matelas (cm): 160x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "19ea2228-2c56-4ebd-ab88-32b2ac00c6d1",
+          "name": "Couleur: Beige - Dimensions matelas (cm): 180x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "3819ee7e-9e0c-4910-8b19-f72043af06d7",
+          "name": "Couleur: Gris clair - Dimensions matelas (cm): 180x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "165037a5-6b19-49ab-a836-9dd28793dc86",
+          "name": "Couleur: Bleu nuit - Dimensions matelas (cm): 180x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "09d57647-4a42-4c71-a696-fbb8f7748a1c",
+          "name": "Couleur: Gris foncé - Dimensions matelas (cm): 140x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "58f041f1-e32e-45f6-bec3-6c28b5e35efd",
+          "name": "Couleur: Gris clair - Dimensions matelas (cm): 140x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "540f9625-03e2-42e6-bac9-f463a727834c",
+          "name": "Couleur: Vert Anglais - Dimensions matelas (cm): 140x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "52ef8f36-0deb-41dd-b7d2-d827450e7073",
+          "name": "Couleur: Terre brûlée - Dimensions matelas (cm): 140x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "eb69793c-6d35-40a6-82e6-87f9d2dba8ec",
+          "name": "Couleur: Gris foncé - Dimensions matelas (cm): 160x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "b99bebdd-d9d7-475c-b5dd-64f856e66c15",
+          "name": "Couleur: Gris clair - Dimensions matelas (cm): 160x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "bd79ebb8-1c80-41a4-84a4-c2c9f6e5d31d",
+          "name": "Couleur: Vert Anglais - Dimensions matelas (cm): 160x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "7c9152a3-5463-4300-94c1-548f974c870c",
+          "name": "Couleur: Terre brûlée - Dimensions matelas (cm): 160x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "ef0b7135-ae47-4396-a6a0-c6f40fbc9e31",
+          "name": "Couleur: Gris foncé - Dimensions matelas (cm): 180x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "8a5b2be4-cf34-4e73-b446-78e252369e25",
+          "name": "Couleur: Vert Anglais - Dimensions matelas (cm): 180x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "2aa479a5-a863-4e42-8f4b-e33a803b2dd5",
+          "name": "Couleur: Terre brûlée - Dimensions matelas (cm): 180x200cm",
+          "price": 1199,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        }
+      ],
+      "content_markdown": "### Lit boxspring N°4 avec matelas intégré double confort 19cm\n\nBase boxspring, coffres et matelas: ici, tout est compris. Le matelas Silence de 19cm repose sur des ressorts ensachés à 7 zones, qui limitent la transmission des mouvements d'un côté à l'autre. Et il est réversible: une face en mousse viscoélastique à mémoire de forme qui épouse le corps, l'autre en mousse haute résilience X-Foam, plus tonique. Sa housse Aero se retire en deux parties grâce à un zip et passe en machine à 40°C.  \nSous le matelas, deux coffres de 28cm de profondeur, reliés par un kit de connexion, se soulèvent d'un seul bloc et sans forcer grâce aux vérins à gaz. Avec une hauteur de couchage de 54cm, on se glisse au lit (et on en sort) sans se plier en deux.  \nCôté déco, tête de lit tapissée de 120cm de haut, passepoil décoratif et tissu Perfect Harmony tout doux: la chambre prend tout de suite des airs d'hôtel.\n\n\n### Spécifications\n\n**Dimensions de couchage**  \n\n- 140 × 200cm\n- 160 × 200cm\n- 180 × 200cm\n\n**Dimensions hors tout (l × L × h)**  \n\n- 140 × 200cm: 148 × 215 × 120cm\n- 160 × 200cm: 168 × 215 × 120cm\n- 180 × 200cm: 188 × 215 × 120cm\n\n**Hauteur de couchage**  \n54cm avec le matelas (35cm sans matelas)  \n  \n**Tête de lit**  \n\n- Tapissée, avec passepoil décoratif\n- Hauteur: 120cm\n- Épaisseur: 12cm\n\n**Structure**  \n\n- Bois massif et panneaux multiplis\n- 2 caissons tapissés: 2 × 70 × 200cm, 2 × 80 × 200cm ou 2 × 90 × 200cm selon la taille\n\n**Revêtement**  \n\n- Tissu Perfect Harmony (Davis)\n- 100% polyester\n- Grammage: 410g/m2 (±10%)\n- Résistance à l'abrasion: 50'000 cycles Martindale (EN ISO 12947-2)\n- Résistance au boulochage: 4 à 5 sur 5\n- Résistance à la cigarette: EN 1021-1\n\n**Rangement**  \n\n- 2 coffres intégrés\n- Volume théorique: 784L (140 × 200cm), 896L (160 × 200cm), 1'008L (180 × 200cm)\n- Profondeur utile: 28cm\n- Ouverture frontale groupée: un kit de connexion (fourni) relie les deux coffres\n- Vérins à gaz (750N)\n- Poids max du matelas conseillé: 60kg au total\n- Une poignée arrondie à l'avant de chaque caisson\n\n**Pieds**  \n\n- Hauteur: 1.5cm\n- Tampons en plastique antidérapants et anti-rayures\n\n**Matelas**  \n\n- Modèle Silence, 1 matelas de 140 × 200cm, 160 × 200cm ou 180 × 200cm selon la taille\n- Hauteur: 19cm\n- Réversible: 2 faces, 2 conforts\n\n**Composition du matelas (de haut en bas)**  \n\n- Mousse viscoélastique à mémoire de forme 45kg/m3: 3cm\n- Fibres climatisantes 400g/m2: 1cm\n- Ressorts ensachés 7 zones (267 ressorts/m2): 12cm\n- Fibres climatisantes 400g/m2: 1cm\n- Mousse haute résilience X-Foam T25 (25kg/m3): 2cm\n\n**Poids corporel max**  \n150kg par personne, 300kg au total  \n  \n**Conditionnement du matelas**  \n\n- Roulé et compressé\n- Laisser le matelas s'aérer 48h avant de dormir dessus\n\n**Fermeté**  \n\n- Une face H3 (équilibrée), une face H4 (ferme)\n- Échelle Bed Republic de H1 à H5\n\n**Housse**  \n\n- Aero matelassée\n- Déhoussable en 2 parties (zip périphérique)\n- Lavable à 40°C\n\n**Charge max**  \n\n- Lit: 300kg au total\n- Coffres: 7kg par côté (charge répartie sur toute la surface)\n\n**Poids net**  \n\n- 140 × 200cm: 127kg\n- 160 × 200cm: 136kg\n- 180 × 200cm: 148kg\n\n**Livraison**  \n5 colis  \n  \n**Montage**  \n\n- Caissons livrés montés\n- Tête de lit à fixer\n- [Notice de montage](https://qo.qa/2026-12-bedrepublic-boxspring4-noticedemontage)\n\n**Entretien**  \n\n- Aérer régulièrement les coffres\n- Nettoyer l'intérieur des coffres avec un chiffon doux et humide\n- Passer régulièrement l'aspirateur sur le matelas\n- Protège-matelas conseillé\n\n**Fabrication à la commande**  \nImpossible d'annuler après l'achat: ce lit est fabriqué spécialement pour toi  \n  \n**Vente**  \nMatelas non vendus séparément: lit seul ou lit avec matelas  \n  \n**Certifications**  \n\n- Oeko-Tex Standard 100\n- Conforme REACH\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nPologne"
+    },
+    {
+      "id": "167977",
+      "name": "Lit boxspring N°4 avec 2 matelas Twin connectables double confort 19cm",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/100782/products/167977",
+      "variants": [
+        {
+          "id": "e15c3c69-9193-415c-ad7f-c62cceec46f4",
+          "name": "Couleur: Gris foncé - Dimensions matelas (cm): 140x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "c710aa0a-ba85-4695-9e43-371e4ecd03e8",
+          "name": "Couleur: Beige - Dimensions matelas (cm): 140x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "f0d97067-0ea1-4f1d-990d-e2c364076ca6",
+          "name": "Couleur: Gris clair - Dimensions matelas (cm): 140x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "1c5050c0-0a21-407e-ac33-6bce68fe3aa0",
+          "name": "Couleur: Bleu nuit - Dimensions matelas (cm): 140x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "f4532293-12c4-4f01-839c-8c7d426ef68c",
+          "name": "Couleur: Vert Anglais - Dimensions matelas (cm): 140x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "94bfc769-e4ef-4047-9f4d-2b83bb5d7209",
+          "name": "Couleur: Terre brûlée - Dimensions matelas (cm): 140x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "e2e15905-586b-4051-9618-658011977145",
+          "name": "Couleur: Gris foncé - Dimensions matelas (cm): 160x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "983b9d86-28f2-42ea-a310-4133e79953de",
+          "name": "Couleur: Beige - Dimensions matelas (cm): 160x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "deb2ce2c-5c88-4f72-a426-c45dd5a7d656",
+          "name": "Couleur: Gris clair - Dimensions matelas (cm): 160x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "5136c922-80ab-4ebb-bfd3-9d46aac41425",
+          "name": "Couleur: Bleu nuit - Dimensions matelas (cm): 160x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "b738c5ba-4b83-480e-a417-712546734a74",
+          "name": "Couleur: Vert Anglais - Dimensions matelas (cm): 160x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "3dff7ee3-4a60-4592-9493-8a2517dcdd0c",
+          "name": "Couleur: Terre brûlée - Dimensions matelas (cm): 160x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "9664444f-b916-4f43-98de-f8eb2b714e57",
+          "name": "Couleur: Gris foncé - Dimensions matelas (cm): 180x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "7519837e-c5e3-4a25-9286-f5f9e1b956b6",
+          "name": "Couleur: Beige - Dimensions matelas (cm): 180x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "471c7a00-ce4f-4126-970e-deab4e1b93d4",
+          "name": "Couleur: Gris clair - Dimensions matelas (cm): 180x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "bf327eea-44a3-45c6-acb2-ee8625266cb3",
+          "name": "Couleur: Bleu nuit - Dimensions matelas (cm): 180x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "ef2d7045-1e56-425f-87f5-6bcdb64b4e52",
+          "name": "Couleur: Vert Anglais - Dimensions matelas (cm): 180x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "c2ca0b17-fb21-45f2-9a21-e007a6b0e45c",
+          "name": "Couleur: Terre brûlée - Dimensions matelas (cm): 180x200cm",
+          "price": 1299,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        }
+      ],
+      "content_markdown": "### Lit boxspring N°4 avec 2 matelas Twin connectables double confort 19cm\n\nToi, tu dors sur un nuage, ton ou ta partenaire préfère du ferme? Avec deux matelas Silence individuels de 19cm posés côte à côte, chacun·e choisit sa face: mousse viscoélastique à mémoire de forme pour un accueil enveloppant, ou mousse haute résilience X-Foam pour un maintien plus tonique. Les ressorts ensachés à 7 zones limitent la transmission des mouvements, et les deux matelas se connectent pour former un seul couchage. Il reste un tout petit espace entre eux: un drap, un pont de lit ou un surmatelas suffit à l'effacer.  \nAutre avantage des matelas séparés: chaque côté du lit se soulève indépendamment pour accéder à son coffre d'environ 28cm de profondeur, aidé par des vérins à gaz. Les housses Aero matelassées se retirent en deux parties et passent en machine à 40°C.  \nHauteur de couchage de 54cm, tête de lit tapissée de 120cm et finitions passepoil: confort à deux, style à l'unisson!\n\n\n### Spécifications\n\n**Dimensions de couchage**  \n\n- 140 × 200cm\n- 160 × 200cm\n- 180 × 200cm\n\n**Dimensions hors tout (l × L × h)**  \n\n- 140 × 200cm: 148 × 215 × 120cm\n- 160 × 200cm: 168 × 215 × 120cm\n- 180 × 200cm: 188 × 215 × 120cm\n\n**Hauteur de couchage**  \n54cm avec le matelas (35cm sans matelas)  \n  \n**Tête de lit**  \n\n- Tapissée, avec passepoil décoratif\n- Hauteur: 120cm\n- Épaisseur: 12cm\n\n**Structure**  \n\n- Bois massif et panneaux multiplis\n- 2 caissons tapissés: 2 × 70 × 200cm, 2 × 80 × 200cm ou 2 × 90 × 200cm selon la taille\n\n**Revêtement**  \n\n- Tissu Perfect Harmony (Davis)\n- 100% polyester\n- Grammage: 410g/m2 (±10%)\n- Résistance à l'abrasion: 50'000 cycles Martindale (EN ISO 12947-2)\n- Résistance au boulochage: 4 à 5 sur 5\n- Résistance à la cigarette: EN 1021-1\n\n**Rangement**  \n\n- 2 coffres intégrés\n- Volume théorique: 784L (140 × 200cm), 896L (160 × 200cm), 1'008L (180 × 200cm)\n- Profondeur utile: 28cm\n- Ouverture frontale indépendante pour chaque coffre\n- Vérins à gaz (750N)\n- Poids max du matelas conseillé: 60kg au total\n- Une poignée arrondie à l'avant de chaque caisson\n\n**Pieds**  \n\n- Hauteur: 1.5cm\n- Tampons en plastique antidérapants et anti-rayures\n\n**Matelas**  \n\n- Modèle Silence, 2 matelas individuels connectables de 70 × 200cm, 80 × 200cm ou 90 × 200cm selon la taille\n- Hauteur: 19cm\n- Réversible: 2 faces, 2 conforts, chaque matelas se retourne indépendamment\n\n**Composition du matelas (de haut en bas)**  \n\n- Mousse viscoélastique à mémoire de forme 45kg/m3: 3cm\n- Fibres climatisantes 400g/m2: 1cm\n- Ressorts ensachés 7 zones (267 ressorts/m2): 12cm\n- Fibres climatisantes 400g/m2: 1cm\n- Mousse haute résilience X-Foam T25 (25kg/m3): 2cm\n\n**Poids corporel max**  \n150kg par personne  \n  \n**Conditionnement du matelas**  \n\n- Roulé et compressé\n- Laisser le matelas s'aérer 48h avant de dormir dessus\n\n**Fermeté**  \n\n- Une face H3 (équilibrée), une face H4 (ferme)\n- Échelle Bed Republic de H1 à H5\n\n**Housse**  \n\n- Aero matelassée, sur chaque matelas\n- Déhoussable en 2 parties (zip périphérique)\n- Lavable à 40°C\n\n**Charge max**  \n\n- Lit: 300kg au total\n- Coffres: 7kg par côté (charge répartie sur toute la surface)\n\n**Poids net**  \n\n- 140 × 200cm: 127kg\n- 160 × 200cm: 140kg\n- 180 × 200cm: 153kg\n\n**Livraison**  \n6 colis  \n  \n**Montage**  \n\n- Caissons livrés montés\n- Tête de lit à fixer\n- [Notice de montage](https://qo.qa/2026-12-bedrepublic-boxspring4-noticedemontage)\n\n**Entretien**  \n\n- Aérer régulièrement les coffres\n- Nettoyer l'intérieur des coffres avec un chiffon doux et humide\n- Passer régulièrement l'aspirateur sur le matelas\n- Protège-matelas conseillé\n\n**Fabrication à la commande**  \nImpossible d'annuler après l'achat: ce lit est fabriqué spécialement pour toi  \n  \n**Vente**  \nMatelas non vendus séparément: lit seul ou lit avec matelas  \n  \n**Certifications**  \n\n- Oeko-Tex Standard 100\n- Conforme REACH\n\n**Garantie**  \n2 ans  \n  \n**Pays de fabrication**  \nPologne"
+    },
+    {
+      "id": "168096",
+      "name": "Services de livraison",
+      "collection": null,
+      "url": null,
+      "variants": [
+        {
+          "id": "a8de4f19-126d-433b-883c-c55832d52a76",
+          "name": "Livraison à l'étage dans la pièce",
+          "price": null,
+          "regular_price": null,
+          "stock_status": "sold_out"
+        }
+      ],
+      "content_markdown": ""
+    }
+  ],
+  "_note_jeu_de_test": "Offre terminée : l'API ne donne plus les prix. Prix QoQa repris du passage du moteur (donnees/offres, historique git), le prix le plus bas du produit sur chaque variante."
+}

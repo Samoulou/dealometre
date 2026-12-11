@@ -1,0 +1,63 @@
+# Jeu de test des verdicts (référence, section 6) : à chaque push d'une branche qui touche le moteur.
+# Enregistre les réponses Serper et OpenRouter qui manquent (quelques centimes), rejoue le reste
+# gratuitement, écrit le score dans jeu-de-test/score.md et échoue si le score recule.
+name: Jeu de test
+
+on:
+  push:
+    branches-ignore: [main]
+    paths: ["src/moteur/**", "jeu-de-test/attendus.json", "jeu-de-test/offres/**", "scripts/jeu-de-test.ts", ".github/workflows/jeu-de-test.yml"]
+  workflow_dispatch:
+
+concurrency:
+  group: jeu-de-test-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  score:
+    name: Score du moteur
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      MODELE_IA: ${{ vars.MODELE_IA }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Enregistrer ce qui manque, rejouer, noter
+        id: score
+        run: |
+          set +e
+          if [ -n "$SERPER_API_KEY" ] && [ -n "$OPENROUTER_API_KEY" ]; then
+            pnpm jeu-de-test --enregistrer --verifier
+          else
+            echo "::notice::Clés absentes : rejeu seul."
+            pnpm jeu-de-test --verifier
+          fi
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+          [ -f jeu-de-test/score.md ] && cat jeu-de-test/score.md >> "$GITHUB_STEP_SUMMARY"
+          exit 0
+      - name: Enregistrer les réponses et le score sur la branche
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jeu-de-test
+          if git diff --cached --quiet; then echo "Rien de nouveau."; else
+            git commit -m "Jeu de test : réponses enregistrées et score"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+      - name: Résultat
+        if: steps.score.outputs.code != '0'
+        run: |
+          echo "::error::Jeu de test en échec (code ${{ steps.score.outputs.code }}) : score en recul ou réponses manquantes."
+          exit 1

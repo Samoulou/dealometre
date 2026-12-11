@@ -1,0 +1,278 @@
+{
+  "id": "101179",
+  "public_identifier": "61d2879e-796d-4b14-aeae-7fd394139aa0",
+  "name": "Leki Gants ou moufles de ski",
+  "locale": "fr",
+  "universe": "Sport",
+  "sub_universes": [
+    "Sports de montagne"
+  ],
+  "price_range_min": 49.9,
+  "price_range_max": 69.9,
+  "currency": "CHF",
+  "status": "live",
+  "started_at": "2026-12-10T12:00:00.000+01:00",
+  "ends_at": "2026-12-12T12:15:00.000+01:00",
+  "remaining_stock_percent": 37,
+  "discount": "Jusqu'à -33%",
+  "url": "https://www.qoqa.ch/fr/offers/101179",
+  "image_url": "https://public-storage.qoqa.ch/aff7lmeb7hn509mprgz710aj4qia",
+  "content_markdown": "# Leki Gants ou moufles de ski\n\n## Descriptions\n\nAu sommet du télésiège, il y a deux camps: celles et ceux qui admirent le panorama, et les autres, qui soufflent dans leurs gants pour retrouver leurs doigts. Pour passer dans le premier camp, Leki sort cinq modèles de sa gamme Zero, imperméables et bien isolés. Gants ou moufles, coupe classique pour la piste ou plus ample pour le freeride, versions taillées pour les mains féminines: chacun·e trouve sa paire, de la piste fraîchement damée au matin de poudreuse, sans oublier la pause vin chaud en terrasse.\n\n\n- Imperméables\n  Membrane SOFT-TEX® ou GORE-TEX® selon le modèle\n\n- Bonne prise\n  Paume en cuir ou en G Grip, avec renforts en silicone selon le modèle\n\n- Chaleur sur mesure\n  Niveau 4 ou 5 sur 6 selon l'échelle de chaleur Leki\n\n- Gants ou moufles\n  Cinq modèles, de la piste au freeride, unisexes ou pour femme\n\n\n### Quel modèle choisir?\n\nTous les modèles de l'offre font partie de la gamme Zero de Leki: ils n'ont pas de boucle Trigger (le système qui clipse le gant directement sur les bâtons Leki compatibles) et s'utilisent donc avec les bâtons de ton choix. Tous sont imperméables grâce à une membrane. Ce qui les distingue? La forme, la coupe, le niveau de chaleur (échelle Leki de 1 à 6) et l'usage.  \n\n- **Hevon Zero**: le gant polyvalent pour la piste, sportif et souple, avec une longue manchette en néoprène. Unisexe, chaleur 4/6.\n- **Hevon Zero Mitt**: la version moufle du Hevon Zero. Dehors, la chaleur d'une moufle; dedans, une doublure avec un canal pour chaque doigt (Finger Channels) pour un bon maintien. Unisexe, chaleur 4/6.\n- **Tyton Zero**: le modèle freeride, en cuir de chèvre et tissu Kevlex résistant, coupe ample et dragonne de poignet pour ne pas le perdre en route. Unisexe, chaleur 4/6.\n- **Sveia Zero GTX – Femme**: membrane GORE-TEX® et paume G Grip sans cuir animal, pensé pour les journées plus douces quand un gant épais n'est pas nécessaire. Chaleur 4/6.\n- **Vallarta Base Zero Mitt – Femme**: la plus chaude de l'offre grâce à l'isolation PrimaLoft® Gold, idéale pour les mains frileuses. Chaleur 5/6.\n\n\n\n\n## Delivery\n\n### Transporteur: La Poste\n\n### Expédié au plus tard le: 2026-12-21\n\n### Delivery information details\n\n##### Type d’envoi colis\n\n##### Option de livraison\nL'option \"contre signature\" est gratuite pour tous les envois. Elle est sélectionnée automatiquement dès que la valeur dépasse 300.–\n##### Service \"Mes envois\" de la Poste\nInscris-toi sur le site de la Poste pour, par exemple:\n- Interdire le dépôt en cas d’absence\n- Choisir la date et l’heure de livraison (hors encombrant)\n- Faire acheminer ton colis à un automate My Post 24 ou une autre adresse\n\nEn cas de livraison manquée:\n- Prolonger le délai de retrait\n- Planifier un second passage gratuit\n\nPlus d’infos: [www.post.ch/fr/reception/suivi-des-envois](http://www.post.ch/fr/reception/suivi-des-envois)\n\n",
+  "products": [
+    {
+      "id": "169167",
+      "name": "Gants de ski Hevon Zero",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/101179/products/169167",
+      "variants": [
+        {
+          "id": "1586d871-84f6-4f06-a8f5-d2d56a026222",
+          "name": "8\"",
+          "price": 59.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "badc1e77-b9ac-461f-a9c3-abbec685cf16",
+          "name": "8,5\"",
+          "price": 59.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "d4a1481a-87d9-4da9-9ebb-43929213c412",
+          "name": "9\"",
+          "price": 59.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "b92b736d-d9b3-43e1-abdb-112956954db2",
+          "name": "9,5\"",
+          "price": 59.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "0baeb7b8-f2a7-484b-98cf-c600b285c92d",
+          "name": "7,5\"",
+          "price": 59.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Gant de ski Hevon Zero\n\nLe Hevon Zero, c'est le gant de ski qui s'entend avec toutes les pistes. Sur le dessus, un softshell extensible et du cuir de chèvre; dans la paume, du cuir de chèvre avec des renforts en silicone pour bien tenir les bâtons. Sa coupe Comfort Fit, légèrement plus large, laisse de l'aisance aux doigts sans transformer ta main en patte d'ours.  \nCôté protection, la membrane SOFT-TEX® le rend imperméable et coupe-vent tout en gardant une belle souplesse, et l'isolation Superloft garde la chaleur (niveau 4 sur 6 selon l'échelle Leki). Sa longue manchette en néoprène remonte bien sur le poignet pour que le froid ne se faufile pas entre la veste et le gant.  \nPetits plus pratiques: un empiècement essuie-nez et une tirette pour l'enfiler en un geste. Comme tous les modèles Zero, il n'a pas de boucle Trigger et s'utilise avec n'importe quels bâtons.\n\n\n### Spécifications\n\n**Utilisation**  \nSki alpin, all-mountain  \n  \n**Type**  \nGant à cinq doigts  \n  \n**Coupe**  \nComfort Fit, légèrement plus large  \n  \n**Système Trigger**  \nNon (gamme Zero, sans boucle intégrée)  \n  \n**Matières**  \n\n- Dessus: softshell (92% polyester, 8% élasthanne), cuir de chèvre premium (100% cuir)\n- Paume: cuir de chèvre premium (100% cuir)\n- Manchette: néoprène (60% caoutchouc, 40% polyester)\n- Membrane: SOFT-TEX® (100% polyuréthane)\n- Isolation: Superloft (100% polyester)\n- Doublure: Micro Bemberg (100% polyester)\n\n**Imperméabilité**  \nImperméable et coupe-vent (membrane SOFT-TEX®)  \n  \n**Niveau de chaleur**  \n4 sur 6 (Warm, échelle Leki)  \n  \n**Détails**  \n\n- Renforts en silicone sur la paume\n- Empiècement essuie-nez\n- Manchette souple en néoprène (Flex Cuff)\n- Tirette d'enfilage\n\n**Entretien**  \n\n- Lavage à la main à l'eau tiède avec un peu de lessive pour linge délicat\n- Essorer légèrement, tamponner avec un linge propre et laisser sécher à température ambiante\n- Pas de sèche-linge, de radiateur ni de sèche-cheveux\n- Après séchage, imperméabiliser les parties textiles et nourrir le cuir avec un baume\n\n**Pays de fabrication**  \nChine"
+    },
+    {
+      "id": "169168",
+      "name": "Moufle de ski Hevon Zero",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/101179/products/169168",
+      "variants": [
+        {
+          "id": "3f06d036-76b3-4810-aa04-9219dc741538",
+          "name": "7,5\"",
+          "price": 59.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "6451575f-adcf-40c5-9aa0-90e01118590a",
+          "name": "8\"",
+          "price": 59.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "b09b1ec0-7c39-4f72-ba9b-8a325a35ab70",
+          "name": "8,5\"",
+          "price": 59.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "d6abcb1a-83b1-4e94-9288-f50eab62bdae",
+          "name": "9\"",
+          "price": 59.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "c8193b1a-5793-4e88-b3b0-6953eb4b39f3",
+          "name": "9,5\"",
+          "price": 59.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "9f485c17-1073-45ca-b2d2-93e3af221cc4",
+          "name": "10\"",
+          "price": 59.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "36fa215e-2d09-41b6-b43d-c9a62d65658e",
+          "name": "10,5\"",
+          "price": 59.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Moufle de ski Hevon Zero Mitt\n\nLa Hevon Zero Mitt reprend tout ce qui fait le Hevon Zero, en version moufle. Softshell extensible et cuir de chèvre sur le dessus, paume en cuir de chèvre avec renforts en silicone pour une bonne prise sur les bâtons, et coupe Comfort Fit légèrement plus large pour un confort agréable.  \nÀ l'intérieur, la doublure est divisée en compartiments pour les doigts (Finger Channels): la moufle tient mieux en place et garde la chaleur autour de chaque doigt. La membrane SOFT-TEX® assure l'imperméabilité et coupe le vent, l'isolation Superloft s'occupe du reste (niveau 4 sur 6 selon l'échelle Leki).  \nLa longue manchette en néoprène remonte bien sur le poignet, un empiècement essuie-nez et une tirette d'enfilage complètent le tout. Pas de boucle Trigger: elle s'utilise avec n'importe quels bâtons.\n\n\n### Spécifications\n\n**Utilisation**  \nSki alpin, all-mountain  \n  \n**Type**  \nMoufle  \n  \n**Coupe**  \nComfort Fit, légèrement plus large  \n  \n**Système Trigger**  \nNon (gamme Zero, sans boucle intégrée)  \n  \n**Matières**  \n\n- Dessus: softshell (92% polyester, 8% élasthanne), cuir de chèvre premium (100% cuir)\n- Paume: cuir de chèvre premium (100% cuir)\n- Manchette: néoprène (60% caoutchouc, 40% polyester)\n- Membrane: SOFT-TEX® (100% polyuréthane)\n- Isolation: Superloft (100% polyester)\n- Doublure: Micro Bemberg (100% polyester)\n\n**Imperméabilité**  \nImperméable et coupe-vent (membrane SOFT-TEX®)  \n  \n**Niveau de chaleur**  \n4 sur 6 (Warm, échelle Leki)  \n  \n**Détails**  \n\n- Doublure à compartiments pour les doigts (Finger Channels)\n- Renforts en silicone sur la paume\n- Empiècement essuie-nez\n- Manchette souple en néoprène (Flex Cuff)\n- Tirette d'enfilage\n\n**Entretien**  \n\n- Lavage à la main à l'eau tiède avec un peu de lessive pour linge délicat\n- Essorer légèrement, tamponner avec un linge propre et laisser sécher à température ambiante\n- Pas de sèche-linge, de radiateur ni de sèche-cheveux\n- Après séchage, imperméabiliser les parties textiles et nourrir le cuir avec un baume\n\n**Pays de fabrication**  \nChine"
+    },
+    {
+      "id": "169169",
+      "name": "Gants de ski Tyton Zero",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/101179/products/169169",
+      "variants": [
+        {
+          "id": "b27a5630-21bf-45b6-972a-3251592fec15",
+          "name": "Couleur: Black/Grey - Taille de gants (“): 7\"",
+          "price": 69.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "d75170f2-29bb-412d-94b4-1911633b8ecd",
+          "name": "Couleur: Black/Grey - Taille de gants (“): 8\"",
+          "price": 69.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "b023ecc0-cca3-429a-90dc-064a3bf2c160",
+          "name": "Couleur: Black/Grey - Taille de gants (“): 9\"",
+          "price": 69.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "b05da970-082d-45a1-b1a9-368885e7bc59",
+          "name": "Couleur: Black/Grey - Taille de gants (“): 10\"",
+          "price": 69.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "902db3a7-f20a-46bf-b327-c7ab39318e4b",
+          "name": "Couleur: Black/Grey - Taille de gants (“): 11\"",
+          "price": 69.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "bfc083e8-f4f2-42cc-b0d1-b34566632121",
+          "name": "Couleur: Brown/Black - Taille de gants (“): 7\"",
+          "price": 69.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "dde3a71c-d872-4d8b-a1a2-ce2646aa0478",
+          "name": "Couleur: Brown/Black - Taille de gants (“): 8\"",
+          "price": 69.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "8d6201fd-6a8d-46fb-b283-c1bfd98d6f87",
+          "name": "Couleur: Brown/Black - Taille de gants (“): 9\"",
+          "price": 69.9,
+          "regular_price": 89.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "c431c622-72e5-442c-a244-72cf33b6fa66",
+          "name": "Couleur: Brown/Black - Taille de gants (“): 10\"",
+          "price": 69.9,
+          "regular_price": 89.9,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "93dbe907-6c18-4b01-9ea4-1ef61df95214",
+          "name": "Couleur: Brown/Black - Taille de gants (“): 11\"",
+          "price": 69.9,
+          "regular_price": 89.9,
+          "stock_status": "sold_out"
+        }
+      ],
+      "content_markdown": "### Gant de ski Tyton Zero\n\nLe Tyton Zero est le gant des journées actives et des conditions exigeantes, quand la neige est profonde et que les mains travaillent. Cuir de chèvre et tissu Kevlex résistant sur le dessus, cuir de chèvre dans la paume et jusqu'à la manchette: il est solide sans brider les mouvements.  \nSa coupe Thermo Fit, ample et confortable, laisse de la place à l'isolation Fiberfill pour une chaleur agréable (niveau 4 sur 6 selon l'échelle Leki), et l'insert SOFT-TEX® le rend imperméable. Les renforts en silicone sur la paume assurent une prise sûre sur les bâtons.  \nCôté détails, une dragonne élastique au poignet évite de le perdre quand tu l'enlèves au sommet, il y a un empiècement essuie-nez et une tirette pour l'enfiler. Pas de boucle Trigger: il s'utilise avec n'importe quels bâtons.\n\n\n### Spécifications\n\n**Utilisation**  \nSki alpin, all-mountain, freeride  \n  \n**Type**  \nGant à cinq doigts  \n  \n**Coupe**  \nThermo Fit, ample et confortable  \n  \n**Système Trigger**  \nNon (gamme Zero, sans boucle intégrée)  \n  \n**Matières**  \n\n- Dessus: cuir de chèvre premium (100% cuir), Kevlex (78% polyamide, 15% polyester, 7% élasthanne)\n- Paume: cuir de chèvre premium (100% cuir)\n- Manchette: cuir de chèvre premium (100% cuir)\n- Membrane: SOFT-TEX® (100% polyuréthane)\n- Isolation: Fiberfill (100% polyester)\n- Doublure: Micro Bemberg (100% polyester)\n\n**Imperméabilité**  \nImperméable (insert SOFT-TEX®)  \n  \n**Niveau de chaleur**  \n4 sur 6 (Warm, échelle Leki)  \n  \n**Détails**  \n\n- Dragonne élastique au poignet (Leash)\n- Renforts en silicone sur la paume\n- Empiècement essuie-nez\n- Tirette d'enfilage\n\n**Entretien**  \n\n- Lavage à la main à l'eau tiède avec un peu de lessive pour linge délicat\n- Essorer légèrement, tamponner avec un linge propre et laisser sécher à température ambiante\n- Pas de sèche-linge, de radiateur ni de sèche-cheveux\n- Après séchage, imperméabiliser les parties textiles et nourrir le cuir avec un baume\n\n**Pays de fabrication**  \nVietnam"
+    },
+    {
+      "id": "169170",
+      "name": "Gants de ski Sveia Zero GTX – Femme",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/101179/products/169170",
+      "variants": [
+        {
+          "id": "34789364-cfb5-4065-a3e4-af5c6529ff33",
+          "name": "6,5\"",
+          "price": 49.9,
+          "regular_price": 69.9,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "71277878-adb8-4c91-a79e-01c27547c96e",
+          "name": "7\"",
+          "price": 49.9,
+          "regular_price": 69.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "e52e8a29-afb3-4bff-a1d8-3b28fcf6fa86",
+          "name": "7,5\"",
+          "price": 49.9,
+          "regular_price": 69.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "24cf6439-7955-4970-98fb-a186a95dae18",
+          "name": "8\"",
+          "price": 49.9,
+          "regular_price": 69.9,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Gant de ski Sveia Zero GTX – Femme\n\nQuand le thermomètre se montre plus clément et qu'un gros gant serait de trop, le Sveia Zero GTX est le bon compagnon. Son dessus en Micro TC et sa membrane GORE-TEX® gardent les mains au sec et à l'abri du vent, tout en laissant respirer.  \nSa paume en G Grip est résistante et adhérente, une alternative au cuir sans matière animale. L'isolation synthétique garde une chaleur agréable (niveau 4 sur 6 selon l'échelle Leki) et la doublure Silk Bemberg apporte une sensation douce dès qu'on l'enfile.  \nSa coupe Women Comfort Fit, pensée pour les mains féminines, est généreuse et confortable. Une tirette facilite l'enfilage et, comme tous les modèles Zero, il n'a pas de boucle Trigger: il s'utilise avec n'importe quels bâtons.\n\n\n### Spécifications\n\n**Utilisation**  \nSki alpin, all-mountain  \n  \n**Type**  \nGant à cinq doigts pour femme  \n  \n**Coupe**  \nWomen Comfort Fit, généreuse  \n  \n**Système Trigger**  \nNon (gamme Zero, sans boucle intégrée)  \n  \n**Matières**  \n\n- Dessus: Micro TC (100% polyester)\n- Paume: G Grip (60% polyuréthane, 40% polyester), sans cuir\n- Manchette: Micro TC (100% polyester)\n- Membrane: GORE-TEX® ePE (100% polyamide)\n- Isolation: Fiberfill (100% polyester)\n- Doublure: Silk Bemberg (100% polyamide)\n\n**Imperméabilité**  \nImperméable et coupe-vent (membrane GORE-TEX®)  \n  \n**Niveau de chaleur**  \n4 sur 6 (Warm, échelle Leki)  \n  \n**Détails**  \n\n- Paume G Grip antidérapante\n- Tirette d'enfilage\n\n**Entretien**  \n\n- Lavage à la main à l'eau tiède avec un peu de lessive pour linge délicat\n- Essorer légèrement, tamponner avec un linge propre et laisser sécher à température ambiante\n- Pas de sèche-linge, de radiateur ni de sèche-cheveux\n- Après séchage, imperméabiliser avec un spray adapté\n\n**Pays de fabrication**  \nVietnam"
+    },
+    {
+      "id": "169171",
+      "name": "Moufle de ski Vallarta Base Zero – Femme",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/101179/products/169171",
+      "variants": [
+        {
+          "id": "6e2ff9a8-d8d9-4999-95f0-9e7e1fdc429c",
+          "name": "6,5\"",
+          "price": 59.9,
+          "regular_price": 79.9,
+          "stock_status": "sold_out"
+        },
+        {
+          "id": "41cb59c6-5fbe-4e93-95b4-a5da5b6f1eaa",
+          "name": "7\"",
+          "price": 59.9,
+          "regular_price": 79.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "588191bd-4edf-4bdf-8f32-714672e676b1",
+          "name": "7,5\"",
+          "price": 59.9,
+          "regular_price": 79.9,
+          "stock_status": "available"
+        },
+        {
+          "id": "6be20a8f-50dd-4d3c-8332-3007256bfefa",
+          "name": "8\"",
+          "price": 59.9,
+          "regular_price": 79.9,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### Moufle de ski Vallarta Base Zero Mitt – Femme\n\nPour celles qui ont vite froid aux mains, la Vallarta Base Zero Mitt est la plus chaude de l'offre. Son garnissage PrimaLoft® Gold lui vaut le niveau 5 sur 6 de l'échelle de chaleur Leki, et la forme moufle garde tous les doigts au chaud ensemble.  \nLe dessus associe cuir de chèvre et softshell, la paume est en cuir de mouton très doux, et la doublure Silk Bemberg apporte une sensation douillette. La membrane SOFT-TEX® la rend imperméable et coupe-vent.  \nSa coupe Women Comfort Fit est pensée pour les mains féminines, et une tirette facilite l'enfilage. Pas de boucle Trigger: elle s'utilise avec n'importe quels bâtons.\n\n\n### Spécifications\n\n**Utilisation**  \nSki alpin, all-mountain  \n  \n**Type**  \nMoufle pour femme  \n  \n**Coupe**  \nWomen Comfort Fit  \n  \n**Système Trigger**  \nNon (gamme Zero, sans boucle intégrée)  \n  \n**Matières**  \n\n- Dessus: cuir de chèvre (100% cuir), softshell (82% polyamide, 18% élasthanne)\n- Paume: cuir de mouton (100% cuir)\n- Manchette: softshell (82% polyamide, 18% élasthanne)\n- Membrane: SOFT-TEX® (100% polyuréthane)\n- Isolation: PrimaLoft® Gold (100% polyester)\n- Doublure: Silk Bemberg (100% polyamide)\n\n**Imperméabilité**  \nImperméable et coupe-vent (membrane SOFT-TEX®)  \n  \n**Niveau de chaleur**  \n5 sur 6 (Extra Warm, échelle Leki)  \n  \n**Détails**  \n\n- Paume en cuir de mouton extra doux (Super Soft Skin)\n- Tirette d'enfilage\n\n**Entretien**  \n\n- Lavage à la main à l'eau tiède avec un peu de lessive pour linge délicat\n- Essorer légèrement, tamponner avec un linge propre et laisser sécher à température ambiante\n- Pas de sèche-linge, de radiateur ni de sèche-cheveux\n- Après séchage, imperméabiliser les parties textiles et nourrir le cuir avec un baume\n\n**Pays de fabrication**  \nVietnam"
+    }
+  ]
+}

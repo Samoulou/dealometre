@@ -1,0 +1,113 @@
+{
+  "id": "101848",
+  "public_identifier": "2356ab5b-aa76-464f-a41e-dc01bf269ad8",
+  "name": "Weingut Axel Pauly Rieslings cristallins jusqu'à 93+/100 Parker",
+  "locale": "fr",
+  "universe": "Vins & Spiritueux",
+  "sub_universes": [
+    "Vins"
+  ],
+  "price_range_min": 42.0,
+  "price_range_max": 309.0,
+  "currency": "CHF",
+  "status": "live",
+  "started_at": "2026-12-11T12:00:00.000+01:00",
+  "ends_at": "2026-12-12T20:15:00.000+01:00",
+  "remaining_stock_percent": 64,
+  "discount": null,
+  "url": "https://www.qoqa.ch/fr/offers/101848",
+  "image_url": "https://public-storage.qoqa.ch/34pcvt67pvla456qqdhkzr6a5kjj",
+  "content_markdown": "# Weingut Axel Pauly Rieslings cristallins jusqu'à 93+/100 Parker\n\n## Descriptions\n\n##### Des pentes vertigineuses jusqu'à 70% d'inclinaison, de l'ardoise pure et une maîtrise cristalline du Riesling : L'univers d'Axel Pauly nous porte sur les sommets de la Moselle allemande !\nAxel Pauly incarne la nouvelle génération des vignerons mosellans de talent. À la tête du domaine familial depuis 2009, il cultive avec passion près de 10 hectares de vignes suspendues sur des coteaux spectaculaires orientés au sud et sud-ouest. Son credo ? La droiture, le respect de la nature et l'expression pure des terroirs d'ardoise grise et bleue pour produire des vins d'une clarté minérale absolue.\n\n\n- BÄRLAY GG\n  95/100 Vinous ; 93+/100 Robert Parker\n\n- TRES NARIS\n  91/100 Vinous ; 90/100 Robert Parker\n\n- CULTURE & VINIFICATION\n  Approche axée sur le naturel, fermentations spontanées aux levures indigènes.\n\n- VIGNOBLE\n  Des vignes vénérables allant jusqu'à 80 ans sur le Grand Cru Bärlay\n\n\n\n\n## Delivery\n\n### Transporteur: La Poste\n\n### Expédié au plus tard le: 2026-12-15\n\n### Delivery information details\n\n##### Type d’envoi colis\n\n##### Option de livraison\nL'option \"contre signature\" est gratuite pour tous les envois. Elle est sélectionnée automatiquement dès que la valeur dépasse 300.–\n##### Service \"Mes envois\" de la Poste\nInscris-toi sur le site de la Poste pour, par exemple:\n- Interdire le dépôt en cas d’absence\n- Faire livrer à l’étage\n- Faire livrer à un·e voisin·e\n\nEn cas de livraison manquée:\n- Prolonger le délai de retrait\n- Planifier un second passage gratuit\n\nPlus d’infos: [www.post.ch/fr/reception/suivi-des-envois](http://www.post.ch/fr/reception/suivi-des-envois)\n\n",
+  "products": [
+    {
+      "id": "171678",
+      "name": "Tres Naris Riesling trocken 2025",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/101848/products/171678",
+      "variants": [
+        {
+          "id": "6dcef922-b7f0-4735-990d-e49a4abd21a6",
+          "name": "3 bouteilles",
+          "price": 42.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "8404a6eb-241b-441b-a83b-320e32b274fe",
+          "name": "6 bouteilles",
+          "price": 75.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "de0b30ad-c969-4897-8d80-03cd48f54c43",
+          "name": "12 bouteilles",
+          "price": 139.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### TRES NARIS RIESLING TROCKEN 2025\n\nUn Riesling de plaisir immédiat ! Le nom « Tres Naris » (trois nez) rend hommage aux trois générations de la famille Pauly. Le nez s'ouvre sur des arômes de fruits frais éclatants, soutenus par un bel équilibre entre acidité et fruitée. En bouche, le vin se révèle particulièrement juteux, avec une fine pointe épicée et une minéralité tranchante qui donne beaucoup de relief à l'ensemble. La finale est longue et désaltérante.  \n  \n**Couleur**  \nBlanc  \n  \n**Pays**  \nAllemagne  \n  \n**Région**  \nMoselle  \n  \n**Appellation**  \nMosel  \n  \n**Cépages**  \n100% Riesling  \n  \n**Nature des sols**  \nArdoise grise et bleue  \n  \n**Culture**  \nDurable et respectueuse de l'environnement  \n  \n**Vinification**  \nVendanges manuelles, macération à froid de 12 heures suivie d'un repos de 24 heures après un pressurage doux. Fermentation spontanée lente et à froid en cuves inox avec levures indigènes.  \n  \n**Élevage**  \n6 mois sur lies fines  \n  \n**Sucres résiduels**  \n6.1 g/L (Sec)  \n  \n**Maturité**  \nDès aujourd'hui, potentiel de garde de 5 ans et plus(jusqu'à 2030)  \n  \n**Accord mets & vins**  \nApéritif – Poissons et fruits de mer – Cuisine asiatique  \n  \n**Service**  \n6-8°C  \n  \n**Contenance**  \n75 cl  \n  \n**Conditionnement**  \nCarton  \n  \n**Bouchage**  \nCapsule à vis  \n  \n**Degré alcoolique**  \n11.5 % vol."
+    },
+    {
+      "id": "171679",
+      "name": "Bärlay GG Riesling trocken 2024",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/101848/products/171679",
+      "variants": [
+        {
+          "id": "f458f90c-c444-4a24-b05b-91aedb049cb3",
+          "name": "3 bouteilles",
+          "price": 85.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "9b4b8208-0a5f-47a8-a363-ce43b35f42df",
+          "name": "6 bouteilles",
+          "price": 159.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "4cd535c1-9506-4c62-a3aa-cec0c5eb06fe",
+          "name": "12 bouteilles",
+          "price": 309.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### BÄRLAY GG RIESLING TROCKEN 2024\n\nUne cuvée Grand Cru magistrale, taillée pour la gastronomie et la garde. Le bouquet est extrêmement aromatique, libérant des notes délicates de mandarine, de citron vert, entremêlées de nuances de foin frais et d'herbes aromatiques. La bouche est complexe, sophistiquée et d'une précision redoutable, portée par une minéralité rocailleuse typique de son terroir d'ardoise. L'équilibre est parfait, s'étirant sur une finale longue, saline et saline.  \n  \n**Couleur**  \nBlanc  \n  \n**Pays**  \nAllemagne  \n  \n**Région**  \nMoselle  \n  \n**Appellation**  \nMosel  \n  \n**Cépages**  \n100% Riesling  \n  \n**Nature des sols**  \nArdoise grise et bleue  \n  \n**Culture**  \nDurable et respectueuse de l'environnement  \n  \n**Vinification**  \nVignes de 80 ans. Tri minutieux avec des rendements faibles et des vendanges manuelles en plusieurs passages pour ne récolter que les raisins parfaitement sains et mûrs. Macération à froid de 30 à 40 heures, fermentation spontanée en cuves avec levures indigènes (incluant 5% de macération pelliculaire).  \n  \n**Élevage**  \nEnviron 12 mois en 100% en cuves inox.  \n  \n**Sucres résiduels**  \n6.5 g/L (Sec)  \n  \n**Maturité**  \nDès aujourd'hui, jusqu'à 2045  \n  \n**Accord mets & vins**  \nSole au beurre de citron et herbes – Saint-Jacques laquées aux agrumes – Sashimi et sushis  \n  \n**Service**  \n8-10°C  \n  \n**Contenance**  \n75 cl  \n  \n**Conditionnement**  \nCarton  \n  \n**Bouchage**  \nCapsule à vis  \n  \n**Degré alcoolique**  \n12.0 % vol."
+    },
+    {
+      "id": "171680",
+      "name": "Dégustation",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/101848/products/171680",
+      "variants": [
+        {
+          "id": "7f384dea-2659-4742-9853-644f9a2c77b6",
+          "name": "2 bouteilles: 1 de chaque",
+          "price": 42.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "2354f8a3-925d-4ef2-a0cb-3079bf260bf0",
+          "name": "6 bouteilles : 3 de chaque",
+          "price": 115.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "897116b9-bdaf-4a0c-b2ae-7c9b5feb72b9",
+          "name": "12 bouteilles : 6 de chaque",
+          "price": 224.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### TRES NARIS RIESLING TROCKEN 2025\n\nUn Riesling de plaisir immédiat ! Le nom « Tres Naris » (trois nez) rend hommage aux trois générations de la famille Pauly. Le nez s'ouvre sur des arômes de fruits frais éclatants, soutenus par un bel équilibre entre acidité et fruitée. En bouche, le vin se révèle particulièrement juteux, avec une fine pointe épicée et une minéralité tranchante qui donne beaucoup de relief à l'ensemble. La finale est longue et désaltérante.  \n  \n**Couleur**  \nBlanc  \n  \n**Pays**  \nAllemagne  \n  \n**Région**  \nMoselle  \n  \n**Appellation**  \nMosel  \n  \n**Cépages**  \n100% Riesling  \n  \n**Nature des sols**  \nArdoise grise et bleue  \n  \n**Culture**  \nDurable et respectueuse de l'environnement  \n  \n**Vinification**  \nVendanges manuelles, macération à froid de 12 heures suivie d'un repos de 24 heures après un pressurage doux. Fermentation spontanée lente et à froid en cuves inox avec levures indigènes.  \n  \n**Élevage**  \n6 mois sur lies fines  \n  \n**Sucres résiduels**  \n6.1 g/L (Sec)  \n  \n**Maturité**  \nDès aujourd'hui, potentiel de garde de 5 ans et plus(jusqu'à 2030)  \n  \n**Accord mets & vins**  \nApéritif – Poissons et fruits de mer – Cuisine asiatique  \n  \n**Service**  \n6-8°C  \n  \n**Contenance**  \n75 cl  \n  \n**Conditionnement**  \nCarton  \n  \n**Bouchage**  \nCapsule à vis  \n  \n**Degré alcoolique**  \n11.5 % vol.\n\n\n\n### BÄRLAY GG RIESLING TROCKEN 2024\n\nUne cuvée Grand Cru magistrale, taillée pour la gastronomie et la garde. Le bouquet est extrêmement aromatique, libérant des notes délicates de mandarine, de citron vert, entremêlées de nuances de foin frais et d'herbes aromatiques. La bouche est complexe, sophistiquée et d'une précision redoutable, portée par une minéralité rocailleuse typique de son terroir d'ardoise. L'équilibre est parfait, s'étirant sur une finale longue, saline et saline.  \n  \n**Couleur**  \nBlanc  \n  \n**Pays**  \nAllemagne  \n  \n**Région**  \nMoselle  \n  \n**Appellation**  \nMosel  \n  \n**Cépages**  \n100% Riesling  \n  \n**Nature des sols**  \nArdoise grise et bleue  \n  \n**Culture**  \nDurable et respectueuse de l'environnement  \n  \n**Vinification**  \nVignes de 80 ans. Tri minutieux avec des rendements faibles et des vendanges manuelles en plusieurs passages pour ne récolter que les raisins parfaitement sains et mûrs. Macération à froid de 30 à 40 heures, fermentation spontanée en cuves avec levures indigènes (incluant 5% de macération pelliculaire).  \n  \n**Élevage**  \nEnviron 12 mois en 100% en cuves inox.  \n  \n**Sucres résiduels**  \n6.5 g/L (Sec)  \n  \n**Maturité**  \nDès aujourd'hui, jusqu'à 2045  \n  \n**Accord mets & vins**  \nSole au beurre de citron et herbes – Saint-Jacques laquées aux agrumes – Sashimi et sushis  \n  \n**Service**  \n8-10°C  \n  \n**Contenance**  \n75 cl  \n  \n**Conditionnement**  \nCarton  \n  \n**Bouchage**  \nCapsule à vis  \n  \n**Degré alcoolique**  \n12.0 % vol."
+    }
+  ]
+}

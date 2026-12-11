@@ -1,0 +1,113 @@
+{
+  "id": "101613",
+  "public_identifier": "5c86548b-0658-4ea8-91d4-b5ba60270c9e",
+  "name": "Edox Montres de la gamme SkyDiver en 42mm ou 38mm",
+  "locale": "fr",
+  "universe": "Horlogerie",
+  "sub_universes": [
+    "Horlogerie"
+  ],
+  "price_range_min": 690.0,
+  "price_range_max": 699.0,
+  "currency": "CHF",
+  "status": "live",
+  "started_at": "2026-12-11T10:00:00.000+01:00",
+  "ends_at": "2026-12-14T10:15:00.000+01:00",
+  "remaining_stock_percent": 54,
+  "discount": null,
+  "url": "https://www.qoqa.ch/fr/offers/101613",
+  "image_url": "https://public-storage.qoqa.ch/iwp7qx32tuc598sgc90av3tgi3ji",
+  "content_markdown": "# Edox Montres de la gamme SkyDiver en 42mm ou 38mm\n\n## Descriptions\n\nEdox fait partie des marques horlogères préférées de la Qommunauté. Avec des collections esthétiques et un rapport qualité-prix intéressant, il faut dire qu'elle a des arguments! On met l'accent aujourd'hui sur la collection SkyDiver en version automatique. Ce qu'on aime: l'esthétique aviateur, la lisibilité du cadran, la lunette céramique. On te la propose dans une version à 38mm de diamètre, qui s'harmonise avec la majorité des poignets, aussi bien féminins que masculins. Elle est disponible aussi dans un format un peu plus grand de 42mm, en édition limitée et avec un deuxième bracelet. Forcément, petit coup de coeur pour celle au cadran rose. Et toi, c'est laquelle que tu préfères?\n\n\n- SkyDiver Limited 42\n  Une édition limitée à 600 pièces, 42mm de diamètre et deux bracelets\n\n- SkyDiver 38\n  Diamètre facile à porter de 38mm et beaux coloris\n\n- Air et eau\n  Lisibilité d'une montre d'aviateur et étanchéité remarquable de 30bar\n\n- Swiss Made\n  Ateliers aux Genevez (JU)\n\n\n\n### La marque Edox\n\nLa marque horlogère installée aux Genevez (JU) imagine, produit et distribue des montres Swiss Made reconnues pour leur qualité et performance. Créée en 1884, Edox a développé au fil des années des gammes pensées pour l'aviation, la plongée et la course automobile. La marque figure parmi les rares sociétés horlogères indépendantes et familiales. Elle est tenue depuis 1983 par la famille Strambini, qui oriente la production vers des collections qualitatives et abordables. On peut trouver dans son catalogue aussi bien des montres très fines que des boîtes complexes ou des systèmes de protection des couronnes sophistiqués.\n\n\n### La collection SkyDiver\n\nSelon la légende, la SkyDiver a été créée sur demande d'un colonel de l'armée suisse pour sa troupe de parachutistes dans les années 1960. Ceux-ci faisant face à des environnements et des obstacles sur terre, dans l'air et dans l'eau, ils avaient besoin d'un garde-temps avec la lisibilité d'une montre de pilote et une belle étanchéité. Les éditions présentées aujourd'hui conservent l'ADN de leur grande soeur et bénéficient des matériaux et savoir-faire modernes. Celles en 42mm sont en plus livrées avec un bracelet supplémentaire.\n\n\n### Garantie \n\n**Application**  \n2 ans, sur les défauts de fabrication  \n  \n**Nom du garant**  \nMontres Edox et Vista SA  \n  \n**Activation**  \nPrésentation de la facture d'achat et/ou de la carte de garantie\n\n\n### Précautions d’utilisation\n\nOn t'invite à consulter les recommandations de la marque pour la manipulation de ta montre, en particulier les conditions d'utilisation et de garantie.  \n[Conseil entretien](http://qo.qa/2020/10/Qlock/FR/Conseils-entretiens-Qlock.pdf)\n\n\n\n\n## Delivery\n\n### Transporteur: La Poste\n\n### Expédié au plus tard le: 2026-12-18\n\n### Delivery information details\n\n##### Type d’envoi colis\n\n##### Option de livraison\nL'option \"contre signature\" est gratuite pour tous les envois. Elle est sélectionnée automatiquement dès que la valeur dépasse 300.–\n##### Service \"Mes envois\" de la Poste\nInscris-toi sur le site de la Poste pour, par exemple:\n- Interdire le dépôt en cas d’absence\n- Choisir la date et l’heure de livraison (hors encombrant)\n- Faire acheminer ton colis à un automate My Post 24 ou une autre adresse\n\nEn cas de livraison manquée:\n- Prolonger le délai de retrait\n- Planifier un second passage gratuit\n\nPlus d’infos: [www.post.ch/fr/reception/suivi-des-envois](http://www.post.ch/fr/reception/suivi-des-envois)\n\n",
+  "products": [
+    {
+      "id": "171581",
+      "name": "SkyDiver Date Automatic Limited Edition 42mm",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/101613/products/171581",
+      "variants": [
+        {
+          "id": "e06013e0-9270-4dc2-ae85-6fa0e99241c3",
+          "name": "Bleu",
+          "price": 699.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "f277f511-2db0-4161-b592-c3eea5f2552f",
+          "name": "Noir/Doré",
+          "price": 699.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "bdd69cc0-5250-4ab9-beb8-07b31b94f2e6",
+          "name": "Bleu/Doré",
+          "price": 699.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "1f228723-06bb-472c-8ac8-2be5b3d4954f",
+          "name": "Vert/Doré",
+          "price": 699.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### SkyDiver Date Automatic Limited Edition 42mm\n\n\n### Spécifications\n\n**Édition limitée à 600 pièces,** numérotées et gravées (choix du numéro impossible)  \n  \n[Aperçu des tailles](https://qo.qa/2022/02/Qlock-Guide-taille-bracelet.pdf)  \n\n##### Références\n\n- bleu: 80126 3BUM BUIN\n- noir/doré: 80126 357RNM NIRB\n- bleu/doré: 80126 357RNM BUIDR\n- vert/doré: 80126 357RNM VIR\n\n##### Boîte\n**Matériau**  \nAcier inoxydable  \n  \n**Diamètre**  \n42mm  \n  \n**Épaisseur**  \n13.9mm  \n  \n**Poids**  \n99g  \n  \n**Fond**  \nPlein  \n  \n**Couronne**  \nVissée, avec double joint O'ring Edox  \n  \n**Lunette**  \nTournante, en céramique  \n  \n**Étanchéité**  \n30atm/bar (300m)  \n  \n**Glace**  \nSaphir bombé  \n\n##### Mouvement\n**Calibre**  \nMécanique à remontage automatique, Calibre 80 (base Sellita SW 200)  \n  \n**Fonctions**  \nHeures, minutes, secondes, date  \n  \n**Fréquence**  \n28'800a/h (4Hz)  \n  \n**Précision**  \n+/- 30s/j  \n  \n**Réserve de marche indicative**  \n38h  \n\n##### Cadran\n**Guichet**  \nDate à 3h  \n  \n**Index et aiguilles**  \nLuminescents  \n\n##### Bracelet\n**Matériau**  \n1x acier inoxydable avec boucle déployante  \n1x nylon ou cuir avec boucle ardillon  \n  \n**Largeur**  \n22mm  \n\n##### Origine\n**Conception & Design**  \nLes Genevez (JU)  \n  \n**Mouvement**  \nLa Chaux-de-Fonds (NE)  \n  \n**Assemblage & contrôle qualité**  \nLes Genevez (JU)  \n  \n**Logistique & SAV**  \nLes Genevez (JU)  \n\n##### Écrin\nPochette de voyage"
+    },
+    {
+      "id": "171582",
+      "name": "SkyDiver Date Automatic 38mm",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/101613/products/171582",
+      "variants": [
+        {
+          "id": "40e40c4a-15eb-4d95-9db1-9ed993b8baf7",
+          "name": "Rose",
+          "price": 690.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "3b242de6-93df-48c2-9463-49b17ea88eeb",
+          "name": "Noir",
+          "price": 690.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "50946d72-17a8-4337-a879-9ef2e6c8c7e7",
+          "name": "Bleu",
+          "price": 690.0,
+          "regular_price": null,
+          "stock_status": "available"
+        },
+        {
+          "id": "376f3b99-14dc-49b8-8ef9-4bd55468a2c5",
+          "name": "Violet",
+          "price": 690.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### SkyDiver Date Automatic 38mm\n\n\n### Spécifications\n\n[Aperçu des tailles](https://qo.qa/2022/02/Qlock-Guide-taille-bracelet.pdf)  \n\n##### Références\n\n- rose: 80131 3NM NDRO\n- noir: 80131 3NM NIB\n- bleu: 80131 3BUM BUIN\n- violet: 80131 357 RNRM VIO\n\n##### Boîte\n**Matériau**  \nAcier inoxydable  \n  \n**Diamètre**  \n38mm  \n  \n**Épaisseur**  \n13.7mm  \n  \n**Poids**  \n146g  \n  \n**Fond**  \nPlein  \n  \n**Couronne**  \nVissée, avec double joint O'ring Edox  \n  \n**Lunette**  \nTournante, en céramique  \n  \n**Étanchéité**  \n30atm/bar (300m)  \n  \n**Glace**  \nSaphir bombé  \n\n##### Mouvement\n**Calibre**  \nMécanique à remontage automatique, Calibre 80 (base Sellita SW 200)  \n  \n**Fonctions**  \nHeures, minutes, secondes, date  \n  \n**Fréquence**  \n28'800a/h (4Hz)  \n  \n**Précision**  \n+/-30s/j  \n  \n**Réserve de marche indicative**  \n38h  \n\n##### Cadran\n**Guichet**  \nDate à 3h  \n  \n**Index et aiguilles**  \nLuminescents  \n\n##### Bracelet\n**Matériau**  \nAcier inoxydable  \n  \n**Largeur**  \n22mm  \n  \n**Boucle**  \nDéployante  \n\n##### Origine\n**Conception & Design**  \nLes Genevez (JU)  \n  \n**Mouvement**  \nLa Chaux-de-Fonds (NE)  \n  \n**Assemblage & contrôle qualité**  \nLes Genevez (JU)  \n  \n**Logistique & SAV**  \nLes Genevez (JU)  \n\n##### Écrin\nBoîte noire"
+    },
+    {
+      "id": "171583",
+      "name": "SkyDiver Date Automatic Gold PVD 38mm",
+      "collection": null,
+      "url": "https://www.qoqa.ch/fr/offers/101613/products/171583",
+      "variants": [
+        {
+          "id": "6d653f6a-2bd3-466c-8ea3-4142f072b11e",
+          "name": "Noir/Doré",
+          "price": 699.0,
+          "regular_price": null,
+          "stock_status": "available"
+        }
+      ],
+      "content_markdown": "### SkyDiver Date Automatic Gold PVD 38mm\n\n\n### Spécifications\n\n[Aperçu des tailles](https://qo.qa/2022/02/Qlock-Guide-taille-bracelet.pdf)  \n\n##### Référence\n80131 37 RNM NI  \n\n##### Boîte\n**Matériau**  \nAcier inoxydable PVD rose doré  \n  \n**Diamètre**  \n38mm  \n  \n**Épaisseur**  \n13.7mm  \n  \n**Poids**  \n146g  \n  \n**Fond**  \nPlein  \n  \n**Couronne**  \nVissée, avec double joint O'ring Edox  \n  \n**Lunette**  \nTournante, en céramique  \n  \n**Étanchéité**  \n30atm/bar (300m)  \n  \n**Glace**  \nSaphir bombé  \n\n##### Mouvement\n**Calibre**  \nMécanique à remontage automatique, Calibre 80 (base Sellita SW 200)  \n  \n**Fonctions**  \nHeures, minutes, secondes, date  \n  \n**Fréquence**  \n28'800a/h (4Hz)  \n  \n**Précision**  \n+/-30s/j  \n  \n**Réserve de marche indicative**  \n38h  \n\n##### Cadran\n**Guichet**  \nDate à 3h  \n  \n**Index et aiguilles**  \nLuminescents  \n\n##### Bracelet\n**Matériau**  \nAcier inoxydable PVD rose doré  \n  \n**Largeur**  \n22mm  \n  \n**Boucle**  \nDéployante  \n\n##### Origine\n**Conception & Design**  \nLes Genevez (JU)  \n  \n**Mouvement**  \nLa Chaux-de-Fonds (NE)  \n  \n**Assemblage & contrôle qualité**  \nLes Genevez (JU)  \n  \n**Logistique & SAV**  \nLes Genevez (JU)  \n\n##### Écrin\nBoîte noire"
+    }
+  ]
+}
