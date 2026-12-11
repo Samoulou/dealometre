@@ -1,31 +1,31 @@
 {
   "score": 50.7,
-  "couleursTrouvees": 6,
-  "couleursAttendues": 16,
+  "couleursTrouvees": 9,
+  "couleursAttendues": 15,
   "fauxRouges": 0,
-  "fauxVerts": 8,
+  "fauxVerts": 6,
   "modele": "anthropic/claude-haiku-5.5",
-  "attendus": "4b9d52731fd7",
+  "attendus": "5654535fbd82",
   "lignes": [
     {
       "offre": "99942",
       "produit": "165288",
       "nom": "Sabots Boston en cuir velours, largeur étroite – Unisexe",
       "attendu": "vert",
-      "obtenu": "blanc",
-      "reference": null,
-      "points": 0,
-      "classe": "manque"
+      "obtenu": "vert",
+      "reference": 154.95,
+      "points": 1,
+      "classe": "juste"
     },
     {
       "offre": "99942",
       "produit": "165289",
       "nom": "Sabots Boston en cuir velours, largeur normale – Unisexe",
       "attendu": "vert",
-      "obtenu": "blanc",
-      "reference": null,
-      "points": 0,
-      "classe": "manque"
+      "obtenu": "jaune",
+      "reference": 139.95,
+      "points": -1,
+      "classe": "erreur"
     },
     {
       "offre": "101613",
@@ -71,11 +71,11 @@
       "offre": "100647",
       "produit": "167505",
       "nom": "Masque de ski Zonula Clarity",
-      "attendu": "jaune",
-      "obtenu": "vert",
-      "reference": 257,
-      "points": -2,
-      "classe": "faux_vert"
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": 156,
+      "points": 1,
+      "classe": "juste"
     },
     {
       "offre": "100646",
@@ -83,7 +83,7 @@
       "nom": "Protection dorsale - Spine VPD Air Vest - Homme",
       "attendu": "blanc",
       "obtenu": "blanc",
-      "reference": null,
+      "reference": 129,
       "points": 1,
       "classe": "juste"
     },
@@ -93,7 +93,7 @@
       "nom": "Protection dorsale - Spine VPD Air Vest - Femme",
       "attendu": "blanc",
       "obtenu": "blanc",
-      "reference": null,
+      "reference": 129,
       "points": 1,
       "classe": "juste"
     },
@@ -103,7 +103,7 @@
       "nom": "Gants de ski Hevon Zero",
       "attendu": "jaune",
       "obtenu": "blanc",
-      "reference": null,
+      "reference": 62.9,
       "points": 0,
       "classe": "manque"
     },
@@ -142,10 +142,10 @@
       "produit": "168788",
       "nom": "Appareil photo C1 Zoo Friends - dès 3 ans ",
       "attendu": "vert",
-      "obtenu": "blanc",
-      "reference": null,
-      "points": 0,
-      "classe": "manque"
+      "obtenu": "vert",
+      "reference": 74.9,
+      "points": 1,
+      "classe": "juste"
     },
     {
       "offre": "100934",
@@ -161,11 +161,11 @@
       "offre": "101422",
       "produit": "169959",
       "nom": "Veste de ski Last Tracks III – Homme",
-      "attendu": "blanc",
+      "attendu": "vert",
       "obtenu": "vert",
       "reference": 240,
-      "points": -2,
-      "classe": "faux_vert"
+      "points": 1,
+      "classe": "juste"
     },
     {
       "offre": "101422",
@@ -183,7 +183,7 @@
       "nom": "Pantalon de ski Shafer Canyon II – Homme",
       "attendu": "vert",
       "obtenu": "blanc",
-      "reference": null,
+      "reference": 155,
       "points": 0,
       "classe": "manque"
     },
@@ -192,10 +192,10 @@
       "produit": "157404",
       "nom": "Chemise Smoke Trail Cord – Homme",
       "attendu": "jaune",
-      "obtenu": "blanc",
-      "reference": null,
-      "points": 0,
-      "classe": "manque"
+      "obtenu": "vert",
+      "reference": 65,
+      "points": -2,
+      "classe": "faux_vert"
     },
     {
       "offre": "97435",
@@ -203,7 +203,7 @@
       "nom": "Chemise Let It Go Cord – Femme",
       "attendu": "vert",
       "obtenu": "blanc",
-      "reference": null,
+      "reference": 53,
       "points": 0,
       "classe": "manque"
     },
@@ -233,7 +233,7 @@
       "nom": "Aspirateur robot – Saros 20 Sonic Complete",
       "attendu": "blanc",
       "obtenu": "blanc",
-      "reference": null,
+      "reference": 649,
       "points": 1,
       "classe": "juste"
     },
@@ -241,31 +241,31 @@
       "offre": "101799",
       "produit": "171504",
       "nom": "Aspirateur robot - Saros 20X",
-      "attendu": "jaune",
-      "obtenu": "vert",
-      "reference": 1929.24,
-      "points": -2,
-      "classe": "faux_vert"
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": 643.08,
+      "points": 1,
+      "classe": "juste"
     },
     {
       "offre": "101799",
       "produit": "171505",
       "nom": "Aspirateur robot – Qrevo 2 ProX",
       "attendu": "blanc",
-      "obtenu": "vert",
-      "reference": 899.85,
-      "points": -2,
-      "classe": "faux_vert"
+      "obtenu": "blanc",
+      "reference": 299.95,
+      "points": 1,
+      "classe": "juste"
     },
     {
       "offre": "101978",
       "produit": "172856",
       "nom": "Balance connectée Body Scan",
       "attendu": "blanc",
-      "obtenu": "blanc",
-      "reference": null,
-      "points": 1,
-      "classe": "juste"
+      "obtenu": "vert",
+      "reference": 321.95,
+      "points": -2,
+      "classe": "faux_vert"
     },
     {
       "offre": "101978",
@@ -283,7 +283,7 @@
       "nom": "BPM Connect",
       "attendu": "blanc",
       "obtenu": "blanc",
-      "reference": null,
+      "reference": 139,
       "points": 1,
       "classe": "juste"
     },
@@ -293,7 +293,7 @@
       "nom": "Brasero avec couvercle",
       "attendu": "blanc",
       "obtenu": "blanc",
-      "reference": null,
+      "reference": 248,
       "points": 1,
       "classe": "juste"
     },
@@ -313,7 +313,7 @@
       "nom": "Set d'accessoires pour cheminée",
       "attendu": "blanc",
       "obtenu": "blanc",
-      "reference": null,
+      "reference": 129,
       "points": 1,
       "classe": "juste"
     },
@@ -333,7 +333,7 @@
       "nom": "Lit boxspring N°4 avec matelas intégré double confort 19cm",
       "attendu": "blanc",
       "obtenu": "blanc",
-      "reference": null,
+      "reference": 2008.13,
       "points": 1,
       "classe": "juste"
     },
@@ -343,7 +343,7 @@
       "nom": "Lit boxspring N°4 avec 2 matelas Twin connectables double confort 19cm",
       "attendu": "blanc",
       "obtenu": "blanc",
-      "reference": null,
+      "reference": 2091.84,
       "points": 1,
       "classe": "juste"
     },
@@ -362,10 +362,10 @@
       "produit": "170413",
       "nom": "Menu Dégustation - bon pour 2 personnes ",
       "attendu": "blanc",
-      "obtenu": "blanc",
-      "reference": null,
-      "points": 1,
-      "classe": "juste"
+      "obtenu": "vert",
+      "reference": 338,
+      "points": -2,
+      "classe": "faux_vert"
     },
     {
       "offre": "101433",
@@ -443,7 +443,7 @@
       "nom": "Grande Réserve Champagne AOC 75cl",
       "attendu": "blanc",
       "obtenu": "blanc",
-      "reference": null,
+      "reference": 120.6,
       "points": 1,
       "classe": "juste"
     },
@@ -452,10 +452,10 @@
       "produit": "160982",
       "nom": "Grand Rosé Champagne AOC 75cl",
       "attendu": "blanc",
-      "obtenu": "blanc",
-      "reference": null,
-      "points": 1,
-      "classe": "juste"
+      "obtenu": "jaune",
+      "reference": 158.49,
+      "points": -1,
+      "classe": "erreur"
     },
     {
       "offre": "98679",
@@ -463,7 +463,7 @@
       "nom": "Dégustation",
       "attendu": "blanc",
       "obtenu": "blanc",
-      "reference": null,
+      "reference": 93.03,
       "points": 1,
       "classe": "juste"
     },
@@ -543,7 +543,7 @@
       "nom": "Trocla Nera 2024 75cl",
       "attendu": "blanc",
       "obtenu": "blanc",
-      "reference": null,
+      "reference": 96,
       "points": 1,
       "classe": "juste"
     },
@@ -552,20 +552,20 @@
       "produit": "172482",
       "nom": "Monolith 2024 75cl",
       "attendu": "blanc",
-      "obtenu": "blanc",
-      "reference": null,
-      "points": 1,
-      "classe": "juste"
+      "obtenu": "jaune",
+      "reference": 124,
+      "points": -1,
+      "classe": "erreur"
     },
     {
       "offre": "102104",
       "produit": "172484",
       "nom": " Monolith 2024 150cl",
       "attendu": "blanc",
-      "obtenu": "blanc",
-      "reference": null,
-      "points": 1,
-      "classe": "juste"
+      "obtenu": "jaune",
+      "reference": 125,
+      "points": -1,
+      "classe": "erreur"
     },
     {
       "offre": "100508",
@@ -573,7 +573,7 @@
       "nom": "Gayuma",
       "attendu": "blanc",
       "obtenu": "jaune",
-      "reference": 74,
+      "reference": 66.9,
       "points": -1,
       "classe": "erreur"
     },
@@ -582,10 +582,10 @@
       "produit": "172871",
       "nom": " Black Art Propheta 19 yo 70cl",
       "attendu": "blanc",
-      "obtenu": "blanc",
-      "reference": null,
-      "points": 1,
-      "classe": "juste"
+      "obtenu": "jaune",
+      "reference": 210,
+      "points": -1,
+      "classe": "erreur"
     },
     {
       "offre": "100005",
@@ -643,7 +643,7 @@
       "nom": "Boucles d'oreilles Giorgia Murano acier rosé",
       "attendu": "blanc",
       "obtenu": "blanc",
-      "reference": null,
+      "reference": 270,
       "points": 1,
       "classe": "juste"
     },
@@ -662,10 +662,10 @@
       "produit": "171965",
       "nom": "Magicube 3Shapes Starter Set - 6pcs",
       "attendu": "blanc",
-      "obtenu": "vert",
+      "obtenu": "blanc",
       "reference": 30.5,
-      "points": -2,
-      "classe": "faux_vert"
+      "points": 1,
+      "classe": "juste"
     },
     {
       "offre": "101664",
