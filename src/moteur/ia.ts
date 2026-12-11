@@ -97,15 +97,26 @@ function entier(v: unknown, defaut: number, max: number): number {
   return Number.isInteger(n) && n >= 1 && n <= max ? n : defaut;
 }
 
+/** Contenance d'un liquide en centilitres (« 75 cl », « 0.75 l », « 1,5l », « 500 ml ») ; null si absente. */
+export function contenance(texte: string): number | null {
+  const m = /(\d+(?:[.,]\d+)?)\s*(cl|ml|l|lt|litres?)\b/i.exec(texte);
+  if (!m) return null;
+  const n = Number(m[1].replace(",", "."));
+  const unite = m[2].toLowerCase();
+  const cl = unite === "cl" ? n : unite === "ml" ? n / 10 : n * 100;
+  return cl > 0 && cl <= 2000 ? cl : null;
+}
+
 /** Quantité lue dans le nom d'une variante : « 3 bouteilles », « Lot de 2 », « 6 x 75 cl ». */
 export function quantiteVariante(nom: string | null): number | null {
   if (!nom) return null;
   const m =
     /^\s*(\d{1,3})\s*(bouteilles?|btl\.?|flacons?|canettes?|boîtes?|paires?|pi[eè]ces?|pcs|unit[ée]s?|x\b|×)/i.exec(nom) ??
     /\blot de (\d{1,3})\b/i.exec(nom) ??
-    /\b(\d{1,3})\s*(?:x|×)\s*\d/i.exec(nom);
+    /\b(\d{1,2})\s*[x×]\s*\d+(?:[.,]\d+)?\s*(?:cl|ml|l|g|kg)\b/i.exec(nom);
   const n = m ? Number(m[1]) : NaN;
-  return Number.isInteger(n) && n >= 1 ? n : null;
+  // Au-delà de 24, c'est une dimension ou une référence, pas une quantité (« 80x150cm »).
+  return Number.isInteger(n) && n >= 1 && n <= 24 ? n : null;
 }
 
 export function validerAnalyse(brut: unknown, produits: ProduitQoqa[], variantes: Record<string, VarianteQoqa | null> = {}): AnalyseOffre {
@@ -162,7 +173,7 @@ On te donne une offre et ses produits ; pour chaque produit, une « variante com
 {"type": "marque" | "producteur" | "experience" | "non_comparable",
  "marque": "<la marque, ou null>",
  "produits": [{"id": "<id du produit>", "composants": [{"requete": "<requête Google Shopping>", "description": "<article exact>", "quantite": <nombre d'unités dans la variante comparée>, "unite": "<bouteille, article, paire…>"}], "bonus": "<ce que QoQa ajoute en plus, ou null>"}]}
-- composants : ce que contient la variante comparée, article par article. Un produit seul : un composant, quantite 1. « 3 bouteilles » d'un vin : un composant, quantite 3. Un lot ou une dégustation « 2 bouteilles : 1 de chaque » : un composant par article, avec sa quantité. Un magnum : un composant « 150 cl », quantite 1. Ne compte jamais un lot comme un seul article.
+- composants : ce que contient la variante comparée, article par article. Un produit seul : un composant, quantite 1. « 3 bouteilles » d'un vin : un composant, quantite 3. Un lot ou une dégustation « 2 bouteilles : 1 de chaque » : un composant par article, avec sa quantité. Un magnum : un composant « 150 cl », quantite 1. Ne compte jamais un lot comme un seul article. Mais un coffret, un set ou un pack vendu tel quel par la marque (coffret de 12 thés, set de 6 pièces) est un seul composant : ne le découpe pas.
 - marque : produit d'une marque vendu par d'autres marchands (électronique, sport, maison, vêtements, spiritueux, vin de grande diffusion).
 - producteur : vin ou produit alimentaire vendu surtout par son producteur.
 - experience : hôtel, séjour, restaurant, spa, activité, concert.
@@ -186,13 +197,15 @@ export const CONSIGNE_PRIX = `Tu lis des pages web pour trouver le prix d'articl
 On te donne une liste d'articles numérotés et des pages numérotées (adresse et texte). Pour chaque article, relève les prix affichés en CHF sur les pages.
 Réponds en JSON seulement :
 {"prix": [{"article": <numéro>, "page": <numéro>, "titre": "<nom de l'article sur la page>", "prix": <prix affiché en CHF>, "unites": <nombre d'unités couvertes par ce prix>, "correspondance": "meme" | "proche" | "autre", "raison": "<une phrase>", "citation": "<extrait exact de la page, 3 à 20 mots, qui contient le prix>"}]}
-- prix : le nombre affiché, tel quel. Un prix « par personne » vaut pour 1 unité si l'unité est la personne. Un carton de 6 bouteilles à 180 CHF : prix 180, unites 6.
+- prix : le nombre affiché, tel quel. unites : combien d'exemplaires de l'article, tel qu'il est décrit dans la liste, ce prix couvre. Un carton de 6 bouteilles à 180 CHF pour l'article « une bouteille » : unites 6. Un set de 6 pièces à 12.50 CHF pour l'article « set de 6 pièces » : unites 1. Un prix « par personne » pour un menu compté par personne : unites 1.
 - meme : même article (même producteur, même cuvée, même millésime, même contenance ; même menu, même nombre de plats ; même chambre et même forfait). proche : millésime ou contenance voisins, menu voisin. autre : tout le reste.
 - citation : copie exacte, caractère pour caractère, du passage de la page qui porte le prix. Sans citation exacte, ne mets pas le prix.
 - Ignore les prix barrés, les prix en euros, les frais de port, les prix d'un autre article. N'invente rien : si le prix n'est pas sur les pages, ne mets rien pour cet article.`;
 
 export const CONSIGNE_PRIX_ETABLISSEMENT = `
-- Seules comptent les pages du site de l'établissement lui-même. Un menu « à l'aveugle » ou « du marché » n'est pas le même qu'un menu nommé autrement, sauf si le nombre de plats et le nom concordent.`;
+- Seules comptent les pages du site de l'établissement lui-même. Un menu « à l'aveugle » ou « du marché » n'est pas le même qu'un menu nommé autrement, sauf si le nombre de plats et le nom concordent.
+- Un accord mets-vins s'écrit aussi « accord des vins », « accord mets et vins », « vins assortis » : prends celui du même menu. Le nombre de verres annoncé par l'offre peut manquer sur la carte, ce n'est pas une différence.
+- Sur une carte, le prix suit souvent le nom du menu de quelques lignes, parfois écrit en lettres (« Cent quarante francs »).`;
 
 export const CONSIGNE_EXPERIENCE = `Tu aides un service suisse qui vérifie si une offre d'expérience (restaurant, hôtel, spa, activité) est une vraie bonne affaire.
 On te donne l'offre et ses produits, chacun avec ses variantes (id et prix). Pour chaque variante, décompose ce que le bon contient en éléments qui ont un prix sur le site de l'établissement.
@@ -203,6 +216,7 @@ Réponds en JSON seulement :
  "prestations": [{"produit": "<id du produit>", "variante": "<id de la variante>", "elements": [{"libelle": "<élément, avec le nom exact du menu ou de la chambre>", "quantite": <nombre>, "unite": "personne" | "nuit" | "forfait" | "<autre>", "valeur": <valeur en CHF donnée par l'offre, ou null>}]}]}
 - Un menu pour 2 : un élément « Menu X (4 plats) », quantite 2, unite personne. L'accord mets-vins : un élément de plus, quantite 2. Ce qui est compris dans le menu sur le site (mignardises, amuse-bouche) n'est pas un élément à part.
 - Un crédit ou un bon en francs compris dans l'offre (crédit de 180 CHF au spa) : un élément avec sa valeur. Tout le reste : valeur null.
+- N'ajoute pas ce qui est compris d'office dans le prix public de la prestation : accès au spa des clients de l'hôtel, parking ou wifi gratuits, petit-déjeuner si la chambre l'inclut déjà, mignardises du menu.
 - genre autre : concert, voyage, billets, forfait avec transport. Pour autre, renvoie "prestations": [].`;
 
 export function citationValide(citation: string, prix: number, page: Page): boolean {

@@ -1,6 +1,6 @@
 // Le passage : collecte, prix de référence, verdict (plans : docs/plans/mvp.md, docs/plans/verification-approfondie.md).
 import { ErreurAcces } from "./http.ts";
-import { varianteComparee, type AnalyseExperience, type Composant, type Juge } from "./ia.ts";
+import { contenance, varianteComparee, type AnalyseExperience, type Composant, type Juge } from "./ia.ts";
 import type { Lecteur, Page } from "./lecteur.ts";
 import { estRetenu, statutMarchand } from "./marchands.ts";
 import type { SourcePrix } from "./serper.ts";
@@ -79,11 +79,18 @@ async function prixComposant(c: Composant, prixUnitaireQoqa: number | null, marq
     })
     .slice(0, RESULTATS_JUGES);
   const jugements = await outils.juge.juger(c.description, retenus);
+  const volume = contenance(c.description);
   const preuves: Preuve[] = [];
   for (const j of jugements) {
     if (j.correspondance === "autre") continue;
     const r = retenus[j.index];
-    preuves.push(suspect({ ...r, officiel: statutMarchand(r.marchand) !== "suisse", correspondance: j.correspondance, raison: j.raison, source: "shopping" }, prixUnitaireQoqa));
+    let preuve: Preuve = { ...r, officiel: statutMarchand(r.marchand) !== "suisse", correspondance: j.correspondance, raison: j.raison, source: "shopping" };
+    // Un vin ou un spiritueux sans contenance dans le titre peut être une demi-bouteille ou un magnum : pas une référence.
+    const volumeTitre = contenance(r.titre);
+    if (volume !== null && preuve.correspondance === "meme" && (volumeTitre === null || Math.abs(volumeTitre - volume) > 1)) {
+      preuve = { ...preuve, correspondance: "proche", raison: `Contenance ${volumeTitre === null ? "non indiquée" : "différente"} chez le marchand. ${j.raison}` };
+    }
+    preuves.push(suspect(preuve, prixUnitaireQoqa));
   }
   let ecartes = resultats.length - preuves.length;
 

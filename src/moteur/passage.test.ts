@@ -205,6 +205,16 @@ describe("vins, lots et cartons (D-011)", () => {
     expect(web.chercher).toHaveBeenCalledTimes(2);
   });
 
+  it("un titre Google Shopping sans contenance ne fait pas de référence pour un vin : on lit les pages", async () => {
+    const j = jugeVin();
+    j.juger = vi.fn(async (_d: string, r: unknown[]) => r.map((_x, index) => ({ index, correspondance: "meme" as const, raison: "" })));
+    const s = source({ "Obrecht Trocla Nera": { shopping: [{ title: "Obrecht Trocla Nera 2024", source: "Globus.ch", price: "80.00 CHF" }, { title: "Trocla Nera 2024 37.5cl", source: "Coop", price: "19.00 CHF" }] } });
+    const v = await verifierOffre(offre, { source: s, juge: j, web, lecteur }, maintenant);
+    const preuves = v.produits.find((x) => x.id === trocla.id)!.composants![0].preuves;
+    expect(preuves.filter((x) => x.source === "shopping").every((x) => x.correspondance === "proche")).toBe(true);
+    expect(preuves.filter((x) => x.correspondance === "meme").map((x) => x.prix)).toEqual([38, 40]);
+  });
+
   it("sans recherche web, Google Shopping seul : invérifiable plutôt qu'un prix faux", async () => {
     const v = await verifierOffre(offre, { source: source({}), juge: jugeVin() }, maintenant);
     expect(v.produits.every((p) => p.verdict.couleur === "blanc")).toBe(true);

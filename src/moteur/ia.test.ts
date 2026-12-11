@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import gants from "./__fixtures__/qoqa-offre-101179.json";
 import dupeyrou from "./__fixtures__/qoqa-offre-101426.json";
-import { citationValide, extraireJson, quantiteVariante, validerAnalyse, validerExperience, validerJugements, validerPrixLus, varianteComparee } from "./ia";
+import { citationValide, contenance, extraireJson, quantiteVariante, validerAnalyse, validerExperience, validerJugements, validerPrixLus, varianteComparee } from "./ia";
 import type { Page } from "./lecteur";
 import type { ContenuOffreQoqa, ProduitQoqa } from "./types";
 
@@ -54,7 +54,17 @@ describe("lots et quantités (D-011)", () => {
     expect(quantiteVariante("6 x 75 cl")).toBe(6);
     expect(quantiteVariante("1 magnum")).toBeNull();
     expect(quantiteVariante("Taille M")).toBeNull();
+    expect(quantiteVariante("Couleur: Beige - Dimensions tapis (cm): 80x150cm")).toBeNull();
+    expect(quantiteVariante("80 x 150 cm")).toBeNull();
     expect(quantiteVariante(null)).toBeNull();
+  });
+
+  it("lit une contenance en centilitres", () => {
+    expect(contenance("Gosset Grand Rosé 75cl")).toBe(75);
+    expect(contenance("Monolith 2024 1.5l")).toBe(150);
+    expect(contenance("Whisky 0,7 l")).toBe(70);
+    expect(contenance("Bière 330 ml")).toBe(33);
+    expect(contenance("Champagne Gosset Grand Rosé Brut")).toBeNull();
   });
 
   it("lit les composants d'un lot", () => {
