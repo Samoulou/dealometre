@@ -20,3 +20,21 @@ maj: 2026-12-11
 **Pourquoi :** un faux « fausse affaire » trompe l'acheteur et expose juridiquement.
 **Décidé par :** agent
 **Statut :** active
+
+## D-003 · 11.12.2026 · Règles reprises d'EnCave et adaptées
+**Décision :** les règles d'autonomie, de git et de notes, les agents et les skills copiés d'EnCave valent ici, une fois leurs mentions d'EnCave remplacées. Le verdict du vérificateur se poste sur les PR de `Samoulou/dealometre`. Une mise en ligne publique s'ajoute à ce que Sam tranche. La règle de performance est réécrite pour la page publique et le passage quotidien.
+**Pourquoi :** garder la méthode que Sam connaît ; tel quel, `git.md` faisait commenter le repo EnCave et `performance.md` parlait d'écrans qui n'existent pas ici. Alternative écartée : repartir de règles vierges.
+**Décidé par :** agent
+**Statut :** active
+
+## D-004 · 11.12.2026 · Pile technique : Next.js seul pour le socle, le reste au premier besoin
+**Décision :** socle en Next.js 16, React 19 et TypeScript, tests Vitest et Playwright à 390 px, CI GitHub Actions, `vercel.json` (main seulement, Francfort). Postgres Neon avec Drizzle, Vercel Cron, Brevo et OpenRouter restent la cible, ajoutés chacun avec le premier epic qui en a besoin. Pas de Tailwind ni de design system pour l'instant : une feuille de style simple. La CI tourne sans base de données jusqu'à la première table.
+**Pourquoi :** même pile qu'EnCave, que les agents et Sam connaissent ; le plus simple qui fonctionne (garde-fou 7) interdit d'installer ce qui ne sert pas encore. Alternative écartée : copier tout le `package.json` d'EnCave (Stripe, GSAP, agendas), inutile ici.
+**Décidé par :** agent
+**Statut :** active
+
+## D-005 · 11.12.2026 · Site fermé aux moteurs de recherche jusqu'à l'accord de Sam
+**Décision :** `robots.txt` interdit tout le site et les pages portent `noindex`, avec un test pour chacun. On l'ouvre par une décision de Sam, au moment de la première mise en ligne publique.
+**Pourquoi :** garde-fou 6 ; un déploiement Vercel est joignable par quiconque a l'adresse, autant qu'il ne soit pas référencé. Ce n'est pas une protection d'accès : une adresse partagée reste lisible.
+**Décidé par :** agent
+**Statut :** active
