@@ -54,7 +54,7 @@ export function raisonBlanc(p: ProduitVerifie): string {
     return court(`Pas de prix sûr pour ${articles[0].split(",")[0]}.`);
   }
   if (/^Trouvé à .+ chez un seul (vendeur|marchand)/.test(r))
-    return "Un seul vendeur trouvé à ce prix : pas assez de sources pour conclure.";
+    return "Il faut deux vendeurs pour conclure : pas de verdict.";
   return court(r);
 }
 
@@ -63,7 +63,11 @@ export function pourquoi(o: OffreVerifiee): [string, string] {
   const p = produitPrincipal(o);
   if (!p) return ["Aucun produit à comparer dans cette offre.", "Bon d'achat, lot maison ou forfait sans équivalent ailleurs."];
 
-  const ligne1 = comparaison(p) ?? raisonBlanc(p);
+  // Un ⚪ ne montre pas d'écart en pourcentage : un prix non confirmé ne doit pas se lire comme une affaire.
+  const ligne1 =
+    o.verdict.couleur === "blanc" && p.prixQoqa !== null && p.verdict.reference !== null
+      ? `QoQa ${chf(p.prixQoqa)} ; prix trouvé ailleurs, non confirmé : ${chf(p.verdict.reference)}${ou(p)}.`
+      : (comparaison(p) ?? raisonBlanc(p));
   const autres = o.produits.length - 1;
   const melange = o.produits.some((x) => x.verdict.couleur !== o.verdict.couleur);
 

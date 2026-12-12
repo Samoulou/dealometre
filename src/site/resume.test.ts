@@ -77,7 +77,7 @@ describe("pourquoi : deux lignes qui résument le verdict", () => {
     expect(pourquoi(offre([p]))[0]).toMatch(/en additionnant le prix de chacun des 2 articles/);
   });
 
-  it("⚪ avec un seul vendeur : la comparaison, puis pourquoi on ne conclut pas, sans répéter le prix", () => {
+  it("⚪ avec un seul vendeur : le prix trouvé sans écart en pourcentage, puis pourquoi on ne conclut pas", () => {
     const p = produit(
       {
         couleur: "blanc",
@@ -89,8 +89,9 @@ describe("pourquoi : deux lignes qui résument le verdict", () => {
       { prixQoqa: 199 },
     );
     const [l1, l2] = pourquoi(offre([p]));
-    expect(l1).toMatch(/^QoQa 199.00 CHF contre 248.00 CHF chez bloomling.ch : 20 % moins cher/);
-    expect(l2).toBe("Un seul vendeur trouvé à ce prix : pas assez de sources pour conclure.");
+    expect(l1).toMatch(/^QoQa 199.00 CHF ; prix trouvé ailleurs, non confirmé : 248.00 CHF chez bloomling.ch\.$/);
+    expect(l1).not.toMatch(/%/);
+    expect(l2).toBe("Il faut deux vendeurs pour conclure : pas de verdict.");
   });
 
   it("⚪ sans prix : résume une longue liste d'articles", () => {
