@@ -103,13 +103,13 @@
       ]
     }
   },
-  "e6e63cc173ec1714f1980c81": {
+  "c18ac1d8b3713027b0ef9976": {
     "resume": "ia : jugement même produit",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"prix\": [{\"article\": 0, \"page\": 3, \"titre\": \"MENU D'ANTAN\", \"prix\": 140, \"unites\": 1, \"correspondance\": \"proche\", \"raison\": \"Même menu d'Antan, avec quatre plats (topinambour, lièvre, pintade, chocolat) et les mignardises ; le prix est indiqué en lettres sur la carte PDF.\", \"citation\": \"Cent quarante francs\", \"disponible\": true}, {\"article\": 1, \"page\": 3, \"titre\": \"Accord des vins (Menu d'Antan)\", \"prix\": 50, \"unites\": 1, \"correspondance\": \"meme\", \"raison\": \"Accord des vins du Menu d'Antan, prix par personne, écrit en lettres sur la carte PDF.\", \"citation\": \"Accord des vins · cinquante francs\", \"disponible\": true}, {\"article\": 2, \"page\": 1, \"titre\": \"Menu dégustation\", \"prix\": 169, \"unites\": 1, \"correspondance\": \"meme\", \"raison\": \"Menu dégustation de 6 plats et fromages, disponible le soir ; prix par personne.\", \"citation\": \"Menu dégustation 169 CHF\", \"disponible\": true}, {\"article\": 3, \"page\": 1, \"titre\": \"Accord mets et vins (Menu dégustation)\", \"prix\": 70, \"unites\": 1, \"correspondance\": \"meme\", \"raison\": \"Accord mets et vins du Menu dégustation, en supplément de 70 CHF.\", \"citation\": \"Accord mets et vins · + CHF 70\", \"disponible\": true}]}"
+            "content": "{\"prix\":[{\"article\":0,\"page\":3,\"titre\":\"MENU D'ANTAN\",\"prix\":140,\"unites\":1,\"correspondance\":\"meme\",\"raison\":\"Même menu nommé « Menu d'Antan » sur la carte PDF, avec quatre services (topinambour, lièvre, pintade, chocolat), et prix par personne.\",\"citation\":\"Cent quarante francs\"},{\"article\":1,\"page\":3,\"titre\":\"Accord des vins (MENU D'ANTAN)\",\"prix\":50,\"unites\":1,\"correspondance\":\"meme\",\"raison\":\"Accord des vins du même Menu d'Antan, annoncé à cinquante francs.\",\"citation\":\"Accord des vins · cinquante francs\"},{\"article\":2,\"page\":1,\"titre\":\"Menu dégustation\",\"prix\":169,\"unites\":1,\"correspondance\":\"meme\",\"raison\":\"Menu dégustation de 6 plats et fromages, disponible le soir, au prix de 169 CHF.\",\"citation\":\"Menu dégustation 169 CHF 6 plats et fromages, aux saveurs et couleurs de saison.\"},{\"article\":3,\"page\":1,\"titre\":\"Accord mets et vins (Menu dégustation)\",\"prix\":70,\"unites\":1,\"correspondance\":\"meme\",\"raison\":\"Accord mets et vins du même Menu dégustation, en supplément de 70 CHF.\",\"citation\":\"Accord mets et vins · + CHF 70\"}]}"
           }
         }
       ]

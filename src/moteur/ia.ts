@@ -213,8 +213,7 @@ Réponds en JSON seulement :
 export const CONSIGNE_PRIX = `Tu lis des pages web pour trouver le prix d'articles précis, pour un service suisse qui vérifie les offres du jour.
 On te donne une liste d'articles numérotés et des pages numérotées (adresse et texte). Pour chaque article, relève les prix affichés en CHF sur les pages.
 Réponds en JSON seulement :
-{"prix": [{"article": <numéro>, "page": <numéro>, "titre": "<nom de l'article sur la page>", "prix": <prix affiché en CHF>, "unites": <nombre d'unités couvertes par ce prix>, "correspondance": "meme" | "proche" | "autre", "raison": "<une phrase>", "citation": "<extrait exact de la page, 3 à 20 mots, qui contient le prix>", "disponible": true | false}]}
-- disponible : false si la page dit que l'article ne peut plus être acheté (« plus disponible », « épuisé », « en rupture », « ausverkauft », « nicht mehr erhältlich », toutes les tailles ou coloris épuisés) ; true sinon. Un prix qu'on ne peut plus payer n'est pas une référence.
+{"prix": [{"article": <numéro>, "page": <numéro>, "titre": "<nom de l'article sur la page>", "prix": <prix affiché en CHF>, "unites": <nombre d'unités couvertes par ce prix>, "correspondance": "meme" | "proche" | "autre", "raison": "<une phrase>", "citation": "<extrait exact de la page, 3 à 20 mots, qui contient le prix>"}]}
 - prix : le nombre affiché, tel quel. unites : combien d'exemplaires de l'article, tel qu'il est décrit dans la liste, ce prix couvre. Un carton de 6 bouteilles à 180 CHF pour l'article « une bouteille » : unites 6. Un set de 6 pièces à 12.50 CHF pour l'article « set de 6 pièces » : unites 1. Un prix « par personne » pour un menu compté par personne : unites 1.
 - meme : même article (même producteur, même cuvée, même millésime, même contenance ; même menu, même nombre de plats ; même chambre et même forfait). proche : millésime ou contenance voisins, menu voisin. autre : tout le reste.
 - citation : copie exacte, caractère pour caractère, du passage de la page qui porte le prix. Sans citation exacte, ne mets pas le prix.
@@ -267,8 +266,8 @@ export function validerPrixLus(brut: unknown, articles: number, pages: Page[]): 
     const citation = texte(p.citation, 300);
     if (!citation || !citationValide(citation, prix, pages[page])) continue;
     const correspondance = CORRESPONDANCES.includes(p.correspondance as Correspondance) ? (p.correspondance as Correspondance) : "autre";
-    // Disponibilité (D-017) : un article qu'on ne peut plus acheter ne fait pas de référence. La raison sert de filet si le champ manque.
-    if (p.disponible === false || INDISPONIBLE.test(String(p.raison ?? ""))) continue;
+    // Disponibilité (D-017) : un article que la page dit indisponible ne fait pas de référence. L'IA le signale dans sa raison.
+    if (INDISPONIBLE.test(String(p.raison ?? ""))) continue;
     lus.push({ article, page, titre: texte(p.titre, 150) ?? "", prix, unites: entier(p.unites, 1, 48), correspondance, raison: texte(p.raison, 200) ?? "", citation });
   }
   return lus;

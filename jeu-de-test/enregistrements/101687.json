@@ -98,13 +98,13 @@
       ]
     }
   },
-  "51bbb259f50baa3dd6ddadc2": {
+  "426ee2b3d1d60b9212f46a97": {
     "resume": "ia : jugement même produit",
     "reponse": {
       "choices": [
         {
           "message": {
-            "content": "{\"prix\": [{\"article\": 0, \"page\": 2, \"titre\": \"Green Hell PRO\", \"prix\": 85, \"unites\": 1, \"correspondance\": \"meme\", \"raison\": \"Même forfait Green Hell PRO, course individuelle de 60 minutes, affiché en CHF pour un pilote.\", \"citation\": \"Green Hell PRO CHF 85,00 The package for Nürburgring eSports professionals.\", \"disponible\": true}]}"
+            "content": "{\"prix\":[{\"article\":0,\"page\":2,\"titre\":\"Green Hell PRO\",\"prix\":85,\"unites\":1,\"correspondance\":\"meme\",\"raison\":\"Même forfait Green Hell PRO, course individuelle de 60 minutes pour un pilote, prix affiché en CHF sur la page de réservation de Roche.\",\"citation\":\"CHF 85,00 The package for Nürburgring eSports professionals. Individual race\"},{\"article\":0,\"page\":6,\"titre\":\"Green Hell PRO\",\"prix\":85,\"unites\":1,\"correspondance\":\"meme\",\"raison\":\"Même forfait Green Hell PRO, course individuelle de 60 minutes pour un pilote, prix affiché en CHF sur la page de réservation de Zurich Opfikon.\",\"citation\":\"CHF 85,00 The package for Nürburgring eSports professionals. Individual race\"}]}"
           }
         }
       ]

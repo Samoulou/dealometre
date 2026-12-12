@@ -1314,6 +1314,18 @@
     "typeContenu": "text/html; charset=UTF-8",
     "status": 403
   },
+  "a654a083fc43c110de49c237": {
+    "resume": "ia : jugement même produit",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"prix\": []}"
+          }
+        }
+      ]
+    }
+  },
   "847f530c7a75ddc8d59b3034": {
     "resume": "shopping : Leki Gants de ski Sveia Zero GTX",
     "reponse": {
@@ -1445,18 +1457,6 @@
         {
           "message": {
             "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"Même marque, même modèle Sveia Zero GTX pour femme, avec la même mention GTX.\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Modèle différent (Glace Zero), qui n'est pas le Sveia Zero GTX.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Modèle différent (Griffin Pro Zero), qui n'est pas le Sveia Zero GTX.\"}, {\"index\": 3, \"correspondance\": \"autre\", \"raison\": \"Modèle différent (Hevon Zero), qui n'est pas le Sveia Zero GTX.\"}, {\"index\": 4, \"correspondance\": \"autre\", \"raison\": \"Modèle différent (Hevon Pro Zero), qui n'est pas le Sveia Zero GTX.\"}, {\"index\": 5, \"correspondance\": \"autre\", \"raison\": \"Modèle différent (Space GTX), qui n'est pas le Sveia Zero GTX.\"}, {\"index\": 6, \"correspondance\": \"autre\", \"raison\": \"Modèle différent (Griffin Base Zero), qui n'est pas le Sveia Zero GTX.\"}]}"
-          }
-        }
-      ]
-    }
-  },
-  "cbe52aadbec544ae69e14dd2": {
-    "resume": "ia : jugement même produit",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"prix\": []}"
           }
         }
       ]

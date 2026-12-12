@@ -133,17 +133,13 @@ describe("disponibilité d'un prix lu (D-017)", () => {
   const page: Page = { url: "https://boutique.ch/pantalon", texte: "Shafer Canyon II Pant 155.00 CHF Ce produit n'est plus disponible", liens: [] };
   const lu = { article: 0, page: 0, titre: "Shafer Canyon II", prix: 155, unites: 1, correspondance: "meme", citation: "Shafer Canyon II Pant 155.00 CHF" };
 
-  it("écarte un article que la page dit indisponible", () => {
-    expect(validerPrixLus({ prix: [{ ...lu, disponible: false }] }, 1, [page])).toEqual([]);
-  });
-
-  it("écarte aussi quand seule la raison le dit", () => {
+  it("écarte un article que la raison dit indisponible", () => {
     expect(validerPrixLus({ prix: [{ ...lu, raison: "Même modèle, mais la page indique « Ce produit n'est plus disponible »." }] }, 1, [page])).toEqual([]);
     expect(validerPrixLus({ prix: [{ ...lu, raison: "Toutes les tailles sont épuisées." }] }, 1, [page])).toEqual([]);
   });
 
   it("garde un article disponible", () => {
-    expect(validerPrixLus({ prix: [{ ...lu, disponible: true, raison: "Même modèle." }] }, 1, [page])).toHaveLength(1);
+    expect(validerPrixLus({ prix: [{ ...lu, raison: "Même modèle, seule la couleur est précisée." }] }, 1, [page])).toHaveLength(1);
   });
 });
 
