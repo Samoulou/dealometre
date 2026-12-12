@@ -20,10 +20,10 @@
       "ecartes": 0,
       "composants": [
         {
-          "description": "Session simulateur Full Motion « Green Hell Pro », 60 minutes",
+          "description": "Simulateur de course Green Hell Pro 60 min",
           "quantite": 1,
           "unite": "personne",
-          "requete": "Nürburgring eSports Bar site officiel Suisse (Roche, Meyrin, Opfikon, Kriens, Lugano)",
+          "requete": "Nürburgring eSports Bar site officiel Roche Meyrin Opfikon Kriens Lugano",
           "preuves": [
             {
               "titre": "Green Hell PRO",
@@ -31,7 +31,7 @@
               "prix": 85,
               "lien": "https://www.nuerburgring-esports.com/fr/booking/roche-motorsport",
               "correspondance": "meme",
-              "raison": "Même forfait Green Hell PRO de 60 minutes, course individuelle sur simulateur, sur la page de réservation de Roche (le bar Nürburgring eSports de Roche selon la page 0) ; prix en CHF.",
+              "raison": "Même forfait Green Hell PRO de 60 min, en CHF, sur la page de réservation du lounge de Roche ; le prix est par pilote.",
               "source": "site",
               "citation": "CHF 85,00 The package for Nürburgring eSports professionals. Individual race with the DRseven Motion Simulator"
             }
@@ -46,14 +46,14 @@
         "ecart": 0.4235294117647059,
         "reserves": [
           "Prix lus sur le site officiel de l'établissement ; boissons et suppléments non compris sauf mention.",
-          "Référence : 1 × 85.00 CHF (Session simulateur Full Motion « Green Hell Pro », 60 minutes).",
-          "Conditions du bon : Valable du 11 décembre 2026 au 11 décembre 2027, selon disponibilité, horaires et conditions. ; Au choix dans 5 lieux : Roche, Meyrin, Zurich Opfikon, Kriens et Lugano. ; Simulateurs déconseillés aux personnes sensibles, épileptiques, cardiaques ou sujettes au mal des transports. ; Fermetures annuelles non communiquées ; renseignez-vous auprès du partenaire.."
+          "Référence : 1 × 85.00 CHF (Simulateur de course Green Hell Pro 60 min).",
+          "Conditions du bon : Valable du 11 décembre 2026 au 11 décembre 2027, selon disponibilité, horaires et conditions ; aucune date d'exclusion. ; Valable dans les 5 lieux : Roche, Meyrin, Opfikon, Kriens et Lugano. ; Simulateurs déconseillés aux personnes sensibles, épileptiques, ayant des problèmes cardiaques ou sujettes au mal des transports. ; Fermetures annuelles non communiquées : se renseigner auprès du partenaire.."
         ]
       }
     }
   ],
   "produitsNonVerifies": 0,
-  "weekend": "Vendredi soir, samedi et dimanche selon le lieu (par exemple à Roche : samedi 10h à minuit, dimanche 10h à 19h).",
+  "weekend": "Vendredi soir, samedi et dimanche selon le lieu (Roche : samedi 10h à minuit, dimanche 10h à 19h ; Meyrin : samedi 14h à",
   "verdict": {
     "couleur": "vert",
     "confiance": "haute",
@@ -61,5 +61,5 @@
     "ecart": null,
     "reserves": []
   },
-  "releveLe": "2026-12-12T05:40:42.261Z"
+  "releveLe": "2026-12-12T07:04:26.087Z"
 }

@@ -25,16 +25,16 @@
           "lien": "https://bloomingloft.ch/fr/products/hochwertiger-designer-teppich-calais-501-beige",
           "officiel": false,
           "correspondance": "meme",
-          "raison": "Même tapis Pierre Cardin Calais 501 beige, dimensions 80 x 150 cm, vendu à l'unité.",
+          "raison": "Même tapis Pierre Cardin Calais 501 beige, taille 80 x 150 cm sélectionnée, prix de vente affiché.",
           "source": "web",
           "citation": "Prix ​​de vente 111.20 CHF",
           "unitesPrix": 1
         }
       ],
-      "ecartes": 50,
+      "ecartes": 60,
       "composants": [
         {
-          "description": "Tapis Pierre Cardin Calais 501, beige, 80x150 cm",
+          "description": "Tapis Pierre Cardin Calais 501, 80x150 cm, beige",
           "quantite": 1,
           "unite": "article",
           "requete": "Pierre Cardin Calais 501",
@@ -46,13 +46,13 @@
               "lien": "https://bloomingloft.ch/fr/products/hochwertiger-designer-teppich-calais-501-beige",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Même tapis Pierre Cardin Calais 501 beige, dimensions 80 x 150 cm, vendu à l'unité.",
+              "raison": "Même tapis Pierre Cardin Calais 501 beige, taille 80 x 150 cm sélectionnée, prix de vente affiché.",
               "source": "web",
               "citation": "Prix ​​de vente 111.20 CHF",
               "unitesPrix": 1
             }
           ],
-          "ecartes": 50
+          "ecartes": 60
         }
       ],
       "verdict": {
@@ -76,15 +76,15 @@
       "requete": "Pierre Cardin Calais 503",
       "bonus": null,
       "preuves": [],
-      "ecartes": 83,
+      "ecartes": 61,
       "composants": [
         {
-          "description": "Tapis Pierre Cardin Calais 503, argent, 80x150 cm",
+          "description": "Tapis Pierre Cardin Calais 503, 80x150 cm, argent",
           "quantite": 1,
           "unite": "article",
           "requete": "Pierre Cardin Calais 503",
           "preuves": [],
-          "ecartes": 83
+          "ecartes": 61
         }
       ],
       "verdict": {
@@ -106,15 +106,15 @@
       "requete": "Pierre Cardin Chalet 703",
       "bonus": null,
       "preuves": [],
-      "ecartes": 58,
+      "ecartes": 48,
       "composants": [
         {
-          "description": "Tapis Pierre Cardin Chalet 703, beige/argent, 80x150 cm",
+          "description": "Tapis Pierre Cardin Chalet 703, 80x150 cm, beige/argent",
           "quantite": 1,
           "unite": "article",
           "requete": "Pierre Cardin Chalet 703",
           "preuves": [],
-          "ecartes": 58
+          "ecartes": 48
         }
       ],
       "verdict": {
@@ -135,42 +135,16 @@
       "variante": "Couleur: Beige/Argent - Dimensions tapis (cm): 80x150cm",
       "requete": "Pierre Cardin Chalet 704",
       "bonus": null,
-      "preuves": [
-        {
-          "titre": "Tapis design de qualité supérieure « Chalet 705 », argent/beige - 80 x 150 cm",
-          "marchand": "bloomingloft.ch",
-          "prix": 111.2,
-          "lien": "https://bloomingloft.ch/fr/collections/pierre-cardin",
-          "officiel": false,
-          "correspondance": "proche",
-          "raison": "Même collection Chalet, même format 80 x 150 cm et mêmes couleurs argent/beige, mais référence 705 au lieu de 704.",
-          "source": "web",
-          "citation": "« Chalet 705 », argent/beige - 80 x 150 cm Prix ​​de vente 111.20 CHF",
-          "unitesPrix": 1
-        }
-      ],
-      "ecartes": 80,
+      "preuves": [],
+      "ecartes": 55,
       "composants": [
         {
-          "description": "Tapis Pierre Cardin Chalet 704, beige/argent, 80x150 cm",
+          "description": "Tapis Pierre Cardin Chalet 704, 80x150 cm, beige/argent",
           "quantite": 1,
           "unite": "article",
           "requete": "Pierre Cardin Chalet 704",
-          "preuves": [
-            {
-              "titre": "Tapis design de qualité supérieure « Chalet 705 », argent/beige - 80 x 150 cm",
-              "marchand": "bloomingloft.ch",
-              "prix": 111.2,
-              "lien": "https://bloomingloft.ch/fr/collections/pierre-cardin",
-              "officiel": false,
-              "correspondance": "proche",
-              "raison": "Même collection Chalet, même format 80 x 150 cm et mêmes couleurs argent/beige, mais référence 705 au lieu de 704.",
-              "source": "web",
-              "citation": "« Chalet 705 », argent/beige - 80 x 150 cm Prix ​​de vente 111.20 CHF",
-              "unitesPrix": 1
-            }
-          ],
-          "ecartes": 80
+          "preuves": [],
+          "ecartes": 55
         }
       ],
       "verdict": {
@@ -179,7 +153,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+          "Aucun marchand suisse sérieux ne vend ce produit."
         ]
       }
     }
@@ -196,5 +170,5 @@
       "Un seul marchand suisse vend ce produit."
     ]
   },
-  "releveLe": "2026-12-11T18:47:51.270Z"
+  "releveLe": "2026-12-12T07:04:26.087Z"
 }

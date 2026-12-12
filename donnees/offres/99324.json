@@ -15,124 +15,152 @@
       "prixQoqa": 34.9,
       "prixBarreQoqa": 37.1,
       "variante": "Coffret théière & thés - Blanc/Noir/Vert",
-      "requete": "Creano Coffret théière & thés",
+      "requete": "Creano coffret théière thés",
       "bonus": null,
       "preuves": [
+        {
+          "titre": "Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
+          "marchand": "ideecadeau.ch",
+          "prix": 32.9,
+          "lien": "https://www.ideecadeau.ch/p/173233-coffret-cadeau-fleurs-de-the-creano-the-noir-the-blanc-avec-theiere-en-verre",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même coffret Creano avec théière en verre, mais la page ne mentionne que les thés noir et blanc, sans thé vert, et ne précise pas la contenance.",
+          "source": "web",
+          "citation": "Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre CHF 32.90",
+          "unitesPrix": 1
+        },
+        {
+          "titre": "Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
+          "marchand": "cadeaux24.ch",
+          "prix": 32.9,
+          "lien": "https://www.cadeaux24.ch/produit/coffret-cadeau-fleurs-de-the-creano-the-noir-the-blanc-avec-theiere-en-verre-117132?id=117132",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même coffret Creano, mais la page ne mentionne que les thés noir et blanc, sans thé vert, et ne précise pas la contenance.",
+          "source": "web",
+          "citation": "Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre CHF 32.90",
+          "unitesPrix": 1
+        },
         {
           "titre": "Creano Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
           "marchand": "manor.ch",
           "prix": 34.15,
-          "lien": "https://www.manor.ch/fr/p/mp-d30065c1-tproduct?srsltid=AY6E961Dnpp2JRBiduQuTMB-_3QKNl5R83Rzuun9fl_kez1BFeiCS6_K",
+          "lien": "https://www.manor.ch/fr/p/mp-d30065c1-tproduct?srsltid=AY6E963Vx7H42hIG2aagrW2L_2XhXMjnPmG5KOdXnNx35Jz7u7NPuFiE",
           "officiel": false,
           "correspondance": "proche",
-          "raison": "Même marque et même coffret avec théière en verre de 0,5 l, mais la page ne propose que du thé noir et blanc, sans thé vert.",
+          "raison": "Théière de 0,5 l et 6 fleurs (3 noir, 3 blanc) comme dans l'article, mais pas de thé vert dans le coffret.",
           "source": "web",
-          "citation": "CHF 34.15 Creano Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
+          "citation": "CHF 34.15 Creano, Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
           "unitesPrix": 1
-        },
-        {
-          "titre": "Creano Théière",
-          "marchand": "galaxus.ch",
-          "prix": 36.5,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+Coffret+th%C3%A9i%C3%A8re+%26+th%C3%A9s&prds=localAnnotatedOfferId:1,catalogid:7233562427782839003,gpcid:8224800159510988242,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "proche",
-          "raison": "Théière Creano seule, sans les fleurs de thé du coffret : même pièce principale mais lot différent.",
-          "source": "shopping"
         },
         {
           "titre": "Creano 1 théière en verre de 500ml + 1 boîte en bois précieux en bois de haute qualité",
           "marchand": "galaxus.ch",
           "prix": 59.9,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+Coffret+th%C3%A9i%C3%A8re+%26+th%C3%A9s&prds=localAnnotatedOfferId:1,catalogid:11040965853398325104,gpcid:4808867649071102672,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "lien": "https://www.google.com/search?ibp=oshop&q=coffret+th%C3%A9s+th%C3%A9i%C3%A8re+Creano&prds=localAnnotatedOfferId:1,catalogid:11040965853398325104,gpcid:4808867649071102672,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
           "officiel": false,
           "correspondance": "proche",
-          "raison": "Même théière en verre de 500 ml, mais dans une boîte en bois sans fleurs de thé mentionnées : contenu différent.",
+          "raison": "Même théière en verre de 500 ml, mais associée à une boîte en bois sans mention de fleurs de thé.",
           "source": "shopping"
         },
         {
           "titre": "Creano Set de thé fleuri 0.5 l 75008",
           "marchand": "techstudio.ch",
           "prix": 80,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+Coffret+th%C3%A9i%C3%A8re+%26+th%C3%A9s&prds=localAnnotatedOfferId:1,catalogid:1538443495600972070,gpcid:12017225310788106662,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "lien": "https://www.google.com/search?ibp=oshop&q=coffret+th%C3%A9s+th%C3%A9i%C3%A8re+Creano&prds=localAnnotatedOfferId:1,catalogid:1538443495600972070,gpcid:12017225310788106662,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
           "officiel": false,
           "correspondance": "meme",
-          "raison": "Set de thé fleuri Creano avec une théière de 0,5 l, correspondant au coffret ; le code numérique final est sans incidence.",
+          "raison": "Set de thé fleuri avec théière de 0,5 l, soit 500 ml ; titre abrégé mais même ensemble.",
           "source": "shopping"
         },
         {
           "titre": "Creano théière thé fleurs coffret cadeau théière en verre borosilicate",
           "marchand": "cadeaux24.ch",
           "prix": 89.9,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+Coffret+th%C3%A9i%C3%A8re+%26+th%C3%A9s&prds=localAnnotatedOfferId:1,catalogid:10751826079917959789,gpcid:18128658757554865970,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "lien": "https://www.google.com/search?ibp=oshop&q=coffret+th%C3%A9s+th%C3%A9i%C3%A8re+Creano&prds=localAnnotatedOfferId:1,catalogid:10751826079917959789,gpcid:18128658757554865970,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
           "officiel": false,
           "correspondance": "proche",
-          "raison": "Contenance non indiquée chez le marchand. Même marque Creano, coffret théière en verre avec fleurs de thé ; la contenance n'est pas indiquée mais le titre correspond au produit.",
+          "raison": "Contenance non indiquée chez le marchand. Théière en verre borosilicate avec fleurs de thé dans un coffret cadeau, ce qui correspond au produit.",
           "source": "shopping"
         }
       ],
-      "ecartes": 78,
+      "ecartes": 37,
       "composants": [
         {
-          "description": "Coffret Creano théière en verre 500 ml et 6 fleurs de thé (noir, blanc et vert)",
+          "description": "Creano coffret théière & thés 3 saveurs : 6 fleurs de thé (noir, blanc, vert) et théière en verre 500 ml",
           "quantite": 1,
           "unite": "coffret",
-          "requete": "Creano Coffret théière & thés",
+          "requete": "Creano coffret théière thés",
           "preuves": [
+            {
+              "titre": "Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
+              "marchand": "ideecadeau.ch",
+              "prix": 32.9,
+              "lien": "https://www.ideecadeau.ch/p/173233-coffret-cadeau-fleurs-de-the-creano-the-noir-the-blanc-avec-theiere-en-verre",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même coffret Creano avec théière en verre, mais la page ne mentionne que les thés noir et blanc, sans thé vert, et ne précise pas la contenance.",
+              "source": "web",
+              "citation": "Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre CHF 32.90",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
+              "marchand": "cadeaux24.ch",
+              "prix": 32.9,
+              "lien": "https://www.cadeaux24.ch/produit/coffret-cadeau-fleurs-de-the-creano-the-noir-the-blanc-avec-theiere-en-verre-117132?id=117132",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même coffret Creano, mais la page ne mentionne que les thés noir et blanc, sans thé vert, et ne précise pas la contenance.",
+              "source": "web",
+              "citation": "Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre CHF 32.90",
+              "unitesPrix": 1
+            },
             {
               "titre": "Creano Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
               "marchand": "manor.ch",
               "prix": 34.15,
-              "lien": "https://www.manor.ch/fr/p/mp-d30065c1-tproduct?srsltid=AY6E961Dnpp2JRBiduQuTMB-_3QKNl5R83Rzuun9fl_kez1BFeiCS6_K",
+              "lien": "https://www.manor.ch/fr/p/mp-d30065c1-tproduct?srsltid=AY6E963Vx7H42hIG2aagrW2L_2XhXMjnPmG5KOdXnNx35Jz7u7NPuFiE",
               "officiel": false,
               "correspondance": "proche",
-              "raison": "Même marque et même coffret avec théière en verre de 0,5 l, mais la page ne propose que du thé noir et blanc, sans thé vert.",
+              "raison": "Théière de 0,5 l et 6 fleurs (3 noir, 3 blanc) comme dans l'article, mais pas de thé vert dans le coffret.",
               "source": "web",
-              "citation": "CHF 34.15 Creano Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
+              "citation": "CHF 34.15 Creano, Coffret cadeau fleurs de thé Creano, thé noir/thé blanc, avec théière en verre",
               "unitesPrix": 1
-            },
-            {
-              "titre": "Creano Théière",
-              "marchand": "galaxus.ch",
-              "prix": 36.5,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+Coffret+th%C3%A9i%C3%A8re+%26+th%C3%A9s&prds=localAnnotatedOfferId:1,catalogid:7233562427782839003,gpcid:8224800159510988242,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": false,
-              "correspondance": "proche",
-              "raison": "Théière Creano seule, sans les fleurs de thé du coffret : même pièce principale mais lot différent.",
-              "source": "shopping"
             },
             {
               "titre": "Creano 1 théière en verre de 500ml + 1 boîte en bois précieux en bois de haute qualité",
               "marchand": "galaxus.ch",
               "prix": 59.9,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+Coffret+th%C3%A9i%C3%A8re+%26+th%C3%A9s&prds=localAnnotatedOfferId:1,catalogid:11040965853398325104,gpcid:4808867649071102672,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "lien": "https://www.google.com/search?ibp=oshop&q=coffret+th%C3%A9s+th%C3%A9i%C3%A8re+Creano&prds=localAnnotatedOfferId:1,catalogid:11040965853398325104,gpcid:4808867649071102672,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": false,
               "correspondance": "proche",
-              "raison": "Même théière en verre de 500 ml, mais dans une boîte en bois sans fleurs de thé mentionnées : contenu différent.",
+              "raison": "Même théière en verre de 500 ml, mais associée à une boîte en bois sans mention de fleurs de thé.",
               "source": "shopping"
             },
             {
               "titre": "Creano Set de thé fleuri 0.5 l 75008",
               "marchand": "techstudio.ch",
               "prix": 80,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+Coffret+th%C3%A9i%C3%A8re+%26+th%C3%A9s&prds=localAnnotatedOfferId:1,catalogid:1538443495600972070,gpcid:12017225310788106662,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "lien": "https://www.google.com/search?ibp=oshop&q=coffret+th%C3%A9s+th%C3%A9i%C3%A8re+Creano&prds=localAnnotatedOfferId:1,catalogid:1538443495600972070,gpcid:12017225310788106662,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Set de thé fleuri Creano avec une théière de 0,5 l, correspondant au coffret ; le code numérique final est sans incidence.",
+              "raison": "Set de thé fleuri avec théière de 0,5 l, soit 500 ml ; titre abrégé mais même ensemble.",
               "source": "shopping"
             },
             {
               "titre": "Creano théière thé fleurs coffret cadeau théière en verre borosilicate",
               "marchand": "cadeaux24.ch",
               "prix": 89.9,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+Coffret+th%C3%A9i%C3%A8re+%26+th%C3%A9s&prds=localAnnotatedOfferId:1,catalogid:10751826079917959789,gpcid:18128658757554865970,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "lien": "https://www.google.com/search?ibp=oshop&q=coffret+th%C3%A9s+th%C3%A9i%C3%A8re+Creano&prds=localAnnotatedOfferId:1,catalogid:10751826079917959789,gpcid:18128658757554865970,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": false,
               "correspondance": "proche",
-              "raison": "Contenance non indiquée chez le marchand. Même marque Creano, coffret théière en verre avec fleurs de thé ; la contenance n'est pas indiquée mais le titre correspond au produit.",
+              "raison": "Contenance non indiquée chez le marchand. Théière en verre borosilicate avec fleurs de thé dans un coffret cadeau, ce qui correspond au produit.",
               "source": "shopping"
             }
           ],
-          "ecartes": 78
+          "ecartes": 37
         }
       ],
       "verdict": {
@@ -157,54 +185,54 @@
       "bonus": null,
       "preuves": [
         {
+          "titre": "Coffret cadeau de thés en pyramide Creano – 18 variétés",
+          "marchand": "Manor.ch",
+          "prix": 34.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+coffret+th%C3%A9s+bio&prds=localAnnotatedOfferId:1,catalogid:1626015453489481028,gpcid:4890412834206067298,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même marque et coffret cadeau de thés bio, mais 18 variétés en pyramides au lieu de 24 mélanges en sachets : lot différent.",
+          "source": "shopping"
+        },
+        {
           "titre": "Coffret Creano 27 sachets à infuser BIO",
           "marchand": "galaxus.ch",
           "prix": 39.95,
           "lien": "https://www.google.com/search?ibp=oshop&q=Creano+coffret+th%C3%A9s+bio&prds=localAnnotatedOfferId:1,catalogid:4908942005765973782,gpcid:11440037973593225316,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
           "officiel": false,
           "correspondance": "proche",
-          "raison": "Même coffret Creano bio à sachets, mais en lot de 27 sachets au lieu de 72.",
-          "source": "shopping"
-        },
-        {
-          "titre": "Coffret Creano 27 sachets à infuser BIO",
-          "marchand": "galaxus.ch",
-          "prix": 39.95,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+BIO-+Coffret+S%C3%A9lection&prds=localAnnotatedOfferId:1,catalogid:4908942005765973782,gpcid:11440037973593225316,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "proche",
-          "raison": "Même coffret Creano bio, mais avec 27 sachets au lieu de 72.",
-          "source": "shopping"
-        },
-        {
-          "titre": "Coffret Creano 90 infusions BIO",
-          "marchand": "Manor.ch",
-          "prix": 49.95,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+BIO-+Coffret+S%C3%A9lection&prds=localAnnotatedOfferId:1,catalogid:18210235348305567790,gpcid:296241542921013177,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "proche",
-          "raison": "Même coffret Creano bio, mais avec 90 infusions au lieu de 72 sachets.",
+          "raison": "Même marque, coffret bio à infuser, mais 27 sachets au lieu de 72 : autre lot.",
           "source": "shopping"
         },
         {
           "titre": "Coffret Creano 90 infusions BIO",
           "marchand": "galaxus.ch",
           "prix": 59.95,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+BIO-+Coffret+S%C3%A9lection&prds=localAnnotatedOfferId:1,catalogid:18210235348305567790,gpcid:296241542921013177,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "lien": "https://www.google.com/search?ibp=oshop&q=Coffret+BIO-+S%C3%A9lection+Creano&prds=localAnnotatedOfferId:1,catalogid:18210235348305567790,gpcid:296241542921013177,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
           "officiel": false,
           "correspondance": "proche",
-          "raison": "Même coffret Creano bio, mais avec 90 infusions au lieu de 72 sachets.",
+          "raison": "Même marque et même gamme bio en coffret, mais 90 infusions au lieu de 72 sachets : contenance différente.",
           "source": "shopping"
         }
       ],
-      "ecartes": 73,
+      "ecartes": 55,
       "composants": [
         {
-          "description": "Coffret Creano thés et infusions bio, 72 sachets (24 mélanges, 3 de chaque)",
+          "description": "Creano BIO Coffret Sélection : 72 sachets de thés et infusions bio (24 mélanges)",
           "quantite": 1,
           "unite": "coffret",
           "requete": "Creano coffret thés bio",
           "preuves": [
+            {
+              "titre": "Coffret cadeau de thés en pyramide Creano – 18 variétés",
+              "marchand": "Manor.ch",
+              "prix": 34.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+coffret+th%C3%A9s+bio&prds=localAnnotatedOfferId:1,catalogid:1626015453489481028,gpcid:4890412834206067298,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même marque et coffret cadeau de thés bio, mais 18 variétés en pyramides au lieu de 24 mélanges en sachets : lot différent.",
+              "source": "shopping"
+            },
             {
               "titre": "Coffret Creano 27 sachets à infuser BIO",
               "marchand": "galaxus.ch",
@@ -212,41 +240,21 @@
               "lien": "https://www.google.com/search?ibp=oshop&q=Creano+coffret+th%C3%A9s+bio&prds=localAnnotatedOfferId:1,catalogid:4908942005765973782,gpcid:11440037973593225316,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": false,
               "correspondance": "proche",
-              "raison": "Même coffret Creano bio à sachets, mais en lot de 27 sachets au lieu de 72.",
-              "source": "shopping"
-            },
-            {
-              "titre": "Coffret Creano 27 sachets à infuser BIO",
-              "marchand": "galaxus.ch",
-              "prix": 39.95,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+BIO-+Coffret+S%C3%A9lection&prds=localAnnotatedOfferId:1,catalogid:4908942005765973782,gpcid:11440037973593225316,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": false,
-              "correspondance": "proche",
-              "raison": "Même coffret Creano bio, mais avec 27 sachets au lieu de 72.",
-              "source": "shopping"
-            },
-            {
-              "titre": "Coffret Creano 90 infusions BIO",
-              "marchand": "Manor.ch",
-              "prix": 49.95,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+BIO-+Coffret+S%C3%A9lection&prds=localAnnotatedOfferId:1,catalogid:18210235348305567790,gpcid:296241542921013177,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": false,
-              "correspondance": "proche",
-              "raison": "Même coffret Creano bio, mais avec 90 infusions au lieu de 72 sachets.",
+              "raison": "Même marque, coffret bio à infuser, mais 27 sachets au lieu de 72 : autre lot.",
               "source": "shopping"
             },
             {
               "titre": "Coffret Creano 90 infusions BIO",
               "marchand": "galaxus.ch",
               "prix": 59.95,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+BIO-+Coffret+S%C3%A9lection&prds=localAnnotatedOfferId:1,catalogid:18210235348305567790,gpcid:296241542921013177,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "lien": "https://www.google.com/search?ibp=oshop&q=Coffret+BIO-+S%C3%A9lection+Creano&prds=localAnnotatedOfferId:1,catalogid:18210235348305567790,gpcid:296241542921013177,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": false,
               "correspondance": "proche",
-              "raison": "Même coffret Creano bio, mais avec 90 infusions au lieu de 72 sachets.",
+              "raison": "Même marque et même gamme bio en coffret, mais 90 infusions au lieu de 72 sachets : contenance différente.",
               "source": "shopping"
             }
           ],
-          "ecartes": 73
+          "ecartes": 55
         }
       ],
       "verdict": {
@@ -265,120 +273,18 @@
       "prixQoqa": 32.9,
       "prixBarreQoqa": 38.9,
       "variante": "Coffret 12 thés - 3 saveurs",
-      "requete": "Creano fleur de thé",
+      "requete": "Creano coffret 12 thés",
       "bonus": null,
-      "preuves": [
-        {
-          "titre": "Creano Coffret fleurs de thé noir/thé Blanc",
-          "marchand": "Manor.ch",
-          "prix": 17.9,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleur+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:13728011735421249129,gpcid:12946603632194754204,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "proche",
-          "raison": "Même marque et même gamme de fleurs de thé, mais le titre ne mentionne que deux saveurs (noir et blanc) au lieu de trois, donc un lot différent.",
-          "source": "shopping"
-        },
-        {
-          "titre": "Creano thé en fleurs thé vert – 6 fleurs de thé – Boîte magnétique",
-          "marchand": "Manor.ch",
-          "prix": 25.95,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleur+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:8212581508595467271,gpcid:13844516994482482970,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "proche",
-          "raison": "Même gamme de fleurs de thé, mais seulement 6 fleurs et une seule saveur (thé vert) au lieu de 12 fleurs et 3 saveurs.",
-          "source": "shopping"
-        },
-        {
-          "titre": "Creano Coffret cadeau thé vert Erblüh",
-          "marchand": "Manor.ch",
-          "prix": 34.15,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleur+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:8616680392482492039,gpcid:1713899949678709172,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "proche",
-          "raison": "Même gamme Erblüh en coffret cadeau, mais une seule saveur (thé vert) au lieu de trois.",
-          "source": "shopping"
-        },
-        {
-          "titre": "Creano Erblüh Thé Blanc",
-          "marchand": "galaxus.ch",
-          "prix": 35.25,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleur+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:13159612155402460020,gpcid:8881288707745911202,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "proche",
-          "raison": "Même gamme Erblüh, mais une seule saveur (thé blanc) au lieu de trois.",
-          "source": "shopping"
-        },
-        {
-          "titre": "Creano fleurs de thé",
-          "marchand": "Brack",
-          "prix": 40,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleur+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:4818253470533360625,gpcid:4249313130679761387,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "proche",
-          "raison": "Titre générique « Creano fleurs de thé » sans précision de coffret, de saveurs ni de nombre de fleurs : impossible de confirmer le lot, donc prudence.",
-          "source": "shopping"
-        }
-      ],
-      "ecartes": 77,
+      "preuves": [],
+      "ecartes": 40,
       "composants": [
         {
-          "description": "Coffret Creano 12 fleurs de thé, 3 saveurs (noir, blanc et vert)",
+          "description": "Creano coffret 12 thés 3 saveurs : 12 fleurs de thé (noir, blanc, vert)",
           "quantite": 1,
           "unite": "coffret",
-          "requete": "Creano fleur de thé",
-          "preuves": [
-            {
-              "titre": "Creano Coffret fleurs de thé noir/thé Blanc",
-              "marchand": "Manor.ch",
-              "prix": 17.9,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleur+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:13728011735421249129,gpcid:12946603632194754204,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": false,
-              "correspondance": "proche",
-              "raison": "Même marque et même gamme de fleurs de thé, mais le titre ne mentionne que deux saveurs (noir et blanc) au lieu de trois, donc un lot différent.",
-              "source": "shopping"
-            },
-            {
-              "titre": "Creano thé en fleurs thé vert – 6 fleurs de thé – Boîte magnétique",
-              "marchand": "Manor.ch",
-              "prix": 25.95,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleur+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:8212581508595467271,gpcid:13844516994482482970,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": false,
-              "correspondance": "proche",
-              "raison": "Même gamme de fleurs de thé, mais seulement 6 fleurs et une seule saveur (thé vert) au lieu de 12 fleurs et 3 saveurs.",
-              "source": "shopping"
-            },
-            {
-              "titre": "Creano Coffret cadeau thé vert Erblüh",
-              "marchand": "Manor.ch",
-              "prix": 34.15,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleur+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:8616680392482492039,gpcid:1713899949678709172,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": false,
-              "correspondance": "proche",
-              "raison": "Même gamme Erblüh en coffret cadeau, mais une seule saveur (thé vert) au lieu de trois.",
-              "source": "shopping"
-            },
-            {
-              "titre": "Creano Erblüh Thé Blanc",
-              "marchand": "galaxus.ch",
-              "prix": 35.25,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleur+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:13159612155402460020,gpcid:8881288707745911202,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": false,
-              "correspondance": "proche",
-              "raison": "Même gamme Erblüh, mais une seule saveur (thé blanc) au lieu de trois.",
-              "source": "shopping"
-            },
-            {
-              "titre": "Creano fleurs de thé",
-              "marchand": "Brack",
-              "prix": 40,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+fleur+de+th%C3%A9&prds=localAnnotatedOfferId:1,catalogid:4818253470533360625,gpcid:4249313130679761387,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": false,
-              "correspondance": "proche",
-              "raison": "Titre générique « Creano fleurs de thé » sans précision de coffret, de saveurs ni de nombre de fleurs : impossible de confirmer le lot, donc prudence.",
-              "source": "shopping"
-            }
-          ],
-          "ecartes": 77
+          "requete": "Creano coffret 12 thés",
+          "preuves": [],
+          "ecartes": 40
         }
       ],
       "verdict": {
@@ -387,7 +293,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+          "Aucun marchand suisse sérieux ne vend ce produit."
         ]
       }
     },
@@ -397,89 +303,73 @@
       "prixQoqa": 39.9,
       "prixBarreQoqa": 45.7,
       "variante": "Coffret 18 thés - 3 saveurs",
-      "requete": "Creano Coffret 18 thés",
+      "requete": "Creano coffret 18 thés",
       "bonus": null,
       "preuves": [
-        {
-          "titre": "Creano Coffret fleurs de thé noir/thé Blanc",
-          "marchand": "Manor.ch",
-          "prix": 17.9,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+Coffret+18+th%C3%A9s&prds=localAnnotatedOfferId:1,catalogid:13728011735421249129,gpcid:12946603632194754204,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "proche",
-          "raison": "Coffret Creano de fleurs de thé, mais seulement deux saveurs (noir et blanc) au lieu de trois.",
-          "source": "shopping"
-        },
         {
           "titre": "Creano Coffret cadeau fleurs de thé noir/thé Blanc",
           "marchand": "Manor.ch",
           "prix": 34.15,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+Coffret+18+th%C3%A9s&prds=localAnnotatedOfferId:1,catalogid:3872874396285175334,gpcid:9127693191746493336,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+coffret+18+th%C3%A9s&prds=localAnnotatedOfferId:1,catalogid:3872874396285175334,gpcid:9127693191746493336,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
           "officiel": false,
           "correspondance": "proche",
-          "raison": "Même coffret Creano que le n°0 mais avec deux saveurs seulement (noir et blanc) au lieu de trois.",
+          "raison": "Même marque, même gamme et même présentation coffret cadeau, mais seulement noir et blanc annoncés : c'est un assortiment voisin (sans le vert).",
           "source": "shopping"
         },
         {
-          "titre": "Coffret cadeau de thés en pyramide Creano – 18 variétés",
-          "marchand": "Manor.ch",
+          "titre": "Creano Coffret cadeau de thés en pyramide Creano – 18 variétés",
+          "marchand": "manor.ch",
           "prix": 34.95,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Creano+Coffret+18+th%C3%A9s&prds=localAnnotatedOfferId:1,catalogid:1626015453489481028,gpcid:4890412834206067298,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "lien": "https://www.manor.ch/fr/p/mp-0487df8a-tproduct?srsltid=AY6E960a1l4IaxDonGReECAfI3ST3bAA7tIOuhKd9xG58ZfmmpJFEqe5",
           "officiel": false,
-          "correspondance": "meme",
-          "raison": "Coffret Creano de 18 variétés de thé, le titre ne précise pas les saveurs mais le nombre d'unités correspond.",
-          "source": "shopping"
+          "correspondance": "proche",
+          "raison": "Même coffret Creano de 18 sachets-pyramides, mais la page décrit 9 variétés de tisanes, alors que l'article mentionne 3 saveurs de thé (noir, blanc, vert).",
+          "source": "web",
+          "citation": "CHF 34.95 Creano Coffret cadeau de thés en pyramide Creano – 18 variétés",
+          "unitesPrix": 1
         }
       ],
-      "ecartes": 77,
+      "ecartes": 41,
       "composants": [
         {
-          "description": "Coffret Creano 18 fleurs de thé, 3 saveurs (noir, blanc et vert)",
+          "description": "Creano coffret 18 thés 3 saveurs : 18 fleurs de thé (noir, blanc, vert)",
           "quantite": 1,
           "unite": "coffret",
-          "requete": "Creano Coffret 18 thés",
+          "requete": "Creano coffret 18 thés",
           "preuves": [
-            {
-              "titre": "Creano Coffret fleurs de thé noir/thé Blanc",
-              "marchand": "Manor.ch",
-              "prix": 17.9,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+Coffret+18+th%C3%A9s&prds=localAnnotatedOfferId:1,catalogid:13728011735421249129,gpcid:12946603632194754204,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": false,
-              "correspondance": "proche",
-              "raison": "Coffret Creano de fleurs de thé, mais seulement deux saveurs (noir et blanc) au lieu de trois.",
-              "source": "shopping"
-            },
             {
               "titre": "Creano Coffret cadeau fleurs de thé noir/thé Blanc",
               "marchand": "Manor.ch",
               "prix": 34.15,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+Coffret+18+th%C3%A9s&prds=localAnnotatedOfferId:1,catalogid:3872874396285175334,gpcid:9127693191746493336,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+coffret+18+th%C3%A9s&prds=localAnnotatedOfferId:1,catalogid:3872874396285175334,gpcid:9127693191746493336,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": false,
               "correspondance": "proche",
-              "raison": "Même coffret Creano que le n°0 mais avec deux saveurs seulement (noir et blanc) au lieu de trois.",
+              "raison": "Même marque, même gamme et même présentation coffret cadeau, mais seulement noir et blanc annoncés : c'est un assortiment voisin (sans le vert).",
               "source": "shopping"
             },
             {
-              "titre": "Coffret cadeau de thés en pyramide Creano – 18 variétés",
-              "marchand": "Manor.ch",
+              "titre": "Creano Coffret cadeau de thés en pyramide Creano – 18 variétés",
+              "marchand": "manor.ch",
               "prix": 34.95,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Creano+Coffret+18+th%C3%A9s&prds=localAnnotatedOfferId:1,catalogid:1626015453489481028,gpcid:4890412834206067298,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "lien": "https://www.manor.ch/fr/p/mp-0487df8a-tproduct?srsltid=AY6E960a1l4IaxDonGReECAfI3ST3bAA7tIOuhKd9xG58ZfmmpJFEqe5",
               "officiel": false,
-              "correspondance": "meme",
-              "raison": "Coffret Creano de 18 variétés de thé, le titre ne précise pas les saveurs mais le nombre d'unités correspond.",
-              "source": "shopping"
+              "correspondance": "proche",
+              "raison": "Même coffret Creano de 18 sachets-pyramides, mais la page décrit 9 variétés de tisanes, alors que l'article mentionne 3 saveurs de thé (noir, blanc, vert).",
+              "source": "web",
+              "citation": "CHF 34.95 Creano Coffret cadeau de thés en pyramide Creano – 18 variétés",
+              "unitesPrix": 1
             }
           ],
-          "ecartes": 77
+          "ecartes": 41
         }
       ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
-        "reference": 34.95,
-        "ecart": -0.1416309012875535,
+        "reference": null,
+        "ecart": null,
         "reserves": [
-          "Trouvé à 34.95 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
         ]
       }
     }
@@ -496,5 +386,5 @@
       "Un seul marchand suisse vend ce produit."
     ]
   },
-  "releveLe": "2026-12-11T18:47:51.270Z"
+  "releveLe": "2026-12-12T07:04:26.087Z"
 }

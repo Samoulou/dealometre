@@ -18,15 +18,15 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 42,
+      "ecartes": 40,
       "composants": [
         {
-          "description": "Jean-François Jacouton Granit Viognier 2026, bouteille de vin blanc IGP Collines Rhodaniennes",
+          "description": "Domaine Jacouton Granit Viognier 2026, vin blanc IGP Collines Rhodaniennes",
           "quantite": 3,
-          "unite": "bouteilles",
+          "unite": "bouteille",
           "requete": "Jacouton Granit Viognier",
           "preuves": [],
-          "ecartes": 42
+          "ecartes": 40
         }
       ],
       "verdict": {
@@ -35,7 +35,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Pas de prix sûr pour : Jean-François Jacouton Granit Viognier 2026, bouteille de vin blanc IGP Collines Rhodaniennes."
+          "Pas de prix sûr pour : Domaine Jacouton Granit Viognier 2026, vin blanc IGP Collines Rhodaniennes."
         ]
       }
     },
@@ -48,15 +48,15 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 17,
+      "ecartes": 16,
       "composants": [
         {
-          "description": "Jean-François Jacouton Pierres d'Iserand 2024, bouteille de vin rouge Saint-Joseph AOP",
+          "description": "Domaine Jacouton Pierres d'Iserand 2024, vin rouge Saint-Joseph AOP",
           "quantite": 3,
-          "unite": "bouteilles",
+          "unite": "bouteille",
           "requete": "Jacouton Pierres d'Iserand",
           "preuves": [],
-          "ecartes": 17
+          "ecartes": 16
         }
       ],
       "verdict": {
@@ -65,7 +65,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Pas de prix sûr pour : Jean-François Jacouton Pierres d'Iserand 2024, bouteille de vin rouge Saint-Joseph AOP."
+          "Pas de prix sûr pour : Domaine Jacouton Pierres d'Iserand 2024, vin rouge Saint-Joseph AOP."
         ]
       }
     },
@@ -78,23 +78,23 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 59,
+      "ecartes": 56,
       "composants": [
         {
-          "description": "Jean-François Jacouton Granit Viognier 2026, bouteille de vin blanc IGP Collines Rhodaniennes",
+          "description": "Domaine Jacouton Granit Viognier 2026, vin blanc IGP Collines Rhodaniennes",
           "quantite": 1,
           "unite": "bouteille",
           "requete": "Jacouton Granit Viognier",
           "preuves": [],
-          "ecartes": 42
+          "ecartes": 40
         },
         {
-          "description": "Jean-François Jacouton Pierres d'Iserand 2024, bouteille de vin rouge Saint-Joseph AOP",
+          "description": "Domaine Jacouton Pierres d'Iserand 2024, vin rouge Saint-Joseph AOP",
           "quantite": 1,
           "unite": "bouteille",
           "requete": "Jacouton Pierres d'Iserand",
           "preuves": [],
-          "ecartes": 17
+          "ecartes": 16
         }
       ],
       "verdict": {
@@ -103,7 +103,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Pas de prix sûr pour : Jean-François Jacouton Granit Viognier 2026, bouteille de vin blanc IGP Collines Rhodaniennes ; Jean-François Jacouton Pierres d'Iserand 2024, bouteille de vin rouge Saint-Joseph AOP."
+          "Pas de prix sûr pour : Domaine Jacouton Granit Viognier 2026, vin blanc IGP Collines Rhodaniennes ; Domaine Jacouton Pierres d'Iserand 2024, vin rouge Saint-Joseph AOP."
         ]
       }
     }
@@ -115,8 +115,8 @@
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Pas de prix sûr pour : Jean-François Jacouton Granit Viognier 2026, bouteille de vin blanc IGP Collines Rhodaniennes."
+      "Pas de prix sûr pour : Domaine Jacouton Granit Viognier 2026, vin blanc IGP Collines Rhodaniennes."
     ]
   },
-  "releveLe": "2026-12-12T04:23:49.372Z"
+  "releveLe": "2026-12-12T07:04:26.087Z"
 }
