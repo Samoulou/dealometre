@@ -117,3 +117,10 @@ Jeu de test : 73,2 % → 74,6 %, faux 🟢 4 → 3 (Smoke Trail : 65 CHF chez Ha
 **Alternatives écartées :** un champ `disponible` dans la consigne (essayé : changer la consigne fait rejouer tous les appels IA, et la variance du modèle a masqué l'effet, score 71,8 %) ; garder le prix avec une réserve (il compterait encore dans la référence) ; vérifier le stock taille par taille (trop de pages).
 **Décidé par :** agent
 **Statut :** active
+
+## D-018 · 12.12.2026 · Spiritueux : « liqueur » chez le producteur, « eau-de-vie » chez QoQa, même article
+**Décision :** quand un article lu est un spiritueux, la consigne de lecture des prix ajoute une règle : même producteur, même nom, même contenance et même degré, c'est le même article, même si l'un dit « liqueur » et l'autre « eau-de-vie ». Le complément n'est ajouté que pour les spiritueux, pour ne pas toucher aux autres lectures. Le coffret Morand (101092) entre au jeu de test.
+**Pourquoi :** Sam a trouvé en un clic la Vieille Prune Morand à 50.79 CHF sur la boutique du producteur, en stock, même coffret. Le moteur l'avait classée « proche » à cause du mot « liqueur » et gardait 55 CHF comme référence : l'offre semblait 9 % moins chère, elle l'est de 1.8 %. C'est un 🟡 qui aurait dû être 🔴 ou ⚪.
+**Alternatives écartées :** changer la consigne pour tous les articles (fait rejouer tous les appels IA, variance du modèle, voir D-017) ; ignorer le mot par une règle de texte (le jugement du même produit reste à l'IA).
+**Décidé par :** agent, sur la remarque de Sam
+**Statut :** active

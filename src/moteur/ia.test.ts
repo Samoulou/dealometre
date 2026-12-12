@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import gants from "./__fixtures__/qoqa-offre-101179.json";
 import dupeyrou from "./__fixtures__/qoqa-offre-101426.json";
-import { citationValide, contenance, extraireJson, quantiteVariante, validerAnalyse, validerExperience, validerJugements, validerPrixLus, varianteComparee } from "./ia";
+import { CONSIGNE_PRIX, CONSIGNE_PRIX_ETABLISSEMENT, CONSIGNE_PRIX_SPIRITUEUX, consignePrix, citationValide, contenance, extraireJson, quantiteVariante, validerAnalyse, validerExperience, validerJugements, validerPrixLus, varianteComparee } from "./ia";
 import type { Page } from "./lecteur";
 import type { ContenuOffreQoqa, ProduitQoqa } from "./types";
 
@@ -126,6 +126,17 @@ describe("prix lus sur une page (D-011)", () => {
       [page],
     );
     expect(lus).toEqual([{ article: 0, page: 0, titre: "Menu d'Antan", prix: 140, unites: 1, correspondance: "meme", raison: "", citation: "Cent quarante francs" }]);
+  });
+});
+
+describe("consigne de lecture des prix", () => {
+  it("ne change pas pour un article ordinaire, ajoute le complément établissement ou spiritueux au besoin", () => {
+    expect(consignePrix(["Columbia Shafer Canyon II, pantalon de ski"])).toBe(CONSIGNE_PRIX);
+    expect(consignePrix(["Menu d'Antan"], "DuPeyrou")).toBe(CONSIGNE_PRIX + CONSIGNE_PRIX_ETABLISSEMENT);
+    expect(consignePrix(["Morand Vieille Prune 50 cl 41% vol, 12 mois en fût de chêne"])).toBe(CONSIGNE_PRIX + CONSIGNE_PRIX_SPIRITUEUX);
+    expect(consignePrix(["Don Papa Rhum Gayuma 70 cl"])).toBe(CONSIGNE_PRIX + CONSIGNE_PRIX_SPIRITUEUX);
+    // Pas de faux spiritueux : un vin à 13 % vol, une marque « Marc », un mot qui contient « rhum ».
+    expect(consignePrix(["Chianti Classico Riserva 2020, 75 cl, 13.5% vol", "Sac Marc Jacobs", "Coussin anti-rhumatisme"])).toBe(CONSIGNE_PRIX);
   });
 });
 

@@ -251,6 +251,10 @@
         "produit": "Withings Body Comp"
       },
       "produits": {
+        "172335": {
+          "attendu": "blanc",
+          "note": "source unique non datée"
+        },
         "172856": {
           "attendu": "blanc",
           "note": "prix courant non établi"
@@ -258,10 +262,6 @@
         "172857": {
           "attendu": "jaune",
           "note": "129 contre 149, −13 %"
-        },
-        "172335": {
-          "attendu": "blanc",
-          "note": "source unique non datée"
         }
       }
     },
@@ -517,6 +517,35 @@
       "raison": "Vin étranger : aucun marchand suisse ne vend les cuvées 2024 ; prix trouvés en USD ou d'un autre millésime (Gourmet Hunters 2022, hors TVA). Pas de référence sûre. Ajouté le 11.12.2026 (chasseur-bons-plans, sans regarder le moteur).",
       "reference": null,
       "produits": {}
+    },
+    {
+      "id": "101092",
+      "titre": "Morand Coffret Vieille Williamine & Vieille Poire",
+      "lien": "https://www.qoqa.ch/fr/offers/101092",
+      "attendu": "blanc",
+      "confiance": "moyenne",
+      "piege": "spiritueux nommé liqueur chez le producteur",
+      "raison": "Vieille Prune 50 cl à 49.90 CHF contre 50.79 CHF sur la boutique Morand (même coffret, en stock, appelée « liqueur », signalé par Sam le 12.12.2026) et 55 CHF chez Château de Villa : moins de 2 % d’écart, rien à gagner. Vieille Williamine : Morand 53.90 « Pas disponible à la vente », un seul vendeur en stock (Villa 55) : ⚪.",
+      "reference": {
+        "marchand": "Morand (boutique)",
+        "prix": 50.79,
+        "lien": "https://shop.morand.ch",
+        "produit": "Liqueur Vieille Prune 50cl 41%"
+      },
+      "produits": {
+        "168650": {
+          "attendu": "rouge",
+          "note": "49.90 contre 50.79 (Morand, en stock) et 55 (Château de Villa) : −1.8 %."
+        },
+        "168651": {
+          "attendu": "blanc",
+          "note": "Morand 53.90 indisponible ; Villa 55 seul."
+        },
+        "168653": {
+          "attendu": "blanc",
+          "note": "Williamine sans deuxième vendeur en stock."
+        }
+      }
     }
   ]
 }

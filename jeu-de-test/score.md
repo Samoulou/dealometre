@@ -2,10 +2,10 @@
 
 > Écrit par `pnpm jeu-de-test`. Ne pas modifier à la main.
 
-- **Score : 74.6 %** (juste +1, ⚪ au lieu d'une couleur 0, mauvaise couleur −1, 🟢 à tort −2, 🔴 à tort −3)
-- **Couleurs trouvées : 16 sur 22** (produits où l'on attend 🟢 🟡 ou 🔴)
+- **Score : 74.3 %** (juste +1, ⚪ au lieu d'une couleur 0, mauvaise couleur −1, 🟢 à tort −2, 🔴 à tort −3)
+- **Couleurs trouvées : 16 sur 23** (produits où l'on attend 🟢 🟡 ou 🔴)
 - Faux 🔴 : 0 · faux 🟢 : 3
-- Modèle IA : anthropic/claude-haiku-5.5 · produits notés : 71
+- Modèle IA : anthropic/claude-haiku-5.5 · produits notés : 74
 
 | Offre | Produit | Attendu | Moteur | Réf. CHF | |
 |---|---|---|---|---|---|
@@ -80,3 +80,6 @@
 | Jean-Louis Dutraive (Domaine de la Grand | Domaine de la Grand'Cour 2024 75cl | ⚪ | ⚪ |  | ✅ |
 | Jean-Louis Dutraive (Domaine de la Grand | Lieu dit Vuril 2024 75cl | ⚪ | ⚪ |  | ✅ |
 | Jean-Louis Dutraive (Domaine de la Grand | Tous Ensemble 2024 75cl | ⚪ | ⚪ |  | ✅ |
+| Morand Coffret Vieille Williamine & Viei | Coffret Vieille Prune 50cl | 🔴 | ⚪ | 50.79 | · |
+| Morand Coffret Vieille Williamine & Viei |  Coffret Vieille Williamine 50cl | ⚪ | ⚪ | 55 | ✅ |
+| Morand Coffret Vieille Williamine & Viei | Mix | ⚪ | ⚪ | 105.79 | ✅ |

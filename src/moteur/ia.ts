@@ -242,6 +242,20 @@ Réponds en JSON seulement :
 - N'ajoute pas ce qui est compris d'office dans le prix public de la prestation : accès au spa des clients de l'hôtel, parking ou wifi gratuits, petit-déjeuner si la chambre l'inclut déjà, mignardises du menu.
 - genre autre : concert, voyage, billets, forfait avec transport. Pour autre, renvoie "prestations": [].`;
 
+export const CONSIGNE_PRIX_SPIRITUEUX = `
+- Spiritueux : un producteur appelle parfois « liqueur » ce que l'offre appelle « eau-de-vie », ou l'inverse. Même producteur, même nom, même contenance et même degré : c'est le même article ("meme"), surtout sur la boutique du producteur.`;
+
+// Spiritueux : un nom de catégorie entier, ou un degré de 30 % vol et plus (un vin ou une bière restent en dessous).
+const SPIRITUEUX = /eau[- ]de[- ]vie|\bliqueur|\bwhisk(e)?y\b|\brhum\b|\brum\b|\bgin\b|\bvodka\b|\bcognac\b|\barmagnac\b|\bcalvados\b|\bgrappa\b|\bkirsch\b|\bwilliamine\b|\babricotine\b|\b[3-9]\d(?:[.,]\d)?\s?% ?vol\b/i;
+
+/** Consigne de lecture des prix : celle de base, plus les compléments utiles aux articles lus (D-011, D-017). */
+export function consignePrix(descriptions: string[], etablissement?: string | null): string {
+  let consigne = CONSIGNE_PRIX;
+  if (etablissement) consigne += CONSIGNE_PRIX_ETABLISSEMENT;
+  if (descriptions.some((d) => SPIRITUEUX.test(d))) consigne += CONSIGNE_PRIX_SPIRITUEUX;
+  return consigne;
+}
+
 export function citationValide(citation: string, prix: number, page: Page): boolean {
   const norm = (t: string) => t.toLowerCase().normalize("NFC").replace(/[\s\u00a0]+/g, " ").replace(/[’‘]/g, "'").trim();
   const c = norm(citation);
@@ -339,7 +353,7 @@ export function jugeOpenRouter(cle: string, modele = MODELE_PAR_DEFAUT, options:
     async lirePrix(articles, pages, etablissement) {
       if (articles.length === 0 || pages.length === 0) return [];
       const liste = articles.map((a, i) => `${i}. ${a.description}${a.unite ? ` (prix par ${a.unite})` : ""}`).join("\n");
-      const consigne = etablissement ? CONSIGNE_PRIX + CONSIGNE_PRIX_ETABLISSEMENT : CONSIGNE_PRIX;
+      const consigne = consignePrix(articles.map((a) => a.description), etablissement);
       const qui = etablissement ? `Établissement : ${etablissement}\n\n` : "";
       return validerPrixLus(await demander(consigne, `${qui}Articles :\n${liste}\n\nPages :\n${textePages(pages)}`), articles.length, pages);
     },
