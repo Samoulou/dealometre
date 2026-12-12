@@ -138,6 +138,12 @@ describe("disponibilité d'un prix lu (D-017)", () => {
     expect(validerPrixLus({ prix: [{ ...lu, raison: "Toutes les tailles sont épuisées." }] }, 1, [page])).toEqual([]);
   });
 
+  it("écarte aussi quand l'extrait cité le dit (boutique Morand)", () => {
+    const morand: Page = { url: "https://shop.morand.ch/williamine", texte: "LIQUEUR VIEILLE WILLIAMINE 50CL 41% CHF 53.90 CHF 44.24 Pas disponible à la vente", liens: [] };
+    const brut = { prix: [{ article: 0, page: 0, prix: 53.9, correspondance: "meme", citation: "CHF 53.90 CHF 44.24 Pas disponible à la vente", raison: "Même eau-de-vie." }] };
+    expect(validerPrixLus(brut, 1, [morand])).toEqual([]);
+  });
+
   it("garde un article disponible", () => {
     expect(validerPrixLus({ prix: [{ ...lu, raison: "Même modèle, seule la couleur est précisée." }] }, 1, [page])).toHaveLength(1);
   });
