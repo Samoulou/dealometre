@@ -1,0 +1,95 @@
+{
+  "id": "101790",
+  "titre": "Domaines de la Ville de Lausanne Chasselas Historiques 2026",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/101790",
+  "prixMin": 99,
+  "prixMax": 189,
+  "debut": "2026-12-12T12:00:00.000+01:00",
+  "fin": "2026-12-14T20:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "171315",
+      "nom": "Dégustation",
+      "prixQoqa": 99,
+      "prixBarreQoqa": null,
+      "variante": "6 bouteilles: 2 de chaque",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 126,
+      "composants": [
+        {
+          "description": "Abbaye de Mont Chasselas Historique 2026, AOC La Côte Mont-sur-Rolle Grand Cru, 70 cl",
+          "quantite": 2,
+          "unite": "bouteille",
+          "requete": "Abbaye de Mont Chasselas",
+          "preuves": [
+            {
+              "titre": "Chasselas Historique - Abbaye de Mont - 2024",
+              "marchand": "epicurean-store.ch",
+              "prix": 10.8,
+              "lien": "https://www.epicurean-store.ch/vins/98-chasselas-historique-abbaye-de-mont-2024-vin-ville-de-lausanne.html",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même cuvée, même domaine et même contenance de 70 cl, mais millésime 2024 au lieu de 2026 ; prix après remise de 10 %.",
+              "source": "web",
+              "citation": "10,80 CHF Économisez 10% TTC",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Mont-sur-Rolle – Chasselas Historique – Abbaye de Mont – 2025",
+              "marchand": "torevitis.ch",
+              "prix": 12.5,
+              "lien": "https://www.torevitis.ch/products/mont-sur-rolle-chasselas-historique-de-labbaye-de-mont-2024?srsltid=AY6E962dVCGYe9DNVcj1jRZdtEBNQHSVCJox-6OpCE8igreUUpFbe00r",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même cuvée et même domaine, mais millésime 2025 au lieu de 2026 et format 75 cl au lieu de 70 cl.",
+              "source": "web",
+              "citation": "Livraison offerte · 6 × CHF 12.50 = CHF 75.00",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 40
+        },
+        {
+          "description": "Domaine du Burignon Chasselas Historique 2026, AOC Lavaux Saint-Saphorin Grand Cru, 70 cl",
+          "quantite": 2,
+          "unite": "bouteille",
+          "requete": "Domaine du Burignon Chasselas",
+          "preuves": [],
+          "ecartes": 43
+        },
+        {
+          "description": "Domaines de la Ville de Lausanne Chasselas Historique 2026, troisième domaine (nom non visible dans l'extrait), 70 cl",
+          "quantite": 2,
+          "unite": "bouteille",
+          "requete": "Domaines Ville Lausanne Chasselas",
+          "preuves": [],
+          "ecartes": 43
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Abbaye de Mont Chasselas Historique 2026, AOC La Côte Mont-sur-Rolle Grand Cru, 70 cl ; Domaine du Burignon Chasselas Historique 2026, AOC Lavaux Saint-Saphorin Grand Cru, 70 cl ; Domaines de la Ville de Lausanne Chasselas Historique 2026, troisième domaine (nom non visible dans l'extrait), 70 cl."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Pas de prix sûr pour : Abbaye de Mont Chasselas Historique 2026, AOC La Côte Mont-sur-Rolle Grand Cru, 70 cl ; Domaine du Burignon Chasselas Historique 2026, AOC Lavaux Saint-Saphorin Grand Cru, 70 cl ; Domaines de la Ville de Lausanne Chasselas Historique 2026, troisième domaine (nom non visible dans l'extrait), 70 cl."
+    ]
+  },
+  "releveLe": "2026-12-12T11:10:10.466Z"
+}
