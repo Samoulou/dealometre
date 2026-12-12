@@ -251,6 +251,8 @@ export function citationValide(citation: string, prix: number, page: Page): bool
   return nombres.length === 0 || nombres.some((n) => Math.abs(n - prix) < 0.01);
 }
 
+const INDISPONIBLE = /plus disponible|n'est plus (en vente|vendu)|épuisé|en rupture|rupture de stock|ausverkauft|nicht (mehr )?(verfügbar|erhältlich)|sold out|out of stock/i;
+
 export function validerPrixLus(brut: unknown, articles: number, pages: Page[]): PrixLu[] {
   const liste = (brut as { prix?: unknown })?.prix;
   const lus: PrixLu[] = [];
@@ -264,6 +266,8 @@ export function validerPrixLus(brut: unknown, articles: number, pages: Page[]): 
     const citation = texte(p.citation, 300);
     if (!citation || !citationValide(citation, prix, pages[page])) continue;
     const correspondance = CORRESPONDANCES.includes(p.correspondance as Correspondance) ? (p.correspondance as Correspondance) : "autre";
+    // Disponibilité (D-017) : un article que la page dit indisponible ne fait pas de référence. L'IA le signale dans sa raison.
+    if (INDISPONIBLE.test(String(p.raison ?? ""))) continue;
     lus.push({ article, page, titre: texte(p.titre, 150) ?? "", prix, unites: entier(p.unites, 1, 48), correspondance, raison: texte(p.raison, 200) ?? "", citation });
   }
   return lus;

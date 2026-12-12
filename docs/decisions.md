@@ -109,3 +109,11 @@ maj: 2026-12-11
 **Alternatives écartées :** un résumé écrit par l'IA pendant le passage (un appel de plus par offre, et un texte qui peut contredire les chiffres) ; supprimer les tableaux de prix (garde-fou 1).
 **Décidé par :** agent, sur la demande de Sam
 **Statut :** active
+
+## D-017 · 12.12.2026 · Un prix qu'on ne peut plus payer n'est pas une référence
+**Décision :** quand l'IA lit un prix sur la page d'un marchand et écrit dans sa raison que l'article est « plus disponible », « épuisé », « en rupture » ou « ausverkauft », le prix est écarté. L'IA le signalait déjà d'elle-même ; le moteur n'en tenait pas compte.
+**Pourquoi :** Sam a demandé dès le 11.12.2026 de vérifier les disponibilités. Au jeu de test, le pantalon Shafer Canyon II était comparé à 155 CHF chez un marchand dont la page disait « Ce produit n'est plus disponible ». Un prix qu'on ne peut plus payer gonfle le rabais : c'est un 🟢 à tort en puissance (garde-fou 2).
+Jeu de test : 73,2 % → 74,6 %, faux 🟢 4 → 3 (Smoke Trail : 65 CHF chez Hardloop, toutes tailles épuisées). La veste Snowy Summit passe de 🟢 à ⚪ pour la même raison : il ne reste que la boutique de la marque, et c'est juste.
+**Alternatives écartées :** un champ `disponible` dans la consigne (essayé : changer la consigne fait rejouer tous les appels IA, et la variance du modèle a masqué l'effet, score 71,8 %) ; garder le prix avec une réserve (il compterait encore dans la référence) ; vérifier le stock taille par taille (trop de pages).
+**Décidé par :** agent
+**Statut :** active

@@ -2,9 +2,9 @@
 
 > Écrit par `pnpm jeu-de-test`. Ne pas modifier à la main.
 
-- **Score : 73.2 %** (juste +1, ⚪ au lieu d'une couleur 0, mauvaise couleur −1, 🟢 à tort −2, 🔴 à tort −3)
-- **Couleurs trouvées : 17 sur 22** (produits où l'on attend 🟢 🟡 ou 🔴)
-- Faux 🔴 : 0 · faux 🟢 : 4
+- **Score : 74.6 %** (juste +1, ⚪ au lieu d'une couleur 0, mauvaise couleur −1, 🟢 à tort −2, 🔴 à tort −3)
+- **Couleurs trouvées : 16 sur 22** (produits où l'on attend 🟢 🟡 ou 🔴)
+- Faux 🔴 : 0 · faux 🟢 : 3
 - Modèle IA : anthropic/claude-haiku-5.5 · produits notés : 71
 
 | Offre | Produit | Attendu | Moteur | Réf. CHF | |
@@ -25,9 +25,9 @@
 | Zoofamily Appareils photo pour enfants - | Appareil photo C1 Zoo Friends - dès 3 an | 🟢 | 🟢 | 74.9 | ✅ |
 | Zoofamily Appareils photo pour enfants - | Appareil photo C5 Urban Zoo - dès 5 ans | 🟢 | 🟢 | 93.9 | ✅ |
 | Columbia Vestes ou pantalons de ski / sn | Veste de ski Last Tracks III – Homme | 🟢 | 🟢 | 240 | ✅ |
-| Columbia Vestes ou pantalons de ski / sn | Veste de ski Snowy Summit – Femme | 🟢 | 🟢 | 220 | ✅ |
-| Columbia Vestes ou pantalons de ski / sn | Pantalon de ski Shafer Canyon II – Homme | 🟢 | ⚪ | 155 | · |
-| Quiksilver / Roxy Chemises en velours cô | Chemise Smoke Trail Cord – Homme | 🟡 | 🟢 | 65 | ❌ faux 🟢 |
+| Columbia Vestes ou pantalons de ski / sn | Veste de ski Snowy Summit – Femme | 🟢 | ⚪ | 220 | · |
+| Columbia Vestes ou pantalons de ski / sn | Pantalon de ski Shafer Canyon II – Homme | 🟢 | ⚪ |  | · |
+| Quiksilver / Roxy Chemises en velours cô | Chemise Smoke Trail Cord – Homme | 🟡 | ⚪ | 69 | · |
 | Quiksilver / Roxy Chemises en velours cô | Chemise Let It Go Cord – Femme | 🟢 | ⚪ | 53 | · |
 | AL-KO Fraise à neige thermique ou électr | Fraise à neige à batterie | ⚪ | ⚪ |  | ✅ |
 | AL-KO Fraise à neige thermique ou électr | Fraise à neige à essence | 🟡 | 🟡 | 949 | ✅ |
