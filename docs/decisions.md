@@ -109,3 +109,10 @@ maj: 2026-12-11
 **Alternatives écartées :** un résumé écrit par l'IA pendant le passage (un appel de plus par offre, et un texte qui peut contredire les chiffres) ; supprimer les tableaux de prix (garde-fou 1).
 **Décidé par :** agent, sur la demande de Sam
 **Statut :** active
+
+## D-017 · 12.12.2026 · Un prix qu'on ne peut plus payer n'est pas une référence
+**Décision :** quand l'IA lit un prix sur la page d'un marchand, elle dit aussi si l'article peut encore être acheté (champ `disponible`). Un article « plus disponible », « épuisé », « en rupture » ou « ausverkauft », toutes tailles et coloris, est écarté. Si le champ manque, une raison qui le dit suffit à l'écarter.
+**Pourquoi :** Sam a demandé dès le 11.12.2026 de vérifier les disponibilités. Au jeu de test, le pantalon Shafer Canyon II était comparé à 155 CHF chez un marchand dont la page disait « Ce produit n'est plus disponible ». Un prix qu'on ne peut plus payer gonfle le rabais : c'est un 🟢 à tort en puissance (garde-fou 2).
+**Alternatives écartées :** garder le prix avec une réserve (il compterait encore dans la référence) ; vérifier le stock taille par taille (trop de pages, lecture moins polie).
+**Décidé par :** agent
+**Statut :** active
