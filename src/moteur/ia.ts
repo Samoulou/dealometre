@@ -245,7 +245,8 @@ Réponds en JSON seulement :
 export const CONSIGNE_PRIX_SPIRITUEUX = `
 - Spiritueux : un producteur appelle parfois « liqueur » ce que l'offre appelle « eau-de-vie », ou l'inverse. Même producteur, même nom, même contenance et même degré : c'est le même article ("meme"), surtout sur la boutique du producteur.`;
 
-const SPIRITUEUX = /eau[- ]de[- ]vie|liqueur|whisk(e)?y|rhum|\brum\b|\bgin\b|vodka|cognac|armagnac|calvados|grappa|kirsch|williamine|abricotine|marc\b|% ?vol/i;
+// Spiritueux : un nom de catégorie entier, ou un degré de 30 % vol et plus (un vin ou une bière restent en dessous).
+const SPIRITUEUX = /eau[- ]de[- ]vie|\bliqueur|\bwhisk(e)?y\b|\brhum\b|\brum\b|\bgin\b|\bvodka\b|\bcognac\b|\barmagnac\b|\bcalvados\b|\bgrappa\b|\bkirsch\b|\bwilliamine\b|\babricotine\b|\b[3-9]\d(?:[.,]\d)?\s?% ?vol\b/i;
 
 /** Consigne de lecture des prix : celle de base, plus les compléments utiles aux articles lus (D-011, D-017). */
 export function consignePrix(descriptions: string[], etablissement?: string | null): string {
