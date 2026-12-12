@@ -1,6 +1,6 @@
 ---
 type: progression
-maj: 2026-12-11
+maj: 2026-12-12
 ---
 
 # Progression
