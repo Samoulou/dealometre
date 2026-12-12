@@ -38,7 +38,7 @@ export default async function Preuves(props: PageProps<"/offres/[id]">) {
       </p>
       {o.weekend && (
         <p className="weekend">
-          <strong>Week-end :</strong> {o.weekend}
+          <strong>Week-end, d&apos;après le bon :</strong> {o.weekend}
         </p>
       )}
       {o.verdict.reserves.length > 0 && (
