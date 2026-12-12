@@ -681,18 +681,6 @@
       ]
     }
   },
-  "057b0620ecc0bf15ca7a9a93": {
-    "resume": "ia : analyse de l'offre",
-    "reponse": {
-      "choices": [
-        {
-          "message": {
-            "content": "{\"genre\": \"hotel\", \"etablissement\": \"Six Senses Crans-Montana\", \"requete\": \"Six Senses Crans-Montana site officiel hôtel Crans-Montana\", \"conditions\": [\"Valable du 29 mars au 24 octobre 2027, selon disponibilité.\", \"Dates d'exclusion du 30 août au 5 septembre 2027.\", \"Le nombre de chambres disponibles est limité le week-end.\", \"Le crédit de CHF 180.– est à utiliser en une seule fois, entièrement au spa ou entièrement au restaurant (non fractionnable).\"], \"prestations\": [{\"produit\": \"169943\", \"variante\": \"f396e941-1b11-4930-a5d0-944e82a71796\", \"elements\": [{\"libelle\": \"Chambre Terrace Room, 1 nuit\", \"quantite\": 1, \"unite\": \"nuit\", \"valeur\": null}, {\"libelle\": \"Petit-déjeuner buffet au restaurant principal\", \"quantite\": 2, \"unite\": \"personne\", \"valeur\": null}, {\"libelle\": \"Crédit à utiliser au spa ou au restaurant\", \"quantite\": 1, \"unite\": \"forfait\", \"valeur\": 180}]}]}"
-          }
-        }
-      ]
-    }
-  },
   "f3da62b303f10c66b94db561": {
     "resume": "ia : jugement même produit",
     "reponse": {
@@ -700,6 +688,18 @@
         {
           "message": {
             "content": "{\"jugements\": [{\"index\": 0, \"correspondance\": \"meme\", \"raison\": \"« Terrasse » est la chambre la moins chère portant le mot distinctif « terrasse » sur Booking.com, donc la même catégorie que « Terrace Room ».\"}, {\"index\": 1, \"correspondance\": \"autre\", \"raison\": \"Une chambre familiale est une catégorie différente de la chambre standard avec terrasse de l'offre.\"}, {\"index\": 2, \"correspondance\": \"autre\", \"raison\": \"Il s'agit d'une suite de 3 chambres, soit un logement de plusieurs chambres.\"}, {\"index\": 3, \"correspondance\": \"meme\", \"raison\": \"« Chambre, terrasse » à 548 CHF est la chambre la moins chère avec terrasse sur Expedia, donc la même catégorie.\"}, {\"index\": 4, \"correspondance\": \"proche\", \"raison\": \"« Chambre Supérieure » est une catégorie voisine plus haute, avec la même capacité (une chambre avec terrasse).\"}, {\"index\": 5, \"correspondance\": \"proche\", \"raison\": \"« Chambre Deluxe » est une catégorie supérieure à la chambre de l'offre, avec une capacité identique (une chambre avec terrasse).\"}, {\"index\": 6, \"correspondance\": \"proche\", \"raison\": \"« Chambre Premium » désigne une catégorie supérieure, probablement de même capacité, mais sans mention de terrasse, ce qui laisse un doute.\"}, {\"index\": 7, \"correspondance\": \"autre\", \"raison\": \"Une « Suite Deluxe » est une suite, donc un type de logement différent d'une simple chambre.\"}, {\"index\": 8, \"correspondance\": \"autre\", \"raison\": \"La mention « 2 chambres » indique une capacité et un logement différents.\"}, {\"index\": 9, \"correspondance\": \"autre\", \"raison\": \"Une « Suite » est un type de logement différent d'une chambre simple.\"}, {\"index\": 10, \"correspondance\": \"autre\", \"raison\": \"La mention « 3 chambres » indique un logement de plusieurs chambres.\"}, {\"index\": 11, \"correspondance\": \"meme\", \"raison\": \"« Chambre, terrasse » à 548 CHF est la chambre la moins chère avec terrasse sur Hotels.com, donc la même catégorie.\"}, {\"index\": 12, \"correspondance\": \"proche\", \"raison\": \"« Chambre Supérieure » est une catégorie voisine plus haute, avec la même capacité.\"}, {\"index\": 13, \"correspondance\": \"proche\", \"raison\": \"« Chambre Deluxe » est une catégorie supérieure à la chambre de l'offre, avec une capacité identique.\"}, {\"index\": 14, \"correspondance\": \"proche\", \"raison\": \"« Chambre Premium » est une catégorie supérieure probablement de même capacité, sans mention de terrasse, ce qui laisse un doute.\"}, {\"index\": 15, \"correspondance\": \"autre\", \"raison\": \"Une « Suite Deluxe » est une suite, donc un type de logement différent.\"}, {\"index\": 16, \"correspondance\": \"autre\", \"raison\": \"La mention « 2 chambres » indique une capacité et un logement différents.\"}, {\"index\": 17, \"correspondance\": \"autre\", \"raison\": \"Une « Suite » est un type de logement différent d'une chambre simple.\"}, {\"index\": 18, \"correspondance\": \"autre\", \"raison\": \"La mention « 3 chambres » indique un logement de plusieurs chambres.\"}]}"
+          }
+        }
+      ]
+    }
+  },
+  "eb6fbeae6dc245e378e86949": {
+    "resume": "ia : analyse de l'offre",
+    "reponse": {
+      "choices": [
+        {
+          "message": {
+            "content": "{\"genre\": \"hotel\", \"etablissement\": \"Six Senses Crans-Montana\", \"requete\": \"Six Senses Crans-Montana hôtel site officiel\", \"conditions\": [\"Valable du 29 mars au 24 octobre 2027, sauf du 30 août au 5 septembre 2027.\", \"Le nombre de chambres disponibles est limité le week-end.\", \"Crédit de CHF 180.– à utiliser en une seule fois, entièrement au spa ou entièrement au restaurant (non fractionnable).\", \"Check-in 15h, check-out 12h ; enfants de 0 à 16 ans gratuits sur le canapé-lit de la chambre des parents, petit-déjeuner non compris.\"], \"weekend\": \"Valable le week-end, mais le nombre de chambres y est limité.\", \"prestations\": [{\"produit\": \"169943\", \"variante\": \"f396e941-1b11-4930-a5d0-944e82a71796\", \"elements\": [{\"libelle\": \"Chambre Terrace Room, 1 nuit\", \"quantite\": 1, \"unite\": \"nuit\", \"valeur\": null}, {\"libelle\": \"Petit-déjeuner buffet au restaurant principal\", \"quantite\": 2, \"unite\": \"personne\", \"valeur\": null}, {\"libelle\": \"Crédit à utiliser au spa ou au restaurant\", \"quantite\": 1, \"unite\": \"forfait\", \"valeur\": 180}]}]}"
           }
         }
       ]
