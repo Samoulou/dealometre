@@ -28,12 +28,20 @@ test("la page de preuves montre les prix, les marchands et la confiance", async 
   await page.getByRole("link", { name: "Exemple Casque X5 à réduction de bruit" }).click();
   await expect(page).toHaveURL(/\/offres\/900001$/);
   await expect(page.getByText("Confiance haute").first()).toBeVisible();
+  // Le résumé en deux lignes est en haut ; le détail est replié et s'ouvre d'un geste.
+  await expect(page.locator(".pourquoi")).toContainText("25 % moins cher sur QoQa");
+  await expect(page.getByRole("cell", { name: "digitec.ch" })).toBeHidden();
+  await page.getByText("Le détail : prix relevés, vendeurs, réserves").click();
   await expect(page.getByRole("cell", { name: "digitec.ch" })).toBeVisible();
-  await expect(page.getByText(/25 % moins cher sur QoQa/)).toBeVisible();
   await expect(page.getByText(/frais de port/)).toBeVisible();
   await expect(page.getByRole("link", { name: "Voir l'offre sur QoQa" })).toHaveAttribute("href", "https://www.qoqa.ch/fr/offers/900001");
   const deborde = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
   expect(deborde).toBe(false);
+});
+
+test("la page de preuves d'un repas montre le week-end", async ({ page }) => {
+  await page.goto("/offres/900003");
+  await expect(page.getByText("Samedi midi et soir ; pas le dimanche")).toBeVisible();
 });
 
 test("une offre inconnue répond 404", async ({ request }) => {

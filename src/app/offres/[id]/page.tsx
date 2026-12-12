@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { idsOffres, offre } from "@/site/donnees";
 import type { Preuve } from "@/moteur/types";
+import { pourquoi } from "@/site/resume";
 import { chf, dateHeure, ecart, fourchette, LIBELLE, LIBELLE_CONFIANCE, LIBELLE_CORRESPONDANCE, PASTILLE } from "@/site/format";
 
 export const dynamicParams = false;
@@ -14,13 +15,16 @@ export function generateStaticParams() {
 export async function generateMetadata(props: PageProps<"/offres/[id]">): Promise<Metadata> {
   const { id } = await props.params;
   const o = offre(id);
-  return { title: o ? `${o.titre} : ${LIBELLE[o.verdict.couleur]} · Dealomètre` : "Dealomètre" };
+  return {
+    title: o ? `${o.titre} : ${LIBELLE[o.verdict.couleur]} · Dealomètre` : "Dealomètre",
+  };
 }
 
 export default async function Preuves(props: PageProps<"/offres/[id]">) {
   const { id } = await props.params;
   const o = offre(id);
   if (!o) notFound();
+  const [ligne1, ligne2] = pourquoi(o);
 
   return (
     <main>
@@ -31,22 +35,21 @@ export default async function Preuves(props: PageProps<"/offres/[id]">) {
         <span aria-hidden="true">{PASTILLE[o.verdict.couleur]}</span> {LIBELLE[o.verdict.couleur]}
       </p>
       <h1 className="titre-offre">{o.titre}</h1>
+      <p className="pourquoi">
+        {ligne1}
+        <br />
+        <span className="discret">{ligne2}</span>
+      </p>
       <p>
         Prix QoQa, livraison comprise : {fourchette(o.prixMin, o.prixMax)}
         <br />
-        {o.verdict.confiance && <>{LIBELLE_CONFIANCE[o.verdict.confiance]} · </>}Relevé le {dateHeure(o.releveLe)}
+        {o.verdict.confiance && <>{LIBELLE_CONFIANCE[o.verdict.confiance]} · </>}
+        Relevé le {dateHeure(o.releveLe)}
       </p>
       {o.weekend && (
         <p className="weekend">
           <strong>Week-end, d&apos;après le bon :</strong> {o.weekend}
         </p>
-      )}
-      {o.verdict.reserves.length > 0 && (
-        <ul className="reserves">
-          {o.verdict.reserves.map((r) => (
-            <li key={r}>{r}</li>
-          ))}
-        </ul>
       )}
       <p>
         <a href={o.lien} rel="noopener">
@@ -54,64 +57,76 @@ export default async function Preuves(props: PageProps<"/offres/[id]">) {
         </a>
       </p>
 
-      {o.produits.map((p) => (
-        <section key={p.id} className={`produit ${p.verdict.couleur}`}>
-          <h2>
-            <span aria-hidden="true">{PASTILLE[p.verdict.couleur]}</span> {p.nom}
-          </h2>
-          <dl>
-            <dt>Prix QoQa{p.variante ? ` (${p.variante.trim()})` : ""}</dt>
-            <dd>{chf(p.prixQoqa)}</dd>
-            {p.prixBarreQoqa !== null && (
-              <>
-                <dt>Prix barré annoncé par QoQa</dt>
-                <dd>{chf(p.prixBarreQoqa)}</dd>
-              </>
-            )}
-            <dt>Prix de référence</dt>
-            <dd>{chf(p.verdict.reference)}</dd>
-            <dt>Écart</dt>
-            <dd>{ecart(p.verdict.ecart)}</dd>
-            <dt>Verdict</dt>
-            <dd>
-              {LIBELLE[p.verdict.couleur]}
-              {p.verdict.confiance && ` · ${LIBELLE_CONFIANCE[p.verdict.confiance]}`}
-            </dd>
-          </dl>
+      <details className="detail">
+        <summary>Le détail : prix relevés, vendeurs, réserves</summary>
+        {o.verdict.reserves.length > 0 && (
           <ul className="reserves">
-            {p.verdict.reserves.map((r) => (
+            {o.verdict.reserves.map((r) => (
               <li key={r}>{r}</li>
             ))}
           </ul>
-          {p.composants && (p.composants.length > 1 || p.composants[0]?.quantite !== 1 || p.composants.some((c) => c.preuves.some((x) => x.source && x.source !== "shopping"))) ? (
-            p.composants.map((c, i) => (
-              <div key={i} className="composant">
-                <h3>
-                  {c.quantite} × {c.description}
-                  {c.unite ? ` (prix par ${c.unite})` : ""}
-                </h3>
-                {c.preuves.length > 0 ? <TablePreuves preuves={c.preuves} /> : <p className="discret">Aucun prix sûr trouvé.</p>}
-              </div>
-            ))
-          ) : (
-            <>
-              {p.preuves.length > 0 && <TablePreuves preuves={p.preuves} />}
-              {p.requete && (
-                <p className="discret">
-                  Recherche « {p.requete} » sur Google Shopping Suisse ; {p.ecartes} résultat(s) écarté(s) : occasion,
-                  marchand étranger ou inconnu, autre produit.
-                </p>
+        )}
+        {o.produits.map((p) => (
+          <section key={p.id} className={`produit ${p.verdict.couleur}`}>
+            <h2>
+              <span aria-hidden="true">{PASTILLE[p.verdict.couleur]}</span> {p.nom}
+            </h2>
+            <dl>
+              <dt>Prix QoQa{p.variante ? ` (${p.variante.trim()})` : ""}</dt>
+              <dd>{chf(p.prixQoqa)}</dd>
+              {p.prixBarreQoqa !== null && (
+                <>
+                  <dt>Prix barré annoncé par QoQa</dt>
+                  <dd>{chf(p.prixBarreQoqa)}</dd>
+                </>
               )}
-            </>
-          )}
-        </section>
-      ))}
-      {o.produitsNonVerifies > 0 && (
-        <p className="discret">{o.produitsNonVerifies} autre(s) produit(s) de l&apos;offre non vérifié(s).</p>
-      )}
+              <dt>Prix de référence</dt>
+              <dd>{chf(p.verdict.reference)}</dd>
+              <dt>Écart</dt>
+              <dd>{ecart(p.verdict.ecart)}</dd>
+              <dt>Verdict</dt>
+              <dd>
+                {LIBELLE[p.verdict.couleur]}
+                {p.verdict.confiance && ` · ${LIBELLE_CONFIANCE[p.verdict.confiance]}`}
+              </dd>
+            </dl>
+            <ul className="reserves">
+              {p.verdict.reserves.map((r) => (
+                <li key={r}>{r}</li>
+              ))}
+            </ul>
+            {p.composants &&
+            (p.composants.length > 1 ||
+              p.composants[0]?.quantite !== 1 ||
+              p.composants.some((c) => c.preuves.some((x) => x.source && x.source !== "shopping"))) ? (
+              p.composants.map((c, i) => (
+                <div key={i} className="composant">
+                  <h3>
+                    {c.quantite} × {c.description}
+                    {c.unite ? ` (prix par ${c.unite})` : ""}
+                  </h3>
+                  {c.preuves.length > 0 ? <TablePreuves preuves={c.preuves} /> : <p className="discret">Aucun prix sûr trouvé.</p>}
+                </div>
+              ))
+            ) : (
+              <>
+                {p.preuves.length > 0 && <TablePreuves preuves={p.preuves} />}
+                {p.requete && (
+                  <p className="discret">
+                    Recherche « {p.requete} » sur Google Shopping Suisse ; {p.ecartes} résultat(s) écarté(s) : occasion, marchand étranger
+                    ou inconnu, autre produit.
+                  </p>
+                )}
+              </>
+            )}
+          </section>
+        ))}
+        {o.produitsNonVerifies > 0 && (
+          <p className="discret">{o.produitsNonVerifies} autre(s) produit(s) de l&apos;offre non vérifié(s).</p>
+        )}
+      </details>
       <footer>
-        Verdict indicatif, calculé à partir des prix relevés à la date indiquée. Les prix changent : vérifie avant
-        d&apos;acheter.
+        Verdict indicatif, calculé à partir des prix relevés à la date indiquée. Les prix changent : vérifie avant d&apos;acheter.
       </footer>
     </main>
   );
