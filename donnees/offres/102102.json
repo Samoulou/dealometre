@@ -1,0 +1,78 @@
+{
+  "id": "102102",
+  "titre": "Alexander Sachs Bon d'achat d'une valeur de CHF 150.–, CHF 750.– ou CHF 1'500.–",
+  "univers": "Mode",
+  "lien": "https://www.qoqa.ch/fr/offers/102102",
+  "prixMin": 100,
+  "prixMax": 1000,
+  "debut": "2026-12-11T20:00:00.000+01:00",
+  "fin": "2026-12-13T20:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "173063",
+      "nom": "Coupon d'une valeur de CHF 1500.–",
+      "prixQoqa": 1000,
+      "prixBarreQoqa": 1500,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "173064",
+      "nom": "Coupon d'une valeur de CHF 750.–",
+      "prixQoqa": 500,
+      "prixBarreQoqa": 750,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "173062",
+      "nom": "Coupon d'une valeur de CHF 150.–",
+      "prixQoqa": 100,
+      "prixBarreQoqa": 150,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-12T04:23:49.372Z"
+}

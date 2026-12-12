@@ -1,0 +1,361 @@
+{
+  "id": "101251",
+  "titre": "Biodance Soins pour le visage",
+  "univers": "Bien-être",
+  "lien": "https://www.qoqa.ch/fr/offers/101251",
+  "prixMin": 30,
+  "prixMax": 49.8,
+  "debut": "2026-12-11T20:00:00.000+01:00",
+  "fin": "2026-12-13T20:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "172614",
+      "nom": "Lot de 4 masques - Biodance Bio Collagen Real Deep Mask",
+      "prixQoqa": 15,
+      "prixBarreQoqa": null,
+      "variante": "Biodance Bio Collagen Real Deep Mask x1",
+      "requete": "Biodance Bio Collagen Mask",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "BIODANCE - Bio Collagen Real Deep Mask 1 Stk",
+          "marchand": "koiyu.ch",
+          "prix": 3.9,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Prix très inférieur à celui de QoQa : à vérifier. Même masque Bio Collagen Real Deep, en 1 pièce.",
+          "source": "shopping"
+        },
+        {
+          "titre": "BIODANCE - Bio Collagen Real Deep Mask 1 pièce",
+          "marchand": "koiyu.ch",
+          "prix": 3.9,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Prix très inférieur à celui de QoQa : à vérifier. Même masque Bio Collagen Real Deep, en 1 pièce (formulation différente seulement).",
+          "source": "shopping"
+        },
+        {
+          "titre": "Biodance Bio Collagen Real Deep Mask",
+          "marchand": "saranghae.ch",
+          "prix": 15,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Biodance+Bio+Collagen+Mask&prds=localAnnotatedOfferId:1,catalogid:5223649023206815237,gpcid:4249331766293277830,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même nom de produit et même masque à l'unité, sans précision de format dans le titre.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Biodance Collagen Maske – Bio-Collagen Real Deep Mask 90 Stück",
+          "marchand": "saranghae.ch",
+          "prix": 270,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même masque, mais en lot de 90 pièces au lieu d'un seul masque de 34 g.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 36,
+      "composants": [
+        {
+          "description": "Biodance Bio Collagen Real Deep Mask, masque hydrogel de 34 g",
+          "quantite": 1,
+          "unite": "masque",
+          "requete": "Biodance Bio Collagen Mask",
+          "preuves": [
+            {
+              "titre": "BIODANCE - Bio Collagen Real Deep Mask 1 Stk",
+              "marchand": "koiyu.ch",
+              "prix": 3.9,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Prix très inférieur à celui de QoQa : à vérifier. Même masque Bio Collagen Real Deep, en 1 pièce.",
+              "source": "shopping"
+            },
+            {
+              "titre": "BIODANCE - Bio Collagen Real Deep Mask 1 pièce",
+              "marchand": "koiyu.ch",
+              "prix": 3.9,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Prix très inférieur à celui de QoQa : à vérifier. Même masque Bio Collagen Real Deep, en 1 pièce (formulation différente seulement).",
+              "source": "shopping"
+            },
+            {
+              "titre": "Biodance Bio Collagen Real Deep Mask",
+              "marchand": "saranghae.ch",
+              "prix": 15,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Biodance+Bio+Collagen+Mask&prds=localAnnotatedOfferId:1,catalogid:5223649023206815237,gpcid:4249331766293277830,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même nom de produit et même masque à l'unité, sans précision de format dans le titre.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Biodance Collagen Maske – Bio-Collagen Real Deep Mask 90 Stück",
+              "marchand": "saranghae.ch",
+              "prix": 270,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même masque, mais en lot de 90 pièces au lieu d'un seul masque de 34 g.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 36
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 15,
+        "ecart": 0,
+        "reserves": [
+          "Trouvé à 15.00 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
+        ]
+      }
+    },
+    {
+      "id": "172615",
+      "nom": "Lot de 4 masques - Masque soin profond au caviar et PDRN Biodance",
+      "prixQoqa": 24.9,
+      "prixBarreQoqa": null,
+      "variante": "Masque soin profond au caviar et PDRN Biodance - Lot de 4 masques - 34 g par masque",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 82,
+      "composants": [
+        {
+          "description": "Biodance masque soin profond au caviar et PDRN, masque hydrogel de 34 g",
+          "quantite": 4,
+          "unite": "masque",
+          "requete": "Biodance Caviar PDRN Mask",
+          "preuves": [
+            {
+              "titre": "BIODANCE Rejuvenating Caviar PDRN Real Deep Mask",
+              "marchand": "niasha.ch",
+              "prix": 5.4,
+              "lien": "https://niasha.ch/fr/products/rejuvenating-caviar-pdrn-real-deep-mask",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même produit, même format de 34 g, prix affiché par masque.",
+              "source": "web",
+              "citation": "tout en la nourrissant intensément CHF 5.40 Size: 34 g",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 82
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 21.6,
+        "ecart": -0.15277777777777762,
+        "reserves": [
+          "Trouvé à 21.60 CHF au total, mais avec un seul marchand pour une partie : pas assez de sources pour conclure."
+        ]
+      }
+    },
+    {
+      "id": "172616",
+      "nom": "Lot de 4 masques - Masque visage Hydro Cera-Nol Real Deep Mask",
+      "prixQoqa": 20.9,
+      "prixBarreQoqa": null,
+      "variante": "Masques hydratation profonde au Cera-Nol Biodance - Lot de 4 masques - 34 g par masque",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 37,
+      "composants": [
+        {
+          "description": "Biodance Hydro Cera-Nol Real Deep Mask, masque hydrogel de 34 g",
+          "quantite": 4,
+          "unite": "masque",
+          "requete": "Biodance Hydro Cera-Nol Mask",
+          "preuves": [
+            {
+              "titre": "Biodance Hydro Cera-nol Real Deep Maske",
+              "marchand": "kkumida.ch",
+              "prix": 4.49,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même masque Hydro Cera-Nol Real Deep, le titre allemand « Maske » désigne le même produit et ne précise pas le poids.",
+              "source": "shopping"
+            },
+            {
+              "titre": "hydro cera-nol real deep mask · 34 gr",
+              "marchand": "Beautyfox.ch",
+              "prix": 5.9,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même masque Hydro Cera-Nol Real Deep Mask, 34 g, à l'unité.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Biodance Hydro Cera-Nol Real Deep Mask",
+              "marchand": "galaxus.ch",
+              "prix": 9.5,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Biodance+Hydro+Cera-Nol+Mask&prds=localAnnotatedOfferId:1,catalogid:15845981361865824350,gpcid:688228619234534207,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même produit, même masque Hydro Cera-Nol Real Deep Mask, avec le même format unitaire.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 37
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 17.96,
+        "ecart": -0.16369710467706,
+        "reserves": [
+          "Trouvé à 17.96 CHF chez un seul vendeur ; les autres sont plus chers que QoQa : à confirmer avant de conclure."
+        ]
+      }
+    },
+    {
+      "id": "172617",
+      "nom": "Lot de 4 masques - Masque Visage Vita Niacinamide",
+      "prixQoqa": 20.9,
+      "prixBarreQoqa": null,
+      "variante": "Masque soin profond éclat à la niacinamide Biodance - Lot de 4 masques - 34 g par masque",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 31,
+      "composants": [
+        {
+          "description": "Biodance Radiant Vita Niacinamide, masque hydrogel de 34 g",
+          "quantite": 4,
+          "unite": "masque",
+          "requete": "Biodance Vita Niacinamide Mask",
+          "preuves": [
+            {
+              "titre": "Biodance Radiant Vita Niacinamide Real Deep",
+              "marchand": "saranghae.ch",
+              "prix": 4.45,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Biodance+Vita+Niacinamide+Mask&prds=localAnnotatedOfferId:1,catalogid:15880276532645167460,gpcid:522046711145245886,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Real Deep, titre abrégé sans le mot « Mask » ; le marchand nomme le même produit.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Biodance Radiant Vita Niacinamide Real Deep Mask",
+              "marchand": "coop city",
+              "prix": 6.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Biodance+Vita+Niacinamide+Mask&prds=localAnnotatedOfferId:1,catalogid:6637055645209556175,gpcid:2553634142706946821,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Real Deep Mask, le format n'est pas indiqué dans le titre.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Biodance Radiant Vita Niacinamide Real Deep",
+              "marchand": "de.Zalando.ch",
+              "prix": 8,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Biodance+Vita+Niacinamide+Mask&prds=localAnnotatedOfferId:1,catalogid:15880276532645167460,gpcid:522046711145245886,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Real Deep, titre abrégé sans précision de format, compte comme le même produit.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Biodance Radiant Vita Niacinamide Real Deep Mask",
+              "marchand": "saranghae.ch",
+              "prix": 16,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Biodance+Vita+Niacinamide+Mask&prds=localAnnotatedOfferId:1,catalogid:6637055645209556175,gpcid:2553634142706946821,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Biodance Radiant Vita Niacinamide Real Deep Mask, le titre ne précise pas le format mais correspond au masque hydrogel.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Biodance Radiant Vita Niacinamide Real Deep Mask",
+              "marchand": "galaxus.ch",
+              "prix": 16.5,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Biodance+Vita+Niacinamide+Mask&prds=localAnnotatedOfferId:1,catalogid:6637055645209556175,gpcid:2553634142706946821,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Real Deep Mask, sans précision de format dans le titre.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Biodance Radiant Vita Niacinamide Real Deep Mask",
+              "marchand": "Sephora CH",
+              "prix": 17.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Biodance+Vita+Niacinamide+Mask&prds=localAnnotatedOfferId:1,catalogid:6637055645209556175,gpcid:2553634142706946821,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Real Deep Mask, sans précision de format dans le titre.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Biodance Radiant Vita Niacinamide Masque hydratant 136 g",
+              "marchand": "Douglas.ch",
+              "prix": 17.9,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même gamme niacinamide Biodance mais format de 136 g au lieu de 34 g ; le titre ne précise pas Real Deep.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Biodance Radiant Vita Niacinamide Real Deep Mask 130g | Gesichtsserum",
+              "marchand": "coop city",
+              "prix": 23.95,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même gamme mais format de 130 g au lieu de 34 g, soit un autre contenu.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Biodance Radiant Vita Niacinamide Real Deep Mask 130g | Sérum visage",
+              "marchand": "coop city",
+              "prix": 23.95,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même gamme mais format de 130 g au lieu de 34 g, soit un autre contenu.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 31
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 17.8,
+        "ecart": -0.1741573033707864,
+        "reserves": [
+          "Trouvé à 17.80 CHF chez un seul vendeur ; les autres sont plus chers que QoQa : à confirmer avant de conclure."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 7,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 15,
+    "ecart": 0,
+    "reserves": [
+      "Trouvé à 15.00 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
+    ]
+  },
+  "releveLe": "2026-12-12T04:23:49.372Z"
+}

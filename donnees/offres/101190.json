@@ -1,0 +1,54 @@
+{
+  "id": "101190",
+  "titre": "Swiza Couteau suisse SWIZA URBEX ABYSS en composite de carbone - Avant-première -",
+  "univers": "Tech & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/101190",
+  "prixMin": 249,
+  "prixMax": 249,
+  "debut": "2026-12-11T20:00:00.000+01:00",
+  "fin": "2026-12-13T20:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "169397",
+      "nom": "Couteau Suisse Multifonctions - Edition Spéciale \"Urbex Abyss\"",
+      "prixQoqa": 249,
+      "prixBarreQoqa": 349,
+      "variante": "SWIZA Couteau Suisse Multifonctions - Edition Spéciale \"Urbex Abyss\"",
+      "requete": "Swiza Urbex Abyss",
+      "bonus": "boîte de collection Urbex",
+      "preuves": [],
+      "ecartes": 44,
+      "composants": [
+        {
+          "description": "SWIZA Couteau Suisse Multifonctions - Edition Spéciale \"Urbex Abyss\"",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Swiza Urbex Abyss",
+          "preuves": [],
+          "ecartes": 44
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-12T04:23:49.372Z"
+}

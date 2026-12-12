@@ -1,0 +1,140 @@
+{
+  "id": "102353",
+  "titre": "Chivas Royal Salute 30 YO Key to the Kingdom",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/102353",
+  "prixMin": 186,
+  "prixMax": 186,
+  "debut": "2026-12-11T20:00:00.000+01:00",
+  "fin": "2026-12-13T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "173859",
+      "nom": "Royal Salute 30 YO",
+      "prixQoqa": 186,
+      "prixBarreQoqa": null,
+      "variante": "Royal Salute 30 YO Key to the Kingdom 50cl",
+      "requete": "Royal Salute Key to the Kingdom",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Chivas Royal Salute 30 YO",
+          "marchand": "galaxus.ch",
+          "prix": 203,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Chivas+Royal+Salute+30+YO&prds=localAnnotatedOfferId:1,catalogid:15991184169412445411,gpcid:10898698651902027196,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Contenance non indiquée chez le marchand. Même marque et même modèle 30 ans, titre plus court sans mention du coffret ni du volume, ce qui est un abrègement courant.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Chivas Royal Salute 32 Years 50 cl",
+          "marchand": "galaxus.ch",
+          "prix": 372,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Chivas+Royal+Salute+30+YO&prds=localAnnotatedOfferId:1,catalogid:16109631888948942447,gpcid:18116328053334969202,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même gamme Royal Salute et même contenance 50 cl, mais une autre mention d'âge (32 ans au lieu de 30 ans).",
+          "source": "shopping"
+        },
+        {
+          "titre": "Chivas Royal Salute 32 Years 50 cl",
+          "marchand": "OTTO'S",
+          "prix": 569,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même gamme et même contenance 50 cl, mais âge différent (32 ans au lieu de 30 ans).",
+          "source": "shopping"
+        },
+        {
+          "titre": "Chivas Royal Salute 32 Years 50 cl",
+          "marchand": "ottos.ch",
+          "prix": 569,
+          "lien": "https://www.ottos.ch/fr/supermarche-vins/spiritueux/whisky/chivas-royal-salute-32-years-50-cl/p/378114?srsltid=AY6E961_Ce6V-DvXQ059qrlFwgmSWYMqcYLIw_PZE34N5E266aleEemy",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même producteur (Chivas / Royal Salute) et même contenance de 50 cl, mais âge différent (32 ans au lieu de 30 ans) et pas la même édition « Key to the Kingdom ».",
+          "source": "web",
+          "citation": "Chivas Royal Salute 32 Years 50 cl CHF 569.00 Ajouter au panier",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 49,
+      "composants": [
+        {
+          "description": "Chivas Royal Salute 30 Years Old Key to the Kingdom, 50 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Royal Salute Key to the Kingdom",
+          "preuves": [
+            {
+              "titre": "Chivas Royal Salute 30 YO",
+              "marchand": "galaxus.ch",
+              "prix": 203,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Chivas+Royal+Salute+30+YO&prds=localAnnotatedOfferId:1,catalogid:15991184169412445411,gpcid:10898698651902027196,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même marque et même modèle 30 ans, titre plus court sans mention du coffret ni du volume, ce qui est un abrègement courant.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Chivas Royal Salute 32 Years 50 cl",
+              "marchand": "galaxus.ch",
+              "prix": 372,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Chivas+Royal+Salute+30+YO&prds=localAnnotatedOfferId:1,catalogid:16109631888948942447,gpcid:18116328053334969202,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même gamme Royal Salute et même contenance 50 cl, mais une autre mention d'âge (32 ans au lieu de 30 ans).",
+              "source": "shopping"
+            },
+            {
+              "titre": "Chivas Royal Salute 32 Years 50 cl",
+              "marchand": "OTTO'S",
+              "prix": 569,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même gamme et même contenance 50 cl, mais âge différent (32 ans au lieu de 30 ans).",
+              "source": "shopping"
+            },
+            {
+              "titre": "Chivas Royal Salute 32 Years 50 cl",
+              "marchand": "ottos.ch",
+              "prix": 569,
+              "lien": "https://www.ottos.ch/fr/supermarche-vins/spiritueux/whisky/chivas-royal-salute-32-years-50-cl/p/378114?srsltid=AY6E961_Ce6V-DvXQ059qrlFwgmSWYMqcYLIw_PZE34N5E266aleEemy",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même producteur (Chivas / Royal Salute) et même contenance de 50 cl, mais âge différent (32 ans au lieu de 30 ans) et pas la même édition « Key to the Kingdom ».",
+              "source": "web",
+              "citation": "Chivas Royal Salute 32 Years 50 cl CHF 569.00 Ajouter au panier",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 49
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+    ]
+  },
+  "releveLe": "2026-12-12T04:23:49.372Z"
+}
