@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { offresEnCours } from "@/site/donnees";
-import { chf, dateHeure, ecart, fourchette, LIBELLE, LIBELLE_CONFIANCE, PASTILLE } from "@/site/format";
+import { dateHeure, LIBELLE, LIBELLE_CONFIANCE, PASTILLE } from "@/site/format";
+import { pourquoi } from "@/site/resume";
 
 export default function Accueil() {
   const { majLe, offres } = offresEnCours();
@@ -17,8 +18,7 @@ export default function Accueil() {
           </p>
           <ul className="offres">
             {offres.map((o) => {
-              // Le prix affiché vient d'un produit qui a la même couleur que l'offre, pour ne pas se contredire.
-              const principal = o.produits.find((p) => p.verdict.couleur === o.verdict.couleur && p.verdict.reference !== null);
+              const [ligne1, ligne2] = pourquoi(o);
               return (
                 <li key={o.id} className={`carte ${o.verdict.couleur}`}>
                   <p className="verdict">
@@ -28,14 +28,10 @@ export default function Accueil() {
                   <h2>
                     <Link href={`/offres/${o.id}`}>{o.titre}</Link>
                   </h2>
-                  <p>
-                    QoQa : {fourchette(o.prixMin, o.prixMax)}
-                    {principal && principal.verdict.couleur !== "blanc" && (
-                      <>
-                        <br />
-                        Ailleurs dès {chf(principal.verdict.reference)} ({ecart(principal.verdict.ecart)})
-                      </>
-                    )}
+                  <p className="pourquoi">
+                    {ligne1}
+                    <br />
+                    <span className="discret">{ligne2}</span>
                   </p>
                   {o.weekend && (
                     <p className="weekend">
@@ -55,8 +51,7 @@ export default function Accueil() {
         </>
       )}
       <footer>
-        Verdicts indicatifs, calculés à partir des prix relevés à la date indiquée. Les prix changent : vérifie avant
-        d&apos;acheter.
+        Verdicts indicatifs, calculés à partir des prix relevés à la date indiquée. Les prix changent : vérifie avant d&apos;acheter.
       </footer>
     </main>
   );

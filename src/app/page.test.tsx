@@ -25,8 +25,11 @@ describe("page d'accueil", () => {
     expect(titres[0]).toBe("Exemple Casque X5 à réduction de bruit");
     expect(titres).not.toContain("Exemple offre terminée");
     expect(screen.getAllByRole("link", { name: "L'offre sur QoQa" })[0]).toHaveAttribute("href", "https://www.qoqa.ch/fr/offers/900001");
-    expect(screen.getByText(/Ailleurs dès 199.00 CHF/)).toBeInTheDocument();
-    expect(screen.getByText(/Ailleurs dès 57.90 CHF/)).toBeInTheDocument(); // gants : produit rouge, offre rouge
+    // Deux lignes « pourquoi » par carte, à la place du bloc de prix.
+    expect(screen.getByText(/QoQa 149.00 CHF contre 199.00 CHF chez digitec.ch et 2 autres vendeurs : 25 % moins cher sur QoQa/)).toBeInTheDocument();
+    expect(screen.getByText(/contre 57.90 CHF chez/)).toBeInTheDocument(); // gants : produit rouge, offre rouge
+    expect(screen.getByText(/Deux vendeurs au moins font aussi bien ou mieux que QoQa/)).toBeInTheDocument();
+    expect(screen.queryByText(/QoQa : /)).not.toBeInTheDocument();
     expect(screen.getByText("Samedi midi et soir ; pas le dimanche")).toBeInTheDocument(); // repas : le week-end en clair
   });
 });

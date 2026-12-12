@@ -102,3 +102,10 @@ maj: 2026-12-11
 **Alternatives écartées :** baisser la valeur d'un bon selon ses restrictions par un coefficient (arbitraire, pas une preuve) ; compter un élément non chiffré à zéro comme borne basse (sûr, mais n'a rien changé au jeu de test : gardé pour plus tard).
 **Décidé par :** agent
 **Statut :** active
+
+## D-016 · 12.12.2026 · Le site résume chaque verdict en deux lignes, le détail est replié
+**Décision :** la carte d'une offre montre le verdict, le titre, deux lignes « pourquoi », la ligne week-end des bons de repas, et les liens. Ligne 1 : la comparaison (« QoQa 139,90 CHF contre 240,00 CHF chez Manor.ch et 1 autre vendeur : 42 % moins cher sur QoQa »), ou la raison du ⚪. Ligne 2 : ce qui permet d'y croire, ou pourquoi on ne conclut pas. Les deux lignes sont tirées des données du verdict (`src/site/resume.ts`), sans appel à l'IA à l'affichage. La page de preuves met ces deux lignes en haut ; les réserves, les produits et les tableaux de prix sont dans un bloc « Le détail » replié, ouvert d'un geste.
+**Pourquoi :** Sam a demandé le 12.12.2026 « moins d'infos et 2 lignes pour résumer la réflexion de l'IA ». Tirer le résumé des données plutôt que d'un texte écrit par l'IA garde le résumé exact (il ne peut pas dire autre chose que le verdict, garde-fou 1) et ne coûte rien. Les preuves restent sur la page, à un geste.
+**Alternatives écartées :** un résumé écrit par l'IA pendant le passage (un appel de plus par offre, et un texte qui peut contredire les chiffres) ; supprimer les tableaux de prix (garde-fou 1).
+**Décidé par :** agent, sur la demande de Sam
+**Statut :** active
