@@ -1,11 +1,11 @@
 {
-  "score": 74.6,
+  "score": 74.3,
   "couleursTrouvees": 16,
-  "couleursAttendues": 22,
+  "couleursAttendues": 23,
   "fauxRouges": 0,
   "fauxVerts": 3,
   "modele": "anthropic/claude-haiku-5.5",
-  "attendus": "64ff71adb883",
+  "attendus": "efba65e2e11e",
   "lignes": [
     {
       "offre": "99942",
@@ -714,6 +714,36 @@
       "attendu": "blanc",
       "obtenu": "blanc",
       "reference": null,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101092",
+      "produit": "168650",
+      "nom": "Coffret Vieille Prune 50cl",
+      "attendu": "rouge",
+      "obtenu": "blanc",
+      "reference": 50.79,
+      "points": 0,
+      "classe": "manque"
+    },
+    {
+      "offre": "101092",
+      "produit": "168651",
+      "nom": " Coffret Vieille Williamine 50cl",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": 55,
+      "points": 1,
+      "classe": "juste"
+    },
+    {
+      "offre": "101092",
+      "produit": "168653",
+      "nom": "Mix",
+      "attendu": "blanc",
+      "obtenu": "blanc",
+      "reference": 105.79,
       "points": 1,
       "classe": "juste"
     }
