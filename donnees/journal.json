@@ -138,5 +138,38 @@
     "recherchesHotels": 4,
     "pagesLues": 20,
     "appelsIa": 7
+  },
+  {
+    "le": "2026-12-12T07:04:26.087Z",
+    "enCours": 31,
+    "nouvelles": 31,
+    "erreurs": [],
+    "recherchesPrix": 118,
+    "recherchesWeb": 59,
+    "recherchesHotels": 4,
+    "pagesLues": 103,
+    "appelsIa": 183
+  },
+  {
+    "le": "2026-12-12T10:15:33.790Z",
+    "enCours": 30,
+    "nouvelles": 0,
+    "erreurs": [],
+    "recherchesPrix": 0,
+    "recherchesWeb": 0,
+    "recherchesHotels": 0,
+    "pagesLues": 0,
+    "appelsIa": 0
+  },
+  {
+    "le": "2026-12-12T11:10:10.466Z",
+    "enCours": 33,
+    "nouvelles": 3,
+    "erreurs": [],
+    "recherchesPrix": 11,
+    "recherchesWeb": 8,
+    "recherchesHotels": 0,
+    "pagesLues": 21,
+    "appelsIa": 21
   }
 ]

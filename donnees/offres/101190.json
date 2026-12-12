@@ -17,16 +17,42 @@
       "variante": "SWIZA Couteau Suisse Multifonctions - Edition Spéciale \"Urbex Abyss\"",
       "requete": "Swiza Urbex Abyss",
       "bonus": "boîte de collection Urbex",
-      "preuves": [],
-      "ecartes": 44,
+      "preuves": [
+        {
+          "titre": "Couteau Suisse Urbex - CANOPY vert",
+          "marchand": "kramerkrieg.ch",
+          "prix": 299,
+          "lien": "https://www.kramerkrieg.ch/brand/167-swiza",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même gamme Urbex, mais coloris CANOPY vert ; le modèle Abyss n'apparaît pas sur la page.",
+          "source": "web",
+          "citation": "Couteau Suisse Urbex - CANOPY vert 299,00 CHF",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 46,
       "composants": [
         {
-          "description": "SWIZA Couteau Suisse Multifonctions - Edition Spéciale \"Urbex Abyss\"",
+          "description": "Swiza Couteau Suisse Multifonctions Edition Spéciale Urbex Abyss, manche en composite BIOROC",
           "quantite": 1,
           "unite": "article",
           "requete": "Swiza Urbex Abyss",
-          "preuves": [],
-          "ecartes": 44
+          "preuves": [
+            {
+              "titre": "Couteau Suisse Urbex - CANOPY vert",
+              "marchand": "kramerkrieg.ch",
+              "prix": 299,
+              "lien": "https://www.kramerkrieg.ch/brand/167-swiza",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même gamme Urbex, mais coloris CANOPY vert ; le modèle Abyss n'apparaît pas sur la page.",
+              "source": "web",
+              "citation": "Couteau Suisse Urbex - CANOPY vert 299,00 CHF",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 46
         }
       ],
       "verdict": {
@@ -35,7 +61,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
         ]
       }
     }
@@ -47,8 +73,8 @@
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Aucun marchand suisse sérieux ne vend ce produit."
+      "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
     ]
   },
-  "releveLe": "2026-12-12T04:23:49.372Z"
+  "releveLe": "2026-12-12T07:04:26.087Z"
 }

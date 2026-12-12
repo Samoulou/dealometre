@@ -15,18 +15,18 @@
       "prixQoqa": 129,
       "prixBarreQoqa": null,
       "variante": "160x210cm",
-      "requete": "Blanc des Vosges Jardins de Babylone",
+      "requete": "Blanc des Vosges Babylone",
       "bonus": null,
       "preuves": [],
-      "ecartes": 38,
+      "ecartes": 40,
       "composants": [
         {
-          "description": "Housse de couette Blanc des Vosges Jardins de Babylone Indigo 160x210cm",
+          "description": "Blanc des Vosges Housse de couette Jardins de Babylone Indigo 160x210cm",
           "quantite": 1,
           "unite": "article",
-          "requete": "Blanc des Vosges Jardins de Babylone",
+          "requete": "Blanc des Vosges Babylone",
           "preuves": [],
-          "ecartes": 38
+          "ecartes": 40
         }
       ],
       "verdict": {
@@ -45,18 +45,18 @@
       "prixQoqa": 39.9,
       "prixBarreQoqa": null,
       "variante": "50x75cm",
-      "requete": "Blanc des Vosges Jardins de Babylone",
+      "requete": "Blanc des Vosges Babylone",
       "bonus": null,
       "preuves": [],
-      "ecartes": 54,
+      "ecartes": 42,
       "composants": [
         {
-          "description": "Taie d'oreiller Blanc des Vosges Jardins de Babylone Indigo 50x75cm",
+          "description": "Blanc des Vosges Taie d'oreiller Jardins de Babylone Indigo 50x75cm",
           "quantite": 1,
           "unite": "article",
-          "requete": "Blanc des Vosges Jardins de Babylone",
+          "requete": "Blanc des Vosges Babylone",
           "preuves": [],
-          "ecartes": 54
+          "ecartes": 42
         }
       ],
       "verdict": {
@@ -78,15 +78,15 @@
       "requete": "Blanc des Vosges Elixir",
       "bonus": null,
       "preuves": [],
-      "ecartes": 47,
+      "ecartes": 81,
       "composants": [
         {
-          "description": "Housse de couette Blanc des Vosges Elixir Indigo 160x210cm",
+          "description": "Blanc des Vosges Housse de couette Elixir Indigo 160x210cm",
           "quantite": 1,
           "unite": "article",
           "requete": "Blanc des Vosges Elixir",
           "preuves": [],
-          "ecartes": 47
+          "ecartes": 81
         }
       ],
       "verdict": {
@@ -111,7 +111,7 @@
       "ecartes": 81,
       "composants": [
         {
-          "description": "Taie d'oreiller Blanc des Vosges Elixir Indigo 50x75cm",
+          "description": "Blanc des Vosges Taie d'oreiller Elixir Indigo 50x75cm",
           "quantite": 1,
           "unite": "article",
           "requete": "Blanc des Vosges Elixir",
@@ -140,5 +140,5 @@
       "Aucun marchand suisse sérieux ne vend ce produit."
     ]
   },
-  "releveLe": "2026-12-11T18:47:51.270Z"
+  "releveLe": "2026-12-12T07:04:26.087Z"
 }

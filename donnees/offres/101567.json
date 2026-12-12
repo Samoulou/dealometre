@@ -25,7 +25,7 @@
           "lien": null,
           "officiel": true,
           "correspondance": "meme",
-          "raison": "Même modèle Giorgia Murano ; seule la couleur (Pourpre) diffère, ce qui est accepté.",
+          "raison": "Même modèle Giorgia Murano, seule la couleur (pourpre) diffère, ce qui est accepté.",
           "source": "shopping"
         },
         {
@@ -35,7 +35,7 @@
           "lien": null,
           "officiel": true,
           "correspondance": "proche",
-          "raison": "Même modèle Giorgia Murano, mais la mention « Light » suggère une variante de teinte ou de version différente.",
+          "raison": "Même modèle Giorgia Murano, mais la variante « Light » suggère un autre verre ou un autre rendu de couleur.",
           "source": "shopping"
         },
         {
@@ -45,7 +45,7 @@
           "lien": null,
           "officiel": true,
           "correspondance": "meme",
-          "raison": "Même modèle Giorgia Murano ; seule la couleur (Aqua) diffère.",
+          "raison": "Même modèle Giorgia Murano, seule la couleur (aqua) diffère.",
           "source": "shopping"
         },
         {
@@ -55,7 +55,7 @@
           "lien": null,
           "officiel": true,
           "correspondance": "meme",
-          "raison": "Même modèle Giorgia Murano ; seule la couleur (Caraïbe) diffère.",
+          "raison": "Même modèle Giorgia Murano, seule la couleur (caraïbe) diffère.",
           "source": "shopping"
         },
         {
@@ -65,7 +65,7 @@
           "lien": null,
           "officiel": true,
           "correspondance": "meme",
-          "raison": "Même modèle Giorgia Murano en allemand ; seule la couleur (Karibik) diffère.",
+          "raison": "Titre en allemand pour la Giorgia Murano Karibik, soit la même couleur caraïbe que l'index 3.",
           "source": "shopping"
         },
         {
@@ -75,14 +75,14 @@
           "lien": "https://www.google.com/search?ibp=oshop&q=Liliflo+Boucles+d'oreilles+Giorgia+Murano+acier&prds=localAnnotatedOfferId:1,catalogid:1203482587837550365,gpcid:6147463681591792083,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
           "officiel": true,
           "correspondance": "meme",
-          "raison": "Même modèle Giorgia au même prix ; le titre est simplement moins précis (matière non indiquée).",
+          "raison": "Boucles d'oreilles Giorgia au même prix, sans précision de couleur ni de matière qui contredise le produit recherché.",
           "source": "shopping"
         }
       ],
-      "ecartes": 45,
+      "ecartes": 47,
       "composants": [
         {
-          "description": "Boucles d'oreilles Liliflo Giorgia Murano acier",
+          "description": "Liliflo boucles d'oreilles Giorgia Murano acier, 1 paire",
           "quantite": 1,
           "unite": "paire",
           "requete": "Liliflo Boucles d'oreilles Giorgia Murano acier",
@@ -94,7 +94,7 @@
               "lien": null,
               "officiel": true,
               "correspondance": "meme",
-              "raison": "Même modèle Giorgia Murano ; seule la couleur (Pourpre) diffère, ce qui est accepté.",
+              "raison": "Même modèle Giorgia Murano, seule la couleur (pourpre) diffère, ce qui est accepté.",
               "source": "shopping"
             },
             {
@@ -104,7 +104,7 @@
               "lien": null,
               "officiel": true,
               "correspondance": "proche",
-              "raison": "Même modèle Giorgia Murano, mais la mention « Light » suggère une variante de teinte ou de version différente.",
+              "raison": "Même modèle Giorgia Murano, mais la variante « Light » suggère un autre verre ou un autre rendu de couleur.",
               "source": "shopping"
             },
             {
@@ -114,7 +114,7 @@
               "lien": null,
               "officiel": true,
               "correspondance": "meme",
-              "raison": "Même modèle Giorgia Murano ; seule la couleur (Aqua) diffère.",
+              "raison": "Même modèle Giorgia Murano, seule la couleur (aqua) diffère.",
               "source": "shopping"
             },
             {
@@ -124,7 +124,7 @@
               "lien": null,
               "officiel": true,
               "correspondance": "meme",
-              "raison": "Même modèle Giorgia Murano ; seule la couleur (Caraïbe) diffère.",
+              "raison": "Même modèle Giorgia Murano, seule la couleur (caraïbe) diffère.",
               "source": "shopping"
             },
             {
@@ -134,7 +134,7 @@
               "lien": null,
               "officiel": true,
               "correspondance": "meme",
-              "raison": "Même modèle Giorgia Murano en allemand ; seule la couleur (Karibik) diffère.",
+              "raison": "Titre en allemand pour la Giorgia Murano Karibik, soit la même couleur caraïbe que l'index 3.",
               "source": "shopping"
             },
             {
@@ -144,11 +144,11 @@
               "lien": "https://www.google.com/search?ibp=oshop&q=Liliflo+Boucles+d'oreilles+Giorgia+Murano+acier&prds=localAnnotatedOfferId:1,catalogid:1203482587837550365,gpcid:6147463681591792083,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": true,
               "correspondance": "meme",
-              "raison": "Même modèle Giorgia au même prix ; le titre est simplement moins précis (matière non indiquée).",
+              "raison": "Boucles d'oreilles Giorgia au même prix, sans précision de couleur ni de matière qui contredise le produit recherché.",
               "source": "shopping"
             }
           ],
-          "ecartes": 45
+          "ecartes": 47
         }
       ],
       "verdict": {
@@ -179,7 +179,7 @@
           "lien": null,
           "officiel": true,
           "correspondance": "meme",
-          "raison": "Boucles Giorgia Murano, même modèle ; seule la couleur (Aqua) diffère.",
+          "raison": "Même modèle Giorgia Murano ; seule la couleur (Aqua) diffère.",
           "source": "shopping"
         },
         {
@@ -189,7 +189,7 @@
           "lien": null,
           "officiel": true,
           "correspondance": "meme",
-          "raison": "Boucles Giorgia Murano, même modèle ; seule la couleur (Pourpre) diffère.",
+          "raison": "Même modèle Giorgia Murano ; seule la couleur (Pourpre) diffère.",
           "source": "shopping"
         },
         {
@@ -199,7 +199,7 @@
           "lien": null,
           "officiel": true,
           "correspondance": "proche",
-          "raison": "Giorgia Murano Pourpre Light : même modèle, mais la mention « Light » suggère une version différente du verre ou de la finition.",
+          "raison": "Même modèle Giorgia Murano Pourpre, mais la mention « Light » suggère une variante possiblement différente.",
           "source": "shopping"
         },
         {
@@ -209,7 +209,17 @@
           "lien": null,
           "officiel": true,
           "correspondance": "meme",
-          "raison": "Giorgia Murano, même modèle, titre en allemand ; couleur Karibik équivalente à Caraïbe.",
+          "raison": "Même modèle Giorgia Murano ; seule la couleur (Karibik) diffère.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Liliflo Bijoux modulables Swiss made Boucles d'oreilles Giorgia",
+          "marchand": "Liliflo",
+          "prix": 270,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Giorgia+Liliflo+d'oreilles+Murano+Boucles+acier+dor%C3%A9&prds=localAnnotatedOfferId:1,catalogid:1203482587837550365,gpcid:6147463681591792083,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "meme",
+          "raison": "Même modèle Giorgia, au même prix ; le titre ne précise pas la couleur ni la matière.",
           "source": "shopping"
         },
         {
@@ -219,24 +229,14 @@
           "lien": null,
           "officiel": true,
           "correspondance": "meme",
-          "raison": "Giorgia Murano Caraïbe, même modèle ; seule la couleur diffère.",
-          "source": "shopping"
-        },
-        {
-          "titre": "Liliflo Bijoux modulables Swiss made Boucles d'oreilles Giorgia",
-          "marchand": "Liliflo",
-          "prix": 270,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Murano+dor%C3%A9+Liliflo+d'oreilles+acier+Boucles+Giorgia&prds=localAnnotatedOfferId:1,catalogid:1203482587837550365,gpcid:6147463681591792083,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": true,
-          "correspondance": "meme",
-          "raison": "Titre nommant la Giorgia au même prix ; le titre est moins précis (pas de mention Murano) mais désigne le même modèle.",
+          "raison": "Même modèle Giorgia Murano ; seule la couleur (Caraïbe) diffère.",
           "source": "shopping"
         }
       ],
-      "ecartes": 44,
+      "ecartes": 48,
       "composants": [
         {
-          "description": "Boucles d'oreilles Liliflo Giorgia Murano acier doré",
+          "description": "Liliflo boucles d'oreilles Giorgia Murano acier doré, 1 paire",
           "quantite": 1,
           "unite": "paire",
           "requete": "Liliflo Boucles d'oreilles Giorgia Murano acier doré",
@@ -248,7 +248,7 @@
               "lien": null,
               "officiel": true,
               "correspondance": "meme",
-              "raison": "Boucles Giorgia Murano, même modèle ; seule la couleur (Aqua) diffère.",
+              "raison": "Même modèle Giorgia Murano ; seule la couleur (Aqua) diffère.",
               "source": "shopping"
             },
             {
@@ -258,7 +258,7 @@
               "lien": null,
               "officiel": true,
               "correspondance": "meme",
-              "raison": "Boucles Giorgia Murano, même modèle ; seule la couleur (Pourpre) diffère.",
+              "raison": "Même modèle Giorgia Murano ; seule la couleur (Pourpre) diffère.",
               "source": "shopping"
             },
             {
@@ -268,7 +268,7 @@
               "lien": null,
               "officiel": true,
               "correspondance": "proche",
-              "raison": "Giorgia Murano Pourpre Light : même modèle, mais la mention « Light » suggère une version différente du verre ou de la finition.",
+              "raison": "Même modèle Giorgia Murano Pourpre, mais la mention « Light » suggère une variante possiblement différente.",
               "source": "shopping"
             },
             {
@@ -278,7 +278,17 @@
               "lien": null,
               "officiel": true,
               "correspondance": "meme",
-              "raison": "Giorgia Murano, même modèle, titre en allemand ; couleur Karibik équivalente à Caraïbe.",
+              "raison": "Même modèle Giorgia Murano ; seule la couleur (Karibik) diffère.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Liliflo Bijoux modulables Swiss made Boucles d'oreilles Giorgia",
+              "marchand": "Liliflo",
+              "prix": 270,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Giorgia+Liliflo+d'oreilles+Murano+Boucles+acier+dor%C3%A9&prds=localAnnotatedOfferId:1,catalogid:1203482587837550365,gpcid:6147463681591792083,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": true,
+              "correspondance": "meme",
+              "raison": "Même modèle Giorgia, au même prix ; le titre ne précise pas la couleur ni la matière.",
               "source": "shopping"
             },
             {
@@ -288,21 +298,11 @@
               "lien": null,
               "officiel": true,
               "correspondance": "meme",
-              "raison": "Giorgia Murano Caraïbe, même modèle ; seule la couleur diffère.",
-              "source": "shopping"
-            },
-            {
-              "titre": "Liliflo Bijoux modulables Swiss made Boucles d'oreilles Giorgia",
-              "marchand": "Liliflo",
-              "prix": 270,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Murano+dor%C3%A9+Liliflo+d'oreilles+acier+Boucles+Giorgia&prds=localAnnotatedOfferId:1,catalogid:1203482587837550365,gpcid:6147463681591792083,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": true,
-              "correspondance": "meme",
-              "raison": "Titre nommant la Giorgia au même prix ; le titre est moins précis (pas de mention Murano) mais désigne le même modèle.",
+              "raison": "Même modèle Giorgia Murano ; seule la couleur (Caraïbe) diffère.",
               "source": "shopping"
             }
           ],
-          "ecartes": 44
+          "ecartes": 48
         }
       ],
       "verdict": {
@@ -323,27 +323,149 @@
       "prixQoqa": 249,
       "prixBarreQoqa": null,
       "variante": "Boucles d'oreilles Giorgia Murano acier rosé",
-      "requete": "Liliflo Giorgia",
+      "requete": "Liliflo Giorgia boucles",
       "bonus": null,
-      "preuves": [],
-      "ecartes": 83,
+      "preuves": [
+        {
+          "titre": "Liliflo Bijoux modulables Swiss made Boucles d'oreilles Giorgia",
+          "marchand": "Liliflo",
+          "prix": 160,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+boucles&prds=localAnnotatedOfferId:1,catalogid:15499991470071489230,gpcid:402540649163784432,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "meme",
+          "raison": "Même modèle Giorgia de Liliflo, le titre omet simplement le pendentif Murano et la matière.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Boucles d'oreilles Giorgia - Murano Pourpre",
+          "marchand": "Liliflo",
+          "prix": 270,
+          "lien": null,
+          "officiel": true,
+          "correspondance": "meme",
+          "raison": "Même modèle Giorgia en verre Murano, seule la couleur (pourpre) diffère.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Boucles d'oreilles Giorgia - Murano Pourpre Light",
+          "marchand": "Liliflo",
+          "prix": 270,
+          "lien": null,
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même modèle Giorgia en Murano pourpre, mais la mention « Light » suggère une variante de teinte ou de finition.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Boucles d'oreilles Giorgia - Murano Caraïbe",
+          "marchand": "Liliflo",
+          "prix": 270,
+          "lien": null,
+          "officiel": true,
+          "correspondance": "meme",
+          "raison": "Même modèle Giorgia en verre Murano, seule la couleur (caraïbe) diffère.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Boucles d'oreilles Giorgia - Murano Aqua",
+          "marchand": "Liliflo",
+          "prix": 270,
+          "lien": null,
+          "officiel": true,
+          "correspondance": "meme",
+          "raison": "Même modèle Giorgia en verre Murano, seule la couleur (aqua) diffère.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Liliflo Bijoux modulables Swiss made",
+          "marchand": "Liliflo",
+          "prix": 290,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+boucles&prds=localAnnotatedOfferId:1,catalogid:393059533463776568,gpcid:9726453241791895323,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "meme",
+          "raison": "Titre générique Liliflo Swiss made sans modèle précisé, qui ne correspond à aucun autre modèle identifiable qu'à Giorgia.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 12,
       "composants": [
         {
-          "description": "Boucles d'oreilles Liliflo Giorgia Murano acier rosé",
+          "description": "Liliflo boucles d'oreilles Giorgia Murano acier rosé, 1 paire",
           "quantite": 1,
           "unite": "paire",
-          "requete": "Liliflo Giorgia",
-          "preuves": [],
-          "ecartes": 83
+          "requete": "Liliflo Giorgia boucles",
+          "preuves": [
+            {
+              "titre": "Liliflo Bijoux modulables Swiss made Boucles d'oreilles Giorgia",
+              "marchand": "Liliflo",
+              "prix": 160,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+boucles&prds=localAnnotatedOfferId:1,catalogid:15499991470071489230,gpcid:402540649163784432,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": true,
+              "correspondance": "meme",
+              "raison": "Même modèle Giorgia de Liliflo, le titre omet simplement le pendentif Murano et la matière.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Boucles d'oreilles Giorgia - Murano Pourpre",
+              "marchand": "Liliflo",
+              "prix": 270,
+              "lien": null,
+              "officiel": true,
+              "correspondance": "meme",
+              "raison": "Même modèle Giorgia en verre Murano, seule la couleur (pourpre) diffère.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Boucles d'oreilles Giorgia - Murano Pourpre Light",
+              "marchand": "Liliflo",
+              "prix": 270,
+              "lien": null,
+              "officiel": true,
+              "correspondance": "proche",
+              "raison": "Même modèle Giorgia en Murano pourpre, mais la mention « Light » suggère une variante de teinte ou de finition.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Boucles d'oreilles Giorgia - Murano Caraïbe",
+              "marchand": "Liliflo",
+              "prix": 270,
+              "lien": null,
+              "officiel": true,
+              "correspondance": "meme",
+              "raison": "Même modèle Giorgia en verre Murano, seule la couleur (caraïbe) diffère.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Boucles d'oreilles Giorgia - Murano Aqua",
+              "marchand": "Liliflo",
+              "prix": 270,
+              "lien": null,
+              "officiel": true,
+              "correspondance": "meme",
+              "raison": "Même modèle Giorgia en verre Murano, seule la couleur (aqua) diffère.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Liliflo Bijoux modulables Swiss made",
+              "marchand": "Liliflo",
+              "prix": 290,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Liliflo+Giorgia+boucles&prds=localAnnotatedOfferId:1,catalogid:393059533463776568,gpcid:9726453241791895323,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": true,
+              "correspondance": "meme",
+              "raison": "Titre générique Liliflo Swiss made sans modèle précisé, qui ne correspond à aucun autre modèle identifiable qu'à Giorgia.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 12
         }
       ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
-        "reference": null,
-        "ecart": null,
+        "reference": 160,
+        "ecart": -0.55625,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Trouvé à 160.00 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
         ]
       }
     },
@@ -353,7 +475,7 @@
       "prixQoqa": 169,
       "prixBarreQoqa": null,
       "variante": "S",
-      "requete": "Liliflo Bracelet Limbo hématite",
+      "requete": "Liliflo Limbo hématite",
       "bonus": null,
       "preuves": [
         {
@@ -362,18 +484,18 @@
           "prix": 290,
           "lien": null,
           "officiel": true,
-          "correspondance": "meme",
-          "raison": "Titre nommant le modèle Limbo avec pierres semi-précieuses et lien en acier ; la couleur hématite et la finition dorée ne sont pas précisées, ce qui reste compatible.",
+          "correspondance": "proche",
+          "raison": "Bracelet Limbo en acier avec pierres semi-précieuses non précisées, donc même modèle, mais avec un lien « Éternité » qui peut différer du lien du produit.",
           "source": "shopping"
         }
       ],
-      "ecartes": 48,
+      "ecartes": 49,
       "composants": [
         {
-          "description": "Bracelet Liliflo Limbo hématite acier doré, taille S",
+          "description": "Liliflo bracelet Limbo hématite acier doré, taille S",
           "quantite": 1,
           "unite": "article",
-          "requete": "Liliflo Bracelet Limbo hématite",
+          "requete": "Liliflo Limbo hématite",
           "preuves": [
             {
               "titre": "Bracelet Limbo - Pierres semi-précieuses - Lien Éternité Acier",
@@ -381,23 +503,21 @@
               "prix": 290,
               "lien": null,
               "officiel": true,
-              "correspondance": "meme",
-              "raison": "Titre nommant le modèle Limbo avec pierres semi-précieuses et lien en acier ; la couleur hématite et la finition dorée ne sont pas précisées, ce qui reste compatible.",
+              "correspondance": "proche",
+              "raison": "Bracelet Limbo en acier avec pierres semi-précieuses non précisées, donc même modèle, mais avec un lien « Éternité » qui peut différer du lien du produit.",
               "source": "shopping"
             }
           ],
-          "ecartes": 48
+          "ecartes": 49
         }
       ],
       "verdict": {
         "couleur": "blanc",
         "confiance": null,
-        "reference": 290,
-        "ecart": 0.41724137931034483,
+        "reference": null,
+        "ecart": null,
         "reserves": [
-          "Trouvé à 290.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
-          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
-          "Un seul marchand suisse vend ce produit."
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
         ]
       }
     }
@@ -414,5 +534,5 @@
       "Un seul marchand suisse vend ce produit."
     ]
   },
-  "releveLe": "2026-12-11T18:47:51.270Z"
+  "releveLe": "2026-12-12T07:04:26.087Z"
 }

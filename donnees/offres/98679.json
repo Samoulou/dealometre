@@ -18,48 +18,60 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 79,
+      "ecartes": 80,
       "composants": [
         {
-          "description": "Gosset Grande Réserve Brut Champagne AOP 75cl",
+          "description": "Gosset Grande Réserve Brut Champagne AOC 75cl",
           "quantite": 3,
           "unite": "bouteille",
           "requete": "Gosset Grande Réserve",
           "preuves": [
             {
-              "titre": "Champagne Gosset : Grande Réserve",
+              "titre": "Gosset : Grande Réserve",
               "marchand": "fr.millesima.ch",
               "prix": 38.33,
               "lien": "https://fr.millesima.ch/champagne-gosset-grande-reserve-0000.html",
               "officiel": false,
               "correspondance": "proche",
-              "raison": "Prix par lot de 6, plus grand que celui de QoQa. 230 CHF les 6. Carton de 6 bouteilles 75cl ; le site indique 38,33 CHF par unité.",
+              "raison": "Prix par lot de 6, plus grand que celui de QoQa. 230 CHF les 6. Carton de 6 bouteilles de 75cl, soit environ 38.33 CHF par bouteille.",
               "source": "web",
-              "citation": "230.00 CHF T.T.C. (38.33 CHF / unité)",
+              "citation": "6 x 75CL\n230.00 CHF",
               "unitesPrix": 6
             },
             {
-              "titre": "Champagne Gosset : Grande Réserve",
+              "titre": "Gosset : Grande Réserve",
               "marchand": "fr.millesima.ch",
               "prix": 40.2,
               "lien": "https://fr.millesima.ch/champagne-gosset-grande-reserve-0000.html",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Option d'achat d'une seule bouteille 75cl de Gosset Grande Réserve, au prix unitaire.",
+              "raison": "Prix d'une bouteille unique de 75cl de Gosset Grande Réserve, champagne blanc.",
               "source": "web",
-              "citation": "1 x 75CL 40.20 CHF",
+              "citation": "1 x 75CL\n40.20 CHF",
               "unitesPrix": 1
             },
             {
-              "titre": "Champagne Gosset Grande Réserve Brut",
-              "marchand": "neunweine.ch",
-              "prix": 57.5,
-              "lien": "https://www.neunweine.ch/fr-CH/champagne-gosset/grande-reserve-brut",
+              "titre": "Gosset Grande Réserve Brut Champagne AC 12° 75cl",
+              "marchand": "ullrich.ch",
+              "prix": 48.45,
+              "lien": "https://ullrich.ch/fr/gosset-grande-reserve-brut-champagne-ac-120-75cl/108005/",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Prix par lot de 6, plus grand que celui de QoQa. 290.7 CHF les 6. Prix d'un lot de 6 bouteilles de 75cl, soit 48.45 CHF par bouteille après remise de 5%.",
+              "source": "web",
+              "citation": "6 x 75cl\nCHF 290.70",
+              "unitesPrix": 6
+            },
+            {
+              "titre": "Gosset Grande Réserve Brut Champagne AC 12° 75cl",
+              "marchand": "ullrich.ch",
+              "prix": 51,
+              "lien": "https://ullrich.ch/fr/gosset-grande-reserve-brut-champagne-ac-120-75cl/108005/",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Champagne Gosset Grande Réserve Brut 0,75 L, prix TTC pour une bouteille.",
+              "raison": "Prix d'une bouteille de 75cl de Gosset Grande Réserve Brut.",
               "source": "web",
-              "citation": "Champagne Gosset Grande Réserve Brut CHF 57.50",
+              "citation": "Bouteille\nCHF 51.00\n1 x 75cl",
               "unitesPrix": 1
             },
             {
@@ -68,24 +80,14 @@
               "prix": 87.2,
               "lien": "https://www.berthaudin.ch/fr/brut-grande-reserve-882",
               "officiel": false,
-              "correspondance": "meme",
-              "raison": "Gosset Brut Grande Réserve, format 75cl sélectionné, prix TTC actuel (l'ancien prix barré de 109,00 CHF est ignoré).",
-              "source": "web",
-              "citation": "Maison Gosset 87,20 CHF TTC",
-              "unitesPrix": 1
-            },
-            {
-              "titre": "Champagne Gosset Grande Réserve Brut",
-              "marchand": "neunweine.ch",
-              "prix": 115,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve&prds=localAnnotatedOfferId:1,catalogid:16178623667921253321,gpcid:1115704775068839288,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": false,
               "correspondance": "proche",
-              "raison": "Contenance non indiquée chez le marchand. Même champagne Gosset Grande Réserve Brut, même format de 75 cl, le titre est simplement plus court.",
-              "source": "shopping"
+              "raison": "Gosset Brut Grande Réserve au prix TTC de 87,20 CHF ; le format 75cl est proposé mais le prix n'est pas explicitement lié au format sélectionné, et la page en-tête indique 150cl.",
+              "source": "web",
+              "citation": "87,20 CHF\nTTC",
+              "unitesPrix": 1
             }
           ],
-          "ecartes": 79
+          "ecartes": 80
         }
       ],
       "verdict": {
@@ -107,24 +109,56 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 80,
+      "ecartes": 78,
       "composants": [
         {
-          "description": "Gosset Grand Rosé Champagne AOP 75cl",
+          "description": "Gosset Grand Rosé Champagne AOC 75cl",
           "quantite": 3,
           "unite": "bouteille",
           "requete": "Gosset Grand Rosé",
           "preuves": [
+            {
+              "titre": "Champagne Gosset Grand Rosé Brut",
+              "marchand": "ullrich.ch",
+              "prix": 49,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:570139474544308983,gpcid:9004445321358576827,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même champagne Gosset Grand Rosé Brut ; le titre ne précise pas le format 75cl, mais nomme le même modèle.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Gosset : Grand Rosé",
+              "marchand": "fr.millesima.ch",
+              "prix": 52.83,
+              "lien": "https://fr.millesima.ch/champagne-gosset-grand-rose-0000.html",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Prix par lot de 6, plus grand que celui de QoQa. 317 CHF les 6. Même champagne, mais le prix de 317 CHF couvre un carton de 6 bouteilles de 75 cl (soit 52,83 CHF l'unité).",
+              "source": "web",
+              "citation": "317.00 CHF T.T.C. (52.83 CHF / unité)",
+              "unitesPrix": 6
+            },
+            {
+              "titre": "Gosset Grand Rosé Brut",
+              "marchand": "Decantalo.ch",
+              "prix": 58.58,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:17999688513588900221,gpcid:11850817403579740092,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même champagne Gosset Grand Rosé Brut ; le format 75cl n'est pas indiqué dans le titre, mais le modèle est identique.",
+              "source": "shopping"
+            },
             {
               "titre": "Brut Grand Rosé",
               "marchand": "berthaudin.ch",
               "prix": 58.9,
               "lien": "https://www.berthaudin.ch/fr/brut-grand-rose-881",
               "officiel": false,
-              "correspondance": "meme",
-              "raison": "Même cuvée Gosset Grand Rosé Brut, format 75cl indiqué dans le titre de la page.",
+              "correspondance": "proche",
+              "raison": "Même champagne Gosset Brut Grand Rosé, mais le format associé au prix n'est pas précisé sur la page (75 cl ou 37,5 cl).",
               "source": "web",
-              "citation": "Maison Gosset 58,90 CHF TTC",
+              "citation": "Maison Gosset 58,90 CHF TTC Format 37.5cl 75cl 150cl",
               "unitesPrix": 1
             },
             {
@@ -134,35 +168,36 @@
               "lien": "https://fr.delea.ch/products/grand-rose-brut-gosset",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Même cuvée Gosset Grand Rosé Brut, bouteille 75 cl ; prix réduit affiché (l'ancien prix de 69,00 CHF est barré et ignoré).",
+              "raison": "Même champagne Gosset Grand Rosé Brut, en bouteille de 75 cl, au prix réduit affiché.",
               "source": "web",
               "citation": "Prix réduit 62,10 CHF",
               "unitesPrix": 1
             },
             {
-              "titre": "Champagne Gosset Grand Rosé Brut, 0,75 l",
-              "marchand": "neunweine.ch",
-              "prix": 68,
-              "lien": "https://www.neunweine.ch/en-CH/champagne-gosset/grand-rose-brut",
+              "titre": "Gosset : Grand Rosé",
+              "marchand": "fr.millesima.ch",
+              "prix": 409,
+              "lien": "https://fr.millesima.ch/champagne-gosset-grand-rose-0000.html",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Même cuvée Gosset Grand Rosé Brut, contenance 0,75 l, prix unitaire standard (le prix dégressif à 61,77 CHF par bouteille n'est pas retenu).",
+              "raison": "Même champagne Gosset Grand Rosé, option d'une seule bouteille de 75 cl affichée à ce prix.",
               "source": "web",
-              "citation": "Champagne Gosset Grand Rosé Brut CHF 68.00",
+              "citation": "409.00 CHF 1 x 75CL",
               "unitesPrix": 1
             }
           ],
-          "ecartes": 80
+          "ecartes": 78
         }
       ],
       "verdict": {
-        "couleur": "vert",
+        "couleur": "jaune",
         "confiance": "haute",
-        "reference": 176.7,
-        "ecart": 0.15676287492925858,
+        "reference": 186.3,
+        "ecart": 0.20021470746108433,
         "reserves": [
           "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
-          "Référence : 3 × 58.90 CHF (Gosset Grand Rosé Champagne AOP 75cl)."
+          "Référence : 3 × 62.10 CHF (Gosset Grand Rosé Champagne AOC 75cl).",
+          "Avec des versions proches, le tout reviendrait à 147.00 CHF (dont ullrich.ch à 49.00 CHF)."
         ]
       }
     },
@@ -175,48 +210,60 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 159,
+      "ecartes": 158,
       "composants": [
         {
-          "description": "Gosset Grande Réserve Brut Champagne AOP 75cl",
+          "description": "Gosset Grande Réserve Brut Champagne AOC 75cl",
           "quantite": 1,
           "unite": "bouteille",
           "requete": "Gosset Grande Réserve",
           "preuves": [
             {
-              "titre": "Champagne Gosset : Grande Réserve",
+              "titre": "Gosset : Grande Réserve",
               "marchand": "fr.millesima.ch",
               "prix": 38.33,
               "lien": "https://fr.millesima.ch/champagne-gosset-grande-reserve-0000.html",
               "officiel": false,
               "correspondance": "proche",
-              "raison": "Prix par lot de 6, plus grand que celui de QoQa. 230 CHF les 6. Carton de 6 bouteilles 75cl ; le site indique 38,33 CHF par unité.",
+              "raison": "Prix par lot de 6, plus grand que celui de QoQa. 230 CHF les 6. Carton de 6 bouteilles de 75cl, soit environ 38.33 CHF par bouteille.",
               "source": "web",
-              "citation": "230.00 CHF T.T.C. (38.33 CHF / unité)",
+              "citation": "6 x 75CL\n230.00 CHF",
               "unitesPrix": 6
             },
             {
-              "titre": "Champagne Gosset : Grande Réserve",
+              "titre": "Gosset : Grande Réserve",
               "marchand": "fr.millesima.ch",
               "prix": 40.2,
               "lien": "https://fr.millesima.ch/champagne-gosset-grande-reserve-0000.html",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Option d'achat d'une seule bouteille 75cl de Gosset Grande Réserve, au prix unitaire.",
+              "raison": "Prix d'une bouteille unique de 75cl de Gosset Grande Réserve, champagne blanc.",
               "source": "web",
-              "citation": "1 x 75CL 40.20 CHF",
+              "citation": "1 x 75CL\n40.20 CHF",
               "unitesPrix": 1
             },
             {
-              "titre": "Champagne Gosset Grande Réserve Brut",
-              "marchand": "neunweine.ch",
-              "prix": 57.5,
-              "lien": "https://www.neunweine.ch/fr-CH/champagne-gosset/grande-reserve-brut",
+              "titre": "Gosset Grande Réserve Brut Champagne AC 12° 75cl",
+              "marchand": "ullrich.ch",
+              "prix": 48.45,
+              "lien": "https://ullrich.ch/fr/gosset-grande-reserve-brut-champagne-ac-120-75cl/108005/",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Prix par lot de 6, plus grand que celui de QoQa. 290.7 CHF les 6. Prix d'un lot de 6 bouteilles de 75cl, soit 48.45 CHF par bouteille après remise de 5%.",
+              "source": "web",
+              "citation": "6 x 75cl\nCHF 290.70",
+              "unitesPrix": 6
+            },
+            {
+              "titre": "Gosset Grande Réserve Brut Champagne AC 12° 75cl",
+              "marchand": "ullrich.ch",
+              "prix": 51,
+              "lien": "https://ullrich.ch/fr/gosset-grande-reserve-brut-champagne-ac-120-75cl/108005/",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Champagne Gosset Grande Réserve Brut 0,75 L, prix TTC pour une bouteille.",
+              "raison": "Prix d'une bouteille de 75cl de Gosset Grande Réserve Brut.",
               "source": "web",
-              "citation": "Champagne Gosset Grande Réserve Brut CHF 57.50",
+              "citation": "Bouteille\nCHF 51.00\n1 x 75cl",
               "unitesPrix": 1
             },
             {
@@ -225,41 +272,63 @@
               "prix": 87.2,
               "lien": "https://www.berthaudin.ch/fr/brut-grande-reserve-882",
               "officiel": false,
-              "correspondance": "meme",
-              "raison": "Gosset Brut Grande Réserve, format 75cl sélectionné, prix TTC actuel (l'ancien prix barré de 109,00 CHF est ignoré).",
-              "source": "web",
-              "citation": "Maison Gosset 87,20 CHF TTC",
-              "unitesPrix": 1
-            },
-            {
-              "titre": "Champagne Gosset Grande Réserve Brut",
-              "marchand": "neunweine.ch",
-              "prix": 115,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Gosset+Grande+R%C3%A9serve&prds=localAnnotatedOfferId:1,catalogid:16178623667921253321,gpcid:1115704775068839288,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": false,
               "correspondance": "proche",
-              "raison": "Contenance non indiquée chez le marchand. Même champagne Gosset Grande Réserve Brut, même format de 75 cl, le titre est simplement plus court.",
-              "source": "shopping"
+              "raison": "Gosset Brut Grande Réserve au prix TTC de 87,20 CHF ; le format 75cl est proposé mais le prix n'est pas explicitement lié au format sélectionné, et la page en-tête indique 150cl.",
+              "source": "web",
+              "citation": "87,20 CHF\nTTC",
+              "unitesPrix": 1
             }
           ],
-          "ecartes": 79
+          "ecartes": 80
         },
         {
-          "description": "Gosset Grand Rosé Champagne AOP 75cl",
+          "description": "Gosset Grand Rosé Champagne AOC 75cl",
           "quantite": 1,
           "unite": "bouteille",
           "requete": "Gosset Grand Rosé",
           "preuves": [
+            {
+              "titre": "Champagne Gosset Grand Rosé Brut",
+              "marchand": "ullrich.ch",
+              "prix": 49,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:570139474544308983,gpcid:9004445321358576827,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même champagne Gosset Grand Rosé Brut ; le titre ne précise pas le format 75cl, mais nomme le même modèle.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Gosset : Grand Rosé",
+              "marchand": "fr.millesima.ch",
+              "prix": 52.83,
+              "lien": "https://fr.millesima.ch/champagne-gosset-grand-rose-0000.html",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Prix par lot de 6, plus grand que celui de QoQa. 317 CHF les 6. Même champagne, mais le prix de 317 CHF couvre un carton de 6 bouteilles de 75 cl (soit 52,83 CHF l'unité).",
+              "source": "web",
+              "citation": "317.00 CHF T.T.C. (52.83 CHF / unité)",
+              "unitesPrix": 6
+            },
+            {
+              "titre": "Gosset Grand Rosé Brut",
+              "marchand": "Decantalo.ch",
+              "prix": 58.58,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Gosset+Grand+Ros%C3%A9&prds=localAnnotatedOfferId:1,catalogid:17999688513588900221,gpcid:11850817403579740092,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même champagne Gosset Grand Rosé Brut ; le format 75cl n'est pas indiqué dans le titre, mais le modèle est identique.",
+              "source": "shopping"
+            },
             {
               "titre": "Brut Grand Rosé",
               "marchand": "berthaudin.ch",
               "prix": 58.9,
               "lien": "https://www.berthaudin.ch/fr/brut-grand-rose-881",
               "officiel": false,
-              "correspondance": "meme",
-              "raison": "Même cuvée Gosset Grand Rosé Brut, format 75cl indiqué dans le titre de la page.",
+              "correspondance": "proche",
+              "raison": "Même champagne Gosset Brut Grand Rosé, mais le format associé au prix n'est pas précisé sur la page (75 cl ou 37,5 cl).",
               "source": "web",
-              "citation": "Maison Gosset 58,90 CHF TTC",
+              "citation": "Maison Gosset 58,90 CHF TTC Format 37.5cl 75cl 150cl",
               "unitesPrix": 1
             },
             {
@@ -269,35 +338,35 @@
               "lien": "https://fr.delea.ch/products/grand-rose-brut-gosset",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Même cuvée Gosset Grand Rosé Brut, bouteille 75 cl ; prix réduit affiché (l'ancien prix de 69,00 CHF est barré et ignoré).",
+              "raison": "Même champagne Gosset Grand Rosé Brut, en bouteille de 75 cl, au prix réduit affiché.",
               "source": "web",
               "citation": "Prix réduit 62,10 CHF",
               "unitesPrix": 1
             },
             {
-              "titre": "Champagne Gosset Grand Rosé Brut, 0,75 l",
-              "marchand": "neunweine.ch",
-              "prix": 68,
-              "lien": "https://www.neunweine.ch/en-CH/champagne-gosset/grand-rose-brut",
+              "titre": "Gosset : Grand Rosé",
+              "marchand": "fr.millesima.ch",
+              "prix": 409,
+              "lien": "https://fr.millesima.ch/champagne-gosset-grand-rose-0000.html",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Même cuvée Gosset Grand Rosé Brut, contenance 0,75 l, prix unitaire standard (le prix dégressif à 61,77 CHF par bouteille n'est pas retenu).",
+              "raison": "Même champagne Gosset Grand Rosé, option d'une seule bouteille de 75 cl affichée à ce prix.",
               "source": "web",
-              "citation": "Champagne Gosset Grand Rosé Brut CHF 68.00",
+              "citation": "409.00 CHF 1 x 75CL",
               "unitesPrix": 1
             }
           ],
-          "ecartes": 80
+          "ecartes": 78
         }
       ],
       "verdict": {
         "couleur": "jaune",
         "confiance": "haute",
-        "reference": 99.1,
-        "ecart": 0.04137235116044394,
+        "reference": 102.3,
+        "ecart": 0.0713587487781036,
         "reserves": [
           "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
-          "Référence : 1 × 40.20 CHF (Gosset Grande Réserve Brut Champagne AOP 75cl) + 1 × 58.90 CHF (Gosset Grand Rosé Champagne AOP 75cl)."
+          "Référence : 1 × 40.20 CHF (Gosset Grande Réserve Brut Champagne AOC 75cl) + 1 × 62.10 CHF (Gosset Grand Rosé Champagne AOC 75cl)."
         ]
       }
     }
@@ -309,9 +378,8 @@
     "reference": null,
     "ecart": null,
     "reserves": [
-      "1 produit(s) de l'offre invérifiable(s).",
-      "Les produits de l'offre n'ont pas tous le même verdict."
+      "1 produit(s) de l'offre invérifiable(s)."
     ]
   },
-  "releveLe": "2026-12-11T18:47:51.270Z"
+  "releveLe": "2026-12-12T07:04:26.087Z"
 }

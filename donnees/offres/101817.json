@@ -18,15 +18,15 @@
       "requete": null,
       "bonus": null,
       "preuves": [],
-      "ecartes": 82,
+      "ecartes": 80,
       "composants": [
         {
-          "description": "Castello di Cacchiano Chianti Classico Riserva DOCG 2020, 75 cl",
+          "description": "Castello di Cacchiano Chianti Classico Riserva DOCG 2020",
           "quantite": 3,
           "unite": "bouteille",
-          "requete": "Castello di Cacchiano Riserva",
+          "requete": "Cacchiano Chianti Classico Riserva",
           "preuves": [],
-          "ecartes": 82
+          "ecartes": 80
         }
       ],
       "verdict": {
@@ -35,7 +35,7 @@
         "reference": null,
         "ecart": null,
         "reserves": [
-          "Pas de prix sûr pour : Castello di Cacchiano Chianti Classico Riserva DOCG 2020, 75 cl."
+          "Pas de prix sûr pour : Castello di Cacchiano Chianti Classico Riserva DOCG 2020."
         ]
       }
     }
@@ -47,8 +47,8 @@
     "reference": null,
     "ecart": null,
     "reserves": [
-      "Pas de prix sûr pour : Castello di Cacchiano Chianti Classico Riserva DOCG 2020, 75 cl."
+      "Pas de prix sûr pour : Castello di Cacchiano Chianti Classico Riserva DOCG 2020."
     ]
   },
-  "releveLe": "2026-12-11T18:47:51.270Z"
+  "releveLe": "2026-12-12T07:04:26.087Z"
 }

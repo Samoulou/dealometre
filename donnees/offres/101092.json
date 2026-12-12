@@ -1,0 +1,307 @@
+{
+  "id": "101092",
+  "titre": "Morand Coffret Vieille Williamine & Vieille Poire",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/101092",
+  "prixMin": 49.9,
+  "prixMax": 135,
+  "debut": "2026-12-12T12:00:00.000+01:00",
+  "fin": "2026-12-13T20:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "168650",
+      "nom": "Coffret Vieille Prune 50cl",
+      "prixQoqa": 49.9,
+      "prixBarreQoqa": null,
+      "variante": "1 bouteille",
+      "requete": "Morand Vieille Prune",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "LIQUEUR VIEILLE PRUNE 50CL 41%",
+          "marchand": "shop.morand.ch",
+          "prix": 50.79,
+          "lien": "https://shop.morand.ch/shop/category/spiritueux-64?srsltid=AY6E963Jtfd0tYIl5FmlbrnbqRnxUm9CShqjWhu0059-3BALWS_McHkt",
+          "officiel": true,
+          "correspondance": "proche",
+          "raison": "Même contenance (50 cl) et même degré (41 %), mais il s'agit d'une liqueur et non d'une eau-de-vie ; pas de mention de fût de chêne.",
+          "source": "web",
+          "citation": "LIQUEUR VIEILLE PRUNE 50CL 41% CHF 50.79",
+          "unitesPrix": 1
+        },
+        {
+          "titre": "Eau–de–vie Vieille Prune 41° 50 cl – Distillerie Morand Louis & Cie SA",
+          "marchand": "shop.chateaudevilla.ch",
+          "prix": 55,
+          "lien": "https://shop.chateaudevilla.ch/producteur/distillerie-morand-louis-cie-sa/?filter_centilisation=20-cl%2C35-cl%2C50-cl&orderby=rating&query_type_centilisation=or",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même eau-de-vie Vieille Prune, 41°, 50 cl, prix unitaire ; la mention de 12 mois en fût de chêne n'apparaît pas sur la page.",
+          "source": "web",
+          "citation": "Eau–de–vie Vieille Prune 41° 50 cl – Distillerie Morand Louis & Cie SA CHF 55.00",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 81,
+      "composants": [
+        {
+          "description": "Morand Vieille Prune 50 cl 41% vol, 12 mois en fût de chêne",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Morand Vieille Prune",
+          "preuves": [
+            {
+              "titre": "LIQUEUR VIEILLE PRUNE 50CL 41%",
+              "marchand": "shop.morand.ch",
+              "prix": 50.79,
+              "lien": "https://shop.morand.ch/shop/category/spiritueux-64?srsltid=AY6E963Jtfd0tYIl5FmlbrnbqRnxUm9CShqjWhu0059-3BALWS_McHkt",
+              "officiel": true,
+              "correspondance": "proche",
+              "raison": "Même contenance (50 cl) et même degré (41 %), mais il s'agit d'une liqueur et non d'une eau-de-vie ; pas de mention de fût de chêne.",
+              "source": "web",
+              "citation": "LIQUEUR VIEILLE PRUNE 50CL 41% CHF 50.79",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Eau–de–vie Vieille Prune 41° 50 cl – Distillerie Morand Louis & Cie SA",
+              "marchand": "shop.chateaudevilla.ch",
+              "prix": 55,
+              "lien": "https://shop.chateaudevilla.ch/producteur/distillerie-morand-louis-cie-sa/?filter_centilisation=20-cl%2C35-cl%2C50-cl&orderby=rating&query_type_centilisation=or",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même eau-de-vie Vieille Prune, 41°, 50 cl, prix unitaire ; la mention de 12 mois en fût de chêne n'apparaît pas sur la page.",
+              "source": "web",
+              "citation": "Eau–de–vie Vieille Prune 41° 50 cl – Distillerie Morand Louis & Cie SA CHF 55.00",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 81
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 55,
+        "ecart": 0.09272727272727276,
+        "reserves": [
+          "Trouvé à 55.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "168651",
+      "nom": "Coffret Vieille Williamine 50cl",
+      "prixQoqa": 49.9,
+      "prixBarreQoqa": null,
+      "variante": "1 bouteille",
+      "requete": "Morand Vieille Williamine",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Morand Williamine Eau-de-vie",
+          "marchand": "Drinks.ch",
+          "prix": 42.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Morand+Vieille+Williamine&prds=localAnnotatedOfferId:1,catalogid:14917204825538802526,gpcid:17310155916108348705,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même marque et même famille de produit, mais le titre omet « Vieille », qui indique l'âge et distingue le produit ; le doute porte donc sur la référence exacte.",
+          "source": "shopping"
+        },
+        {
+          "titre": "LIQUEUR VIEILLE WILLIAMINE 50CL 41%",
+          "marchand": "shop.morand.ch",
+          "prix": 53.9,
+          "lien": "https://shop.morand.ch/shop/520801-liqueur-vieille-williamine-50cl-41-10692?srsltid=AY6E960WY0RHqfz2jssVEaOQ3L6NPC6dl2K0bEriypDq40KITBm50ucV",
+          "officiel": true,
+          "correspondance": "meme",
+          "raison": "Même liqueur Vieille Williamine 50 cl à 41 %, prix par bouteille. Le prix 44.24 CHF affiché à côté pourrait être une réduction, à vérifier.",
+          "source": "web",
+          "citation": "CHF 53.90 CHF 44.24 Pas disponible à la vente",
+          "unitesPrix": 1
+        },
+        {
+          "titre": "Eau–de–vie Vieille Williamine 41° 50 cl",
+          "marchand": "shop.chateaudevilla.ch",
+          "prix": 55,
+          "lien": "https://shop.chateaudevilla.ch/producteur/distillerie-morand-louis-cie-sa/?filter_centilisation=20-cl%2C50-cl&orderby=date&query_type_centilisation=or",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même Vieille Williamine 41° 50 cl de la Distillerie Morand, prix par bouteille ; le libellé dit « eau-de-vie » au lieu de « liqueur ».",
+          "source": "web",
+          "citation": "CHF 55.00 Ajouter au panier",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 64,
+      "composants": [
+        {
+          "description": "Morand Vieille Williamine 50 cl 41% vol, 12 mois en fût de chêne",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Morand Vieille Williamine",
+          "preuves": [
+            {
+              "titre": "Morand Williamine Eau-de-vie",
+              "marchand": "Drinks.ch",
+              "prix": 42.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Morand+Vieille+Williamine&prds=localAnnotatedOfferId:1,catalogid:14917204825538802526,gpcid:17310155916108348705,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même marque et même famille de produit, mais le titre omet « Vieille », qui indique l'âge et distingue le produit ; le doute porte donc sur la référence exacte.",
+              "source": "shopping"
+            },
+            {
+              "titre": "LIQUEUR VIEILLE WILLIAMINE 50CL 41%",
+              "marchand": "shop.morand.ch",
+              "prix": 53.9,
+              "lien": "https://shop.morand.ch/shop/520801-liqueur-vieille-williamine-50cl-41-10692?srsltid=AY6E960WY0RHqfz2jssVEaOQ3L6NPC6dl2K0bEriypDq40KITBm50ucV",
+              "officiel": true,
+              "correspondance": "meme",
+              "raison": "Même liqueur Vieille Williamine 50 cl à 41 %, prix par bouteille. Le prix 44.24 CHF affiché à côté pourrait être une réduction, à vérifier.",
+              "source": "web",
+              "citation": "CHF 53.90 CHF 44.24 Pas disponible à la vente",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Eau–de–vie Vieille Williamine 41° 50 cl",
+              "marchand": "shop.chateaudevilla.ch",
+              "prix": 55,
+              "lien": "https://shop.chateaudevilla.ch/producteur/distillerie-morand-louis-cie-sa/?filter_centilisation=20-cl%2C50-cl&orderby=date&query_type_centilisation=or",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même Vieille Williamine 41° 50 cl de la Distillerie Morand, prix par bouteille ; le libellé dit « eau-de-vie » au lieu de « liqueur ».",
+              "source": "web",
+              "citation": "CHF 55.00 Ajouter au panier",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 64
+        }
+      ],
+      "verdict": {
+        "couleur": "jaune",
+        "confiance": "haute",
+        "reference": 53.9,
+        "ecart": 0.07421150278293136,
+        "reserves": [
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte."
+        ]
+      }
+    },
+    {
+      "id": "168653",
+      "nom": "Mix",
+      "prixQoqa": 94,
+      "prixBarreQoqa": null,
+      "variante": "1 bouteille de chaque",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 145,
+      "composants": [
+        {
+          "description": "Morand Vieille Prune 50 cl 41% vol, 12 mois en fût de chêne",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Morand Vieille Prune",
+          "preuves": [
+            {
+              "titre": "LIQUEUR VIEILLE PRUNE 50CL 41%",
+              "marchand": "shop.morand.ch",
+              "prix": 50.79,
+              "lien": "https://shop.morand.ch/shop/category/spiritueux-64?srsltid=AY6E963Jtfd0tYIl5FmlbrnbqRnxUm9CShqjWhu0059-3BALWS_McHkt",
+              "officiel": true,
+              "correspondance": "proche",
+              "raison": "Même contenance (50 cl) et même degré (41 %), mais il s'agit d'une liqueur et non d'une eau-de-vie ; pas de mention de fût de chêne.",
+              "source": "web",
+              "citation": "LIQUEUR VIEILLE PRUNE 50CL 41% CHF 50.79",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Eau–de–vie Vieille Prune 41° 50 cl – Distillerie Morand Louis & Cie SA",
+              "marchand": "shop.chateaudevilla.ch",
+              "prix": 55,
+              "lien": "https://shop.chateaudevilla.ch/producteur/distillerie-morand-louis-cie-sa/?filter_centilisation=20-cl%2C35-cl%2C50-cl&orderby=rating&query_type_centilisation=or",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même eau-de-vie Vieille Prune, 41°, 50 cl, prix unitaire ; la mention de 12 mois en fût de chêne n'apparaît pas sur la page.",
+              "source": "web",
+              "citation": "Eau–de–vie Vieille Prune 41° 50 cl – Distillerie Morand Louis & Cie SA CHF 55.00",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 81
+        },
+        {
+          "description": "Morand Vieille Williamine 50 cl 41% vol, 12 mois en fût de chêne",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Morand Vieille Williamine",
+          "preuves": [
+            {
+              "titre": "Morand Williamine Eau-de-vie",
+              "marchand": "Drinks.ch",
+              "prix": 42.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Morand+Vieille+Williamine&prds=localAnnotatedOfferId:1,catalogid:14917204825538802526,gpcid:17310155916108348705,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même marque et même famille de produit, mais le titre omet « Vieille », qui indique l'âge et distingue le produit ; le doute porte donc sur la référence exacte.",
+              "source": "shopping"
+            },
+            {
+              "titre": "LIQUEUR VIEILLE WILLIAMINE 50CL 41%",
+              "marchand": "shop.morand.ch",
+              "prix": 53.9,
+              "lien": "https://shop.morand.ch/shop/520801-liqueur-vieille-williamine-50cl-41-10692?srsltid=AY6E960WY0RHqfz2jssVEaOQ3L6NPC6dl2K0bEriypDq40KITBm50ucV",
+              "officiel": true,
+              "correspondance": "meme",
+              "raison": "Même liqueur Vieille Williamine 50 cl à 41 %, prix par bouteille. Le prix 44.24 CHF affiché à côté pourrait être une réduction, à vérifier.",
+              "source": "web",
+              "citation": "CHF 53.90 CHF 44.24 Pas disponible à la vente",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Eau–de–vie Vieille Williamine 41° 50 cl",
+              "marchand": "shop.chateaudevilla.ch",
+              "prix": 55,
+              "lien": "https://shop.chateaudevilla.ch/producteur/distillerie-morand-louis-cie-sa/?filter_centilisation=20-cl%2C50-cl&orderby=date&query_type_centilisation=or",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même Vieille Williamine 41° 50 cl de la Distillerie Morand, prix par bouteille ; le libellé dit « eau-de-vie » au lieu de « liqueur ».",
+              "source": "web",
+              "citation": "CHF 55.00 Ajouter au panier",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 64
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 108.9,
+        "ecart": 0.1368227731864096,
+        "reserves": [
+          "Trouvé à 108.90 CHF au total, mais avec un seul vendeur pour : Morand Vieille Prune 50 cl 41% vol, 12 mois en fût de chêne. Pas assez de sources pour conclure.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Un seul marchand pour : Morand Vieille Prune 50 cl 41% vol, 12 mois en fût de chêne.",
+          "Référence : 1 × 55.00 CHF (Morand Vieille Prune 50 cl 41% vol, 12 mois en fût de chêne) + 1 × 53.90 CHF (Morand Vieille Williamine 50 cl 41% vol, 12 mois en fût de chêne)."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "jaune",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "2 produit(s) de l'offre invérifiable(s)."
+    ]
+  },
+  "releveLe": "2026-12-12T11:10:10.466Z"
+}

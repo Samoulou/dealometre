@@ -18,15 +18,15 @@
       "requete": "Diaïwaïe fleurs à semer",
       "bonus": null,
       "preuves": [],
-      "ecartes": 0,
+      "ecartes": 40,
       "composants": [
         {
-          "description": "Diaïwaïe kit à semer fleurs des champs, boîte en métal illustrée avec message « J'irai où tu iras » (2 pastilles de terre, sachet de graines, notice)",
+          "description": "Diaïwaïe Kit à semer fleurs des champs, boîte métal illustrée, message « J'irai où tu iras »",
           "quantite": 1,
-          "unite": "article",
+          "unite": "boîte",
           "requete": "Diaïwaïe fleurs à semer",
           "preuves": [],
-          "ecartes": 0
+          "ecartes": 40
         }
       ],
       "verdict": {
@@ -51,9 +51,9 @@
       "ecartes": 40,
       "composants": [
         {
-          "description": "Diaïwaïe kit à semer trèfles, boîte en métal illustrée avec message « Cultive ton bonheur » (2 pastilles de terre, sachet de graines, notice)",
+          "description": "Diaïwaïe Kit à semer trèfles, boîte métal illustrée, message « Cultive ton bonheur »",
           "quantite": 1,
-          "unite": "article",
+          "unite": "boîte",
           "requete": "Diaïwaïe trèfles à semer",
           "preuves": [],
           "ecartes": 40
@@ -75,18 +75,18 @@
       "prixQoqa": 19.9,
       "prixBarreQoqa": null,
       "variante": "Trèfle - Lass deine Träume wachsen",
-      "requete": "Diaïwaïe graines trèfle",
+      "requete": "Diaïwaïe trèfle à semer",
       "bonus": null,
       "preuves": [],
-      "ecartes": 80,
+      "ecartes": 82,
       "composants": [
         {
-          "description": "Diaïwaïe kit à semer trèfle, boîte en métal illustrée avec message « Lass deine Träume wachsen » (2 pastilles de terre, sachet de graines, notice)",
+          "description": "Diaïwaïe Kit à semer trèfles, boîte métal illustrée, message « Lass deine Träume wachsen »",
           "quantite": 1,
-          "unite": "article",
-          "requete": "Diaïwaïe graines trèfle",
+          "unite": "boîte",
+          "requete": "Diaïwaïe trèfle à semer",
           "preuves": [],
-          "ecartes": 80
+          "ecartes": 82
         }
       ],
       "verdict": {
@@ -110,5 +110,5 @@
       "Aucun marchand suisse sérieux ne vend ce produit."
     ]
   },
-  "releveLe": "2026-12-11T18:47:51.270Z"
+  "releveLe": "2026-12-12T07:04:26.087Z"
 }

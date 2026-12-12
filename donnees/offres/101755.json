@@ -1,0 +1,327 @@
+{
+  "id": "101755",
+  "titre": "Sélection 2005 Bordeaux",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/101755",
+  "prixMin": 85,
+  "prixMax": 849,
+  "debut": "2026-12-12T12:00:00.000+01:00",
+  "fin": "2026-12-14T12:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "171241",
+      "nom": "Saint-Pierre 2005",
+      "prixQoqa": 85,
+      "prixBarreQoqa": null,
+      "variante": "1 bouteille",
+      "requete": "Château Saint-Pierre 2005",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 37,
+      "composants": [
+        {
+          "description": "Château Saint-Pierre 2005 Saint-Julien, 75 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Château Saint-Pierre 2005",
+          "preuves": [],
+          "ecartes": 37
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "171242",
+      "nom": "Léoville Barton 2005",
+      "prixQoqa": 145,
+      "prixBarreQoqa": null,
+      "variante": "1 bouteille",
+      "requete": "Léoville Barton 2005",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Château Léoville-Barton GCC St-Julien - 2005",
+          "marchand": "cavesa.ch",
+          "prix": 145,
+          "lien": "https://www.cavesa.ch/chateau-leoville-barton-gcc-st-julien-2005-174005",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même domaine, même cuvée et même millésime 2005 ; la page n'indique pas la contenance, supposée 75 cl.",
+          "source": "web",
+          "citation": "Rupture de stock 145,00 CHF",
+          "unitesPrix": 1
+        },
+        {
+          "titre": "6x Château Léoville Barton 2ème Grand Cru Classé St. Julien Château Léoville-Barton - 2005 - Bordeaux, France",
+          "marchand": "flaschenpost.ch",
+          "prix": 905.7,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même vin, même millésime 2005 et même appellation, mais vendu par lot de 6 bouteilles au lieu d'une seule.",
+          "source": "shopping"
+        },
+        {
+          "titre": "6x Château Léoville Barton 2ème Grand Cru Classé St. Julien Château Léoville-Barton - 2005 - Bordeaux, Francia",
+          "marchand": "flaschenpost.ch",
+          "prix": 905.7,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même vin, même millésime et même appellation, mais vendu par lot de 6 bouteilles au lieu d'une seule.",
+          "source": "shopping"
+        },
+        {
+          "titre": "6x Château Léoville Barton 2ème Grand Cru Classé St. Julien Château Léoville-Barton - 2005 - Bordeaux, Frankreich",
+          "marchand": "flaschenpost.ch",
+          "prix": 905.7,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même vin, même millésime et même appellation, mais vendu par lot de 6 bouteilles au lieu d'une seule.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 38,
+      "composants": [
+        {
+          "description": "Château Léoville Barton 2005 Saint-Julien, 75 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Léoville Barton 2005",
+          "preuves": [
+            {
+              "titre": "Château Léoville-Barton GCC St-Julien - 2005",
+              "marchand": "cavesa.ch",
+              "prix": 145,
+              "lien": "https://www.cavesa.ch/chateau-leoville-barton-gcc-st-julien-2005-174005",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même domaine, même cuvée et même millésime 2005 ; la page n'indique pas la contenance, supposée 75 cl.",
+              "source": "web",
+              "citation": "Rupture de stock 145,00 CHF",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "6x Château Léoville Barton 2ème Grand Cru Classé St. Julien Château Léoville-Barton - 2005 - Bordeaux, France",
+              "marchand": "flaschenpost.ch",
+              "prix": 905.7,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même vin, même millésime 2005 et même appellation, mais vendu par lot de 6 bouteilles au lieu d'une seule.",
+              "source": "shopping"
+            },
+            {
+              "titre": "6x Château Léoville Barton 2ème Grand Cru Classé St. Julien Château Léoville-Barton - 2005 - Bordeaux, Francia",
+              "marchand": "flaschenpost.ch",
+              "prix": 905.7,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même vin, même millésime et même appellation, mais vendu par lot de 6 bouteilles au lieu d'une seule.",
+              "source": "shopping"
+            },
+            {
+              "titre": "6x Château Léoville Barton 2ème Grand Cru Classé St. Julien Château Léoville-Barton - 2005 - Bordeaux, Frankreich",
+              "marchand": "flaschenpost.ch",
+              "prix": 905.7,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même vin, même millésime et même appellation, mais vendu par lot de 6 bouteilles au lieu d'une seule.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 38
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 145,
+        "ecart": 0,
+        "reserves": [
+          "Trouvé à 145.00 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
+        ]
+      }
+    },
+    {
+      "id": "171243",
+      "nom": "Rauzan-Ségla 2005",
+      "prixQoqa": 149,
+      "prixBarreQoqa": null,
+      "variante": "1 bouteille",
+      "requete": "Rauzan-Ségla 2005",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Château Rauzan-ségla 2008 Margaux Red wine Bordeaux",
+          "marchand": "by Vinello.ch",
+          "prix": 110.85,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Rauzan-S%C3%A9gla+2005&prds=localAnnotatedOfferId:1,catalogid:15401455561210759554,gpcid:507615126271613755,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même château et même appellation Margaux, mais millésime 2008 au lieu de 2005 : même vin, autre année, qu'un acheteur pourrait accepter à la place.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Château Rauzan-Ségla 2005",
+          "marchand": "fr.millesima.ch",
+          "prix": 142.67,
+          "lien": "https://fr.millesima.ch/chateau-rauzan-segla-2005.html",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même cuvée, millésime et contenance 75 cl ; prix unitaire affiché (428 CHF pour une caisse de 3 bouteilles). Le site affiche aussi 143.00 et 144.50 CHF pour 1 x 75 cl.",
+          "source": "web",
+          "citation": "(142.67 CHF / unité)",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 26,
+      "composants": [
+        {
+          "description": "Château Rauzan-Ségla 2005 Margaux, 75 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Rauzan-Ségla 2005",
+          "preuves": [
+            {
+              "titre": "Château Rauzan-ségla 2008 Margaux Red wine Bordeaux",
+              "marchand": "by Vinello.ch",
+              "prix": 110.85,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Rauzan-S%C3%A9gla+2005&prds=localAnnotatedOfferId:1,catalogid:15401455561210759554,gpcid:507615126271613755,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même château et même appellation Margaux, mais millésime 2008 au lieu de 2005 : même vin, autre année, qu'un acheteur pourrait accepter à la place.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Château Rauzan-Ségla 2005",
+              "marchand": "fr.millesima.ch",
+              "prix": 142.67,
+              "lien": "https://fr.millesima.ch/chateau-rauzan-segla-2005.html",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même cuvée, millésime et contenance 75 cl ; prix unitaire affiché (428 CHF pour une caisse de 3 bouteilles). Le site affiche aussi 143.00 et 144.50 CHF pour 1 x 75 cl.",
+              "source": "web",
+              "citation": "(142.67 CHF / unité)",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 26
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 142.67,
+        "ecart": -0.044368122240134665,
+        "reserves": [
+          "Trouvé à 142.67 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
+        ]
+      }
+    },
+    {
+      "id": "171306",
+      "nom": "Saint-Pierre & Léoville Barton",
+      "prixQoqa": 225,
+      "prixBarreQoqa": null,
+      "variante": "2 bouteilles: 1 de chaque",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 75,
+      "composants": [
+        {
+          "description": "Château Saint-Pierre 2005 Saint-Julien, 75 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Château Saint-Pierre 2005",
+          "preuves": [],
+          "ecartes": 37
+        },
+        {
+          "description": "Château Léoville Barton 2005 Saint-Julien, 75 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Léoville Barton 2005",
+          "preuves": [
+            {
+              "titre": "Château Léoville-Barton GCC St-Julien - 2005",
+              "marchand": "cavesa.ch",
+              "prix": 145,
+              "lien": "https://www.cavesa.ch/chateau-leoville-barton-gcc-st-julien-2005-174005",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même domaine, même cuvée et même millésime 2005 ; la page n'indique pas la contenance, supposée 75 cl.",
+              "source": "web",
+              "citation": "Rupture de stock 145,00 CHF",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "6x Château Léoville Barton 2ème Grand Cru Classé St. Julien Château Léoville-Barton - 2005 - Bordeaux, France",
+              "marchand": "flaschenpost.ch",
+              "prix": 905.7,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même vin, même millésime 2005 et même appellation, mais vendu par lot de 6 bouteilles au lieu d'une seule.",
+              "source": "shopping"
+            },
+            {
+              "titre": "6x Château Léoville Barton 2ème Grand Cru Classé St. Julien Château Léoville-Barton - 2005 - Bordeaux, Francia",
+              "marchand": "flaschenpost.ch",
+              "prix": 905.7,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même vin, même millésime et même appellation, mais vendu par lot de 6 bouteilles au lieu d'une seule.",
+              "source": "shopping"
+            },
+            {
+              "titre": "6x Château Léoville Barton 2ème Grand Cru Classé St. Julien Château Léoville-Barton - 2005 - Bordeaux, Frankreich",
+              "marchand": "flaschenpost.ch",
+              "prix": 905.7,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même vin, même millésime et même appellation, mais vendu par lot de 6 bouteilles au lieu d'une seule.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 38
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Château Saint-Pierre 2005 Saint-Julien, 75 cl."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 3,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-12T11:10:10.466Z"
+}

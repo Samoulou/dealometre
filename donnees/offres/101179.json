@@ -20,32 +20,12 @@
       "preuves": [
         {
           "titre": "Leki Gants Hevon Zero",
-          "marchand": "bergzeit.ch",
-          "prix": 60.4,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:4659603992044386761,gpcid:11747357891597649303,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "meme",
-          "raison": "Même marque et même modèle Hevon Zero ; la taille n'est pas précisée, ce qui est courant pour ce type de titre abrégé.",
-          "source": "shopping"
-        },
-        {
-          "titre": "Leki Gants Hevon Zero",
-          "marchand": "galaxus.ch",
-          "prix": 62.9,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:17133949895160260403,gpcid:1523628547434033642,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-          "officiel": false,
-          "correspondance": "meme",
-          "raison": "Même marque et même modèle Hevon Zero, titre abrégé sans précision de taille.",
-          "source": "shopping"
-        },
-        {
-          "titre": "Leki Gants Hevon Zero",
           "marchand": "galaxus.ch",
           "prix": 64.4,
           "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:16742918574304147639,gpcid:10630744830134191283,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
           "officiel": false,
           "correspondance": "meme",
-          "raison": "Même marque et même modèle Hevon Zero, titre abrégé sans précision de taille.",
+          "raison": "Même marque et même modèle « Hevon Zero » ; le titre ne mentionne pas la taille, ce qui ne change pas la correspondance.",
           "source": "shopping"
         },
         {
@@ -55,38 +35,18 @@
           "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:16742918574304147639,gpcid:10630744830134191283,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
           "officiel": false,
           "correspondance": "meme",
-          "raison": "Même marque et même modèle Hevon Zero, sans mention de taille ni de couleur dans le titre.",
+          "raison": "Même marque et même modèle « Hevon Zero » ; la taille n'est pas précisée dans le titre, mais elle peut varier sans changer le produit.",
           "source": "shopping"
         }
       ],
-      "ecartes": 29,
+      "ecartes": 28,
       "composants": [
         {
-          "description": "Leki Hevon Zero gants de ski, taille 8\"",
+          "description": "Gants de ski Leki Hevon Zero, taille 8\"",
           "quantite": 1,
           "unite": "paire",
           "requete": "Leki Hevon Zero",
           "preuves": [
-            {
-              "titre": "Leki Gants Hevon Zero",
-              "marchand": "bergzeit.ch",
-              "prix": 60.4,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:4659603992044386761,gpcid:11747357891597649303,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": false,
-              "correspondance": "meme",
-              "raison": "Même marque et même modèle Hevon Zero ; la taille n'est pas précisée, ce qui est courant pour ce type de titre abrégé.",
-              "source": "shopping"
-            },
-            {
-              "titre": "Leki Gants Hevon Zero",
-              "marchand": "galaxus.ch",
-              "prix": 62.9,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:17133949895160260403,gpcid:1523628547434033642,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
-              "officiel": false,
-              "correspondance": "meme",
-              "raison": "Même marque et même modèle Hevon Zero, titre abrégé sans précision de taille.",
-              "source": "shopping"
-            },
             {
               "titre": "Leki Gants Hevon Zero",
               "marchand": "galaxus.ch",
@@ -94,7 +54,7 @@
               "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:16742918574304147639,gpcid:10630744830134191283,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Même marque et même modèle Hevon Zero, titre abrégé sans précision de taille.",
+              "raison": "Même marque et même modèle « Hevon Zero » ; le titre ne mentionne pas la taille, ce qui ne change pas la correspondance.",
               "source": "shopping"
             },
             {
@@ -104,20 +64,20 @@
               "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Hevon+Zero&prds=localAnnotatedOfferId:1,catalogid:16742918574304147639,gpcid:10630744830134191283,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Même marque et même modèle Hevon Zero, sans mention de taille ni de couleur dans le titre.",
+              "raison": "Même marque et même modèle « Hevon Zero » ; la taille n'est pas précisée dans le titre, mais elle peut varier sans changer le produit.",
               "source": "shopping"
             }
           ],
-          "ecartes": 29
+          "ecartes": 28
         }
       ],
       "verdict": {
-        "couleur": "blanc",
-        "confiance": null,
-        "reference": 60.4,
-        "ecart": 0.008278145695364239,
+        "couleur": "jaune",
+        "confiance": "haute",
+        "reference": 64.4,
+        "ecart": 0.06987577639751563,
         "reserves": [
-          "Trouvé à 60.40 CHF chez un seul vendeur ; les autres sont plus chers que QoQa : à confirmer avant de conclure."
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
         ]
       }
     },
@@ -130,15 +90,15 @@
       "requete": "Leki Hevon Zero Mitt",
       "bonus": null,
       "preuves": [],
-      "ecartes": 73,
+      "ecartes": 70,
       "composants": [
         {
-          "description": "Leki Hevon Zero Mitt moufles de ski, taille 7,5\"",
+          "description": "Moufles de ski Leki Hevon Zero Mitt, taille 7,5\"",
           "quantite": 1,
           "unite": "paire",
           "requete": "Leki Hevon Zero Mitt",
           "preuves": [],
-          "ecartes": 73
+          "ecartes": 70
         }
       ],
       "verdict": {
@@ -164,10 +124,20 @@
           "titre": "Leki Gants Tyton Zero",
           "marchand": "bergzeit.ch",
           "prix": 61.2,
-          "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:1475088109182478053,gpcid:7404120965639596373,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:17348028871297250634,gpcid:17356240520441268958,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
           "officiel": false,
           "correspondance": "meme",
-          "raison": "Même modèle Leki Tyton Zero (gants) ; le titre est simplement moins détaillé, sans mention d'une autre matière, édition ou gamme.",
+          "raison": "Même marque et même modèle (Leki Tyton Zero) ; le titre ne précise pas la taille, ce qui est un abrègement courant.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Leki Gants Tyton Zero",
+          "marchand": "galaxus.ch",
+          "prix": 64.4,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:17348028871297250634,gpcid:17356240520441268958,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même marque et même modèle (Leki Tyton Zero) ; le titre ne précise pas la taille, ce qui est un abrègement courant.",
           "source": "shopping"
         },
         {
@@ -177,14 +147,14 @@
           "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:1475088109182478053,gpcid:7404120965639596373,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
           "officiel": false,
           "correspondance": "meme",
-          "raison": "Même modèle Leki Tyton Zero (gants) ; le titre ne précise ni le coloris ni la taille, mais cela n'indique pas un autre produit.",
+          "raison": "Même marque et même modèle (Leki Tyton Zero) ; le titre ne précise pas la taille, ce qui est un abrègement courant.",
           "source": "shopping"
         }
       ],
-      "ecartes": 9,
+      "ecartes": 13,
       "composants": [
         {
-          "description": "Leki Tyton Zero gants de ski, coloris Black/Grey, taille 7\"",
+          "description": "Gants de ski Leki Tyton Zero, taille 7\"",
           "quantite": 1,
           "unite": "paire",
           "requete": "Leki Tyton Zero",
@@ -193,10 +163,20 @@
               "titre": "Leki Gants Tyton Zero",
               "marchand": "bergzeit.ch",
               "prix": 61.2,
-              "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:1475088109182478053,gpcid:7404120965639596373,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:17348028871297250634,gpcid:17356240520441268958,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Même modèle Leki Tyton Zero (gants) ; le titre est simplement moins détaillé, sans mention d'une autre matière, édition ou gamme.",
+              "raison": "Même marque et même modèle (Leki Tyton Zero) ; le titre ne précise pas la taille, ce qui est un abrègement courant.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Leki Gants Tyton Zero",
+              "marchand": "galaxus.ch",
+              "prix": 64.4,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:17348028871297250634,gpcid:17356240520441268958,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même marque et même modèle (Leki Tyton Zero) ; le titre ne précise pas la taille, ce qui est un abrègement courant.",
               "source": "shopping"
             },
             {
@@ -206,11 +186,11 @@
               "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Tyton+Zero&prds=localAnnotatedOfferId:1,catalogid:1475088109182478053,gpcid:7404120965639596373,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
               "officiel": false,
               "correspondance": "meme",
-              "raison": "Même modèle Leki Tyton Zero (gants) ; le titre ne précise ni le coloris ni la taille, mais cela n'indique pas un autre produit.",
+              "raison": "Même marque et même modèle (Leki Tyton Zero) ; le titre ne précise pas la taille, ce qui est un abrègement courant.",
               "source": "shopping"
             }
           ],
-          "ecartes": 9
+          "ecartes": 13
         }
       ],
       "verdict": {
@@ -231,25 +211,107 @@
       "variante": "7\"",
       "requete": "Leki Sveia Zero GTX",
       "bonus": null,
-      "preuves": [],
-      "ecartes": 83,
+      "preuves": [
+        {
+          "titre": "Leki Femme Gants Sveia Zero GTX",
+          "marchand": "bergzeit.ch",
+          "prix": 40.2,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:9779221040857610624,gpcid:4194121182046707696,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même marque, même modèle (Leki Sveia Zero GTX Femme) ; le titre ne précise pas la taille, ce qui est acceptable.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Leki Femme Gants Sveia Zero GTX",
+          "marchand": "galaxus.ch",
+          "prix": 45.5,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:9779221040857610624,gpcid:4194121182046707696,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même marque, même modèle (Leki Sveia Zero GTX Femme) ; le titre ne précise pas la taille, ce qui est acceptable.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Leki Femme Gants Sveia Zero GTX",
+          "marchand": "galaxus.ch",
+          "prix": 50.7,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:9779221040857610624,gpcid:4194121182046707696,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même marque, même modèle (Leki Sveia Zero GTX Femme) ; le titre ne précise pas la taille, ce qui est acceptable.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Leki Femme Gants Sveia Zero GTX",
+          "marchand": "galaxus.ch",
+          "prix": 55.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:9779221040857610624,gpcid:4194121182046707696,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même marque, même modèle (Leki Sveia Zero GTX Femme) ; le titre ne précise pas la taille, ce qui est acceptable.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 4,
       "composants": [
         {
-          "description": "Leki Sveia Zero GTX gants de ski femme, taille 7\"",
+          "description": "Gants de ski Leki Sveia Zero GTX Femme, taille 7\"",
           "quantite": 1,
           "unite": "paire",
           "requete": "Leki Sveia Zero GTX",
-          "preuves": [],
-          "ecartes": 83
+          "preuves": [
+            {
+              "titre": "Leki Femme Gants Sveia Zero GTX",
+              "marchand": "bergzeit.ch",
+              "prix": 40.2,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:9779221040857610624,gpcid:4194121182046707696,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même marque, même modèle (Leki Sveia Zero GTX Femme) ; le titre ne précise pas la taille, ce qui est acceptable.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Leki Femme Gants Sveia Zero GTX",
+              "marchand": "galaxus.ch",
+              "prix": 45.5,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:9779221040857610624,gpcid:4194121182046707696,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même marque, même modèle (Leki Sveia Zero GTX Femme) ; le titre ne précise pas la taille, ce qui est acceptable.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Leki Femme Gants Sveia Zero GTX",
+              "marchand": "galaxus.ch",
+              "prix": 50.7,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:9779221040857610624,gpcid:4194121182046707696,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même marque, même modèle (Leki Sveia Zero GTX Femme) ; le titre ne précise pas la taille, ce qui est acceptable.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Leki Femme Gants Sveia Zero GTX",
+              "marchand": "galaxus.ch",
+              "prix": 55.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Leki+Sveia+Zero+GTX&prds=localAnnotatedOfferId:1,catalogid:9779221040857610624,gpcid:4194121182046707696,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même marque, même modèle (Leki Sveia Zero GTX Femme) ; le titre ne précise pas la taille, ce qui est acceptable.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 4
         }
       ],
       "verdict": {
-        "couleur": "blanc",
-        "confiance": null,
-        "reference": null,
-        "ecart": null,
+        "couleur": "rouge",
+        "confiance": "haute",
+        "reference": 40.2,
+        "ecart": -0.24129353233830833,
         "reserves": [
-          "Aucun marchand suisse sérieux ne vend ce produit."
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
         ]
       }
     }
@@ -261,8 +323,8 @@
     "reference": null,
     "ecart": null,
     "reserves": [
-      "3 produit(s) de l'offre invérifiable(s)."
+      "1 produit(s) de l'offre invérifiable(s)."
     ]
   },
-  "releveLe": "2026-12-11T18:47:51.270Z"
+  "releveLe": "2026-12-12T07:04:26.087Z"
 }
