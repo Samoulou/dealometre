@@ -54,6 +54,8 @@ export interface AnalyseExperience {
   genre: GenreExperience;
   /** Conditions du bon qui comptent pour l'acheteur (validité, horaires, exclusions), reprises de l'offre. */
   conditions?: string[];
+  /** Ce que le bon permet le week-end, en une phrase (« Samedi midi et soir ; pas le dimanche »). */
+  weekend?: string | null;
   etablissement: string | null;
   requete: string | null;
   prestations: { produit: string; variante: string; elements: ElementPrestation[] }[];
@@ -229,10 +231,12 @@ Réponds en JSON seulement :
  "etablissement": "<nom exact de l'établissement>",
  "requete": "<recherche Google pour trouver son site officiel : nom et ville>",
  "conditions": ["<condition du bon qui compte pour l'acheteur>"],
+ "weekend": "<quand le bon vaut le week-end, en une phrase courte, ou null>",
  "prestations": [{"produit": "<id du produit>", "variante": "<id de la variante>", "elements": [{"libelle": "<élément, avec le nom exact du menu, de la chambre, du soin ou de l'activité>", "quantite": <nombre>, "unite": "personne" | "nuit" | "forfait" | "<autre>", "valeur": <valeur en CHF donnée par l'offre, ou null>}]}]}
 - Un menu pour 2 : un élément « Menu X (4 plats) », quantite 2, unite personne. L'accord mets-vins : un élément de plus, nommé d'après son menu (« Accord mets-vins du Menu X »), quantite 2. Ce qui est compris dans le menu sur le site (mignardises, amuse-bouche) n'est pas un élément à part.
 - Un soin ou un spa : un élément par soin, avec sa durée (« Massage aux huiles 60 min »), quantite = nombre de personnes ; une entrée au spa seule : « Entrée au spa, journée ». Une activité : « <activité> <durée ou nombre de tours> », quantite = nombre de participants.
 - Si le bon n'est valable qu'à un créneau plus étroit que les heures d'ouverture (midi seulement, semaine seulement, basse saison), ajoute-le au libellé (« Menu X, midi ») : on le comparera au prix de ce créneau.
+- weekend : pour un restaurant, un spa ou une activité, dis en une phrase courte ce que le bon permet le vendredi soir, le samedi (midi, soir) et le dimanche, d'après les horaires du bon (« Samedi midi et soir ; pas le dimanche », « Pas valable le week-end »). null si l'offre ne dit rien des jours.
 - conditions : au plus 4 phrases courtes, reprises de l'offre : validité, jours et horaires du bon, exclusions, ce qui n'est pas compris (boissons, suppléments). Rien d'inventé.
 - Un crédit ou un bon en francs compris dans l'offre (crédit de 180 CHF au spa) : un élément avec sa valeur. Tout le reste : valeur null.
 - N'ajoute pas ce qui est compris d'office dans le prix public de la prestation : accès au spa des clients de l'hôtel, parking ou wifi gratuits, petit-déjeuner si la chambre l'inclut déjà, mignardises du menu.
@@ -288,7 +292,7 @@ export function validerExperience(brut: unknown, offre: ContenuOffreQoqa): Analy
     prestations.push({ produit: produit.id, variante: variante.id, elements });
   }
   const conditions = (Array.isArray(o?.conditions) ? o.conditions : []).map((c) => texte(c, 160)).filter((c): c is string => c !== null).slice(0, 4);
-  return { genre, etablissement: texte(o?.etablissement, 120), requete: texte(o?.requete, 150), conditions, prestations: genre === "autre" ? [] : prestations };
+  return { genre, etablissement: texte(o?.etablissement, 120), requete: texte(o?.requete, 150), conditions, weekend: genre === "hotel" ? null : texte(o?.weekend, 120), prestations: genre === "autre" ? [] : prestations };
 }
 
 function textePages(pages: Page[]): string {

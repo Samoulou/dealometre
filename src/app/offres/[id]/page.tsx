@@ -36,6 +36,11 @@ export default async function Preuves(props: PageProps<"/offres/[id]">) {
         <br />
         {o.verdict.confiance && <>{LIBELLE_CONFIANCE[o.verdict.confiance]} · </>}Relevé le {dateHeure(o.releveLe)}
       </p>
+      {o.weekend && (
+        <p className="weekend">
+          <strong>Week-end :</strong> {o.weekend}
+        </p>
+      )}
       {o.verdict.reserves.length > 0 && (
         <ul className="reserves">
           {o.verdict.reserves.map((r) => (

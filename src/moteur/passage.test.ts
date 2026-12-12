@@ -273,6 +273,14 @@ describe("restaurant : le même menu sur le site officiel (D-011)", () => {
     expect(v.produits.every((p) => p.verdict.reserves.some((r) => r === "Conditions du bon : Soir et samedi midi, du mardi au samedi ; Événements spéciaux exclus."))).toBe(true);
   });
 
+  it("ce que le bon permet le week-end est porté par l'offre", async () => {
+    const o = outils();
+    o.juge.analyserExperience = vi.fn(async () => ({ ...analyse, weekend: "Samedi midi et soir ; pas le dimanche" }));
+    const v = await verifierOffre(offre, o, maintenant);
+    expect(v.weekend).toBe("Samedi midi et soir ; pas le dimanche");
+    expect((await verifierOffre(offre, outils(), maintenant)).weekend).toBeUndefined();
+  });
+
   it("une analyse sans prestation est relue une fois, avec un rappel", async () => {
     const o = outils();
     const vide: AnalyseExperience = { genre: "restaurant", etablissement: null, requete: null, prestations: [] };

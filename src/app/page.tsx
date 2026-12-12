@@ -37,6 +37,11 @@ export default function Accueil() {
                       </>
                     )}
                   </p>
+                  {o.weekend && (
+                    <p className="weekend">
+                      <strong>Week-end :</strong> {o.weekend}
+                    </p>
+                  )}
                   <p className="liens">
                     <Link href={`/offres/${o.id}`}>Voir les preuves</Link>
                     <a href={o.lien} rel="noopener">
