@@ -20,7 +20,7 @@
       "ecartes": 0,
       "composants": [
         {
-          "description": "Menu d'Antan (4 plats), soir ou samedi midi",
+          "description": "Menu d'Antan (4 plats), soir",
           "quantite": 2,
           "unite": "personne",
           "requete": "Restaurant de l'Hôtel DuPeyrou Neuchâtel site officiel",
@@ -31,7 +31,7 @@
               "prix": 140,
               "lien": "https://dupeyrou.ch/media/carte-fr-2026-12.pdf",
               "correspondance": "meme",
-              "raison": "Même menu d'Antan, avec quatre plats (topinambour, lièvre, pintade, chocolat) et un prix par personne écrit en lettres.",
+              "raison": "Même nom de menu, avec entrée, plat, plat, dessert ; le PDF ne précise pas le service du soir.",
               "source": "site",
               "citation": "Cent quarante francs"
             }
@@ -45,12 +45,12 @@
           "requete": "Restaurant de l'Hôtel DuPeyrou Neuchâtel site officiel",
           "preuves": [
             {
-              "titre": "Accord des vins",
+              "titre": "Accord des vins (MENU D'ANTAN)",
               "marchand": "dupeyrou.ch",
               "prix": 50,
               "lien": "https://dupeyrou.ch/media/carte-fr-2026-12.pdf",
               "correspondance": "meme",
-              "raison": "Accord des vins du Menu d'Antan, prix écrit en lettres sous le menu.",
+              "raison": "Accord des vins du même Menu d'Antan, prix par personne.",
               "source": "site",
               "citation": "Accord des vins · cinquante francs"
             }
@@ -65,8 +65,8 @@
         "ecart": 0.25,
         "reserves": [
           "Prix lus sur le site officiel de l'établissement ; boissons et suppléments non compris sauf mention.",
-          "Référence : 2 × 140.00 CHF (Menu d'Antan (4 plats), soir ou samedi midi) + 2 × 50.00 CHF (Accord mets-vins du Menu d'Antan).",
-          "Conditions du bon : Bon valable du 16 décembre 2026 au 18 décembre 2027 selon disponibilité ; événements spéciaux et soirées à thème exclus. ; Bon valable le soir du mardi au samedi et le samedi midi uniquement (service du soir 18h30-22h30, service du midi 11h30-14h00). ; Fermetures annuelles (peuvent varier) : du 24 décembre au soir au 31 décembre midi, et du 2 au 18 janvier 2027 ; le Menu d'Antan est concerné. ; Boissons non comprises ; pour le Menu d'Antan, la cave à fromages est en supplément (24 CHF).."
+          "Référence : 2 × 140.00 CHF (Menu d'Antan (4 plats), soir) + 2 × 50.00 CHF (Accord mets-vins du Menu d'Antan).",
+          "Conditions du bon : Bons valables du 16 décembre 2026 au 18 décembre 2027, selon disponibilité ; exclus : événements spéciaux et soirées à thèmes annoncés sur le site. ; Valable le soir (service 18h30-22h30, dernière commande de menu 20h30) du mardi au samedi, et le samedi midi (service 11h30-14h00, dernière commande de menu 12h ; Fermetures : du 24 décembre au soir au 31 décembre midi, et du 2 au 18 janvier 2027 (peuvent varier légèrement). ; Accord mets&vins en option ; menu végétarien sur demande à la réservation, pas de menu végan.."
         ]
       }
     },
@@ -81,7 +81,7 @@
       "ecartes": 0,
       "composants": [
         {
-          "description": "Menu d'Antan (4 plats), soir ou samedi midi",
+          "description": "Menu d'Antan (4 plats), soir",
           "quantite": 2,
           "unite": "personne",
           "requete": "Restaurant de l'Hôtel DuPeyrou Neuchâtel site officiel",
@@ -92,7 +92,7 @@
               "prix": 140,
               "lien": "https://dupeyrou.ch/media/carte-fr-2026-12.pdf",
               "correspondance": "meme",
-              "raison": "Même menu d'Antan, avec quatre plats (topinambour, lièvre, pintade, chocolat) et un prix par personne écrit en lettres.",
+              "raison": "Même nom de menu, avec entrée, plat, plat, dessert ; le PDF ne précise pas le service du soir.",
               "source": "site",
               "citation": "Cent quarante francs"
             }
@@ -107,8 +107,8 @@
         "ecart": 0.325,
         "reserves": [
           "Prix lus sur le site officiel de l'établissement ; boissons et suppléments non compris sauf mention.",
-          "Référence : 2 × 140.00 CHF (Menu d'Antan (4 plats), soir ou samedi midi).",
-          "Conditions du bon : Bon valable du 16 décembre 2026 au 18 décembre 2027 selon disponibilité ; événements spéciaux et soirées à thème exclus. ; Bon valable le soir du mardi au samedi et le samedi midi uniquement (service du soir 18h30-22h30, service du midi 11h30-14h00). ; Fermetures annuelles (peuvent varier) : du 24 décembre au soir au 31 décembre midi, et du 2 au 18 janvier 2027 ; le Menu d'Antan est concerné. ; Boissons non comprises ; pour le Menu d'Antan, la cave à fromages est en supplément (24 CHF).."
+          "Référence : 2 × 140.00 CHF (Menu d'Antan (4 plats), soir).",
+          "Conditions du bon : Bons valables du 16 décembre 2026 au 18 décembre 2027, selon disponibilité ; exclus : événements spéciaux et soirées à thèmes annoncés sur le site. ; Valable le soir (service 18h30-22h30, dernière commande de menu 20h30) du mardi au samedi, et le samedi midi (service 11h30-14h00, dernière commande de menu 12h ; Fermetures : du 24 décembre au soir au 31 décembre midi, et du 2 au 18 janvier 2027 (peuvent varier légèrement). ; Accord mets&vins en option ; menu végétarien sur demande à la réservation, pas de menu végan.."
         ]
       }
     },
@@ -123,7 +123,7 @@
       "ecartes": 0,
       "composants": [
         {
-          "description": "Menu Dégustation (6 plats), soir ou samedi midi",
+          "description": "Menu Dégustation (6 plats), soir",
           "quantite": 2,
           "unite": "personne",
           "requete": "Restaurant de l'Hôtel DuPeyrou Neuchâtel site officiel",
@@ -134,9 +134,9 @@
               "prix": 169,
               "lien": "https://dupeyrou.ch/le-restaurant/la-carte/",
               "correspondance": "meme",
-              "raison": "Menu dégustation de 6 plats, disponible le soir et le samedi midi, au prix de 169 CHF.",
+              "raison": "Même menu dégustation de 6 plats et fromages, disponible le soir.",
               "source": "site",
-              "citation": "169 CHF 6 plats et fromages, aux saveurs et couleurs de saison."
+              "citation": "Menu dégustation 169 CHF"
             }
           ],
           "ecartes": 0
@@ -149,8 +149,8 @@
         "ecart": 0.20414201183431951,
         "reserves": [
           "Prix lus sur le site officiel de l'établissement ; boissons et suppléments non compris sauf mention.",
-          "Référence : 2 × 169.00 CHF (Menu Dégustation (6 plats), soir ou samedi midi).",
-          "Conditions du bon : Bon valable du 16 décembre 2026 au 18 décembre 2027 selon disponibilité ; événements spéciaux et soirées à thème exclus. ; Bon valable le soir du mardi au samedi et le samedi midi uniquement (service du soir 18h30-22h30, service du midi 11h30-14h00). ; Fermetures annuelles (peuvent varier) : du 24 décembre au soir au 31 décembre midi, et du 2 au 18 janvier 2027 ; le Menu d'Antan est concerné. ; Boissons non comprises ; pour le Menu d'Antan, la cave à fromages est en supplément (24 CHF).."
+          "Référence : 2 × 169.00 CHF (Menu Dégustation (6 plats), soir).",
+          "Conditions du bon : Bons valables du 16 décembre 2026 au 18 décembre 2027, selon disponibilité ; exclus : événements spéciaux et soirées à thèmes annoncés sur le site. ; Valable le soir (service 18h30-22h30, dernière commande de menu 20h30) du mardi au samedi, et le samedi midi (service 11h30-14h00, dernière commande de menu 12h ; Fermetures : du 24 décembre au soir au 31 décembre midi, et du 2 au 18 janvier 2027 (peuvent varier légèrement). ; Accord mets&vins en option ; menu végétarien sur demande à la réservation, pas de menu végan.."
         ]
       }
     },
@@ -165,7 +165,7 @@
       "ecartes": 0,
       "composants": [
         {
-          "description": "Menu Dégustation (6 plats), soir ou samedi midi",
+          "description": "Menu Dégustation (6 plats), soir",
           "quantite": 2,
           "unite": "personne",
           "requete": "Restaurant de l'Hôtel DuPeyrou Neuchâtel site officiel",
@@ -176,9 +176,9 @@
               "prix": 169,
               "lien": "https://dupeyrou.ch/le-restaurant/la-carte/",
               "correspondance": "meme",
-              "raison": "Menu dégustation de 6 plats, disponible le soir et le samedi midi, au prix de 169 CHF.",
+              "raison": "Même menu dégustation de 6 plats et fromages, disponible le soir.",
               "source": "site",
-              "citation": "169 CHF 6 plats et fromages, aux saveurs et couleurs de saison."
+              "citation": "Menu dégustation 169 CHF"
             }
           ],
           "ecartes": 0
@@ -190,12 +190,12 @@
           "requete": "Restaurant de l'Hôtel DuPeyrou Neuchâtel site officiel",
           "preuves": [
             {
-              "titre": "Accord mets et vins",
+              "titre": "Accord mets et vins (Menu dégustation)",
               "marchand": "dupeyrou.ch",
               "prix": 70,
               "lien": "https://dupeyrou.ch/le-restaurant/la-carte/",
               "correspondance": "meme",
-              "raison": "Accord mets et vins du Menu dégustation, affiché en supplément de 70 CHF.",
+              "raison": "Supplément accord mets et vins du menu dégustation, prix par personne.",
               "source": "site",
               "citation": "Accord mets et vins · + CHF 70"
             }
@@ -210,13 +210,14 @@
         "ecart": 0.2280334728033473,
         "reserves": [
           "Prix lus sur le site officiel de l'établissement ; boissons et suppléments non compris sauf mention.",
-          "Référence : 2 × 169.00 CHF (Menu Dégustation (6 plats), soir ou samedi midi) + 2 × 70.00 CHF (Accord mets-vins du Menu Dégustation).",
-          "Conditions du bon : Bon valable du 16 décembre 2026 au 18 décembre 2027 selon disponibilité ; événements spéciaux et soirées à thème exclus. ; Bon valable le soir du mardi au samedi et le samedi midi uniquement (service du soir 18h30-22h30, service du midi 11h30-14h00). ; Fermetures annuelles (peuvent varier) : du 24 décembre au soir au 31 décembre midi, et du 2 au 18 janvier 2027 ; le Menu d'Antan est concerné. ; Boissons non comprises ; pour le Menu d'Antan, la cave à fromages est en supplément (24 CHF).."
+          "Référence : 2 × 169.00 CHF (Menu Dégustation (6 plats), soir) + 2 × 70.00 CHF (Accord mets-vins du Menu Dégustation).",
+          "Conditions du bon : Bons valables du 16 décembre 2026 au 18 décembre 2027, selon disponibilité ; exclus : événements spéciaux et soirées à thèmes annoncés sur le site. ; Valable le soir (service 18h30-22h30, dernière commande de menu 20h30) du mardi au samedi, et le samedi midi (service 11h30-14h00, dernière commande de menu 12h ; Fermetures : du 24 décembre au soir au 31 décembre midi, et du 2 au 18 janvier 2027 (peuvent varier légèrement). ; Accord mets&vins en option ; menu végétarien sur demande à la réservation, pas de menu végan.."
         ]
       }
     }
   ],
   "produitsNonVerifies": 0,
+  "weekend": "Vendredi et samedi soir, samedi midi ; pas le dimanche.",
   "verdict": {
     "couleur": "vert",
     "confiance": "haute",
@@ -224,5 +225,5 @@
     "ecart": null,
     "reserves": []
   },
-  "releveLe": "2026-12-11T18:47:51.270Z"
+  "releveLe": "2026-12-12T05:40:42.261Z"
 }

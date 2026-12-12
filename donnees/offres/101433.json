@@ -20,56 +20,15 @@
       "ecartes": 0,
       "composants": [
         {
-          "description": "Nuitée en chambre Terrace Room, petit-déjeuner compris pour 2",
+          "description": "Chambre Terrace Room, 1 nuit",
           "quantite": 1,
           "unite": "nuit",
-          "requete": "Six Senses Crans-Montana",
-          "preuves": [
-            {
-              "titre": "Chambre, terrasse, 2 adultes, arrivée le mer., 28 avril 2027, petit-déjeuner compris, non remboursable",
-              "marchand": "Expedia.co.uk",
-              "prix": 548,
-              "lien": "https://www.sixsenses.com/en/hotels-resorts/europe/switzerland/crans-montana/",
-              "correspondance": "meme",
-              "raison": "Même chambre selon l'IA ; tarif le plus bas du jour sur Google Hotels.",
-              "source": "hotel",
-              "date": "2027-04-28"
-            },
-            {
-              "titre": "Terrasse, 2 adultes, arrivée le mer., 16 juin 2027, petit-déjeuner compris, non remboursable",
-              "marchand": "Booking.com",
-              "prix": 707,
-              "lien": "https://www.sixsenses.com/en/hotels-resorts/europe/switzerland/crans-montana/",
-              "correspondance": "meme",
-              "raison": "Même chambre selon l'IA ; tarif le plus bas du jour sur Google Hotels.",
-              "source": "hotel",
-              "date": "2027-06-16"
-            },
-            {
-              "titre": "Terrasse, 2 adultes, arrivée le mer., 11 août 2027, petit-déjeuner compris, non remboursable",
-              "marchand": "Booking.com",
-              "prix": 835,
-              "lien": "https://www.sixsenses.com/en/hotels-resorts/europe/switzerland/crans-montana/",
-              "correspondance": "meme",
-              "raison": "Même chambre selon l'IA ; tarif le plus bas du jour sur Google Hotels.",
-              "source": "hotel",
-              "date": "2027-08-11"
-            },
-            {
-              "titre": "Terrasse, 2 adultes, arrivée le mer., 29 septembre 2027, petit-déjeuner compris, non remboursable",
-              "marchand": "Booking.com",
-              "prix": 550,
-              "lien": "https://www.sixsenses.com/en/hotels-resorts/europe/switzerland/crans-montana/",
-              "correspondance": "meme",
-              "raison": "Même chambre selon l'IA ; tarif le plus bas du jour sur Google Hotels.",
-              "source": "hotel",
-              "date": "2027-09-29"
-            }
-          ],
+          "requete": "Six Senses Crans-Montana site officiel hôtel Crans-Montana",
+          "preuves": [],
           "ecartes": 0
         },
         {
-          "description": "Crédit restaurant ou spa",
+          "description": "Crédit à utiliser au restaurant ou au spa",
           "quantite": 1,
           "unite": "forfait",
           "requete": null,
@@ -88,25 +47,29 @@
         }
       ],
       "verdict": {
-        "couleur": "jaune",
-        "confiance": "moyenne",
-        "reference": 808.5,
-        "ecart": 0.13543599257884972,
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
         "reserves": [
-          "Prix de la chambre selon la date : de 548.00 CHF à 835.00 CHF la nuit (4 dates en semaine, Google Hotels, tarif le plus bas) ; la médiane est retenue.",
-          "Référence : 1 × 628.50 CHF (Nuitée en chambre Terrace Room, petit-déjeuner compris pour 2) + 1 × 180.00 CHF (Crédit restaurant ou spa).",
-          "Conditions du bon : Valable du 29 mars au 24 octobre 2027, selon disponibilité. ; Dates d'exclusion : du 30 août au 5 septembre 2027. ; Le nombre de chambres disponibles est limité le week-end. ; Crédit de CHF 180.– à utiliser en une seule fois, entièrement au spa ou entièrement au restaurant (non fractionnable).."
+          "Pas de prix sûr pour : Chambre Terrace Room, 1 nuit.",
+          "Prix de la même chambre trouvé pour 0 date(s) sur 4 : pas assez pour conclure.",
+          "Conditions du bon : Valable du 29 mars au 24 octobre 2027, sauf du 30 août au 5 septembre 2027, selon disponibilité. ; Le nombre de chambres disponibles est limité le week-end. ; Crédit de CHF 180.– à utiliser en une seule fois, entièrement au spa ou entièrement au restaurant (non fractionnable). ; Suppléments non inclus : chambre Premium (CHF 150.–) ou Corner Suite (CHF 450.–).."
         ]
       }
     }
   ],
   "produitsNonVerifies": 0,
   "verdict": {
-    "couleur": "jaune",
-    "confiance": "moyenne",
+    "couleur": "blanc",
+    "confiance": null,
     "reference": null,
     "ecart": null,
-    "reserves": []
+    "reserves": [
+      "Pas de prix sûr pour : Chambre Terrace Room, 1 nuit.",
+      "Prix de la même chambre trouvé pour 0 date(s) sur 4 : pas assez pour conclure.",
+      "Conditions du bon : Valable du 29 mars au 24 octobre 2027, sauf du 30 août au 5 septembre 2027, selon disponibilité. ; Le nombre de chambres disponibles est limité le week-end. ; Crédit de CHF 180.– à utiliser en une seule fois, entièrement au spa ou entièrement au restaurant (non fractionnable). ; Suppléments non inclus : chambre Premium (CHF 150.–) ou Corner Suite (CHF 450.–).."
+    ]
   },
-  "releveLe": "2026-12-11T18:47:51.270Z"
+  "releveLe": "2026-12-12T05:40:42.261Z"
 }
