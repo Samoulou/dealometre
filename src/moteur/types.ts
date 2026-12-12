@@ -128,6 +128,8 @@ export interface OffreVerifiee {
   produits: ProduitVerifie[];
   /** Produits de l'offre non vérifiés (au-delà de la limite par offre). */
   produitsNonVerifies: number;
+  /** Expérience : ce que le bon permet le week-end, d'après ses horaires. */
+  weekend?: string | null;
   verdict: Verdict;
   releveLe: string;
 }

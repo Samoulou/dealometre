@@ -309,7 +309,7 @@ async function prixSejour(
 const RAISON_AUTRE = "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service.";
 
 /** Une expérience : la même prestation sur le site officiel de l'établissement, et les avantages QoQa valorisés (D-011). */
-async function verifierExperience(offre: ContenuOffreQoqa, outils: Outils, maintenant: Date): Promise<{ produits: ProduitVerifie[]; nonVerifies: number }> {
+async function verifierExperience(offre: ContenuOffreQoqa, outils: Outils, maintenant: Date): Promise<{ produits: ProduitVerifie[]; nonVerifies: number; weekend?: string | null }> {
   const sansMethode = () => ({ produits: offre.products.slice(0, PRODUITS_PAR_OFFRE).map((p) => produitBlanc(p, "experience")), nonVerifies: Math.max(0, offre.products.length - PRODUITS_PAR_OFFRE) });
   if (!outils.web || !outils.lecteur || !outils.juge.analyserExperience || !outils.juge.lirePrix) return sansMethode();
 
@@ -407,7 +407,7 @@ async function verifierExperience(offre: ContenuOffreQoqa, outils: Outils, maint
     });
   }
   const couverts = new Set(ex.prestations.map((p) => p.produit));
-  return { produits, nonVerifies: offre.products.filter((p) => !couverts.has(p.id)).length };
+  return { produits, nonVerifies: offre.products.filter((p) => !couverts.has(p.id)).length, weekend: ex.weekend ?? null };
 }
 
 export async function verifierOffre(offre: ContenuOffreQoqa, outils: Outils, maintenant: Date): Promise<OffreVerifiee> {
@@ -421,8 +421,9 @@ export async function verifierOffre(offre: ContenuOffreQoqa, outils: Outils, mai
 
   let produits: ProduitVerifie[] = [];
   let nonVerifies = Math.max(0, offre.products.length - selection.length);
+  let weekend: string | null | undefined;
   if (type === "experience") {
-    ({ produits, nonVerifies } = await verifierExperience(offre, outils, maintenant));
+    ({ produits, nonVerifies, weekend } = await verifierExperience(offre, outils, maintenant));
   } else {
     const cache = new Map<string, Promise<ComposantVerifie>>();
     for (const produit of selection) {
@@ -451,6 +452,7 @@ export async function verifierOffre(offre: ContenuOffreQoqa, outils: Outils, mai
     type,
     produits,
     produitsNonVerifies: nonVerifies,
+    ...(weekend ? { weekend } : {}),
     verdict: verdictOffre(produits.map((p) => p.verdict)),
     releveLe: maintenant.toISOString(),
   };

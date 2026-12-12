@@ -146,6 +146,12 @@ describe("analyse d'une expérience (D-011)", () => {
     expect(ex.prestations).toEqual([{ produit: antan.id, variante: antan.variants[1].id, elements: [{ libelle: "Menu d'Antan", quantite: 2, unite: "personne", valeur: null }] }]);
   });
 
+  it("garde la phrase sur le week-end, sauf pour un hôtel", () => {
+    expect(validerExperience({ genre: "restaurant", weekend: "Samedi midi et soir ; pas le dimanche", prestations: [] }, offre).weekend).toBe("Samedi midi et soir ; pas le dimanche");
+    expect(validerExperience({ genre: "restaurant", prestations: [] }, offre).weekend).toBeNull();
+    expect(validerExperience({ genre: "hotel", weekend: "x", prestations: [] }, offre).weekend).toBeNull();
+  });
+
   it("garde au plus 4 conditions du bon, en texte", () => {
     const ex = validerExperience({ genre: "restaurant", conditions: ["Soir et samedi midi", "", 3, "Du mardi au samedi", "a", "b", "c"], prestations: [] }, offre);
     expect(ex.conditions).toEqual(["Soir et samedi midi", "Du mardi au samedi", "a", "b"]);
