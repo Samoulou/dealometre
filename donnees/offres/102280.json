@@ -1,0 +1,169 @@
+{
+  "id": "102280",
+  "titre": "Fins de lots : De la Bourgogne à la Provence 5 vignerons de haute volée, 8 cuvées à prix doux !",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/102280",
+  "prixMin": 39,
+  "prixMax": 299,
+  "debut": "2026-12-12T20:00:00.000+01:00",
+  "fin": "2026-12-13T20:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "173488",
+      "nom": "Les Gallong 2023 75cl",
+      "prixQoqa": 57,
+      "prixBarreQoqa": null,
+      "variante": "3 bouteilles ",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 16,
+      "composants": [
+        {
+          "description": "Domaine Saint-Cyr Les Gallong 2023 Beaujolais Blanc AOC 75cl",
+          "quantite": 3,
+          "unite": "bouteilles",
+          "requete": "Saint-Cyr Les Gallong 2023",
+          "preuves": [],
+          "ecartes": 16
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Domaine Saint-Cyr Les Gallong 2023 Beaujolais Blanc AOC 75cl."
+        ]
+      }
+    },
+    {
+      "id": "173489",
+      "nom": "Solera 1724 75cl",
+      "prixQoqa": 57,
+      "prixBarreQoqa": null,
+      "variante": "3 bouteilles ",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 7,
+      "composants": [
+        {
+          "description": "Château des Tourettes J.M. Guffens Tinus Solera 1724 75cl",
+          "quantite": 3,
+          "unite": "bouteilles",
+          "requete": "Tinus Solera 1724",
+          "preuves": [
+            {
+              "titre": "Château des Tourettes : Tinus Solera 1622",
+              "marchand": "fr.millesima.ch",
+              "prix": 28,
+              "lien": "https://fr.millesima.ch/chateau-des-tourettes-tinus-solera-1622-0000.html",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "168 CHF les 6. Même cuvée Tinus Solera et même producteur, mais millésime 1622 au lieu de 1724 ; carton de 6 bouteilles de 75 cl, soit 28.00 CHF l'unité.",
+              "source": "web",
+              "citation": "6 x 75CL 168.00 CHF",
+              "unitesPrix": 6
+            },
+            {
+              "titre": "Château des Tourettes : Tinus Solera 1622",
+              "marchand": "fr.millesima.ch",
+              "prix": 29.9,
+              "lien": "https://fr.millesima.ch/chateau-des-tourettes-tinus-solera-1622-0000.html",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même cuvée Tinus Solera et même producteur, mais millésime 1622 au lieu de 1724 ; prix d'une seule bouteille de 75 cl.",
+              "source": "web",
+              "citation": "1 x 75CL 29.90 CHF",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 7
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Château des Tourettes J.M. Guffens Tinus Solera 1724 75cl."
+        ]
+      }
+    },
+    {
+      "id": "173516",
+      "nom": "Les Gallong 2023 150cl",
+      "prixQoqa": 44,
+      "prixBarreQoqa": null,
+      "variante": "1 Magnum",
+      "requete": "Saint-Cyr Les Gallong 2023",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 28,
+      "composants": [
+        {
+          "description": "Domaine Saint-Cyr Les Gallong 2023 Beaujolais Blanc AOC 150cl",
+          "quantite": 1,
+          "unite": "magnum",
+          "requete": "Saint-Cyr Les Gallong 2023",
+          "preuves": [],
+          "ecartes": 28
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "173487",
+      "nom": "La Fleur Au Verre 2024 75cl",
+      "prixQoqa": 55,
+      "prixBarreQoqa": null,
+      "variante": "3 bouteilles ",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 80,
+      "composants": [
+        {
+          "description": "Sextant La Fleur au Verre 2024 Bourgogne Blanc 75cl",
+          "quantite": 3,
+          "unite": "bouteilles",
+          "requete": "Sextant La Fleur au Verre",
+          "preuves": [],
+          "ecartes": 80
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Sextant La Fleur au Verre 2024 Bourgogne Blanc 75cl."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 5,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Pas de prix sûr pour : Domaine Saint-Cyr Les Gallong 2023 Beaujolais Blanc AOC 75cl."
+    ]
+  },
+  "releveLe": "2026-12-13T03:05:08.672Z"
+}
