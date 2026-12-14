@@ -1,0 +1,132 @@
+{
+  "id": "98157",
+  "titre": "divory Poêles avec revêtement céramique et poignée amovible",
+  "univers": "Cuisine",
+  "lien": "https://www.qoqa.ch/fr/offers/98157",
+  "prixMin": 29.9,
+  "prixMax": 99.9,
+  "debut": "2026-12-13T12:00:00.000+01:00",
+  "fin": "2026-12-14T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "159952",
+      "nom": "Poêle revêtement céramique avec poignée amovible",
+      "prixQoqa": 29.9,
+      "prixBarreQoqa": null,
+      "variante": "Poêle 20 cm revêtement céramique avec poignée amovible: Diamètre: 20cm",
+      "requete": "divory poêle amovible",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "DIVORY Keramikpfannen Set 20 24 28 cm – Pfannen mit abnehmbarem Griff",
+          "marchand": "techstudio.ch",
+          "prix": 167,
+          "lien": "https://www.google.com/search?ibp=oshop&q=divory+Po%C3%AAle+rev%C3%AAtement+c%C3%A9ramique+avec+poign%C3%A9e+amovible&prds=localAnnotatedOfferId:1,catalogid:11993263956239672757,gpcid:16373760442238384808,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même marque avec poignée amovible et une poêle de 20 cm, mais vendue en lot de trois tailles (20, 24, 28 cm) sans mention du modèle Q-Line CK 3000.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 68,
+      "composants": [
+        {
+          "description": "divory poêle revêtement céramique Greblon Q-Line CK 3000 Superior, diamètre 20 cm, avec poignée amovible",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "divory poêle amovible",
+          "preuves": [
+            {
+              "titre": "DIVORY Keramikpfannen Set 20 24 28 cm – Pfannen mit abnehmbarem Griff",
+              "marchand": "techstudio.ch",
+              "prix": 167,
+              "lien": "https://www.google.com/search?ibp=oshop&q=divory+Po%C3%AAle+rev%C3%AAtement+c%C3%A9ramique+avec+poign%C3%A9e+amovible&prds=localAnnotatedOfferId:1,catalogid:11993263956239672757,gpcid:16373760442238384808,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même marque avec poignée amovible et une poêle de 20 cm, mais vendue en lot de trois tailles (20, 24, 28 cm) sans mention du modèle Q-Line CK 3000.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 68
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        ]
+      }
+    },
+    {
+      "id": "159953",
+      "nom": "Set de 3 poêles revêtement céramique avec poignées amovibles",
+      "prixQoqa": 99.9,
+      "prixBarreQoqa": null,
+      "variante": "20, 24 et 28cm + 3x poignées amovibles",
+      "requete": "divory set 3 poêles",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Set de 3 poêles avec poignée amovible tous feux dont Induction",
+          "marchand": "swissproline.ch",
+          "prix": 79,
+          "lien": "https://swissproline.ch/produit/set-de-3-poeles-avec-poignee-amovible-tous-feux-dont-induction-swiss-proline/",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même format (3 poêles 20, 24 et 28 cm, revêtement céramique, manche amovible), mais marque Swiss ProLine au lieu de divory, gamme Greblon Q-Line CK 3000 non mentionnée et un seul manche au lieu de 3.",
+          "source": "web",
+          "citation": "Le prix actuel est : CHF 79,00.",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 82,
+      "composants": [
+        {
+          "description": "divory set de 3 poêles revêtement céramique Greblon Q-Line CK 3000 Superior (20, 24 et 28 cm) avec 3 poignées amovibles",
+          "quantite": 1,
+          "unite": "set",
+          "requete": "divory set 3 poêles",
+          "preuves": [
+            {
+              "titre": "Set de 3 poêles avec poignée amovible tous feux dont Induction",
+              "marchand": "swissproline.ch",
+              "prix": 79,
+              "lien": "https://swissproline.ch/produit/set-de-3-poeles-avec-poignee-amovible-tous-feux-dont-induction-swiss-proline/",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même format (3 poêles 20, 24 et 28 cm, revêtement céramique, manche amovible), mais marque Swiss ProLine au lieu de divory, gamme Greblon Q-Line CK 3000 non mentionnée et un seul manche au lieu de 3.",
+              "source": "web",
+              "citation": "Le prix actuel est : CHF 79,00.",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 82
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+    ]
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

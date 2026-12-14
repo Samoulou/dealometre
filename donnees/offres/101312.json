@@ -1,0 +1,54 @@
+{
+  "id": "101312",
+  "titre": "Alpx Complément alimentaire",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/101312",
+  "prixMin": 32.9,
+  "prixMax": 79.9,
+  "debut": "2026-12-13T20:00:00.000+01:00",
+  "fin": "2026-12-14T20:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "169536",
+      "nom": "Alpx",
+      "prixQoqa": 32.9,
+      "prixBarreQoqa": null,
+      "variante": "1 boite de 35 Alpx",
+      "requete": "Alpx comprimés",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 83,
+      "composants": [
+        {
+          "description": "Alpx complément alimentaire, boîte de 35 comprimés",
+          "quantite": 1,
+          "unite": "boite",
+          "requete": "Alpx comprimés",
+          "preuves": [],
+          "ecartes": 83
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

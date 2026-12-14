@@ -1,0 +1,124 @@
+{
+  "id": "101488",
+  "titre": "Dremel Outil multifonctions 3000-1/25 en édition limitée",
+  "univers": "Brico, Jardin & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/101488",
+  "prixMin": 49.9,
+  "prixMax": 49.9,
+  "debut": "2026-12-13T12:00:00.000+01:00",
+  "fin": "2026-12-15T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "170267",
+      "nom": "Outil multifonction Dremel 3000-1/25 – Édition limitée",
+      "prixQoqa": 49.9,
+      "prixBarreQoqa": 63.9,
+      "variante": "Outil multifonction Dremel 3000-1/25 – Édition limitée",
+      "requete": "Dremel 3000-1/25",
+      "bonus": "Arbre flexible 225 et mini-trophée à graver",
+      "preuves": [
+        {
+          "titre": "Dremel Outil multifonction 3000-5",
+          "marchand": "Brack",
+          "prix": 44.6,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Dremel+3000-1%2F25&prds=localAnnotatedOfferId:1,catalogid:14596959324071547222,gpcid:5658142257163470157,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même gamme Dremel 3000 mais modèle 3000-5 avec un kit d'accessoires différent (5 au lieu de 25, sans housse).",
+          "source": "shopping"
+        },
+        {
+          "titre": "Dremel 3000-1/25 EZ",
+          "marchand": "3djake.ch",
+          "prix": 82.5,
+          "lien": "https://www.3djake.ch/fr-CH/dremel-outils-multi-usages/dremel-3000-1-25-ez",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Dremel 3000-1/25 EZ, 130 W, avec 25 accessoires, vendu à l'unité.",
+          "source": "web",
+          "citation": "CHF 82.50 (Prix TTC dont 8,1% de TVA - Hors frais d'envoi",
+          "unitesPrix": 1
+        },
+        {
+          "titre": "DREMEL Outils multifonctions 3000-1/25 EZ",
+          "marchand": "immerag.ch",
+          "prix": 87.78,
+          "lien": "https://www.immerag.ch/fr/Outils-multifonctions-DREMEL-3000-1-25-EZ_24.5750.1210?srsltid=AY6E961lVxc50OuiGKSQmcEVA0tEnsBmSvrq760B4-vZrUB0bSV0Luho",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Dremel 3000-1/25 EZ, 130 W, avec 25 accessoires, vendu par pièce hors TVA.",
+          "source": "web",
+          "citation": "Prix excl. TVA par pièce CHF 87.78",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 60,
+      "composants": [
+        {
+          "description": "Dremel 3000-1/25 outil multifonction 130 W à vitesse variable, avec 25 accessoires et housse",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Dremel 3000-1/25",
+          "preuves": [
+            {
+              "titre": "Dremel Outil multifonction 3000-5",
+              "marchand": "Brack",
+              "prix": 44.6,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Dremel+3000-1%2F25&prds=localAnnotatedOfferId:1,catalogid:14596959324071547222,gpcid:5658142257163470157,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même gamme Dremel 3000 mais modèle 3000-5 avec un kit d'accessoires différent (5 au lieu de 25, sans housse).",
+              "source": "shopping"
+            },
+            {
+              "titre": "Dremel 3000-1/25 EZ",
+              "marchand": "3djake.ch",
+              "prix": 82.5,
+              "lien": "https://www.3djake.ch/fr-CH/dremel-outils-multi-usages/dremel-3000-1-25-ez",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Dremel 3000-1/25 EZ, 130 W, avec 25 accessoires, vendu à l'unité.",
+              "source": "web",
+              "citation": "CHF 82.50 (Prix TTC dont 8,1% de TVA - Hors frais d'envoi",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "DREMEL Outils multifonctions 3000-1/25 EZ",
+              "marchand": "immerag.ch",
+              "prix": 87.78,
+              "lien": "https://www.immerag.ch/fr/Outils-multifonctions-DREMEL-3000-1-25-EZ_24.5750.1210?srsltid=AY6E961lVxc50OuiGKSQmcEVA0tEnsBmSvrq760B4-vZrUB0bSV0Luho",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Dremel 3000-1/25 EZ, 130 W, avec 25 accessoires, vendu par pièce hors TVA.",
+              "source": "web",
+              "citation": "Prix excl. TVA par pièce CHF 87.78",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 60
+        }
+      ],
+      "verdict": {
+        "couleur": "jaune",
+        "confiance": "haute",
+        "reference": 82.5,
+        "ecart": 0.39515151515151514,
+        "reserves": [
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "QoQa inclut en plus : Arbre flexible 225 et mini-trophée à graver.",
+          "Une version proche est vendue 44.60 CHF chez Brack."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "jaune",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": []
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

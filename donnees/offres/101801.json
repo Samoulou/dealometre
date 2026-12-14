@@ -1,0 +1,229 @@
+{
+  "id": "101801",
+  "titre": "Savum Savons et porte-savons",
+  "univers": "Bien-être",
+  "lien": "https://www.qoqa.ch/fr/offers/101801",
+  "prixMin": 39.9,
+  "prixMax": 69.9,
+  "debut": "2026-12-13T20:00:00.000+01:00",
+  "fin": "2026-12-14T20:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "171565",
+      "nom": "Kit N°1 la total",
+      "prixQoqa": 67.9,
+      "prixBarreQoqa": 101.1,
+      "variante": "Kit N°1 la total",
+      "requete": "Savum Kit N°1",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 56,
+      "composants": [
+        {
+          "description": "Savum Coffret La Totale (2 porte-savons Cleap avec couvercles de voyage, 5 savons et soins solides, 1 shampoing solide, 1 déodorant stick)",
+          "quantite": 1,
+          "unite": "coffret",
+          "requete": "Savum Kit N°1",
+          "preuves": [],
+          "ecartes": 56
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "171566",
+      "nom": "Kit N°2 starter",
+      "prixQoqa": 39.9,
+      "prixBarreQoqa": 72.3,
+      "variante": "Kit N°2 starter",
+      "requete": "Savum Kit N°2",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 82,
+      "composants": [
+        {
+          "description": "Savum Coffret Starter (1 porte-savon Cleap avec cordon, 1 couvercle de transport Cleap Travel noir, 4 savons, 1 shampoing solide)",
+          "quantite": 1,
+          "unite": "coffret",
+          "requete": "Savum Kit N°2",
+          "preuves": [],
+          "ecartes": 82
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "171567",
+      "nom": "Kit N°3 Réassort",
+      "prixQoqa": 49.9,
+      "prixBarreQoqa": 75.1,
+      "variante": "Kit N°3 Réassort",
+      "requete": "Savum Kit N°3",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 41,
+      "composants": [
+        {
+          "description": "Savum Coffret Réassort (7 savons et soins solides, 1 shampoing solide, 1 couvercle de transport Cleap Travel taupe)",
+          "quantite": 1,
+          "unite": "coffret",
+          "requete": "Savum Kit N°3",
+          "preuves": [],
+          "ecartes": 41
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "171568",
+      "nom": "Lot de 3 coffrets cadeaux SAVUM - Porte-savon Cleap et 2 savons",
+      "prixQoqa": 69.9,
+      "prixBarreQoqa": 109.8,
+      "variante": "Lot de 3 coffrets cadeaux SAVUM - Porte-savon Cleap et 2 savons",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 115,
+      "composants": [
+        {
+          "description": "Savum Cleap porte-savon avec cordon",
+          "quantite": 3,
+          "unite": "porte-savon",
+          "requete": "Savum Cleap porte-savon",
+          "preuves": [
+            {
+              "titre": "Le CLEAP Travel",
+              "marchand": "Savum",
+              "prix": 14.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Savum+Cleap+porte-savon&prds=localAnnotatedOfferId:1,catalogid:13675351240463893207,gpcid:11777499282453759022,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": true,
+              "correspondance": "proche",
+              "raison": "C'est le même modèle Cleap dans une version Travel, probablement plus petite, ce qu'un acheteur pourrait accepter à la place.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Poignée porte-savon Cleap® Savum",
+              "marchand": "natureetdecouvertes.ch",
+              "prix": 14.9,
+              "lien": "https://www.natureetdecouvertes.ch/poignee-porte-savon-cleapr-savum-15232480.html",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "La page décrit la poignée porte-savon Cleap® Savum avec son cordon en plastique récupéré dans les océans, et le prix est pour une unité.",
+              "source": "web",
+              "citation": "Fr. 14.90 Prix au kg: Fr. 198.67",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 39
+        },
+        {
+          "description": "Savum savon solide Nature 75 g",
+          "quantite": 3,
+          "unite": "savon",
+          "requete": "Savum savon Nature",
+          "preuves": [
+            {
+              "titre": "Savum - Savon naturel menthe",
+              "marchand": "bibou.ch",
+              "prix": 6.9,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même marque et même format de savon solide, mais parfum menthe au lieu de Nature.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Le savon BIO Nature",
+              "marchand": "Savum",
+              "prix": 6.9,
+              "lien": null,
+              "officiel": true,
+              "correspondance": "meme",
+              "raison": "Même marque, savon Nature (la mention BIO abrège ou complète le titre sans changer le modèle).",
+              "source": "shopping"
+            },
+            {
+              "titre": "Savon « Senteur Lavande »",
+              "marchand": "Savum",
+              "prix": 6.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Savum+savon+Nature&prds=localAnnotatedOfferId:1,catalogid:3738358289831026669,gpcid:7724024880602616576,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": true,
+              "correspondance": "proche",
+              "raison": "Même marque et format solide, mais parfum lavande au lieu de Nature.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 37
+        },
+        {
+          "description": "Savum savon solide Lavande 75 g",
+          "quantite": 3,
+          "unite": "savon",
+          "requete": "Savum savon Lavande",
+          "preuves": [
+            {
+              "titre": "Savon « Senteur Lavande »",
+              "marchand": "Savum",
+              "prix": 6.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Savum+savon+Lavande&prds=localAnnotatedOfferId:1,catalogid:3738358289831026669,gpcid:7724024880602616576,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": true,
+              "correspondance": "meme",
+              "raison": "Même marque Savum et même senteur lavande ; le titre ne précise pas le format mais désigne vraisemblablement le même savon.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 39
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 86.1,
+        "ecart": 0.1881533101045295,
+        "reserves": [
+          "Trouvé à 86.10 CHF au total, mais avec un seul vendeur pour : Savum Cleap porte-savon avec cordon ; Savum savon solide Nature 75 g ; Savum savon solide Lavande 75 g. Pas assez de sources pour conclure.",
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Un seul marchand pour : Savum Cleap porte-savon avec cordon ; Savum savon solide Nature 75 g ; Savum savon solide Lavande 75 g.",
+          "Référence : 3 × 14.90 CHF (Savum Cleap porte-savon avec cordon) + 3 × 6.90 CHF (Savum savon solide Nature 75 g) + 3 × 6.90 CHF (Savum savon solide Lavande 75 g)."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

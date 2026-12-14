@@ -1,0 +1,319 @@
+{
+  "id": "101853",
+  "titre": "WhyNote Carnets réutilisables A5 et Pocket, recharges, accessoires et plannings familiaux",
+  "univers": "Tech & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/101853",
+  "prixMin": 15.9,
+  "prixMax": 59.9,
+  "debut": "2026-12-13T20:00:00.000+01:00",
+  "fin": "2026-12-14T20:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "172112",
+      "nom": "Pack A5 complet (comprend carnet A5 + kit de nettoyage + mémo + recharge 6 feuilles jeux + set de 4 marqueurs)",
+      "prixQoqa": 59.9,
+      "prixBarreQoqa": 82.4,
+      "variante": "Tsunami",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 173,
+      "composants": [
+        {
+          "description": "Carnet A5 réutilisable WhyNote, design Tsunami",
+          "quantite": 1,
+          "unite": "carnet",
+          "requete": "WhyNote carnet A5",
+          "preuves": [
+            {
+              "titre": "CARNET DE NOTES RÉUTILISABLE A5 WHYNOTE",
+              "marchand": "frappe.ch",
+              "prix": 34,
+              "lien": "https://www.frappe.ch/shop/CARNET-DE-NOTES-REUTILISABLE-A5-WHYNOTE-p671792527",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même carnet WhyNote A5 et même prix par carnet, mais le design Tsunami n'apparaît pas sur la page, qui ne propose que Swiss Army Camo, Sapeur pompier, Ambulance et Police.",
+              "source": "web",
+              "citation": "CHF 34.00 Couleur Choisissez s'il vous pla&icirc;t",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 40
+        },
+        {
+          "description": "Kit de nettoyage WhyNote (flacon, éponge, chiffon microfibre)",
+          "quantite": 1,
+          "unite": "kit",
+          "requete": "WhyNote kit nettoyage",
+          "preuves": [
+            {
+              "titre": "WhyNote - kit de nettoyage",
+              "marchand": "kramerkrieg.ch",
+              "prix": 7.9,
+              "lien": "https://www.kramerkrieg.ch/whynote/5601-whynote-kit-de-nettoyage.html",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même kit WhyNote composé d'un flacon atomiseur, d'une éponge et d'une lingette microfibre, vendu à l'unité.",
+              "source": "web",
+              "citation": "WhyNote - kit de nettoyage 7,90 CHF TTC",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Kit de nettoyage avec éponge",
+              "marchand": "natureetdecouvertes.ch",
+              "prix": 7.9,
+              "lien": "https://www.natureetdecouvertes.ch/kit-de-nettoyage-avec-eponge.html",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même kit WhyNote avec 1 flacon atomiseur, 1 éponge et 1 lingette microfibre, vendu à l'unité.",
+              "source": "web",
+              "citation": "Pour effacer vos pages en un instant. Lire la suite Fr. 7.90",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 41
+        },
+        {
+          "description": "Mémo Post WhyNote",
+          "quantite": 1,
+          "unite": "mémo",
+          "requete": "WhyNote mémo",
+          "preuves": [
+            {
+              "titre": "MEMO POST - WHYNOTE",
+              "marchand": "aromacos.ch",
+              "prix": 2.13,
+              "lien": "https://www.aromacos.ch/papeterie/1811-memo-post-whynote-7640167320851.html",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Prix très inférieur à celui de QoQa : à vérifier. 14.9 CHF les 7. Le pack contient 7 mémos (7 couleurs) et 1 stylo WhyNote noir pour 14.90 CHF, soit un prix couvrant 7 mémos.",
+              "source": "web",
+              "citation": "Disponible 14.90 CHF Je commande",
+              "unitesPrix": 7
+            }
+          ],
+          "ecartes": 42
+        },
+        {
+          "description": "Recharge WhyNote 6 feuilles jeux",
+          "quantite": 1,
+          "unite": "recharge",
+          "requete": "WhyNote recharge jeux",
+          "preuves": [],
+          "ecartes": 10
+        },
+        {
+          "description": "Set de 4 marqueurs effaçables WhyNote, pointe fine",
+          "quantite": 1,
+          "unite": "set",
+          "requete": "WhyNote marqueurs effaçables",
+          "preuves": [
+            {
+              "titre": "Feutre effaçable F - Bleu",
+              "marchand": "aromacos.ch",
+              "prix": 6.9,
+              "lien": "https://www.aromacos.ch/papeterie/18779-feutre-effacable-f-bleu-7640167321247.html",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même marque, même pointe fine F et même couleur bleue, mais c'est un seul feutre et non un set de 4.",
+              "source": "web",
+              "citation": "Derniers articles en stock 6.90 CHF Je commande",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 40
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Carnet A5 réutilisable WhyNote, design Tsunami ; Mémo Post WhyNote ; Recharge WhyNote 6 feuilles jeux ; Set de 4 marqueurs effaçables WhyNote, pointe fine."
+        ]
+      }
+    },
+    {
+      "id": "172219",
+      "nom": "Carnet A5 + kit de nettoyage",
+      "prixQoqa": 29.9,
+      "prixBarreQoqa": 39.9,
+      "variante": "Panda au Piano",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 82,
+      "composants": [
+        {
+          "description": "Carnet A5 réutilisable WhyNote, design Panda au Piano",
+          "quantite": 1,
+          "unite": "carnet",
+          "requete": "WhyNote carnet A5",
+          "preuves": [],
+          "ecartes": 41
+        },
+        {
+          "description": "Kit de nettoyage WhyNote (flacon, éponge, chiffon microfibre)",
+          "quantite": 1,
+          "unite": "kit",
+          "requete": "WhyNote kit nettoyage",
+          "preuves": [
+            {
+              "titre": "WhyNote - kit de nettoyage",
+              "marchand": "kramerkrieg.ch",
+              "prix": 7.9,
+              "lien": "https://www.kramerkrieg.ch/whynote/5601-whynote-kit-de-nettoyage.html",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même kit WhyNote composé d'un flacon atomiseur, d'une éponge et d'une lingette microfibre, vendu à l'unité.",
+              "source": "web",
+              "citation": "WhyNote - kit de nettoyage 7,90 CHF TTC",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Kit de nettoyage avec éponge",
+              "marchand": "natureetdecouvertes.ch",
+              "prix": 7.9,
+              "lien": "https://www.natureetdecouvertes.ch/kit-de-nettoyage-avec-eponge.html",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même kit WhyNote avec 1 flacon atomiseur, 1 éponge et 1 lingette microfibre, vendu à l'unité.",
+              "source": "web",
+              "citation": "Pour effacer vos pages en un instant. Lire la suite Fr. 7.90",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 41
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Carnet A5 réutilisable WhyNote, design Panda au Piano."
+        ]
+      }
+    },
+    {
+      "id": "172221",
+      "nom": "Carnet Pocket + kit de nettoyage",
+      "prixQoqa": 19.9,
+      "prixBarreQoqa": 29.9,
+      "variante": "Panda au Piano",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 81,
+      "composants": [
+        {
+          "description": "Carnet Pocket réutilisable WhyNote, design Panda au Piano",
+          "quantite": 1,
+          "unite": "carnet",
+          "requete": "WhyNote carnet Pocket",
+          "preuves": [
+            {
+              "titre": "Whynote pocket panda carnet effaçable #",
+              "marchand": "ca-cartonne.ch",
+              "prix": 24.9,
+              "lien": "https://ca-cartonne.ch/shop/papeterie-bureau-ecole/carnet/whynote-panda-pocket-carnet-effacable/",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même carnet WhyNote Pocket Panda, mais la page ne mentionne pas le design « Panda au Piano » et ne précise pas de pack.",
+              "source": "web",
+              "citation": "CHF\n24.90\nCe bloc-notes réutilisable vous permet d’effacer ses pages à volonté",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 40
+        },
+        {
+          "description": "Kit de nettoyage WhyNote (flacon, éponge, chiffon microfibre)",
+          "quantite": 1,
+          "unite": "kit",
+          "requete": "WhyNote kit nettoyage",
+          "preuves": [
+            {
+              "titre": "WhyNote - kit de nettoyage",
+              "marchand": "kramerkrieg.ch",
+              "prix": 7.9,
+              "lien": "https://www.kramerkrieg.ch/whynote/5601-whynote-kit-de-nettoyage.html",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même kit WhyNote composé d'un flacon atomiseur, d'une éponge et d'une lingette microfibre, vendu à l'unité.",
+              "source": "web",
+              "citation": "WhyNote - kit de nettoyage 7,90 CHF TTC",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Kit de nettoyage avec éponge",
+              "marchand": "natureetdecouvertes.ch",
+              "prix": 7.9,
+              "lien": "https://www.natureetdecouvertes.ch/kit-de-nettoyage-avec-eponge.html",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même kit WhyNote avec 1 flacon atomiseur, 1 éponge et 1 lingette microfibre, vendu à l'unité.",
+              "source": "web",
+              "citation": "Pour effacer vos pages en un instant. Lire la suite Fr. 7.90",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 41
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Carnet Pocket réutilisable WhyNote, design Panda au Piano."
+        ]
+      }
+    },
+    {
+      "id": "172223",
+      "nom": "Accessoires",
+      "prixQoqa": 15.9,
+      "prixBarreQoqa": 19.9,
+      "variante": "Crayons Cire Effaçables - SET",
+      "requete": "WhyNote crayons cire effaçables",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 52,
+      "composants": [
+        {
+          "description": "Crayons de cire effaçables WhyNote, set",
+          "quantite": 1,
+          "unite": "set",
+          "requete": "WhyNote crayons cire effaçables",
+          "preuves": [],
+          "ecartes": 52
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Pas de prix sûr pour : Carnet A5 réutilisable WhyNote, design Tsunami ; Mémo Post WhyNote ; Recharge WhyNote 6 feuilles jeux ; Set de 4 marqueurs effaçables WhyNote, pointe fine."
+    ]
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

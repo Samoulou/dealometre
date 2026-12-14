@@ -1,0 +1,273 @@
+{
+  "id": "102214",
+  "titre": "Daï Skincare Soins visage, contour des yeux et mains",
+  "univers": "Bien-être",
+  "lien": "https://www.qoqa.ch/fr/offers/102214",
+  "prixMin": 19.9,
+  "prixMax": 79.9,
+  "debut": "2026-12-13T20:00:00.000+01:00",
+  "fin": "2026-12-14T20:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "173588",
+      "nom": "Pack découverte",
+      "prixQoqa": 79.9,
+      "prixBarreQoqa": 130,
+      "variante": "1x Boîte de 4 masques régénérant soin complet visage et cou + 1x Boîte de 4 patchs régénérants contour des yeux en biocellulose + 4x Gants régénérants soin des mains",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 76,
+      "composants": [
+        {
+          "description": "Masque régénérant soin complet visage et cou Daï Skincare, boîte de 4 masques",
+          "quantite": 1,
+          "unite": "boîte",
+          "requete": "Daï Skincare masque régénérant",
+          "preuves": [
+            {
+              "titre": "Masque Régénérant Daï, la boîte de 4 masques",
+              "marchand": "comme-sur-un-nuage.ch",
+              "prix": 9.75,
+              "lien": "https://comme-sur-un-nuage.ch/lassociation-parfaite-pour-votre-peau/",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Prix par lot de 4, plus grand que celui de QoQa. 39 CHF les 4. La page indique 39.- pour la boîte de 4 masques Daï, soit le même produit et le même conditionnement.",
+              "source": "web",
+              "citation": "La boîte de 4 masques Daï : 39.-",
+              "unitesPrix": 4
+            },
+            {
+              "titre": "MASQUE REGENERANT SOIN COMPLET – 1 boite (4 masques)",
+              "marchand": "bodytec4u.ch",
+              "prix": 9.75,
+              "lien": "https://bodytec4u.ch/produit/masque-regenerant-soin-complet/",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Prix par lot de 4, plus grand que celui de QoQa. 39 CHF les 4. La fiche produit affiche 39.00 CHF pour 1 boîte de 4 masques, soit le même produit et le même conditionnement.",
+              "source": "web",
+              "citation": "1 boîte CHF 39.00",
+              "unitesPrix": 4
+            }
+          ],
+          "ecartes": 22
+        },
+        {
+          "description": "Patchs régénérants contour des yeux en biocellulose Daï Skincare, boîte de 4 paires",
+          "quantite": 1,
+          "unite": "boîte",
+          "requete": "Daï Skincare patchs contour des yeux",
+          "preuves": [],
+          "ecartes": 42
+        },
+        {
+          "description": "Gants régénérants soin des mains Daï Skincare",
+          "quantite": 4,
+          "unite": "article",
+          "requete": "Daï Skincare gants mains",
+          "preuves": [
+            {
+              "titre": "LES GANTS RÉGÉNÉRANTS",
+              "marchand": "acropole-academy.ch",
+              "prix": 12,
+              "lien": "https://www.acropole-academy.ch/boutique",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même produit (gants régénérants soin des mains), prix à l'unité ; attribution déduite de l'ordre des blocs de prix, le troisième produit étant celui sans option boîte, et la formule diffère légèrement",
+              "source": "web",
+              "citation": "Prix : CHF 12.-/unité Je commande",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 12
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Masque régénérant soin complet visage et cou Daï Skincare, boîte de 4 masques ; Patchs régénérants contour des yeux en biocellulose Daï Skincare, boîte de 4 paires."
+        ]
+      }
+    },
+    {
+      "id": "173130",
+      "nom": "Masque régénérant soin complet - Visage et cou – 1 boîte de 4 masques",
+      "prixQoqa": 33.9,
+      "prixBarreQoqa": 48,
+      "variante": "Masque régénérant soin complet visage et cou Daï Skincare – Boîte de 4",
+      "requete": "Daï Skincare masque régénérant",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Masque Régénérant Daï, la boîte de 4 masques",
+          "marchand": "comme-sur-un-nuage.ch",
+          "prix": 9.75,
+          "lien": "https://comme-sur-un-nuage.ch/lassociation-parfaite-pour-votre-peau/",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Prix par lot de 4, plus grand que celui de QoQa. 39 CHF les 4. La page indique 39.- pour la boîte de 4 masques Daï, soit le même produit et le même conditionnement.",
+          "source": "web",
+          "citation": "La boîte de 4 masques Daï : 39.-",
+          "unitesPrix": 4
+        },
+        {
+          "titre": "MASQUE REGENERANT SOIN COMPLET – 1 boite (4 masques)",
+          "marchand": "bodytec4u.ch",
+          "prix": 9.75,
+          "lien": "https://bodytec4u.ch/produit/masque-regenerant-soin-complet/",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Prix par lot de 4, plus grand que celui de QoQa. 39 CHF les 4. La fiche produit affiche 39.00 CHF pour 1 boîte de 4 masques, soit le même produit et le même conditionnement.",
+          "source": "web",
+          "citation": "1 boîte CHF 39.00",
+          "unitesPrix": 4
+        }
+      ],
+      "ecartes": 22,
+      "composants": [
+        {
+          "description": "Masque régénérant soin complet visage et cou Daï Skincare, boîte de 4 masques",
+          "quantite": 1,
+          "unite": "boîte",
+          "requete": "Daï Skincare masque régénérant",
+          "preuves": [
+            {
+              "titre": "Masque Régénérant Daï, la boîte de 4 masques",
+              "marchand": "comme-sur-un-nuage.ch",
+              "prix": 9.75,
+              "lien": "https://comme-sur-un-nuage.ch/lassociation-parfaite-pour-votre-peau/",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Prix par lot de 4, plus grand que celui de QoQa. 39 CHF les 4. La page indique 39.- pour la boîte de 4 masques Daï, soit le même produit et le même conditionnement.",
+              "source": "web",
+              "citation": "La boîte de 4 masques Daï : 39.-",
+              "unitesPrix": 4
+            },
+            {
+              "titre": "MASQUE REGENERANT SOIN COMPLET – 1 boite (4 masques)",
+              "marchand": "bodytec4u.ch",
+              "prix": 9.75,
+              "lien": "https://bodytec4u.ch/produit/masque-regenerant-soin-complet/",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Prix par lot de 4, plus grand que celui de QoQa. 39 CHF les 4. La fiche produit affiche 39.00 CHF pour 1 boîte de 4 masques, soit le même produit et le même conditionnement.",
+              "source": "web",
+              "citation": "1 boîte CHF 39.00",
+              "unitesPrix": 4
+            }
+          ],
+          "ecartes": 22
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        ]
+      }
+    },
+    {
+      "id": "173409",
+      "nom": "Masque régénérant soin complet - Visage et cou – 2 boîtes de 4 masques",
+      "prixQoqa": 55.9,
+      "prixBarreQoqa": 87,
+      "variante": "Masque régénérant soin complet visage et cou Daï Skincare – Boîte de 4",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 22,
+      "composants": [
+        {
+          "description": "Masque régénérant soin complet visage et cou Daï Skincare, boîte de 4 masques",
+          "quantite": 2,
+          "unite": "boîte",
+          "requete": "Daï Skincare masque régénérant",
+          "preuves": [
+            {
+              "titre": "Masque Régénérant Daï, la boîte de 4 masques",
+              "marchand": "comme-sur-un-nuage.ch",
+              "prix": 9.75,
+              "lien": "https://comme-sur-un-nuage.ch/lassociation-parfaite-pour-votre-peau/",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Prix par lot de 4, plus grand que celui de QoQa. 39 CHF les 4. La page indique 39.- pour la boîte de 4 masques Daï, soit le même produit et le même conditionnement.",
+              "source": "web",
+              "citation": "La boîte de 4 masques Daï : 39.-",
+              "unitesPrix": 4
+            },
+            {
+              "titre": "MASQUE REGENERANT SOIN COMPLET – 1 boite (4 masques)",
+              "marchand": "bodytec4u.ch",
+              "prix": 9.75,
+              "lien": "https://bodytec4u.ch/produit/masque-regenerant-soin-complet/",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Prix par lot de 4, plus grand que celui de QoQa. 39 CHF les 4. La fiche produit affiche 39.00 CHF pour 1 boîte de 4 masques, soit le même produit et le même conditionnement.",
+              "source": "web",
+              "citation": "1 boîte CHF 39.00",
+              "unitesPrix": 4
+            }
+          ],
+          "ecartes": 22
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Masque régénérant soin complet visage et cou Daï Skincare, boîte de 4 masques."
+        ]
+      }
+    },
+    {
+      "id": "173131",
+      "nom": "Patchs régénérants biocellulose - Contour des yeux – Boîte de 4 paires",
+      "prixQoqa": 29.9,
+      "prixBarreQoqa": 43,
+      "variante": "Patchs régénérants contour des yeux en biocellulose Daï Skincare – Boîte de 4 paires",
+      "requete": "Daï Skincare patchs contour des yeux",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 42,
+      "composants": [
+        {
+          "description": "Patchs régénérants contour des yeux en biocellulose Daï Skincare, boîte de 4 paires",
+          "quantite": 1,
+          "unite": "boîte",
+          "requete": "Daï Skincare patchs contour des yeux",
+          "preuves": [],
+          "ecartes": 42
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 3,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Pas de prix sûr pour : Masque régénérant soin complet visage et cou Daï Skincare, boîte de 4 masques ; Patchs régénérants contour des yeux en biocellulose Daï Skincare, boîte de 4 paires."
+    ]
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

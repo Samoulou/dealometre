@@ -1,0 +1,230 @@
+{
+  "id": "102093",
+  "titre": "Eskimo Plaids tout doux",
+  "univers": "Maison",
+  "lien": "https://www.qoqa.ch/fr/offers/102093",
+  "prixMin": 46.9,
+  "prixMax": 299,
+  "debut": "2026-12-13T12:00:00.000+01:00",
+  "fin": "2026-12-14T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "172597",
+      "nom": "Couverture en laine Army 140x200cm",
+      "prixQoqa": 99.9,
+      "prixBarreQoqa": null,
+      "variante": "Edelweiss",
+      "requete": "Eskimo Army couverture",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Eskimo, Couverture, couverture militaire (200 x 140 cm)",
+          "marchand": "galaxus.ch",
+          "prix": 96.9,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Eskimo « couverture militaire » 200 x 140 cm : probablement le modèle Army, mais le titre est générique et ne nomme pas le modèle ni la version Edelweiss.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Eskimo Couverture Couverture de l'armée",
+          "marchand": "galaxus.ch",
+          "prix": 113,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Eskimo+Army+couverture&prds=localAnnotatedOfferId:1,catalogid:5696853627677007453,gpcid:989659617372478015,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle « Couverture de l'armée » d'Eskimo, titre abrégé sans précision de la version Edelweiss.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Eskimo - Couverture Edelweiss 140 x 200 cm, Brun/Rouge",
+          "marchand": "galaxus.ch",
+          "prix": 121.15,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Eskimo+Army+couverture&prds=localAnnotatedOfferId:1,catalogid:455095082239794222,gpcid:11164552569382701255,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Eskimo Couverture Edelweiss en 140 x 200 cm : même version, seule la couleur Brun/Rouge diffère.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Eskimo Couverture Couverture de l'armée",
+          "marchand": "galaxus.ch",
+          "prix": 123,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Eskimo+Army+couverture&prds=localAnnotatedOfferId:1,catalogid:5696853627677007453,gpcid:989659617372478015,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle « Couverture de l'armée » d'Eskimo, titre abrégé sans précision de la version Edelweiss.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 36,
+      "composants": [
+        {
+          "description": "Eskimo couverture en laine Army 140x200 cm, version Edelweiss (bande jacquard edelweiss, laine 90% laine / 10% acrylique)",
+          "quantite": 1,
+          "unite": "couverture",
+          "requete": "Eskimo Army couverture",
+          "preuves": [
+            {
+              "titre": "Eskimo, Couverture, couverture militaire (200 x 140 cm)",
+              "marchand": "galaxus.ch",
+              "prix": 96.9,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Eskimo « couverture militaire » 200 x 140 cm : probablement le modèle Army, mais le titre est générique et ne nomme pas le modèle ni la version Edelweiss.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Eskimo Couverture Couverture de l'armée",
+              "marchand": "galaxus.ch",
+              "prix": 113,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Eskimo+Army+couverture&prds=localAnnotatedOfferId:1,catalogid:5696853627677007453,gpcid:989659617372478015,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle « Couverture de l'armée » d'Eskimo, titre abrégé sans précision de la version Edelweiss.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Eskimo - Couverture Edelweiss 140 x 200 cm, Brun/Rouge",
+              "marchand": "galaxus.ch",
+              "prix": 121.15,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Eskimo+Army+couverture&prds=localAnnotatedOfferId:1,catalogid:455095082239794222,gpcid:11164552569382701255,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Eskimo Couverture Edelweiss en 140 x 200 cm : même version, seule la couleur Brun/Rouge diffère.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Eskimo Couverture Couverture de l'armée",
+              "marchand": "galaxus.ch",
+              "prix": 123,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Eskimo+Army+couverture&prds=localAnnotatedOfferId:1,catalogid:5696853627677007453,gpcid:989659617372478015,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle « Couverture de l'armée » d'Eskimo, titre abrégé sans précision de la version Edelweiss.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 36
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 113,
+        "ecart": 0.11592920353982296,
+        "reserves": [
+          "Trouvé à 113.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "172598",
+      "nom": "Coussin en laine Army 45x45cm",
+      "prixQoqa": 59.9,
+      "prixBarreQoqa": null,
+      "variante": "Edelweiss",
+      "requete": "Eskimo Army coussin",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 80,
+      "composants": [
+        {
+          "description": "Eskimo coussin en laine Army 45x45 cm, version Edelweiss (housse 90% laine / 10% acrylique, garnissage ouate polyester)",
+          "quantite": 1,
+          "unite": "coussin",
+          "requete": "Eskimo Army coussin",
+          "preuves": [],
+          "ecartes": 80
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "172599",
+      "nom": "Couverture en laine mérinos 140x200cm",
+      "prixQoqa": 179,
+      "prixBarreQoqa": null,
+      "variante": "Checks",
+      "requete": "Eskimo Checks couverture",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 81,
+      "composants": [
+        {
+          "description": "Eskimo couverture en laine mérinos Checks 140x200 cm (100% laine mérinos, franges)",
+          "quantite": 1,
+          "unite": "couverture",
+          "requete": "Eskimo Checks couverture",
+          "preuves": [],
+          "ecartes": 81
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "172600",
+      "nom": "Coussin en laine mérinos 45x45cm",
+      "prixQoqa": 69.9,
+      "prixBarreQoqa": null,
+      "variante": "Checks",
+      "requete": "Eskimo Checks coussin",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 83,
+      "composants": [
+        {
+          "description": "Eskimo coussin en laine mérinos Checks 45x45 cm (housse 100% laine mérinos, garnissage plumes blanches)",
+          "quantite": 1,
+          "unite": "coussin",
+          "requete": "Eskimo Checks coussin",
+          "preuves": [],
+          "ecartes": 83
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 9,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 113,
+    "ecart": 0.11592920353982296,
+    "reserves": [
+      "Trouvé à 113.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+      "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+      "Un seul marchand suisse vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

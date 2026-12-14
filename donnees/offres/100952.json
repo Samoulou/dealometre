@@ -1,0 +1,54 @@
+{
+  "id": "100952",
+  "titre": "Laguiole Village x QoQa Couteaux pliables collectors, édition loutre QoQa",
+  "univers": "Cuisine",
+  "lien": "https://www.qoqa.ch/fr/offers/100952",
+  "prixMin": 119,
+  "prixMax": 119,
+  "debut": "2026-12-13T12:00:00.000+01:00",
+  "fin": "2026-12-14T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "168498",
+      "nom": "Laguiole Village",
+      "prixQoqa": 119,
+      "prixBarreQoqa": null,
+      "variante": "Couteau collector loutre coquine",
+      "requete": "Laguiole Village loutre coquine",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 58,
+      "composants": [
+        {
+          "description": "Couteau pliant Laguiole Village 12 cm, manche en bois d'olivier, lame en acier inoxydable 14C28N, édition collector loutre coquine",
+          "quantite": 1,
+          "unite": "couteau",
+          "requete": "Laguiole Village loutre coquine",
+          "preuves": [],
+          "ecartes": 58
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "101929",
+  "titre": "ARVA Pack de sauvetage avalanche EVO5+ TS",
+  "univers": "Sport",
+  "lien": "https://www.qoqa.ch/fr/offers/101929",
+  "prixMin": 259,
+  "prixMax": 259,
+  "debut": "2026-12-13T12:00:00.000+01:00",
+  "fin": "2026-12-15T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "172640",
+      "nom": "Pack sauvetage avalanche EVO5+ TS 2027",
+      "prixQoqa": 259,
+      "prixBarreQoqa": 328.5,
+      "variante": "Pack sauvetage avalanche EVO5+ 2027",
+      "requete": "ARVA pack EVO5+ TS",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 34,
+      "composants": [
+        {
+          "description": "ARVA pack de sauvetage avalanche EVO5+ TS 2027 (DVA EVO5+, sonde Access 240, pelle télescopique Access TS)",
+          "quantite": 1,
+          "unite": "pack",
+          "requete": "ARVA pack EVO5+ TS",
+          "preuves": [],
+          "ecartes": 34
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

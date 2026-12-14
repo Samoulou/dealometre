@@ -1,0 +1,355 @@
+{
+  "id": "101532",
+  "titre": "Arlo Packs caméras extérieures avec panneaux solaires et duo caméra intérieure + sonnette vidéo",
+  "univers": "Brico, Jardin & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/101532",
+  "prixMin": 59.9,
+  "prixMax": 99.9,
+  "debut": "2026-12-13T12:00:00.000+01:00",
+  "fin": "2026-12-15T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "170473",
+      "nom": "Caméra intérieur Essential Indoor 2K +Sonnette Essential 2",
+      "prixQoqa": 59.9,
+      "prixBarreQoqa": 99.8,
+      "variante": "Caméra intérieur Essential Indoor 2K +Sonnette Essential 2",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 76,
+      "composants": [
+        {
+          "description": "Arlo Essential Indoor 2K, caméra intérieure 2K",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Arlo Essential Indoor 2K",
+          "preuves": [],
+          "ecartes": 41
+        },
+        {
+          "description": "Arlo Essential 2, sonnette vidéo HD",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Arlo Essential 2 sonnette",
+          "preuves": [
+            {
+              "titre": "Arlo Sonnette vidéo Essential 2 HD avec caméra et détecteur de mouvement",
+              "marchand": "techstudio.ch",
+              "prix": 245,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+2+sonnette+Essential&prds=localAnnotatedOfferId:1,catalogid:15000287975520656315,gpcid:3125157599992608801,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même sonnette vidéo Arlo Essential 2 HD avec caméra et détecteur de mouvement, chez un autre marchand.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Arlo Sonnette vidéo Essential 2 HD avec caméra et détecteur de mouvement",
+              "marchand": "galaxus.ch",
+              "prix": 247,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+2+sonnette+Essential&prds=localAnnotatedOfferId:1,catalogid:15000287975520656315,gpcid:3125157599992608801,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même sonnette vidéo Arlo Essential 2 HD avec caméra et détecteur de mouvement.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 35
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Arlo Essential Indoor 2K, caméra intérieure 2K."
+        ]
+      }
+    },
+    {
+      "id": "170475",
+      "nom": "Pack de caméras 2K Essential 2 + panneaux solaires",
+      "prixQoqa": 69.9,
+      "prixBarreQoqa": 140,
+      "variante": "2 caméras 2K Essential 2 + 2 panneaux solaires",
+      "requete": "Arlo Essential 2 solaire",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Arlo Essential 3 HD avec panneau solaire",
+          "marchand": "galaxus.ch",
+          "prix": 138,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Essential+2+solaire&prds=localAnnotatedOfferId:1,catalogid:18230629206612932124,gpcid:6159541581247663187,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Essential 3 en HD au lieu de 2K : génération et résolution différentes, mais caméra solaire avec panneau.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Arlo Essential 3 HD avec panneau solaire",
+          "marchand": "digitec.ch",
+          "prix": 138,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Essential+2+solaire&prds=localAnnotatedOfferId:1,catalogid:18230629206612932124,gpcid:6159541581247663187,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Essential 3 en HD avec panneau solaire : génération et résolution différentes du modèle 2K, nombre d'unités non précisé.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Arlo Essential 3 2K set avec panneau solaire",
+          "marchand": "digitec.ch",
+          "prix": 140,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Pack+de+cam%C3%A9ras+2K+Essential+2&prds=localAnnotatedOfferId:1,catalogid:3801254751710393128,gpcid:1263557652117537872,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même set 2K avec panneau solaire, mais génération 3 au lieu de 2.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Arlo Caméra de sécurité solaire Essential FHD – Blanche FHD",
+          "marchand": "Brack",
+          "prix": 149,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Essential+2+solaire&prds=localAnnotatedOfferId:1,catalogid:15558581560694978321,gpcid:2591570314648641726,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Essential en version FHD au lieu de 2K, avec un nombre d'unités non précisé.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Arlo Essential 3 2K set avec panneau solaire",
+          "marchand": "Swisscom",
+          "prix": 149,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Pack+de+cam%C3%A9ras+2K+Essential+2&prds=localAnnotatedOfferId:1,catalogid:3801254751710393128,gpcid:1263557652117537872,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même gamme Arlo 2K avec panneau solaire en set, mais génération 3 au lieu de 2.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Arlo Essential 3 HD avec panneau solaire",
+          "marchand": "MediaMarkt Suisse",
+          "prix": 149.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Essential+2+solaire&prds=localAnnotatedOfferId:1,catalogid:18230629206612932124,gpcid:6159541581247663187,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Essential 3 en HD avec panneau solaire : génération et résolution différentes du modèle 2K, nombre d'unités non précisé.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Arlo ESSENTIAL 3 2K W/SOLAR PANELS 2PCS; Telecamera di sicurezza + pannello solare",
+          "marchand": "MediaMarkt Svizzera",
+          "prix": 159.7,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Essential 3 2K avec 2 panneaux : même résolution et même lot, mais la mention « Essential 3 » indique une génération différente.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Arlo Caméra de sécurité solaire Essential 2K",
+          "marchand": "Manor.ch",
+          "prix": 226,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Essential+2+solaire&prds=localAnnotatedOfferId:1,catalogid:16588163922635629057,gpcid:6448398870656670846,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même modèle Essential 2K sans indication du nombre de caméras ; le lot reste incertain.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Arlo Essential 3 2K set avec panneau solaire",
+          "marchand": "Brack",
+          "prix": 230.45,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Pack+de+cam%C3%A9ras+2K+Essential+2&prds=localAnnotatedOfferId:1,catalogid:3801254751710393128,gpcid:1263557652117537872,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Set 2K avec panneau solaire, mais génération 3 au lieu de 2.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Arlo Caméra de sécurité solaire Essential Fhd",
+          "marchand": "galaxus.ch",
+          "prix": 247,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Essential+2+solaire&prds=localAnnotatedOfferId:1,catalogid:11604342121163124737,gpcid:525210220467735471,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Essential en version FHD au lieu de 2K, soit un autre écran ou une autre résolution sur le même modèle.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Arlo Caméra de sécurité solaire Essential 2K",
+          "marchand": "Brack",
+          "prix": 299,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Essential+2+solaire&prds=localAnnotatedOfferId:1,catalogid:16588163922635629057,gpcid:6448398870656670846,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même modèle Essential 2K, mais le nombre de caméras (pack de 2 ou unité) n'est pas précisé dans le titre.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Arlo Caméra de sécurité solaire Essential 2K",
+          "marchand": "Manor.ch",
+          "prix": 353.85,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Essential+2+solaire&prds=localAnnotatedOfferId:1,catalogid:16588163922635629057,gpcid:6448398870656670846,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même modèle Essential 2K sans indication du lot ; le prix plus élevé suggère peut-être un pack, mais ce n'est pas confirmé.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 71,
+      "composants": [
+        {
+          "description": "Arlo Essential 2K, pack de 2 caméras extérieures sans fil avec 2 panneaux solaires",
+          "quantite": 1,
+          "unite": "pack",
+          "requete": "Arlo Essential 2 solaire",
+          "preuves": [
+            {
+              "titre": "Arlo Essential 3 HD avec panneau solaire",
+              "marchand": "galaxus.ch",
+              "prix": 138,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Essential+2+solaire&prds=localAnnotatedOfferId:1,catalogid:18230629206612932124,gpcid:6159541581247663187,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Essential 3 en HD au lieu de 2K : génération et résolution différentes, mais caméra solaire avec panneau.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Arlo Essential 3 HD avec panneau solaire",
+              "marchand": "digitec.ch",
+              "prix": 138,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Essential+2+solaire&prds=localAnnotatedOfferId:1,catalogid:18230629206612932124,gpcid:6159541581247663187,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Essential 3 en HD avec panneau solaire : génération et résolution différentes du modèle 2K, nombre d'unités non précisé.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Arlo Essential 3 2K set avec panneau solaire",
+              "marchand": "digitec.ch",
+              "prix": 140,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Pack+de+cam%C3%A9ras+2K+Essential+2&prds=localAnnotatedOfferId:1,catalogid:3801254751710393128,gpcid:1263557652117537872,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même set 2K avec panneau solaire, mais génération 3 au lieu de 2.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Arlo Caméra de sécurité solaire Essential FHD – Blanche FHD",
+              "marchand": "Brack",
+              "prix": 149,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Essential+2+solaire&prds=localAnnotatedOfferId:1,catalogid:15558581560694978321,gpcid:2591570314648641726,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Essential en version FHD au lieu de 2K, avec un nombre d'unités non précisé.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Arlo Essential 3 2K set avec panneau solaire",
+              "marchand": "Swisscom",
+              "prix": 149,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Pack+de+cam%C3%A9ras+2K+Essential+2&prds=localAnnotatedOfferId:1,catalogid:3801254751710393128,gpcid:1263557652117537872,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même gamme Arlo 2K avec panneau solaire en set, mais génération 3 au lieu de 2.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Arlo Essential 3 HD avec panneau solaire",
+              "marchand": "MediaMarkt Suisse",
+              "prix": 149.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Essential+2+solaire&prds=localAnnotatedOfferId:1,catalogid:18230629206612932124,gpcid:6159541581247663187,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Essential 3 en HD avec panneau solaire : génération et résolution différentes du modèle 2K, nombre d'unités non précisé.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Arlo ESSENTIAL 3 2K W/SOLAR PANELS 2PCS; Telecamera di sicurezza + pannello solare",
+              "marchand": "MediaMarkt Svizzera",
+              "prix": 159.7,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Essential 3 2K avec 2 panneaux : même résolution et même lot, mais la mention « Essential 3 » indique une génération différente.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Arlo Caméra de sécurité solaire Essential 2K",
+              "marchand": "Manor.ch",
+              "prix": 226,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Essential+2+solaire&prds=localAnnotatedOfferId:1,catalogid:16588163922635629057,gpcid:6448398870656670846,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même modèle Essential 2K sans indication du nombre de caméras ; le lot reste incertain.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Arlo Essential 3 2K set avec panneau solaire",
+              "marchand": "Brack",
+              "prix": 230.45,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Pack+de+cam%C3%A9ras+2K+Essential+2&prds=localAnnotatedOfferId:1,catalogid:3801254751710393128,gpcid:1263557652117537872,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Set 2K avec panneau solaire, mais génération 3 au lieu de 2.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Arlo Caméra de sécurité solaire Essential Fhd",
+              "marchand": "galaxus.ch",
+              "prix": 247,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Essential+2+solaire&prds=localAnnotatedOfferId:1,catalogid:11604342121163124737,gpcid:525210220467735471,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Essential en version FHD au lieu de 2K, soit un autre écran ou une autre résolution sur le même modèle.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Arlo Caméra de sécurité solaire Essential 2K",
+              "marchand": "Brack",
+              "prix": 299,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Essential+2+solaire&prds=localAnnotatedOfferId:1,catalogid:16588163922635629057,gpcid:6448398870656670846,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même modèle Essential 2K, mais le nombre de caméras (pack de 2 ou unité) n'est pas précisé dans le titre.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Arlo Caméra de sécurité solaire Essential 2K",
+              "marchand": "Manor.ch",
+              "prix": 353.85,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Arlo+Essential+2+solaire&prds=localAnnotatedOfferId:1,catalogid:16588163922635629057,gpcid:6448398870656670846,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même modèle Essential 2K sans indication du lot ; le prix plus élevé suggère peut-être un pack, mais ce n'est pas confirmé.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 71
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Pas de prix sûr pour : Arlo Essential Indoor 2K, caméra intérieure 2K."
+    ]
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

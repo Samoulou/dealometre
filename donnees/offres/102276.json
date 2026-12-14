@@ -1,0 +1,122 @@
+{
+  "id": "102276",
+  "titre": "Château Tirecul La Gravière Madame 2006 & 2021 Monbazillac",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/102276",
+  "prixMin": 72,
+  "prixMax": 405,
+  "debut": "2026-12-13T20:00:00.000+01:00",
+  "fin": "2026-12-14T12:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "173426",
+      "nom": "Madame 2021",
+      "prixQoqa": 72,
+      "prixBarreQoqa": null,
+      "variante": "1 bouteille",
+      "requete": "Tirecul Madame 2021",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 80,
+      "composants": [
+        {
+          "description": "Château Tirecul La Gravière Madame Sélection de Grains Nobles Monbazillac AOC 2021",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Tirecul Madame 2021",
+          "preuves": [],
+          "ecartes": 80
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "173427",
+      "nom": "Madame 2006",
+      "prixQoqa": 72,
+      "prixBarreQoqa": null,
+      "variante": "1 bouteille",
+      "requete": "Tirecul Madame 2006",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 81,
+      "composants": [
+        {
+          "description": "Château Tirecul La Gravière Madame Sélection de Grains Nobles Monbazillac AOC 2006",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Tirecul Madame 2006",
+          "preuves": [],
+          "ecartes": 81
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "173429",
+      "nom": "Dégustation",
+      "prixQoqa": 136,
+      "prixBarreQoqa": null,
+      "variante": "1x 2006 & 1x2021",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 161,
+      "composants": [
+        {
+          "description": "Château Tirecul La Gravière Madame Sélection de Grains Nobles Monbazillac AOC 2006",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Tirecul Madame 2006",
+          "preuves": [],
+          "ecartes": 81
+        },
+        {
+          "description": "Château Tirecul La Gravière Madame Sélection de Grains Nobles Monbazillac AOC 2021",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Tirecul Madame 2021",
+          "preuves": [],
+          "ecartes": 80
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Château Tirecul La Gravière Madame Sélection de Grains Nobles Monbazillac AOC 2006 ; Château Tirecul La Gravière Madame Sélection de Grains Nobles Monbazillac AOC 2021."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

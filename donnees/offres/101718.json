@@ -1,0 +1,281 @@
+{
+  "id": "101718",
+  "titre": "Domaine Cornulus Valais",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/101718",
+  "prixMin": 74,
+  "prixMax": 149,
+  "debut": "2026-12-13T20:00:00.000+01:00",
+  "fin": "2026-12-14T20:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "171133",
+      "nom": "Johannisberg Cœur du Clos des Corbassières 2025",
+      "prixQoqa": 74,
+      "prixBarreQoqa": null,
+      "variante": "3 bouteilles",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 17,
+      "composants": [
+        {
+          "description": "Domaine Cornulus Johannisberg Cœur du Clos des Corbassières 2025, Valais AOC",
+          "quantite": 3,
+          "unite": "bouteilles",
+          "requete": "Cornulus Johannisberg Corbassières",
+          "preuves": [
+            {
+              "titre": "Clos des Corbassières Johannisberg Coeur du Clos Domaine Cornulus",
+              "marchand": "Weinbestellung.ch",
+              "prix": 33.8,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Cornulus+Johannisberg+Corbassi%C3%A8res&prds=localAnnotatedOfferId:1,catalogid:3594791965943903888,gpcid:10715007114942492891,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même cuvée Johannisberg Cœur du Clos du même domaine, seul le millésime n'est pas indiqué.",
+              "source": "shopping"
+            },
+            {
+              "titre": "1x Clos des Corbassières Johannisberg Coeur du Clos 2021 0,75 l - Domaine Cornulus",
+              "marchand": "Weinbestellung.ch",
+              "prix": 33.8,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même cuvée Johannisberg Cœur du Clos, mais millésime 2021 au lieu de 2025.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Petite Arvine, Coeur du Clos des Corbassières, Cornulus - 2025",
+              "marchand": "cavesa.ch",
+              "prix": 38.5,
+              "lien": "https://www.cavesa.ch/petite-arvine-coeur-du-clos-des-corbassieres-cornulus-2025-1006027",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même domaine Cornulus, même cuvée Cœur du Clos des Corbassières, même millésime 2025 ; Johannisberg est un synonyme valaisan du cépage Petite Arvine.",
+              "source": "web",
+              "citation": "Fiche technique > 38,50 CHF",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 17
+        }
+      ],
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 101.4,
+        "ecart": 0.2702169625246549,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Référence : 3 × 33.80 CHF (Domaine Cornulus Johannisberg Cœur du Clos des Corbassières 2025, Valais AOC)."
+        ]
+      }
+    },
+    {
+      "id": "171134",
+      "nom": "Païen-Heida Yoncre 2025",
+      "prixQoqa": 84,
+      "prixBarreQoqa": null,
+      "variante": "3 bouteilles",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 42,
+      "composants": [
+        {
+          "description": "Domaine Cornulus Païen (Heida) Yoncre 2025, Valais AOC",
+          "quantite": 3,
+          "unite": "bouteilles",
+          "requete": "Cornulus Païen Heida Yoncre",
+          "preuves": [],
+          "ecartes": 42
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Domaine Cornulus Païen (Heida) Yoncre 2025, Valais AOC."
+        ]
+      }
+    },
+    {
+      "id": "171135",
+      "nom": "Humagne Blanche Clos de Mangold 2025",
+      "prixQoqa": 84,
+      "prixBarreQoqa": null,
+      "variante": "3 bouteilles",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 81,
+      "composants": [
+        {
+          "description": "Domaine Cornulus Humagne Blanche Clos de Mangold 2025, Valais AOC",
+          "quantite": 3,
+          "unite": "bouteilles",
+          "requete": "Cornulus Humagne Blanche Mangold",
+          "preuves": [
+            {
+              "titre": "Humagne blanche, Clos de Mangold, Cornulus - 2025",
+              "marchand": "cavesa.ch",
+              "prix": 31,
+              "lien": "https://www.cavesa.ch/humagne-blanche-clos-de-mangold-cornulus-2025-1006025",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même cuvée et millésime 2025, mais la contenance n'est pas indiquée sur la page.",
+              "source": "web",
+              "citation": "31,00 CHF Ajoutez au panier",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Humagne blanche Clos de Mangold Valais AOC | 2025 | Domaine Cornulus | 75cl | vin blanc",
+              "marchand": "cantinadelmulino.ch",
+              "prix": 33,
+              "lien": "https://cantinadelmulino.ch/fr/produit/humagne-blanche-clos-de-mangold-valais-aoc-2025-domaine-cornulus-75cl-vin-blanc/",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même cuvée, même millésime 2025, même domaine et contenance 75cl, prix à la bouteille.",
+              "source": "web",
+              "citation": "CHF 33.00 quantité de Humagne blanche Clos de Mangold Valais AOC",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 81
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 99,
+        "ecart": 0.15151515151515152,
+        "reserves": [
+          "Trouvé à 99.00 CHF au total, mais avec un seul vendeur pour : Domaine Cornulus Humagne Blanche Clos de Mangold 2025, Valais AOC. Pas assez de sources pour conclure.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Un seul marchand pour : Domaine Cornulus Humagne Blanche Clos de Mangold 2025, Valais AOC.",
+          "Référence : 3 × 33.00 CHF (Domaine Cornulus Humagne Blanche Clos de Mangold 2025, Valais AOC)."
+        ]
+      }
+    },
+    {
+      "id": "171137",
+      "nom": "Mix Blancs",
+      "prixQoqa": 82,
+      "prixBarreQoqa": null,
+      "variante": "3 bouteilles: 1 de chaque",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 140,
+      "composants": [
+        {
+          "description": "Domaine Cornulus Johannisberg Cœur du Clos des Corbassières 2025, Valais AOC",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Cornulus Johannisberg Corbassières",
+          "preuves": [
+            {
+              "titre": "Clos des Corbassières Johannisberg Coeur du Clos Domaine Cornulus",
+              "marchand": "Weinbestellung.ch",
+              "prix": 33.8,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Cornulus+Johannisberg+Corbassi%C3%A8res&prds=localAnnotatedOfferId:1,catalogid:3594791965943903888,gpcid:10715007114942492891,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même cuvée Johannisberg Cœur du Clos du même domaine, seul le millésime n'est pas indiqué.",
+              "source": "shopping"
+            },
+            {
+              "titre": "1x Clos des Corbassières Johannisberg Coeur du Clos 2021 0,75 l - Domaine Cornulus",
+              "marchand": "Weinbestellung.ch",
+              "prix": 33.8,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même cuvée Johannisberg Cœur du Clos, mais millésime 2021 au lieu de 2025.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Petite Arvine, Coeur du Clos des Corbassières, Cornulus - 2025",
+              "marchand": "cavesa.ch",
+              "prix": 38.5,
+              "lien": "https://www.cavesa.ch/petite-arvine-coeur-du-clos-des-corbassieres-cornulus-2025-1006027",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même domaine Cornulus, même cuvée Cœur du Clos des Corbassières, même millésime 2025 ; Johannisberg est un synonyme valaisan du cépage Petite Arvine.",
+              "source": "web",
+              "citation": "Fiche technique > 38,50 CHF",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 17
+        },
+        {
+          "description": "Domaine Cornulus Païen (Heida) Yoncre 2025, Valais AOC",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Cornulus Païen Heida Yoncre",
+          "preuves": [],
+          "ecartes": 42
+        },
+        {
+          "description": "Domaine Cornulus Humagne Blanche Clos de Mangold 2025, Valais AOC",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Cornulus Humagne Blanche Mangold",
+          "preuves": [
+            {
+              "titre": "Humagne blanche, Clos de Mangold, Cornulus - 2025",
+              "marchand": "cavesa.ch",
+              "prix": 31,
+              "lien": "https://www.cavesa.ch/humagne-blanche-clos-de-mangold-cornulus-2025-1006025",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même cuvée et millésime 2025, mais la contenance n'est pas indiquée sur la page.",
+              "source": "web",
+              "citation": "31,00 CHF Ajoutez au panier",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Humagne blanche Clos de Mangold Valais AOC | 2025 | Domaine Cornulus | 75cl | vin blanc",
+              "marchand": "cantinadelmulino.ch",
+              "prix": 33,
+              "lien": "https://cantinadelmulino.ch/fr/produit/humagne-blanche-clos-de-mangold-valais-aoc-2025-domaine-cornulus-75cl-vin-blanc/",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même cuvée, même millésime 2025, même domaine et contenance 75cl, prix à la bouteille.",
+              "source": "web",
+              "citation": "CHF 33.00 quantité de Humagne blanche Clos de Mangold Valais AOC",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 81
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Domaine Cornulus Païen (Heida) Yoncre 2025, Valais AOC."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 5,
+  "verdict": {
+    "couleur": "vert",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "3 produit(s) de l'offre invérifiable(s)."
+    ]
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

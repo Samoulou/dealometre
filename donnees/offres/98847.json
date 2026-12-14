@@ -1,0 +1,162 @@
+{
+  "id": "98847",
+  "titre": "Adriatico Zero Amaretto sans Alcool",
+  "univers": "Bière, NoLo & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/98847",
+  "prixMin": 25.9,
+  "prixMax": 109,
+  "debut": "2026-12-13T12:00:00.000+01:00",
+  "fin": "2026-12-15T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "161523",
+      "nom": "Adriatico Zero",
+      "prixQoqa": 25.9,
+      "prixBarreQoqa": 39.8,
+      "variante": "1 bouteille",
+      "requete": "Adriatico Zero Amaretto",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Amaretto Adriatico sans Alcool",
+          "marchand": "Drinks.ch",
+          "prix": 27.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Adriatico+Zero+Amaretto&prds=localAnnotatedOfferId:1,catalogid:13245778546935296853,gpcid:3750100740979718352,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Contenance non indiquée chez le marchand. Amaretto Adriatico sans alcool, même modèle, prix cohérent avec une bouteille de 70 cl.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Amaretto Adriatico sans Alcool 70cl",
+          "marchand": "drinks.ch",
+          "prix": 27.9,
+          "lien": "https://www.drinks.ch/fr/amaretto-adriatico-sans-alcool-70cl.html",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même produit sans alcool, même contenance de 70 cl, prix d'une bouteille.",
+          "source": "web",
+          "citation": "CHF 27.90 Incl. TVA plus Frais de livraison",
+          "unitesPrix": 1
+        },
+        {
+          "titre": "Buy Adriatico Amaretto Zero alkoholfrei - Non-Alcoholic Switzerland",
+          "marchand": "bringts.ch",
+          "prix": 28.8,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Contenance non indiquée chez le marchand. Adriatico Amaretto Zero sans alcool, même modèle, prix cohérent avec une bouteille de 70 cl.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Amaretto Adriatico ZERO 0,5%",
+          "marchand": "galaxus.ch",
+          "prix": 28.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Adriatico+Zero+Amaretto&prds=localAnnotatedOfferId:1,catalogid:942704983878447621,gpcid:3189111729713467819,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Contenance non indiquée chez le marchand. Adriatico Amaretto ZERO, même modèle ; la mention 0,5 % vol. est une variante de présentation de la gamme Zero.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Adriatico - Amaretto Sans Alcool \"Zero Proof\"",
+          "marchand": "caveaudebacchus.ch",
+          "prix": 29,
+          "lien": "https://caveaudebacchus.ch/products/adriatico-amaretto-sans-alcool-zero-proof?srsltid=AY6E962GwiXim3_I-6SiWSlAInux8rRFnDnK4fe_z_QA0ekGa1GdjpQn",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même Amaretto Adriatico sans alcool de 70 cl, prix d'une bouteille.",
+          "source": "web",
+          "citation": "Prix régulier 29.00 CHF 29.00 CHF",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 64,
+      "composants": [
+        {
+          "description": "Adriatico Zero Amaretto sans alcool, 70 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Adriatico Zero Amaretto",
+          "preuves": [
+            {
+              "titre": "Amaretto Adriatico sans Alcool",
+              "marchand": "Drinks.ch",
+              "prix": 27.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Adriatico+Zero+Amaretto&prds=localAnnotatedOfferId:1,catalogid:13245778546935296853,gpcid:3750100740979718352,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Amaretto Adriatico sans alcool, même modèle, prix cohérent avec une bouteille de 70 cl.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Amaretto Adriatico sans Alcool 70cl",
+              "marchand": "drinks.ch",
+              "prix": 27.9,
+              "lien": "https://www.drinks.ch/fr/amaretto-adriatico-sans-alcool-70cl.html",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même produit sans alcool, même contenance de 70 cl, prix d'une bouteille.",
+              "source": "web",
+              "citation": "CHF 27.90 Incl. TVA plus Frais de livraison",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Buy Adriatico Amaretto Zero alkoholfrei - Non-Alcoholic Switzerland",
+              "marchand": "bringts.ch",
+              "prix": 28.8,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Adriatico Amaretto Zero sans alcool, même modèle, prix cohérent avec une bouteille de 70 cl.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Amaretto Adriatico ZERO 0,5%",
+              "marchand": "galaxus.ch",
+              "prix": 28.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Adriatico+Zero+Amaretto&prds=localAnnotatedOfferId:1,catalogid:942704983878447621,gpcid:3189111729713467819,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Adriatico Amaretto ZERO, même modèle ; la mention 0,5 % vol. est une variante de présentation de la gamme Zero.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Adriatico - Amaretto Sans Alcool \"Zero Proof\"",
+              "marchand": "caveaudebacchus.ch",
+              "prix": 29,
+              "lien": "https://caveaudebacchus.ch/products/adriatico-amaretto-sans-alcool-zero-proof?srsltid=AY6E962GwiXim3_I-6SiWSlAInux8rRFnDnK4fe_z_QA0ekGa1GdjpQn",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même Amaretto Adriatico sans alcool de 70 cl, prix d'une bouteille.",
+              "source": "web",
+              "citation": "Prix régulier 29.00 CHF 29.00 CHF",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 64
+        }
+      ],
+      "verdict": {
+        "couleur": "jaune",
+        "confiance": "haute",
+        "reference": 27.9,
+        "ecart": 0.07168458781362008,
+        "reserves": [
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "jaune",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": []
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

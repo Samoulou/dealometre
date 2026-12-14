@@ -1,0 +1,62 @@
+{
+  "id": "100703",
+  "titre": "Vault City Alarme gourmandise! Stouts et Imperial Stouts au chocolat",
+  "univers": "Bière, NoLo & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/100703",
+  "prixMin": 41.9,
+  "prixMax": 135,
+  "debut": "2026-12-13T12:00:00.000+01:00",
+  "fin": "2026-12-15T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "167780",
+      "nom": "Vault City",
+      "prixQoqa": 41.9,
+      "prixBarreQoqa": null,
+      "variante": "1x44cl & 5x33cl",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 41,
+      "composants": [
+        {
+          "description": "Bière Vault City 44 cl (stout ou imperial stout au chocolat, au choix)",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Vault City stout",
+          "preuves": [],
+          "ecartes": 12
+        },
+        {
+          "description": "Bière Vault City 33 cl (stout ou imperial stout au chocolat, au choix)",
+          "quantite": 5,
+          "unite": "bouteille",
+          "requete": "Vault City stout",
+          "preuves": [],
+          "ecartes": 29
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Bière Vault City 44 cl (stout ou imperial stout au chocolat, au choix) ; Bière Vault City 33 cl (stout ou imperial stout au chocolat, au choix)."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Pas de prix sûr pour : Bière Vault City 44 cl (stout ou imperial stout au chocolat, au choix) ; Bière Vault City 33 cl (stout ou imperial stout au chocolat, au choix)."
+    ]
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

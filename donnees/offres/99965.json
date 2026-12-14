@@ -1,0 +1,42 @@
+{
+  "id": "99965",
+  "titre": "Hello Candle Bougie édition QoQa!",
+  "univers": "Maison",
+  "lien": "https://www.qoqa.ch/fr/offers/99965",
+  "prixMin": 33,
+  "prixMax": 33,
+  "debut": "2026-12-13T12:00:00.000+01:00",
+  "fin": "2026-12-14T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "165433",
+      "nom": "Bougie XIX QoQa - Rose Santal",
+      "prixQoqa": 33,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

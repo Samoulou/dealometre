@@ -1,0 +1,42 @@
+{
+  "id": "101578",
+  "titre": "Goldmen Ta place pour le concert 100% Goldman à la Genève Arena",
+  "univers": "Expériences",
+  "lien": "https://www.qoqa.ch/fr/offers/101578",
+  "prixMin": 44,
+  "prixMax": 69,
+  "debut": "2026-12-13T10:00:00.000+01:00",
+  "fin": "2026-12-14T10:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "170796",
+      "nom": "1 billet à choix",
+      "prixQoqa": 44,
+      "prixBarreQoqa": 69.9,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+    ]
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "102186",
+  "titre": "Yanic Niederhäuser x QoQa Hoodie exclusif",
+  "univers": "Mode",
+  "lien": "https://www.qoqa.ch/fr/offers/102186",
+  "prixMin": 59,
+  "prixMax": 59,
+  "debut": "2026-12-13T12:00:00.000+01:00",
+  "fin": "2026-12-15T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "173034",
+      "nom": "Hoodie",
+      "prixQoqa": 59,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

@@ -1,0 +1,142 @@
+{
+  "id": "96242",
+  "titre": "Appleton Estate 21 YO Rhum Jamaïque",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/96242",
+  "prixMin": 96,
+  "prixMax": 276,
+  "debut": "2026-12-13T12:00:00.000+01:00",
+  "fin": "2026-12-15T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "154310",
+      "nom": "Appleton Estate 21 YO",
+      "prixQoqa": 96,
+      "prixBarreQoqa": null,
+      "variante": "1x Nassau Valley Cask ",
+      "requete": "Appleton Estate 21 ans",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Appleton Estate 21 Years",
+          "marchand": "Drinks.ch",
+          "prix": 127,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Appleton+21+Estate+ans&prds=localAnnotatedOfferId:1,catalogid:2079740001868883101,gpcid:9201519275435033494,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Contenance non indiquée chez le marchand. Même marque et même âge (21 ans) ; le titre est simplement plus court et omet le nom « Nassau Valley Cask », ce qui reste le même modèle.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Appleton Estate 21 Years",
+          "marchand": "Drinks.ch",
+          "prix": 127,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Appleton+Estate+21+YO&prds=localAnnotatedOfferId:1,catalogid:2079740001868883101,gpcid:9201519275435033494,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Contenance non indiquée chez le marchand. Même marque et même rhum vieilli 21 ans ; le titre omet « Nassau Valley Cask » et le volume, mais l'âge identifie le même modèle.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Appleton Estate Nassau Valley Cask 21 Years Single Estate Jamaican Rum 43° 70cl",
+          "marchand": "ullrich.ch",
+          "prix": 128,
+          "lien": "https://ullrich.ch/de/appleton-estate-nassau-valley-cask-21-years-single-estate-jamaican-rum-430-70cl/46209/",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même rhum Appleton Estate Nassau Valley Cask 21 ans, 43°, 70 cl, vendu à la bouteille.",
+          "source": "web",
+          "citation": "Flasche CHF 128.00 1 x 70cl",
+          "unitesPrix": 1
+        },
+        {
+          "titre": "Appleton : 21 Ans Nassau Valley Casks",
+          "marchand": "fr.millesima.ch",
+          "prix": 148,
+          "lien": "https://fr.millesima.ch/spirits/appleton-21-ans-nassau-valley-casks-0000.html",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même rhum Appleton 21 ans Nassau Valley Casks, 70 cl, 43 % d'alcool, vendu à la bouteille (avec coffret).",
+          "source": "web",
+          "citation": "148.00 CHF T.T.C. (148.00 CHF / unité)",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 52,
+      "composants": [
+        {
+          "description": "Appleton Estate 21 Year Old Nassau Valley Cask rhum de Jamaïque 70 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Appleton Estate 21 ans",
+          "preuves": [
+            {
+              "titre": "Appleton Estate 21 Years",
+              "marchand": "Drinks.ch",
+              "prix": 127,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Appleton+21+Estate+ans&prds=localAnnotatedOfferId:1,catalogid:2079740001868883101,gpcid:9201519275435033494,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même marque et même âge (21 ans) ; le titre est simplement plus court et omet le nom « Nassau Valley Cask », ce qui reste le même modèle.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Appleton Estate 21 Years",
+              "marchand": "Drinks.ch",
+              "prix": 127,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Appleton+Estate+21+YO&prds=localAnnotatedOfferId:1,catalogid:2079740001868883101,gpcid:9201519275435033494,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même marque et même rhum vieilli 21 ans ; le titre omet « Nassau Valley Cask » et le volume, mais l'âge identifie le même modèle.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Appleton Estate Nassau Valley Cask 21 Years Single Estate Jamaican Rum 43° 70cl",
+              "marchand": "ullrich.ch",
+              "prix": 128,
+              "lien": "https://ullrich.ch/de/appleton-estate-nassau-valley-cask-21-years-single-estate-jamaican-rum-430-70cl/46209/",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même rhum Appleton Estate Nassau Valley Cask 21 ans, 43°, 70 cl, vendu à la bouteille.",
+              "source": "web",
+              "citation": "Flasche CHF 128.00 1 x 70cl",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Appleton : 21 Ans Nassau Valley Casks",
+              "marchand": "fr.millesima.ch",
+              "prix": 148,
+              "lien": "https://fr.millesima.ch/spirits/appleton-21-ans-nassau-valley-casks-0000.html",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même rhum Appleton 21 ans Nassau Valley Casks, 70 cl, 43 % d'alcool, vendu à la bouteille (avec coffret).",
+              "source": "web",
+              "citation": "148.00 CHF T.T.C. (148.00 CHF / unité)",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 52
+        }
+      ],
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 128,
+        "ecart": 0.25,
+        "reserves": [
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "vert",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": []
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}

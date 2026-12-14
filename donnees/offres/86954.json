@@ -1,0 +1,162 @@
+{
+  "id": "86954",
+  "titre": "Rab Doudoune synthétique chaude Nebitron Pro",
+  "univers": "Sport",
+  "lien": "https://www.qoqa.ch/fr/offers/86954",
+  "prixMin": 169,
+  "prixMax": 169,
+  "debut": "2026-12-13T12:00:00.000+01:00",
+  "fin": "2026-12-15T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "172003",
+      "nom": "Veste isolante Nebitron Pro – Homme",
+      "prixQoqa": 169,
+      "prixBarreQoqa": 240,
+      "variante": "Couleur: Black - Tailles universelles: S",
+      "requete": "Rab Nebitron Pro",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Rab Nebitron Pro - Doudoune homme",
+          "marchand": "fr.hardloop.ch",
+          "prix": 191.98,
+          "lien": "https://fr.hardloop.ch/produit/67173-rab-nebula-pro-jacket-doudoune-homme?id_product_attribute=772616",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même produit Rab Nebitron Pro, doudoune homme à isolation synthétique PrimaLoft, au prix actuel (le prix initial barré de 240 CHF est ignoré).",
+          "source": "web",
+          "citation": "Prix actuel CHF 191,98",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 69,
+      "composants": [
+        {
+          "description": "Rab Nebitron Pro, veste isolante synthétique homme",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Rab Nebitron Pro",
+          "preuves": [
+            {
+              "titre": "Rab Nebitron Pro - Doudoune homme",
+              "marchand": "fr.hardloop.ch",
+              "prix": 191.98,
+              "lien": "https://fr.hardloop.ch/produit/67173-rab-nebula-pro-jacket-doudoune-homme?id_product_attribute=772616",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même produit Rab Nebitron Pro, doudoune homme à isolation synthétique PrimaLoft, au prix actuel (le prix initial barré de 240 CHF est ignoré).",
+              "source": "web",
+              "citation": "Prix actuel CHF 191,98",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 69
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 191.98,
+        "ecart": 0.1196999687467444,
+        "reserves": [
+          "Trouvé à 191.98 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "172004",
+      "nom": "Veste isolante Nebitron Pro – Femme",
+      "prixQoqa": 169,
+      "prixBarreQoqa": 240,
+      "variante": "Couleur: Black - Tailles universelles: XS",
+      "requete": "Rab Nebitron Pro",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Rab Nebitron Pro Jacket Wmns",
+          "marchand": "transa.ch",
+          "prix": 160.9,
+          "lien": "https://www.transa.ch/de/p/rab-nebitron-pro-jacket-wmns-346325-009/?srsltid=AY6E962hVLVXEczuWPhPJxnAIuFtm1Vt-hlkdVypCybsMB89lU3G44f_",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même veste Rab Nebitron Pro version femme, prix affiché après le prix barré de 229.90 CHF.",
+          "source": "web",
+          "citation": "CHF 160.90",
+          "unitesPrix": 1
+        },
+        {
+          "titre": "Rab Nebitron Pro - Kunstfaserjacke - Damen",
+          "marchand": "hardloop.ch",
+          "prix": 171.97,
+          "lien": "https://www.hardloop.ch/artikel/67199-rab-womens-nebula-pro-jacket-kunstfaserjacke-damen",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même veste Rab Nebitron Pro pour femme, prix actuel affiché (le prix de 240,00 CHF est barré).",
+          "source": "web",
+          "citation": "Aktueller Preis CHF 171,97",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 35,
+      "composants": [
+        {
+          "description": "Rab Nebitron Pro, veste isolante synthétique femme",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Rab Nebitron Pro",
+          "preuves": [
+            {
+              "titre": "Rab Nebitron Pro Jacket Wmns",
+              "marchand": "transa.ch",
+              "prix": 160.9,
+              "lien": "https://www.transa.ch/de/p/rab-nebitron-pro-jacket-wmns-346325-009/?srsltid=AY6E962hVLVXEczuWPhPJxnAIuFtm1Vt-hlkdVypCybsMB89lU3G44f_",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même veste Rab Nebitron Pro version femme, prix affiché après le prix barré de 229.90 CHF.",
+              "source": "web",
+              "citation": "CHF 160.90",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Rab Nebitron Pro - Kunstfaserjacke - Damen",
+              "marchand": "hardloop.ch",
+              "prix": 171.97,
+              "lien": "https://www.hardloop.ch/artikel/67199-rab-womens-nebula-pro-jacket-kunstfaserjacke-damen",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même veste Rab Nebitron Pro pour femme, prix actuel affiché (le prix de 240,00 CHF est barré).",
+              "source": "web",
+              "citation": "Aktueller Preis CHF 171,97",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 35
+        }
+      ],
+      "verdict": {
+        "couleur": "rouge",
+        "confiance": "haute",
+        "reference": 160.9,
+        "ecart": -0.050341827221876904,
+        "reserves": [
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "rouge",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "1 produit(s) de l'offre invérifiable(s)."
+    ]
+  },
+  "releveLe": "2026-12-14T02:34:32.732Z"
+}
