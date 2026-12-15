@@ -1,0 +1,146 @@
+{
+  "id": "100674",
+  "titre": "Colore Box – Expérience artistique immersive jusqu'à 4 personnes Viens te défouler et repars avec 3 tableaux",
+  "univers": "Expériences",
+  "lien": "https://www.qoqa.ch/fr/offers/100674",
+  "prixMin": 299,
+  "prixMax": 299,
+  "debut": "2026-12-15T10:00:00.000+01:00",
+  "fin": "2026-12-17T10:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "167708-2662a625-b984-4a70-8439-28f2fe343625",
+      "nom": "Colore Box",
+      "prixQoqa": 299,
+      "prixBarreQoqa": 430,
+      "variante": "Lausanne",
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "composants": [
+        {
+          "description": "Colore Box, session 45 min avec 3 toiles (1 grande 135 × 85 cm, 2 petites 40 × 50 cm)",
+          "quantite": 4,
+          "unite": "personne",
+          "requete": "Colore Box site officiel Suisse (Lausanne, Genève, Martigny, Zürich)",
+          "preuves": [],
+          "ecartes": 0
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Le site loisirs.ch n'a pas pu être lu (fermé aux robots ou illisible).",
+          "Conditions du bon : Valable du 23 décembre 2026 au 22 décembre 2027, selon disponibilité, horaires et conditions. ; Valable uniquement dans la ville choisie au moment de la commande, sur réservation. ; Le bon n'est pas remboursable et n'est pas nominatif. ; Pour 1 à 4 personnes : 1 session de 45 min, 1 grande toile (135 × 85 cm) et 2 toiles (40 × 50 cm) avec châssis.."
+        ]
+      }
+    },
+    {
+      "id": "167708-9cc752e6-1965-455b-8a64-b2ac5254ba8b",
+      "nom": "Colore Box",
+      "prixQoqa": 299,
+      "prixBarreQoqa": 430,
+      "variante": "Genève",
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "composants": [
+        {
+          "description": "Colore Box, session 45 min avec 3 toiles (1 grande 135 × 85 cm, 2 petites 40 × 50 cm)",
+          "quantite": 4,
+          "unite": "personne",
+          "requete": "Colore Box site officiel Suisse (Lausanne, Genève, Martigny, Zürich)",
+          "preuves": [],
+          "ecartes": 0
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Le site loisirs.ch n'a pas pu être lu (fermé aux robots ou illisible).",
+          "Conditions du bon : Valable du 23 décembre 2026 au 22 décembre 2027, selon disponibilité, horaires et conditions. ; Valable uniquement dans la ville choisie au moment de la commande, sur réservation. ; Le bon n'est pas remboursable et n'est pas nominatif. ; Pour 1 à 4 personnes : 1 session de 45 min, 1 grande toile (135 × 85 cm) et 2 toiles (40 × 50 cm) avec châssis.."
+        ]
+      }
+    },
+    {
+      "id": "167708-4de111cd-959a-4ad6-b3fc-72eb8194a8b4",
+      "nom": "Colore Box",
+      "prixQoqa": 299,
+      "prixBarreQoqa": 430,
+      "variante": "Martigny",
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "composants": [
+        {
+          "description": "Colore Box, session 45 min avec 3 toiles (1 grande 135 × 85 cm, 2 petites 40 × 50 cm)",
+          "quantite": 4,
+          "unite": "personne",
+          "requete": "Colore Box site officiel Suisse (Lausanne, Genève, Martigny, Zürich)",
+          "preuves": [],
+          "ecartes": 0
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Le site loisirs.ch n'a pas pu être lu (fermé aux robots ou illisible).",
+          "Conditions du bon : Valable du 23 décembre 2026 au 22 décembre 2027, selon disponibilité, horaires et conditions. ; Valable uniquement dans la ville choisie au moment de la commande, sur réservation. ; Le bon n'est pas remboursable et n'est pas nominatif. ; Pour 1 à 4 personnes : 1 session de 45 min, 1 grande toile (135 × 85 cm) et 2 toiles (40 × 50 cm) avec châssis.."
+        ]
+      }
+    },
+    {
+      "id": "167708-e406bc54-9bc7-4ac8-9a5a-4ed2f92901b6",
+      "nom": "Colore Box",
+      "prixQoqa": 299,
+      "prixBarreQoqa": 430,
+      "variante": "Zürich",
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "composants": [
+        {
+          "description": "Colore Box, session 45 min avec 3 toiles (1 grande 135 × 85 cm, 2 petites 40 × 50 cm)",
+          "quantite": 4,
+          "unite": "personne",
+          "requete": "Colore Box site officiel Suisse (Lausanne, Genève, Martigny, Zürich)",
+          "preuves": [],
+          "ecartes": 0
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Le site loisirs.ch n'a pas pu être lu (fermé aux robots ou illisible).",
+          "Conditions du bon : Valable du 23 décembre 2026 au 22 décembre 2027, selon disponibilité, horaires et conditions. ; Valable uniquement dans la ville choisie au moment de la commande, sur réservation. ; Le bon n'est pas remboursable et n'est pas nominatif. ; Pour 1 à 4 personnes : 1 session de 45 min, 1 grande toile (135 × 85 cm) et 2 toiles (40 × 50 cm) avec châssis.."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "weekend": "Vendredi soir, samedi et dimanche possibles dans les quatre villes, sur réservation.",
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Le site loisirs.ch n'a pas pu être lu (fermé aux robots ou illisible).",
+      "Conditions du bon : Valable du 23 décembre 2026 au 22 décembre 2027, selon disponibilité, horaires et conditions. ; Valable uniquement dans la ville choisie au moment de la commande, sur réservation. ; Le bon n'est pas remboursable et n'est pas nominatif. ; Pour 1 à 4 personnes : 1 session de 45 min, 1 grande toile (135 × 85 cm) et 2 toiles (40 × 50 cm) avec châssis.."
+    ]
+  },
+  "releveLe": "2026-12-15T14:46:53.645Z"
+}

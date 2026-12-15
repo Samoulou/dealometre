@@ -1,0 +1,54 @@
+{
+  "id": "62237",
+  "titre": "CASIO Ring Watch Montres à porter en bague",
+  "univers": "Horlogerie",
+  "lien": "https://www.qoqa.ch/fr/offers/62237",
+  "prixMin": 115,
+  "prixMax": 139,
+  "debut": "2026-12-15T10:00:00.000+01:00",
+  "fin": "2026-12-17T10:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "171024",
+      "nom": "Ring Watch",
+      "prixQoqa": 115,
+      "prixBarreQoqa": null,
+      "variante": "Argenté",
+      "requete": "Casio Ring Watch",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 40,
+      "composants": [
+        {
+          "description": "CASIO Ring Watch montre-bague argentée, mouvement quartz miniaturisé, inspirée du modèle A168",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Casio Ring Watch",
+          "preuves": [],
+          "ecartes": 40
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-15T14:46:53.645Z"
+}

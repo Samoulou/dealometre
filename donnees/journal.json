@@ -237,5 +237,16 @@
     "recherchesHotels": 4,
     "pagesLues": 82,
     "appelsIa": 133
+  },
+  {
+    "le": "2026-12-15T14:46:53.645Z",
+    "enCours": 32,
+    "nouvelles": 11,
+    "erreurs": [],
+    "recherchesPrix": 25,
+    "recherchesWeb": 12,
+    "recherchesHotels": 0,
+    "pagesLues": 14,
+    "appelsIa": 40
   }
 ]

@@ -1,0 +1,104 @@
+{
+  "id": "101093",
+  "titre": "Pocito Protection Dorsale VPD Air Vest",
+  "univers": "Enfants",
+  "lien": "https://www.qoqa.ch/fr/offers/101093",
+  "prixMin": 69.9,
+  "prixMax": 69.9,
+  "debut": "2026-12-15T12:00:00.000+01:00",
+  "fin": "2026-12-16T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "168661",
+      "nom": "VPD Air Vest",
+      "prixQoqa": 69.9,
+      "prixBarreQoqa": null,
+      "variante": "Couleur: Fluo Pink - Taille: S ",
+      "requete": "POC POCito VPD Air",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "POC POCito VPD Air Vest Enfant",
+          "marchand": "galaxus.ch",
+          "prix": 83.1,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Air+VPD+POCito+POC&prds=localAnnotatedOfferId:1,catalogid:8941163421622856586,gpcid:8915221175039657061,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle POCito VPD Air Vest ; le mot « Enfant » ne fait que préciser la cible et le titre omet seulement le détail du design 2025.",
+          "source": "shopping"
+        },
+        {
+          "titre": "POCito VPD Air protection dorsale enfants",
+          "marchand": "ochsnersport.ch",
+          "prix": 139.9,
+          "lien": "https://www.ochsnersport.ch/fr-ch/p/poc-pocito-vpd-air-protection-dorsale-enfants-orange-17867?srsltid=AY6E961ZdiFEQhcJdocBDqAHOu73TerX5a0cvvS297d0_Eg-8IMX3f12",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même produit POC POCito VPD Air, mais la page indique l'année 2026 alors que l'article mentionne le nouveau design 2025.",
+          "source": "web",
+          "citation": "POCito VPD Air protection dorsale enfants CHF 139.90",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 14,
+      "composants": [
+        {
+          "description": "POC POCito VPD Air Vest (nouveau design 2025)",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "POC POCito VPD Air",
+          "preuves": [
+            {
+              "titre": "POC POCito VPD Air Vest Enfant",
+              "marchand": "galaxus.ch",
+              "prix": 83.1,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Air+VPD+POCito+POC&prds=localAnnotatedOfferId:1,catalogid:8941163421622856586,gpcid:8915221175039657061,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle POCito VPD Air Vest ; le mot « Enfant » ne fait que préciser la cible et le titre omet seulement le détail du design 2025.",
+              "source": "shopping"
+            },
+            {
+              "titre": "POCito VPD Air protection dorsale enfants",
+              "marchand": "ochsnersport.ch",
+              "prix": 139.9,
+              "lien": "https://www.ochsnersport.ch/fr-ch/p/poc-pocito-vpd-air-protection-dorsale-enfants-orange-17867?srsltid=AY6E961ZdiFEQhcJdocBDqAHOu73TerX5a0cvvS297d0_Eg-8IMX3f12",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même produit POC POCito VPD Air, mais la page indique l'année 2026 alors que l'article mentionne le nouveau design 2025.",
+              "source": "web",
+              "citation": "POCito VPD Air protection dorsale enfants CHF 139.90",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 14
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 83.1,
+        "ecart": 0.15884476534296016,
+        "reserves": [
+          "Trouvé à 83.10 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 83.1,
+    "ecart": 0.15884476534296016,
+    "reserves": [
+      "Trouvé à 83.10 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+      "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+      "Un seul marchand suisse vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-15T14:46:53.645Z"
+}

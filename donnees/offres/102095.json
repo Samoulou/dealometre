@@ -1,0 +1,176 @@
+{
+  "id": "102095",
+  "titre": "Sorel Bottes d'hiver imperméables",
+  "univers": "Sport",
+  "lien": "https://www.qoqa.ch/fr/offers/102095",
+  "prixMin": 89.9,
+  "prixMax": 99.9,
+  "debut": "2026-12-15T12:00:00.000+01:00",
+  "fin": "2026-12-17T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "172446",
+      "nom": "Bottine Buxton Lite Lace Plus WP – Homme",
+      "prixQoqa": 99.9,
+      "prixBarreQoqa": 155,
+      "variante": "Couleur: Black/Black - Pointure: 40",
+      "requete": "Sorel Buxton Lite Lace",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Sorel Buxton™ Lite Lace Plus WP - Bottes de neige homme",
+          "marchand": "fr.hardloop.ch",
+          "prix": 107.98,
+          "lien": "https://fr.hardloop.ch/produit/71830-sorel-buxtontm-lite-lace-plus-wp-bottes-de-neige-homme",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Sorel Buxton Lite Lace Plus WP pour homme, imperméable, vendu à la paire.",
+          "source": "web",
+          "citation": "Prix actuel CHF 107,98",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 82,
+      "composants": [
+        {
+          "description": "Sorel Buxton Lite Lace Plus WP, bottine homme, imperméable",
+          "quantite": 1,
+          "unite": "paire",
+          "requete": "Sorel Buxton Lite Lace",
+          "preuves": [
+            {
+              "titre": "Sorel Buxton™ Lite Lace Plus WP - Bottes de neige homme",
+              "marchand": "fr.hardloop.ch",
+              "prix": 107.98,
+              "lien": "https://fr.hardloop.ch/produit/71830-sorel-buxtontm-lite-lace-plus-wp-bottes-de-neige-homme",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Sorel Buxton Lite Lace Plus WP pour homme, imperméable, vendu à la paire.",
+              "source": "web",
+              "citation": "Prix actuel CHF 107,98",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 82
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 107.98,
+        "ecart": 0.0748286719762919,
+        "reserves": [
+          "Trouvé à 107.98 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "172447",
+      "nom": "Bottine Whitney III Mid WP – Femme",
+      "prixQoqa": 89.9,
+      "prixBarreQoqa": 150,
+      "variante": "Couleur: Red Lodge/Black - Pointure: 36",
+      "requete": "Sorel Bottine Whitney III Mid WP",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Sorel Bottes Whitney III Femme Mid WP",
+          "marchand": "galaxus.ch",
+          "prix": 88.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Sorel+Bottine+Whitney+III+Mid+WP&prds=localAnnotatedOfferId:1,catalogid:17261523236422307718,gpcid:13127498563122306084,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Sorel Whitney III Mid WP pour femme, imperméable, à un prix différent.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Sorel Bottes Whitney III Femme Mid WP",
+          "marchand": "Sarenza.com Suisse",
+          "prix": 136.46,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Sorel+Bottine+Whitney+III+Mid+WP&prds=localAnnotatedOfferId:1,catalogid:17261523236422307718,gpcid:13127498563122306084,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Sorel Whitney III Mid WP pour femme, imperméable.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Sorel Bottes Whitney III Femme Mid WP",
+          "marchand": "galaxus.ch",
+          "prix": 149.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Sorel+Bottine+Whitney+III+Mid+WP&prds=localAnnotatedOfferId:1,catalogid:17519324094676874480,gpcid:934918328141992697,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Sorel Whitney III Mid WP pour femme, imperméable.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 55,
+      "composants": [
+        {
+          "description": "Sorel Whitney III Mid WP, bottine femme, imperméable",
+          "quantite": 1,
+          "unite": "paire",
+          "requete": "Sorel Bottine Whitney III Mid WP",
+          "preuves": [
+            {
+              "titre": "Sorel Bottes Whitney III Femme Mid WP",
+              "marchand": "galaxus.ch",
+              "prix": 88.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Sorel+Bottine+Whitney+III+Mid+WP&prds=localAnnotatedOfferId:1,catalogid:17261523236422307718,gpcid:13127498563122306084,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Sorel Whitney III Mid WP pour femme, imperméable, à un prix différent.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Sorel Bottes Whitney III Femme Mid WP",
+              "marchand": "Sarenza.com Suisse",
+              "prix": 136.46,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Sorel+Bottine+Whitney+III+Mid+WP&prds=localAnnotatedOfferId:1,catalogid:17261523236422307718,gpcid:13127498563122306084,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Sorel Whitney III Mid WP pour femme, imperméable.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Sorel Bottes Whitney III Femme Mid WP",
+              "marchand": "galaxus.ch",
+              "prix": 149.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Sorel+Bottine+Whitney+III+Mid+WP&prds=localAnnotatedOfferId:1,catalogid:17519324094676874480,gpcid:934918328141992697,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Sorel Whitney III Mid WP pour femme, imperméable.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 55
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 88.9,
+        "ecart": -0.01124859392575928,
+        "reserves": [
+          "Trouvé à 88.90 CHF chez un seul vendeur ; les autres sont plus chers que QoQa : à confirmer avant de conclure."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 107.98,
+    "ecart": 0.0748286719762919,
+    "reserves": [
+      "Trouvé à 107.98 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+      "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+      "Un seul marchand suisse vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-15T14:46:53.645Z"
+}

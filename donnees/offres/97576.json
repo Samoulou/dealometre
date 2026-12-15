@@ -1,0 +1,140 @@
+{
+  "id": "97576",
+  "titre": "Champagne Piper Heidsieck Rare Vintage 2012",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/97576",
+  "prixMin": 179,
+  "prixMax": 519,
+  "debut": "2026-12-15T12:00:00.000+01:00",
+  "fin": "2026-12-17T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "157861",
+      "nom": "Rare Brut Millésime 2012",
+      "prixQoqa": 179,
+      "prixBarreQoqa": null,
+      "variante": "1 bouteille",
+      "requete": "Piper Heidsieck Rare 2012",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Champagne Rare Millesimé Brut AC 2012, 75 cl",
+          "marchand": "secli-weinwelt.ch",
+          "prix": 220,
+          "lien": "https://www.secli-weinwelt.ch/produkte/17342-champagne-rare-millesime-brut-ac",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même cuvée, millésime 2012 et contenance 75 cl, mais la page présente la marque Rare Champagne, qui n'appartient plus à Piper-Heidsieck depuis 2018.",
+          "source": "web",
+          "citation": "PDF Download CHF 220.00 Netto-Artikel",
+          "unitesPrix": 1
+        },
+        {
+          "titre": "Piper-Heidsieck Champagner Rare Brut",
+          "marchand": "Globus.ch",
+          "prix": 240,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Piper+Heidsieck+Rare+2012&prds=localAnnotatedOfferId:1,catalogid:11986645651948947564,gpcid:12363832816176513080,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Contenance non indiquée chez le marchand. Même cuvée Piper-Heidsieck Rare Brut, dont le millésime (2012) n'est pas précisé dans le titre ; la Rare étant toujours millésimée, il s'agit du même produit.",
+          "source": "shopping"
+        },
+        {
+          "titre": "2012 Piper Heidsieck, Rare 3x75cl",
+          "marchand": "vinpark.ch",
+          "prix": 525,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même cuvée Rare 2012, mais vendue en lot de 3 bouteilles au lieu d'une seule de 75 cl.",
+          "source": "shopping"
+        },
+        {
+          "titre": "2012 Piper Heidsieck, Rare 3x75cl",
+          "marchand": "vinpark.ch",
+          "prix": 525,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même millésime 2012 et même cuvée, mais le lot de 3 bouteilles de 75 cl diffère de l'unité demandée.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 49,
+      "composants": [
+        {
+          "description": "Champagne Piper-Heidsieck Rare Millésime 2012, bouteille 75 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Piper Heidsieck Rare 2012",
+          "preuves": [
+            {
+              "titre": "Champagne Rare Millesimé Brut AC 2012, 75 cl",
+              "marchand": "secli-weinwelt.ch",
+              "prix": 220,
+              "lien": "https://www.secli-weinwelt.ch/produkte/17342-champagne-rare-millesime-brut-ac",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même cuvée, millésime 2012 et contenance 75 cl, mais la page présente la marque Rare Champagne, qui n'appartient plus à Piper-Heidsieck depuis 2018.",
+              "source": "web",
+              "citation": "PDF Download CHF 220.00 Netto-Artikel",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Piper-Heidsieck Champagner Rare Brut",
+              "marchand": "Globus.ch",
+              "prix": 240,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Piper+Heidsieck+Rare+2012&prds=localAnnotatedOfferId:1,catalogid:11986645651948947564,gpcid:12363832816176513080,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même cuvée Piper-Heidsieck Rare Brut, dont le millésime (2012) n'est pas précisé dans le titre ; la Rare étant toujours millésimée, il s'agit du même produit.",
+              "source": "shopping"
+            },
+            {
+              "titre": "2012 Piper Heidsieck, Rare 3x75cl",
+              "marchand": "vinpark.ch",
+              "prix": 525,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même cuvée Rare 2012, mais vendue en lot de 3 bouteilles au lieu d'une seule de 75 cl.",
+              "source": "shopping"
+            },
+            {
+              "titre": "2012 Piper Heidsieck, Rare 3x75cl",
+              "marchand": "vinpark.ch",
+              "prix": 525,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même millésime 2012 et même cuvée, mais le lot de 3 bouteilles de 75 cl diffère de l'unité demandée.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 49
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+    ]
+  },
+  "releveLe": "2026-12-15T14:46:53.645Z"
+}

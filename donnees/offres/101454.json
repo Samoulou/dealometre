@@ -1,0 +1,234 @@
+{
+  "id": "101454",
+  "titre": "Weber Barbecue électrique Lumin®, support avec pieds et housse de protection",
+  "univers": "Brico, Jardin & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/101454",
+  "prixMin": 449,
+  "prixMax": 449,
+  "debut": "2026-12-15T12:00:00.000+01:00",
+  "fin": "2026-12-17T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "170015",
+      "nom": "Barbecue électrique Lumin",
+      "prixQoqa": 449,
+      "prixBarreQoqa": 840,
+      "variante": "incl. stand et la housse",
+      "requete": "Weber Barbecue électrique Lumin",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Barbecue électrique Weber Lumin Compact",
+          "marchand": "Fust",
+          "prix": 249.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:11419128515814160892,gpcid:5591015557506006842,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Weber Lumin Compact chez Fust, même modèle ; le support n'est pas mentionné.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Weber Barbecue électrique Lumin Compact avec stand",
+          "marchand": "galaxus.ch",
+          "prix": 323.25,
+          "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:2814744577190716752,gpcid:2561623223988804497,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Weber Lumin Compact avec stand, même modèle avec support.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Barbecue électrique Weber Lumin Compact",
+          "marchand": "Brack",
+          "prix": 349,
+          "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:11419128515814160892,gpcid:5591015557506006842,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Weber Lumin Compact, même modèle ; le support sur pieds n'est pas mentionné dans le titre.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Gril électrique Lumin Stand Weber",
+          "marchand": "galaxus.ch",
+          "prix": 432,
+          "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:14129138258435316480,gpcid:8239759615464900272,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Lumin avec Stand de Weber, même modèle avec support.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Barbecue électrique Lumin compact sur pied Weber",
+          "marchand": "galaxus.ch",
+          "prix": 436,
+          "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:10666980393850793600,gpcid:17006904656738242751,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Lumin Compact sur pied de Weber, même modèle avec support.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Weber Barbecue électrique Lumin Compact avec stand",
+          "marchand": "Fust",
+          "prix": 479.95,
+          "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:2814744577190716752,gpcid:2561623223988804497,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Weber Lumin Compact avec stand chez Fust, même modèle avec support.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Weber Barbecue électrique Lumin",
+          "marchand": "galaxus.ch",
+          "prix": 604,
+          "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:8398563705081628005,gpcid:12942401801859237830,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Weber Barbecue électrique Lumin, même modèle ; le support n'est pas précisé dans le titre.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Weber Lumin avec support",
+          "marchand": "galaxus.ch",
+          "prix": 847,
+          "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:15952626225261191709,gpcid:11804775980756601991,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Weber Lumin avec support, même modèle avec support.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Weber Lumin avec support",
+          "marchand": "Jumbo",
+          "prix": 879,
+          "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:15952626225261191709,gpcid:11804775980756601991,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Weber Lumin avec support chez Jumbo, même modèle avec support.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 71,
+      "composants": [
+        {
+          "description": "Weber Lumin barbecue électrique avec support sur pieds et housse de protection",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Weber Barbecue électrique Lumin",
+          "preuves": [
+            {
+              "titre": "Barbecue électrique Weber Lumin Compact",
+              "marchand": "Fust",
+              "prix": 249.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:11419128515814160892,gpcid:5591015557506006842,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Weber Lumin Compact chez Fust, même modèle ; le support n'est pas mentionné.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Weber Barbecue électrique Lumin Compact avec stand",
+              "marchand": "galaxus.ch",
+              "prix": 323.25,
+              "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:2814744577190716752,gpcid:2561623223988804497,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Weber Lumin Compact avec stand, même modèle avec support.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Barbecue électrique Weber Lumin Compact",
+              "marchand": "Brack",
+              "prix": 349,
+              "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:11419128515814160892,gpcid:5591015557506006842,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Weber Lumin Compact, même modèle ; le support sur pieds n'est pas mentionné dans le titre.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Gril électrique Lumin Stand Weber",
+              "marchand": "galaxus.ch",
+              "prix": 432,
+              "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:14129138258435316480,gpcid:8239759615464900272,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Lumin avec Stand de Weber, même modèle avec support.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Barbecue électrique Lumin compact sur pied Weber",
+              "marchand": "galaxus.ch",
+              "prix": 436,
+              "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:10666980393850793600,gpcid:17006904656738242751,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Lumin Compact sur pied de Weber, même modèle avec support.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Weber Barbecue électrique Lumin Compact avec stand",
+              "marchand": "Fust",
+              "prix": 479.95,
+              "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:2814744577190716752,gpcid:2561623223988804497,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Weber Lumin Compact avec stand chez Fust, même modèle avec support.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Weber Barbecue électrique Lumin",
+              "marchand": "galaxus.ch",
+              "prix": 604,
+              "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:8398563705081628005,gpcid:12942401801859237830,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Weber Barbecue électrique Lumin, même modèle ; le support n'est pas précisé dans le titre.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Weber Lumin avec support",
+              "marchand": "galaxus.ch",
+              "prix": 847,
+              "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:15952626225261191709,gpcid:11804775980756601991,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Weber Lumin avec support, même modèle avec support.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Weber Lumin avec support",
+              "marchand": "Jumbo",
+              "prix": 879,
+              "lien": "https://www.google.com/search?ibp=oshop&q=%C3%A9lectrique+Weber+Barbecue+Lumin&prds=localAnnotatedOfferId:1,catalogid:15952626225261191709,gpcid:11804775980756601991,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Weber Lumin avec support chez Jumbo, même modèle avec support.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 71
+        }
+      ],
+      "verdict": {
+        "couleur": "rouge",
+        "confiance": "haute",
+        "reference": 249.95,
+        "ecart": -0.7963592718543709,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "rouge",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": []
+  },
+  "releveLe": "2026-12-15T14:46:53.645Z"
+}

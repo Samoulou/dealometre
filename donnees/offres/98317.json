@@ -1,0 +1,114 @@
+{
+  "id": "98317",
+  "titre": "La Cocotte Française Cocotte ou sauteuse avec couvercle en fonte émaillée",
+  "univers": "Cuisine",
+  "lien": "https://www.qoqa.ch/fr/offers/98317",
+  "prixMin": 199,
+  "prixMax": 279,
+  "debut": "2026-12-15T12:00:00.000+01:00",
+  "fin": "2026-12-16T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "161636",
+      "nom": "Cocotte ronde 26cm – 4.5L",
+      "prixQoqa": 229,
+      "prixBarreQoqa": null,
+      "variante": "La Cocotte Française Cocotte ronde La Cocotte Française – 26cm/4.5l: Couleur: Noir",
+      "requete": "La Cocotte Française cocotte ronde",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 80,
+      "composants": [
+        {
+          "description": "La Cocotte Française Cocotte ronde 26cm 4,5 L en fonte émaillée, avec couvercle",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "La Cocotte Française cocotte ronde",
+          "preuves": [],
+          "ecartes": 80
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "161637",
+      "nom": "Cocotte ovale 33cm – 6.5L",
+      "prixQoqa": 279,
+      "prixBarreQoqa": null,
+      "variante": "Cocotte ovale 33cm – 6.5L",
+      "requete": "La Cocotte Française cocotte ovale",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 81,
+      "composants": [
+        {
+          "description": "La Cocotte Française Cocotte ovale 33cm 6,5 L en fonte émaillée, avec couvercle",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "La Cocotte Française cocotte ovale",
+          "preuves": [],
+          "ecartes": 81
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "161638",
+      "nom": "Sauteuse ronde 26cm – 3L",
+      "prixQoqa": 199,
+      "prixBarreQoqa": null,
+      "variante": "La Cocotte Française Sauteuse ronde La Cocotte Française – 26cm/3l: Couleur: Rouge",
+      "requete": "La Cocotte Française sauteuse ronde",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 81,
+      "composants": [
+        {
+          "description": "La Cocotte Française Sauteuse ronde 26cm 3 L en fonte émaillée, avec couvercle",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "La Cocotte Française sauteuse ronde",
+          "preuves": [],
+          "ecartes": 81
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-15T14:46:53.645Z"
+}

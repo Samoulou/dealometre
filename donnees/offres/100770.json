@@ -1,0 +1,191 @@
+{
+  "id": "100770",
+  "titre": "Fanatic Paddle polyvalent ou de randonnée, version 2025",
+  "univers": "Sport",
+  "lien": "https://www.qoqa.ch/fr/offers/100770",
+  "prixMin": 449,
+  "prixMax": 489,
+  "debut": "2026-12-15T12:00:00.000+01:00",
+  "fin": "2026-12-17T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "167915",
+      "nom": "Paddle gonflable polyvalent Fly Air SLT",
+      "prixQoqa": 449,
+      "prixBarreQoqa": 650,
+      "variante": "9'8''",
+      "requete": "Fanatic Fly Air SLT",
+      "bonus": "Pagaie 3 pièces ajustable, pompe double action HP8, leash, sac étanche ION 13 litres, sac à dos Gearbag Pocket",
+      "preuves": [
+        {
+          "titre": "Fanatic Fly Air Slt 10.4 stand up paddle",
+          "marchand": "galaxus.ch",
+          "prix": 373.18,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Fanatic+Fly+Air+SLT&prds=localAnnotatedOfferId:1,catalogid:7659597978947011227,gpcid:12559252883782277935,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Fly Air SLT, taille 10'4'' au lieu de 9'8'', même différence de taille que le résultat 0.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Fanatic Fly Air Slt 10.4 stand up paddle",
+          "marchand": "galaxus.ch",
+          "prix": 557,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Fanatic+Fly+Air+SLT&prds=localAnnotatedOfferId:1,catalogid:7659597978947011227,gpcid:12559252883782277935,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Fly Air SLT ; seule la taille diffère (10'4'' au lieu de 9'8''), ce qui est toléré pour « meme ».",
+          "source": "shopping"
+        },
+        {
+          "titre": "Fanatic Ensemble de Paddle Surf Gonflable Fly Air Slt",
+          "marchand": "galaxus.ch",
+          "prix": 567,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Fanatic+Fly+Air+SLT&prds=localAnnotatedOfferId:1,catalogid:5479641229353236895,gpcid:2896174384185362501,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même modèle Fly Air SLT, mais vendu en ensemble avec accessoires, ce qui constitue un lot différent du produit seul.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 19,
+      "composants": [
+        {
+          "description": "Fanatic Fly Air SLT 9'8'' paddle gonflable polyvalent (version 2025)",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Fanatic Fly Air SLT",
+          "preuves": [
+            {
+              "titre": "Fanatic Fly Air Slt 10.4 stand up paddle",
+              "marchand": "galaxus.ch",
+              "prix": 373.18,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Fanatic+Fly+Air+SLT&prds=localAnnotatedOfferId:1,catalogid:7659597978947011227,gpcid:12559252883782277935,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Fly Air SLT, taille 10'4'' au lieu de 9'8'', même différence de taille que le résultat 0.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Fanatic Fly Air Slt 10.4 stand up paddle",
+              "marchand": "galaxus.ch",
+              "prix": 557,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Fanatic+Fly+Air+SLT&prds=localAnnotatedOfferId:1,catalogid:7659597978947011227,gpcid:12559252883782277935,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Fly Air SLT ; seule la taille diffère (10'4'' au lieu de 9'8''), ce qui est toléré pour « meme ».",
+              "source": "shopping"
+            },
+            {
+              "titre": "Fanatic Ensemble de Paddle Surf Gonflable Fly Air Slt",
+              "marchand": "galaxus.ch",
+              "prix": 567,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Fanatic+Fly+Air+SLT&prds=localAnnotatedOfferId:1,catalogid:5479641229353236895,gpcid:2896174384185362501,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même modèle Fly Air SLT, mais vendu en ensemble avec accessoires, ce qui constitue un lot différent du produit seul.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 19
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 373.18,
+        "ecart": -0.20317273165764507,
+        "reserves": [
+          "Trouvé à 373.18 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
+        ]
+      }
+    },
+    {
+      "id": "167916",
+      "nom": "Paddle gonflable de touring Ray Air SLT",
+      "prixQoqa": 479,
+      "prixBarreQoqa": 680,
+      "variante": "11'6\"",
+      "requete": "Fanatic Paddle gonflable de touring Ray Air",
+      "bonus": "Pagaie 3 pièces ajustable, pompe double action HP8, leash, sac étanche ION 13 litres, sac à dos Gearbag Pocket",
+      "preuves": [
+        {
+          "titre": "Fanatic Planche de Paddle Gonflable Ray Air Slt",
+          "marchand": "galaxus.ch",
+          "prix": 495,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Fanatic+Paddle+gonflable+de+touring+Ray+Air&prds=localAnnotatedOfferId:1,catalogid:9691729642807145385,gpcid:1629827501049996431,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Titre abrégé mais nomme le même modèle Ray Air SLT ; la taille n'est pas indiquée, la correspondance est probable.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Gonfiabile SUP Fanatic Ray Air premium Touring-11'6*31\" con pagaia inclusa",
+          "marchand": "Sportmania.ch",
+          "prix": 729.9,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même modèle Ray Air 11'6\" touring, mais vendu avec pagaie incluse, ce qui constitue un lot différent, et le terme « premium » n'est pas clairement défini.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 74,
+      "composants": [
+        {
+          "description": "Fanatic Ray Air SLT 11'6\" paddle gonflable de touring (version 2025)",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Fanatic Paddle gonflable de touring Ray Air",
+          "preuves": [
+            {
+              "titre": "Fanatic Planche de Paddle Gonflable Ray Air Slt",
+              "marchand": "galaxus.ch",
+              "prix": 495,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Fanatic+Paddle+gonflable+de+touring+Ray+Air&prds=localAnnotatedOfferId:1,catalogid:9691729642807145385,gpcid:1629827501049996431,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Titre abrégé mais nomme le même modèle Ray Air SLT ; la taille n'est pas indiquée, la correspondance est probable.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Gonfiabile SUP Fanatic Ray Air premium Touring-11'6*31\" con pagaia inclusa",
+              "marchand": "Sportmania.ch",
+              "prix": 729.9,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même modèle Ray Air 11'6\" touring, mais vendu avec pagaie incluse, ce qui constitue un lot différent, et le terme « premium » n'est pas clairement défini.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 74
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 495,
+        "ecart": 0.03232323232323232,
+        "reserves": [
+          "Trouvé à 495.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit.",
+          "QoQa inclut en plus : Pagaie 3 pièces ajustable, pompe double action HP8, leash, sac étanche ION 13 litres, sac à dos Gearbag Pocket."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 373.18,
+    "ecart": -0.20317273165764507,
+    "reserves": [
+      "Trouvé à 373.18 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
+    ]
+  },
+  "releveLe": "2026-12-15T14:46:53.645Z"
+}

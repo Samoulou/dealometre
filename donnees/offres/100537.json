@@ -1,0 +1,54 @@
+{
+  "id": "100537",
+  "titre": "IL convento Liquore Di Limone Di Sorrento I.G.P",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/100537",
+  "prixMin": 29.9,
+  "prixMax": 75,
+  "debut": "2026-12-15T12:00:00.000+01:00",
+  "fin": "2026-12-17T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "167082",
+      "nom": "Il Convento",
+      "prixQoqa": 29.9,
+      "prixBarreQoqa": null,
+      "variante": "1 bouteille",
+      "requete": "Il Convento limoncello",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 59,
+      "composants": [
+        {
+          "description": "Il Convento Liquore di Limone di Sorrento IGP, 70 cl, 34% vol.",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Il Convento limoncello",
+          "preuves": [],
+          "ecartes": 59
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-15T14:46:53.645Z"
+}

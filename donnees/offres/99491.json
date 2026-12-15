@@ -1,0 +1,122 @@
+{
+  "id": "99491",
+  "titre": "Calvisius Caviar d'esturgeon sibérien et caviar d'esturgeon Beluga",
+  "univers": "Cuisine",
+  "lien": "https://www.qoqa.ch/fr/offers/99491",
+  "prixMin": 54.9,
+  "prixMax": 349,
+  "debut": "2026-12-15T12:00:00.000+01:00",
+  "fin": "2026-12-16T12:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "164044",
+      "nom": "Caviar d'esturgeon sibérien (Acipenser baerii)",
+      "prixQoqa": 54.9,
+      "prixBarreQoqa": null,
+      "variante": "30g",
+      "requete": "Calvisius Siberian Classic caviar",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 80,
+      "composants": [
+        {
+          "description": "Caviar d'esturgeon sibérien (Acipenser baerii) Calvisius Siberian Classic, 30 g",
+          "quantite": 1,
+          "unite": "boîte",
+          "requete": "Calvisius Siberian Classic caviar",
+          "preuves": [],
+          "ecartes": 80
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "164045",
+      "nom": "Caviar d'esturgeon Beluga (Huso huso)",
+      "prixQoqa": 214,
+      "prixBarreQoqa": null,
+      "variante": "30g",
+      "requete": "Calvisius Beluga caviar",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 70,
+      "composants": [
+        {
+          "description": "Caviar d'esturgeon Beluga (Huso huso) Calvisius Beluga Royal, 30 g",
+          "quantite": 1,
+          "unite": "boîte",
+          "requete": "Calvisius Beluga caviar",
+          "preuves": [],
+          "ecartes": 70
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "164726",
+      "nom": "Caviar d'esturgeon sibérien (Acipenser baerii) + Caviar d'esturgeon Beluga (Huso huso)",
+      "prixQoqa": 259,
+      "prixBarreQoqa": null,
+      "variante": "2x30g",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 150,
+      "composants": [
+        {
+          "description": "Caviar d'esturgeon sibérien (Acipenser baerii) Calvisius Siberian Classic, 30 g",
+          "quantite": 1,
+          "unite": "boîte",
+          "requete": "Calvisius Siberian Classic caviar",
+          "preuves": [],
+          "ecartes": 80
+        },
+        {
+          "description": "Caviar d'esturgeon Beluga (Huso huso) Calvisius Beluga Royal, 30 g",
+          "quantite": 1,
+          "unite": "boîte",
+          "requete": "Calvisius Beluga caviar",
+          "preuves": [],
+          "ecartes": 70
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Caviar d'esturgeon sibérien (Acipenser baerii) Calvisius Siberian Classic, 30 g ; Caviar d'esturgeon Beluga (Huso huso) Calvisius Beluga Royal, 30 g."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-15T14:46:53.645Z"
+}

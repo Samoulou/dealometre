@@ -1,0 +1,56 @@
+{
+  "id": "99537",
+  "titre": "Flying Devil – Bex Saut en parachute en tandem à 6'000m",
+  "univers": "Expériences",
+  "lien": "https://www.qoqa.ch/fr/offers/99537",
+  "prixMin": 599,
+  "prixMax": 599,
+  "debut": "2026-12-15T10:00:00.000+01:00",
+  "fin": "2026-12-17T10:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "163901-29ee479a-9f15-42a7-bc71-bbdf5f32df1e",
+      "nom": "Flying-Devil",
+      "prixQoqa": 599,
+      "prixBarreQoqa": 650,
+      "variante": "1 saut en tandem à 6'000m ",
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "composants": [
+        {
+          "description": "Saut en parachute en tandem à 6'000 m",
+          "quantite": 1,
+          "unite": "personne",
+          "requete": "Flying-Devil parachutisme Bex site officiel",
+          "preuves": [],
+          "ecartes": 0
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Saut en parachute en tandem à 6'000 m.",
+          "Conditions du bon : Valable de mai à octobre 2027, selon disponibilité ; les dates sont communiquées par le partenaire. ; Rendez-vous le mercredi à 11h, le lundi à 16h, le samedi et le dimanche à 8h (horaires pouvant varier légèrement). ; Bon non remboursable une fois rentré dans l'avion ; il n'est pas nominatif et peut être transmis à la personne de ton choix. ; Vidéo ou photos non comprises (170 CHF ou 200 CHF en supplément) ; maximum 6 tickets par compte QoQa.."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "weekend": "Samedi et dimanche, rendez-vous à 8h ; pas de créneau le vendredi soir.",
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Pas de prix sûr pour : Saut en parachute en tandem à 6'000 m.",
+      "Conditions du bon : Valable de mai à octobre 2027, selon disponibilité ; les dates sont communiquées par le partenaire. ; Rendez-vous le mercredi à 11h, le lundi à 16h, le samedi et le dimanche à 8h (horaires pouvant varier légèrement). ; Bon non remboursable une fois rentré dans l'avion ; il n'est pas nominatif et peut être transmis à la personne de ton choix. ; Vidéo ou photos non comprises (170 CHF ou 200 CHF en supplément) ; maximum 6 tickets par compte QoQa.."
+    ]
+  },
+  "releveLe": "2026-12-15T14:46:53.645Z"
+}
