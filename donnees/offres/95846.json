@@ -1,0 +1,85 @@
+{
+  "id": "95846",
+  "titre": "Hellicious Coffret de 6 purées de piment artisanales",
+  "univers": "Cuisine",
+  "lien": "https://www.qoqa.ch/fr/offers/95846",
+  "prixMin": 39.9,
+  "prixMax": 39.9,
+  "debut": "2026-12-14T12:00:00.000+01:00",
+  "fin": "2026-12-15T12:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "153217",
+      "nom": "Coffret 6 purées de piment (6x 50ml)",
+      "prixQoqa": 39.9,
+      "prixBarreQoqa": 49.8,
+      "variante": "Coffret 6 purées de piment (6x 50ml)",
+      "requete": null,
+      "bonus": "1 porte-clé",
+      "preuves": [],
+      "ecartes": 80,
+      "composants": [
+        {
+          "description": "Coffret de 6 purées de piment artisanales Hellicious (Sauce Piquante), 6 x 50 ml : Cayenne, Jalapeño, Chipotle, Habanero, Jolokia, Carolina Reaper",
+          "quantite": 6,
+          "unite": "coffret",
+          "requete": "Hellicious coffret purée piment",
+          "preuves": [
+            {
+              "titre": "Hellicious Sauce Piquante Originale Chipotle – Sauce Piquante au Chipotle – 100 ml",
+              "marchand": "Bodysport.ch",
+              "prix": 11.3,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Hellicious+Coffret+6+pur%C3%A9es+de+piment&prds=localAnnotatedOfferId:1,catalogid:13347811641235944769,gpcid:15128752323197673296,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même marque et même gamme Hellicious Sauce Piquante, mais une seule bouteille de 100 ml (saveur Chipotle) au lieu du coffret de 6 x 50 ml.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Coffret purées de piments Hellicious",
+              "marchand": "bodysport.ch",
+              "prix": 44.9,
+              "lien": "https://bodysport.ch/products/coffret-sauces-piquantes-hellicious-hellicious-fr?srsltid=AY6E962FiBeILrc1F6HfnivZ7wxin_IID4pRjZfgweMntgNDDBcj7u71",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même coffret de 6 purées Hellicious (Habanero, Cayenne, Jalapeño, Chipotle, Jolokia, Carolina Reaper), vendu comme un seul coffret ; la contenance des flacons n'est pas indiquée sur la page.",
+              "source": "web",
+              "citation": "(Prix : CHF 44.90. En stock).",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 80
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 269.4,
+        "ecart": 0.8518930957683741,
+        "reserves": [
+          "Trouvé à 269.40 CHF au total, mais avec un seul vendeur pour : Coffret de 6 purées de piment artisanales Hellicious (Sauce Piquante), 6 x 50 ml : Cayenne, Jalapeño, Chipotle, Habanero, Jolokia, Carolina Reaper. Pas assez de sources pour conclure.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Un seul marchand pour : Coffret de 6 purées de piment artisanales Hellicious (Sauce Piquante), 6 x 50 ml : Cayenne, Jalapeño, Chipotle, Habanero, Jolokia, Carolina Reaper.",
+          "Référence : 6 × 44.90 CHF (Coffret de 6 purées de piment artisanales Hellicious (Sauce Piquante), 6 x 50 ml : Cayenne, Jalapeño, Chipotle, Habanero, Jolokia, Carolina Reaper).",
+          "QoQa inclut en plus : 1 porte-clé."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 269.4,
+    "ecart": 0.8518930957683741,
+    "reserves": [
+      "Trouvé à 269.40 CHF au total, mais avec un seul vendeur pour : Coffret de 6 purées de piment artisanales Hellicious (Sauce Piquante), 6 x 50 ml : Cayenne, Jalapeño, Chipotle, Habanero, Jolokia, Carolina Reaper. Pas assez de sources pour conclure.",
+      "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+      "Un seul marchand pour : Coffret de 6 purées de piment artisanales Hellicious (Sauce Piquante), 6 x 50 ml : Cayenne, Jalapeño, Chipotle, Habanero, Jolokia, Carolina Reaper.",
+      "Référence : 6 × 44.90 CHF (Coffret de 6 purées de piment artisanales Hellicious (Sauce Piquante), 6 x 50 ml : Cayenne, Jalapeño, Chipotle, Habanero, Jolokia, Carolina Reaper).",
+      "QoQa inclut en plus : 1 porte-clé."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

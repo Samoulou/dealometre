@@ -1,0 +1,110 @@
+{
+  "id": "102092",
+  "titre": "Lucibel.le Pad et masque LED",
+  "univers": "Bien-être",
+  "lien": "https://www.qoqa.ch/fr/offers/102092",
+  "prixMin": 249,
+  "prixMax": 1199,
+  "debut": "2026-12-14T20:00:00.000+01:00",
+  "fin": "2026-12-16T20:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "172677",
+      "nom": "Ove mini",
+      "prixQoqa": 249,
+      "prixBarreQoqa": 265,
+      "variante": "Ove mini",
+      "requete": "Lucibel Ove mini",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Lucibel.le OVE mini",
+          "marchand": "galaxus.ch",
+          "prix": 265,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Lucibel+Ove+mini&prds=localAnnotatedOfferId:1,catalogid:15141436232054262529,gpcid:10261542518562740980,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même marque et même modèle (OVE mini) ; le titre ne précise pas la longueur d'onde ni les lunettes, mais le nom du modèle correspond.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 13,
+      "composants": [
+        {
+          "description": "Lucibel.le Paris Ove mini, pad LED 635 nm à 10 LED avec lunettes de protection",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Lucibel Ove mini",
+          "preuves": [
+            {
+              "titre": "Lucibel.le OVE mini",
+              "marchand": "galaxus.ch",
+              "prix": 265,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Lucibel+Ove+mini&prds=localAnnotatedOfferId:1,catalogid:15141436232054262529,gpcid:10261542518562740980,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même marque et même modèle (OVE mini) ; le titre ne précise pas la longueur d'onde ni les lunettes, mais le nom du modèle correspond.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 13
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 265,
+        "ecart": 0.06037735849056604,
+        "reserves": [
+          "Trouvé à 265.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "172824",
+      "nom": "Masque Ove",
+      "prixQoqa": 1199,
+      "prixBarreQoqa": 1545,
+      "variante": "Masque Ove",
+      "requete": "Lucibel Ove masque",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 63,
+      "composants": [
+        {
+          "description": "Lucibel.le Paris Masque Ove, masque LED sur pied à 40 LED 635 nm",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Lucibel Ove masque",
+          "preuves": [],
+          "ecartes": 63
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 265,
+    "ecart": 0.06037735849056604,
+    "reserves": [
+      "Trouvé à 265.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+      "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+      "Un seul marchand suisse vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

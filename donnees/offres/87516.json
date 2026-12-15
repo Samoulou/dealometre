@@ -1,0 +1,238 @@
+{
+  "id": "87516",
+  "titre": "HAPPY SiNKS Accessoires pour l'évier",
+  "univers": "Cuisine",
+  "lien": "https://www.qoqa.ch/fr/offers/87516",
+  "prixMin": 22.9,
+  "prixMax": 39.9,
+  "debut": "2026-12-14T12:00:00.000+01:00",
+  "fin": "2026-12-15T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "145155",
+      "nom": "Égouttoir à vaisselle en acier inoxydable",
+      "prixQoqa": 29.9,
+      "prixBarreQoqa": null,
+      "variante": "Égouttoir à vaisselle en acier inoxydable",
+      "requete": "HAPPY SiNKS égouttoir",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "HAPPY SiNKS Égouttoir, acier inox",
+          "marchand": "bettybossi.ch",
+          "prix": 34.95,
+          "lien": "https://www.bettybossi.ch/fr/shop/produit/happy-sinks-egouttoir-acier-inox-74087/",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même produit HAPPY SiNKS, égouttoir en acier inoxydable, livré à 1 pièce ; la page n'écrit pas le sigle CHF à côté du prix, mais c'est une boutique suisse qui affiche des montants en CHF ailleurs.",
+          "source": "web",
+          "citation": "34.95 Ajouter au panier Ajouter à la liste de souhaits.",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 82,
+      "composants": [
+        {
+          "description": "HAPPY SiNKS égouttoir à vaisselle en acier inoxydable",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "HAPPY SiNKS égouttoir",
+          "preuves": [
+            {
+              "titre": "HAPPY SiNKS Égouttoir, acier inox",
+              "marchand": "bettybossi.ch",
+              "prix": 34.95,
+              "lien": "https://www.bettybossi.ch/fr/shop/produit/happy-sinks-egouttoir-acier-inox-74087/",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même produit HAPPY SiNKS, égouttoir en acier inoxydable, livré à 1 pièce ; la page n'écrit pas le sigle CHF à côté du prix, mais c'est une boutique suisse qui affiche des montants en CHF ailleurs.",
+              "source": "web",
+              "citation": "34.95 Ajouter au panier Ajouter à la liste de souhaits.",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 82
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 34.95,
+        "ecart": 0.14449213161659524,
+        "reserves": [
+          "Trouvé à 34.95 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "145156",
+      "nom": "Porte-verres à vin - Charcoal",
+      "prixQoqa": 24.9,
+      "prixBarreQoqa": null,
+      "variante": "Porte-verres à vin - Charcoal",
+      "requete": "HAPPY SiNKS porte-verres",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Happy Sinks Lave-vaisselle Support pour verre à vin",
+          "marchand": "galaxus.ch",
+          "prix": 24,
+          "lien": "https://www.google.com/search?ibp=oshop&q=HAPPY+SiNKS+porte-verres&prds=localAnnotatedOfferId:1,catalogid:8684654379536531114,gpcid:3749380329596566537,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même produit, Happy Sinks support pour verre à vin pour lave-vaisselle ; seule la couleur n'est pas précisée dans le titre.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Happy Sinks Lave-vaisselle Support pour verre à vin",
+          "marchand": "Happy Sinks",
+          "prix": 24,
+          "lien": "https://www.google.com/search?ibp=oshop&q=HAPPY+SiNKS+porte-verres&prds=localAnnotatedOfferId:1,catalogid:8684654379536531114,gpcid:3749380329596566537,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": true,
+          "correspondance": "meme",
+          "raison": "Même produit, support pour verre à vin Happy Sinks pour lave-vaisselle, vendu directement par la marque ; la couleur n'est pas indiquée.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 25,
+      "composants": [
+        {
+          "description": "HAPPY SiNKS porte-verres à vin Charcoal (EB-HS-030)",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "HAPPY SiNKS porte-verres",
+          "preuves": [
+            {
+              "titre": "Happy Sinks Lave-vaisselle Support pour verre à vin",
+              "marchand": "galaxus.ch",
+              "prix": 24,
+              "lien": "https://www.google.com/search?ibp=oshop&q=HAPPY+SiNKS+porte-verres&prds=localAnnotatedOfferId:1,catalogid:8684654379536531114,gpcid:3749380329596566537,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même produit, Happy Sinks support pour verre à vin pour lave-vaisselle ; seule la couleur n'est pas précisée dans le titre.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Happy Sinks Lave-vaisselle Support pour verre à vin",
+              "marchand": "Happy Sinks",
+              "prix": 24,
+              "lien": "https://www.google.com/search?ibp=oshop&q=HAPPY+SiNKS+porte-verres&prds=localAnnotatedOfferId:1,catalogid:8684654379536531114,gpcid:3749380329596566537,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": true,
+              "correspondance": "meme",
+              "raison": "Même produit, support pour verre à vin Happy Sinks pour lave-vaisselle, vendu directement par la marque ; la couleur n'est pas indiquée.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 25
+        }
+      ],
+      "verdict": {
+        "couleur": "rouge",
+        "confiance": "haute",
+        "reference": 24,
+        "ecart": -0.03749999999999994,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison."
+        ]
+      }
+    },
+    {
+      "id": "145157",
+      "nom": "Porte-torchon en biocomposite",
+      "prixQoqa": 24.9,
+      "prixBarreQoqa": null,
+      "variante": "Porte-torchon en biocomposite",
+      "requete": "HAPPY SiNKS porte-torchon",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Happy Sinks Magnetic Dishcloth Holder Bio Composite",
+          "marchand": "galaxus.ch",
+          "prix": 26.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=HAPPY+SiNKS+porte-torchon&prds=localAnnotatedOfferId:1,catalogid:488717039195311151,gpcid:6986227137966914711,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même marque, porte-torchon magnétique en biocomposite, titre en anglais sans référence à un autre modèle ; le prix plus bas reste à vérifier.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 33,
+      "composants": [
+        {
+          "description": "HAPPY SiNKS porte-torchon en biocomposite (EB-HS-003)",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "HAPPY SiNKS porte-torchon",
+          "preuves": [
+            {
+              "titre": "Happy Sinks Magnetic Dishcloth Holder Bio Composite",
+              "marchand": "galaxus.ch",
+              "prix": 26.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=HAPPY+SiNKS+porte-torchon&prds=localAnnotatedOfferId:1,catalogid:488717039195311151,gpcid:6986227137966914711,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même marque, porte-torchon magnétique en biocomposite, titre en anglais sans référence à un autre modèle ; le prix plus bas reste à vérifier.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 33
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 26.9,
+        "ecart": 0.07434944237918216,
+        "reserves": [
+          "Trouvé à 26.90 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "145158",
+      "nom": "Porte-torchon en acier inoxydable rainbow",
+      "prixQoqa": 39.9,
+      "prixBarreQoqa": null,
+      "variante": "Porte-torchon en acier inoxydable rainbow",
+      "requete": "HAPPY SiNKS porte-torchon",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 81,
+      "composants": [
+        {
+          "description": "HAPPY SiNKS porte-torchon en acier inoxydable rainbow",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "HAPPY SiNKS porte-torchon",
+          "preuves": [],
+          "ecartes": 81
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 6,
+  "verdict": {
+    "couleur": "rouge",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "3 produit(s) de l'offre invérifiable(s)."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

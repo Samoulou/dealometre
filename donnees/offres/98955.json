@@ -1,0 +1,140 @@
+{
+  "id": "98955",
+  "titre": "POW Gants et mouffles de ski",
+  "univers": "Enfants",
+  "lien": "https://www.qoqa.ch/fr/offers/98955",
+  "prixMin": 29.9,
+  "prixMax": 44.9,
+  "debut": "2026-12-14T12:00:00.000+01:00",
+  "fin": "2026-12-15T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "162950",
+      "nom": "Gant de ski Ascend – Enfant",
+      "prixQoqa": 44.9,
+      "prixBarreQoqa": null,
+      "variante": "Couleur: Black - Taille enfant (âge): 6 ans",
+      "requete": "POW Gant de ski Ascend",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "POW Ascend",
+          "marchand": "galaxus.ch",
+          "prix": 46.5,
+          "lien": "https://www.google.com/search?ibp=oshop&q=POW+Gant+de+ski+Ascend&prds=localAnnotatedOfferId:1,catalogid:4045596500619101517,gpcid:9733913856376531153,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même marque et même modèle POW Ascend, le titre omet seulement la taille et la mention enfant.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 77,
+      "composants": [
+        {
+          "description": "Gants de ski POW Ascend enfant, taille 6 ans",
+          "quantite": 1,
+          "unite": "paire",
+          "requete": "POW Gant de ski Ascend",
+          "preuves": [
+            {
+              "titre": "POW Ascend",
+              "marchand": "galaxus.ch",
+              "prix": 46.5,
+              "lien": "https://www.google.com/search?ibp=oshop&q=POW+Gant+de+ski+Ascend&prds=localAnnotatedOfferId:1,catalogid:4045596500619101517,gpcid:9733913856376531153,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même marque et même modèle POW Ascend, le titre omet seulement la taille et la mention enfant.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 77
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 46.5,
+        "ecart": 0.03440860215053766,
+        "reserves": [
+          "Trouvé à 46.50 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "162951",
+      "nom": "Moufle de ski Ascend – Enfant",
+      "prixQoqa": 44.9,
+      "prixBarreQoqa": null,
+      "variante": "Couleur: Black - Taille enfant (âge): 6 ans",
+      "requete": "POW Ascend",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 83,
+      "composants": [
+        {
+          "description": "Moufles de ski POW Ascend enfant, taille 6 ans",
+          "quantite": 1,
+          "unite": "paire",
+          "requete": "POW Ascend",
+          "preuves": [],
+          "ecartes": 83
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "162952",
+      "nom": "Moufle de ski First Turns – Enfant",
+      "prixQoqa": 29.9,
+      "prixBarreQoqa": null,
+      "variante": "Couleur: Black - Taille enfant (âge): 2 ans",
+      "requete": "POW First Turns",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 83,
+      "composants": [
+        {
+          "description": "Moufles de ski POW First Turns enfant, taille 2 ans",
+          "quantite": 1,
+          "unite": "paire",
+          "requete": "POW First Turns",
+          "preuves": [],
+          "ecartes": 83
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 46.5,
+    "ecart": 0.03440860215053766,
+    "reserves": [
+      "Trouvé à 46.50 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+      "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+      "Un seul marchand suisse vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

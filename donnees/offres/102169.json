@@ -1,0 +1,212 @@
+{
+  "id": "102169",
+  "titre": "Eversolo Streamers audio haute fidélité, avec ou sans lecteur CD intégré",
+  "univers": "Tech & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/102169",
+  "prixMin": 599,
+  "prixMax": 999,
+  "debut": "2026-12-14T20:00:00.000+01:00",
+  "fin": "2026-12-15T20:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "172959",
+      "nom": "Eversolo DMP-A6 Master Edition Gen 2",
+      "prixQoqa": 999,
+      "prixBarreQoqa": 1299,
+      "variante": "Streamer Hi-fi Argent",
+      "requete": "Eversolo DMP-A6 Master Edition",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Eversolo DMP-A6 Master Edition Gen 2 Streamer, Silber",
+          "marchand": "hdzuerisee.ch",
+          "prix": 1299,
+          "lien": "https://hdzuerisee.ch/products/eversolo-dmp-a6-master-edition-gen-2-streamer-silber?srsltid=AY6E963pKyvMgT8VsAsM5Q5dDzzM_h55lzYc7wStkmyMvmjvzCAdn_0b",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même produit, Master Edition Gen 2 en couleur argent (Silber), affiché au prix de vente avec mention « Verkaufspreis ».",
+          "source": "web",
+          "citation": "Verkaufspreis CHF 1'299.00",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 82,
+      "composants": [
+        {
+          "description": "Eversolo DMP-A6 Master Edition Gen 2, streamer hi-fi argent",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Eversolo DMP-A6 Master Edition",
+          "preuves": [
+            {
+              "titre": "Eversolo DMP-A6 Master Edition Gen 2 Streamer, Silber",
+              "marchand": "hdzuerisee.ch",
+              "prix": 1299,
+              "lien": "https://hdzuerisee.ch/products/eversolo-dmp-a6-master-edition-gen-2-streamer-silber?srsltid=AY6E963pKyvMgT8VsAsM5Q5dDzzM_h55lzYc7wStkmyMvmjvzCAdn_0b",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même produit, Master Edition Gen 2 en couleur argent (Silber), affiché au prix de vente avec mention « Verkaufspreis ».",
+              "source": "web",
+              "citation": "Verkaufspreis CHF 1'299.00",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 82
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 1299,
+        "ecart": 0.23094688221709006,
+        "reserves": [
+          "Trouvé à 1299.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "172958",
+      "nom": "Eversolo Play CD Edition",
+      "prixQoqa": 599,
+      "prixBarreQoqa": 700,
+      "variante": "Ampli, Streamer, Lecteur CD",
+      "requete": "Eversolo Play CD",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Eversolo play CD Edition",
+          "marchand": "galaxus.ch",
+          "prix": 701,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Eversolo+Play+CD&prds=localAnnotatedOfferId:1,catalogid:64103650962507317,gpcid:4208421859525133237,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même produit : Eversolo Play CD Edition, sans différence annoncée.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 16,
+      "composants": [
+        {
+          "description": "Eversolo Play CD Edition, ampli, streamer et lecteur CD",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Eversolo Play CD",
+          "preuves": [
+            {
+              "titre": "Eversolo play CD Edition",
+              "marchand": "galaxus.ch",
+              "prix": 701,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Eversolo+Play+CD&prds=localAnnotatedOfferId:1,catalogid:64103650962507317,gpcid:4208421859525133237,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même produit : Eversolo Play CD Edition, sans différence annoncée.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 16
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 701,
+        "ecart": 0.14550641940085593,
+        "reserves": [
+          "Trouvé à 701.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "172957",
+      "nom": "Eversolo DMP-A6 Gen 2",
+      "prixQoqa": 749,
+      "prixBarreQoqa": 899,
+      "variante": "Streamer Hi-fi",
+      "requete": "Eversolo DMP-A6 Gen 2",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Eversolo DMP-A6 Gen 2",
+          "marchand": "digitec.ch",
+          "prix": 831,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Eversolo+DMP-A6+Gen+2&prds=localAnnotatedOfferId:1,catalogid:18326530988101211741,gpcid:13309843505292328697,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle DMP-A6 Gen 2, sans mention d'édition spéciale.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Eversolo DMP-A6 Gen 2",
+          "marchand": "galaxus.ch",
+          "prix": 831,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Eversolo+DMP-A6+Gen+2&prds=localAnnotatedOfferId:1,catalogid:18326530988101211741,gpcid:13309843505292328697,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle DMP-A6 Gen 2, sans mention d'édition spéciale.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 25,
+      "composants": [
+        {
+          "description": "Eversolo DMP-A6 Gen 2, streamer hi-fi",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Eversolo DMP-A6 Gen 2",
+          "preuves": [
+            {
+              "titre": "Eversolo DMP-A6 Gen 2",
+              "marchand": "digitec.ch",
+              "prix": 831,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Eversolo+DMP-A6+Gen+2&prds=localAnnotatedOfferId:1,catalogid:18326530988101211741,gpcid:13309843505292328697,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle DMP-A6 Gen 2, sans mention d'édition spéciale.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Eversolo DMP-A6 Gen 2",
+              "marchand": "galaxus.ch",
+              "prix": 831,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Eversolo+DMP-A6+Gen+2&prds=localAnnotatedOfferId:1,catalogid:18326530988101211741,gpcid:13309843505292328697,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle DMP-A6 Gen 2, sans mention d'édition spéciale.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 25
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 831,
+        "ecart": 0.098676293622142,
+        "reserves": [
+          "Trouvé à 831.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 1299,
+    "ecart": 0.23094688221709006,
+    "reserves": [
+      "Trouvé à 1299.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+      "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+      "Un seul marchand suisse vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "100570",
+  "titre": "Dominio do Bibei - Espagne Ribeira Sacra noté 96+/100 Parker",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/100570",
+  "prixMin": 59,
+  "prixMax": 329,
+  "debut": "2026-12-14T12:00:00.000+01:00",
+  "fin": "2026-12-16T12:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "167172",
+      "nom": "Dominio do Bibei (Brancellao) 2021",
+      "prixQoqa": 59,
+      "prixBarreQoqa": 81.9,
+      "variante": "1 bouteille",
+      "requete": "Dominio do Bibei Brancellao",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Do Bibei 2021",
+          "marchand": "vinothek-brancaia.ch",
+          "prix": 72,
+          "lien": "https://vinothek-brancaia.ch/fr/collections/dominio-do-bibei?srsltid=AY6E960BUQZWIKS1DbUJ4arb4sO3z8y5aEPDqc7A9J4d2n-vbhSeJRVZ",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même producteur, même millésime, même appellation et même format 75 cl, mais la fiche indique « Do Bibei 2021 » et non « Brancellao 2021 » ; la page précise que le Brancellao joue le premier rôle dans",
+          "source": "web",
+          "citation": "Do Bibei 2021 Ribeira Sacra DO Dominio do Bibei CHF 72.00",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 82,
+      "composants": [
+        {
+          "description": "Dominio do Bibei Brancellao 2021, Ribeira Sacra DO, 1 bouteille de vin rouge",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Dominio do Bibei Brancellao",
+          "preuves": [
+            {
+              "titre": "Do Bibei 2021",
+              "marchand": "vinothek-brancaia.ch",
+              "prix": 72,
+              "lien": "https://vinothek-brancaia.ch/fr/collections/dominio-do-bibei?srsltid=AY6E960BUQZWIKS1DbUJ4arb4sO3z8y5aEPDqc7A9J4d2n-vbhSeJRVZ",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même producteur, même millésime, même appellation et même format 75 cl, mais la fiche indique « Do Bibei 2021 » et non « Brancellao 2021 » ; la page précise que le Brancellao joue le premier rôle dans",
+              "source": "web",
+              "citation": "Do Bibei 2021 Ribeira Sacra DO Dominio do Bibei CHF 72.00",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 82
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

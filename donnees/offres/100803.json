@@ -1,0 +1,152 @@
+{
+  "id": "100803",
+  "titre": "Basqueland Bières houblonnées & bières d'hiver – Espagne",
+  "univers": "Bière, NoLo & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/100803",
+  "prixMin": 39,
+  "prixMax": 119,
+  "debut": "2026-12-14T12:00:00.000+01:00",
+  "fin": "2026-12-16T12:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "168014",
+      "nom": "Box dégustation",
+      "prixQoqa": 54,
+      "prixBarreQoqa": null,
+      "variante": "9x44cl",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 81,
+      "composants": [
+        {
+          "description": "Bière Basqueland 44cl, assortiment de la box dégustation (composition article par article non précisée dans l'offre)",
+          "quantite": 9,
+          "unite": "canette",
+          "requete": "Basqueland bière 44cl",
+          "preuves": [
+            {
+              "titre": "Basqueland Dire Wolf DDH IPA",
+              "marchand": "beerworld.ch",
+              "prix": 8.2,
+              "lien": "https://beerworld.ch/produit/basqueland-dire-wolf-ddh-ipa/?lang=fr",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Canette Basqueland de 44 cl au prix par canette, mais il s'agit d'une autre bière (Dire Wolf DDH IPA), dont la présence dans la box n'est pas confirmée.",
+              "source": "web",
+              "citation": "CHF 8.20 incl. TVA",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "BASQUELAND - Chocotastico - Can - 44cl",
+              "marchand": "e-piq.ch",
+              "prix": 9.9,
+              "lien": "https://e-piq.ch/products/basqueland-chocotastico-can-44cl?srsltid=AY6E9637tWA-Zb2jbhq1JFfs5rw1SaKiX1vnF8Y-1uOQbzFltR09OJ2X",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Canette Basqueland de 44 cl au prix par canette, mais la composition de la box n'étant pas précisée, rien ne confirme que cette bière en fasse partie.",
+              "source": "web",
+              "citation": "Prix promotionnel CHF 9.90",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 81
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Bière Basqueland 44cl, assortiment de la box dégustation (composition article par article non précisée dans l'offre)."
+        ]
+      }
+    },
+    {
+      "id": "168015",
+      "nom": "Hoppy Box",
+      "prixQoqa": 39,
+      "prixBarreQoqa": null,
+      "variante": "6x44cl",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 83,
+      "composants": [
+        {
+          "description": "Bière houblonnée Basqueland 44cl, assortiment de la Hoppy Box (composition article par article non précisée dans l'offre)",
+          "quantite": 6,
+          "unite": "canette",
+          "requete": "Basqueland IPA 44cl",
+          "preuves": [],
+          "ecartes": 83
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Bière houblonnée Basqueland 44cl, assortiment de la Hoppy Box (composition article par article non précisée dans l'offre)."
+        ]
+      }
+    },
+    {
+      "id": "168016",
+      "nom": "Dark Box",
+      "prixQoqa": 39,
+      "prixBarreQoqa": null,
+      "variante": "6x44cl",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 82,
+      "composants": [
+        {
+          "description": "Bière foncée Basqueland 44cl, assortiment de la Dark Box (composition article par article non précisée dans l'offre)",
+          "quantite": 6,
+          "unite": "canette",
+          "requete": "Basqueland bière 44cl",
+          "preuves": [
+            {
+              "titre": "BASQUELAND - Chocotastico - Can - 44cl",
+              "marchand": "e-piq.ch",
+              "prix": 9.9,
+              "lien": "https://e-piq.ch/products/basqueland-chocotastico-can-44cl?srsltid=AY6E961swkXW63wygwgLg9WIE_Wmsa3Vk5bY5H5r5CFAIr2RlpqE9r0B",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même brasserie, même contenance de 44cl et bière foncée (Imperial Pastry Stout), mais la page ne confirme pas que ce produit fait partie de l'assortiment de la Dark Box.",
+              "source": "web",
+              "citation": "Prix promotionnel CHF 9.90",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 82
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Bière foncée Basqueland 44cl, assortiment de la Dark Box (composition article par article non précisée dans l'offre)."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Pas de prix sûr pour : Bière Basqueland 44cl, assortiment de la box dégustation (composition article par article non précisée dans l'offre)."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

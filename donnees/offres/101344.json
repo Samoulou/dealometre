@@ -1,0 +1,64 @@
+{
+  "id": "101344",
+  "titre": "Restaurant Hôtel de Ville d'Attalens Menu bistronomique en 4 plats",
+  "univers": "Expériences",
+  "lien": "https://www.qoqa.ch/fr/offers/101344",
+  "prixMin": 169,
+  "prixMax": 169,
+  "debut": "2026-12-14T10:00:00.000+01:00",
+  "fin": "2026-12-16T10:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "169601-2df9c7db-a7dc-41ca-a9c5-ac6cc581fbec",
+      "nom": "Restaurant Hôtel de Ville d'Attalens",
+      "prixQoqa": 169,
+      "prixBarreQoqa": 223,
+      "variante": " Bon pour un repas gourmand pour 2 personnes",
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "composants": [
+        {
+          "description": "Menu bistronomique du chef en 4 plats",
+          "quantite": 2,
+          "unite": "personne",
+          "requete": "Restaurant Hôtel de Ville Attalens site officiel",
+          "preuves": [],
+          "ecartes": 0
+        },
+        {
+          "description": "Verre de bienvenue",
+          "quantite": 2,
+          "unite": "personne",
+          "requete": "Restaurant Hôtel de Ville Attalens site officiel",
+          "preuves": [],
+          "ecartes": 0
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Menu bistronomique du chef en 4 plats ; Verre de bienvenue.",
+          "Conditions du bon : Valable du 10 janvier 2027 au 18 janvier 2028, pour le service de midi et du soir, selon disponibilité. ; Exclus : Nouvel An, St-Valentin, Fête des Mères. Fermé du 21 décembre 2026 au 7 janvier 2027, fin 2027 et début 2028 à définir. ; Horaires : du mercredi au samedi 11h30-14h et 18h30-21h, le dimanche 11h30-14h (peuvent varier légèrement). ; Plusieurs bons peuvent être cumulés pour venir manger à plusieurs.."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "weekend": "Vendredi soir, samedi midi et soir, dimanche midi ; pas le dimanche soir.",
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Pas de prix sûr pour : Menu bistronomique du chef en 4 plats ; Verre de bienvenue.",
+      "Conditions du bon : Valable du 10 janvier 2027 au 18 janvier 2028, pour le service de midi et du soir, selon disponibilité. ; Exclus : Nouvel An, St-Valentin, Fête des Mères. Fermé du 21 décembre 2026 au 7 janvier 2027, fin 2027 et début 2028 à définir. ; Horaires : du mercredi au samedi 11h30-14h et 18h30-21h, le dimanche 11h30-14h (peuvent varier légèrement). ; Plusieurs bons peuvent être cumulés pour venir manger à plusieurs.."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

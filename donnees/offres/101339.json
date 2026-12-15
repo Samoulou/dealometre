@@ -1,0 +1,81 @@
+{
+  "id": "101339",
+  "titre": "Paradise Hotel & Wellness - Saint-Vincent Séjour épicurien en Junior Suite dans le Val d'Aoste",
+  "univers": "Expériences",
+  "lien": "https://www.qoqa.ch/fr/offers/101339",
+  "prixMin": 349,
+  "prixMax": 349,
+  "debut": "2026-12-14T10:00:00.000+01:00",
+  "fin": "2026-12-16T10:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "171899-99df9b32-d87f-4522-9a44-e1223aa88ec4",
+      "nom": "Séjour 1 nuit pour 2 personnes",
+      "prixQoqa": 349,
+      "prixBarreQoqa": 457,
+      "variante": "Séjour 1 nuit pour 2 personnes",
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "composants": [
+        {
+          "description": "Junior Suite, 1 nuit",
+          "quantite": 1,
+          "unite": "nuit",
+          "requete": "Paradise Hotel & Wellness Saint-Vincent Val d'Aoste site officiel",
+          "preuves": [],
+          "ecartes": 0
+        },
+        {
+          "description": "Petit-déjeuner",
+          "quantite": 2,
+          "unite": "personne",
+          "requete": "Paradise Hotel & Wellness Saint-Vincent Val d'Aoste site officiel",
+          "preuves": [],
+          "ecartes": 0
+        },
+        {
+          "description": "Coupe de spumante de bienvenue",
+          "quantite": 2,
+          "unite": "personne",
+          "requete": "Paradise Hotel & Wellness Saint-Vincent Val d'Aoste site officiel",
+          "preuves": [],
+          "ecartes": 0
+        },
+        {
+          "description": "Menu 4 plats La Tenuta",
+          "quantite": 2,
+          "unite": "personne",
+          "requete": "Paradise Hotel & Wellness Saint-Vincent Val d'Aoste site officiel",
+          "preuves": [],
+          "ecartes": 0
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : Junior Suite, 1 nuit ; Petit-déjeuner ; Coupe de spumante de bienvenue ; Menu 4 plats La Tenuta.",
+          "Prix de la même chambre trouvé pour 2 date(s) sur 4 : pas assez pour conclure.",
+          "Conditions du bon : Valable du 14 décembre 2026 au 16 décembre 2027, selon disponibilité, horaires et conditions. ; Dates d'exclusion : du 29 décembre 2026 au 3 janvier 2027 et du 12 au 16 août 2027. ; Plusieurs bons peuvent être achetés pour prolonger le séjour. ; Personne supplémentaire : 100 EUR (souper et accès au spa inclus).."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Pas de prix sûr pour : Junior Suite, 1 nuit ; Petit-déjeuner ; Coupe de spumante de bienvenue ; Menu 4 plats La Tenuta.",
+      "Prix de la même chambre trouvé pour 2 date(s) sur 4 : pas assez pour conclure.",
+      "Conditions du bon : Valable du 14 décembre 2026 au 16 décembre 2027, selon disponibilité, horaires et conditions. ; Dates d'exclusion : du 29 décembre 2026 au 3 janvier 2027 et du 12 au 16 août 2027. ; Plusieurs bons peuvent être achetés pour prolonger le séjour. ; Personne supplémentaire : 100 EUR (souper et accès au spa inclus).."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

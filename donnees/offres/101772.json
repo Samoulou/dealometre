@@ -1,0 +1,73 @@
+{
+  "id": "101772",
+  "titre": "Weingut Fromm Sparkling Tea – Suisse",
+  "univers": "Bière, NoLo & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/101772",
+  "prixMin": 54.9,
+  "prixMax": 149,
+  "debut": "2026-12-14T12:00:00.000+01:00",
+  "fin": "2026-12-16T12:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "171281",
+      "nom": "FROMM",
+      "prixQoqa": 54.9,
+      "prixBarreQoqa": 69.8,
+      "variante": "2x75cl",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 45,
+      "composants": [
+        {
+          "description": "Weingut Fromm Sparkling Tea 0.0%, 75 cl",
+          "quantite": 2,
+          "unite": "bouteille",
+          "requete": "Weingut Fromm Sparkling Tea",
+          "preuves": [
+            {
+              "titre": "Weingut Fromm Sparkling Tea – Suisse",
+              "marchand": "10l.ch",
+              "prix": 54.9,
+              "lien": "https://www.10l.ch/deals/weingut-fromm-sparkling-tea-suisse/",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même produit (Weingut Fromm Sparkling Tea 0.0%, 75cl, Suisse) affiché à 54.90 CHF pour une bouteille.",
+              "source": "web",
+              "citation": "Jusqu’au 16 Déc à 12:15 CHF 54.90",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 45
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 109.8,
+        "ecart": 0.5,
+        "reserves": [
+          "Trouvé à 109.80 CHF au total, mais avec un seul vendeur pour : Weingut Fromm Sparkling Tea 0.0%, 75 cl. Pas assez de sources pour conclure.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Un seul marchand pour : Weingut Fromm Sparkling Tea 0.0%, 75 cl.",
+          "Référence : 2 × 54.90 CHF (Weingut Fromm Sparkling Tea 0.0%, 75 cl)."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 109.8,
+    "ecart": 0.5,
+    "reserves": [
+      "Trouvé à 109.80 CHF au total, mais avec un seul vendeur pour : Weingut Fromm Sparkling Tea 0.0%, 75 cl. Pas assez de sources pour conclure.",
+      "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+      "Un seul marchand pour : Weingut Fromm Sparkling Tea 0.0%, 75 cl.",
+      "Référence : 2 × 54.90 CHF (Weingut Fromm Sparkling Tea 0.0%, 75 cl)."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

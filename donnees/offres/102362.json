@@ -1,0 +1,298 @@
+{
+  "id": "102362",
+  "titre": "San Leonardo Vigneti delle Dolomiti",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/102362",
+  "prixMin": 43,
+  "prixMax": 289,
+  "debut": "2026-12-14T20:00:00.000+01:00",
+  "fin": "2026-12-15T20:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "173880",
+      "nom": "Terre di San Leonardo 2023",
+      "prixQoqa": 45.9,
+      "prixBarreQoqa": null,
+      "variante": "3 bouteilles",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 76,
+      "composants": [
+        {
+          "description": "San Leonardo Terre di San Leonardo 2023, Vigneti delle Dolomiti IGT",
+          "quantite": 3,
+          "unite": "bouteille",
+          "requete": "Terre di San Leonardo 2023",
+          "preuves": [
+            {
+              "titre": "Vigneti delle Dolomiti IGT \"Terre di San Leonardo\" 2023 - San Leonardo",
+              "marchand": "tannico.ch",
+              "prix": 15.3,
+              "lien": "https://www.tannico.ch/it/products/vigneti-delle-dolomiti-igt-terre-di-san-leonardo-2023-san-leonardo",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même cuvée et millésime ; prix dégressif à la bouteille (-10 %) à partir de 6 bouteilles.",
+              "source": "web",
+              "citation": "Da 6 bottiglie -10% CHF 15.30 a bottiglia",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Vigneti delle Dolomiti IGT \"Terre di San Leonardo\" 2023 - San Leonardo",
+              "marchand": "tannico.ch",
+              "prix": 17,
+              "lien": "https://www.tannico.ch/it/products/vigneti-delle-dolomiti-igt-terre-di-san-leonardo-2023-san-leonardo",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même cuvée, millésime 2023 et contenance 75 cl ; prix à la bouteille pour 1 à 5 bouteilles.",
+              "source": "web",
+              "citation": "CHF 17.00 a bottiglia",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Tenuta San Leonardo Vigneti delle Dolomiti IGT \"Terre di San Leonardo\" 2023",
+              "marchand": "by Vinello.ch",
+              "prix": 19.15,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Terre+di+San+Leonardo+2023&prds=localAnnotatedOfferId:1,catalogid:5169221234130773425,gpcid:9048280733369323175,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même vin, même millésime 2023 et même appellation, vendu à la bouteille.",
+              "source": "shopping"
+            },
+            {
+              "titre": "6x Terre di San Leonardo Vigneti delle Dolomiti rosso IGT San Leonardo - 2023 - Trentino, Italie",
+              "marchand": "flaschenpost.ch",
+              "prix": 101.7,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même vin et même millésime, mais vendu par carton de 6 bouteilles, soit un autre lot.",
+              "source": "shopping"
+            },
+            {
+              "titre": "6x Terre di San Leonardo Vigneti delle Dolomiti rosso IGT San Leonardo - 2023 - Trentino, Italy",
+              "marchand": "flaschenpost.ch",
+              "prix": 101.7,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même vin et même millésime, mais vendu par carton de 6 bouteilles, soit un autre lot.",
+              "source": "shopping"
+            },
+            {
+              "titre": "6x Terre di San Leonardo Vigneti delle Dolomiti rosso IGT San Leonardo - 2023 - Trentino, Italien",
+              "marchand": "flaschenpost.ch",
+              "prix": 101.7,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même vin et même millésime, mais vendu par carton de 6 bouteilles, soit un autre lot.",
+              "source": "shopping"
+            },
+            {
+              "titre": "6x Terre di San Leonardo Vigneti delle Dolomiti rosso IGT San Leonardo - 2023 - Trentino, Italia",
+              "marchand": "flaschenpost.ch",
+              "prix": 101.7,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même vin et même millésime, mais vendu par carton de 6 bouteilles, soit un autre lot.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 76
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 45.9,
+        "ecart": 0,
+        "reserves": [
+          "Trouvé à 45.90 CHF chez un seul vendeur ; les autres sont plus chers que QoQa : à confirmer avant de conclure."
+        ]
+      }
+    },
+    {
+      "id": "173881",
+      "nom": "Villa Gresti 2022",
+      "prixQoqa": 79,
+      "prixBarreQoqa": null,
+      "variante": "3 bouteilles",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 82,
+      "composants": [
+        {
+          "description": "San Leonardo Villa Gresti di San Leonardo 2022, Vigneti delle Dolomiti IGT",
+          "quantite": 3,
+          "unite": "bouteille",
+          "requete": "San Leonardo Villa Gresti",
+          "preuves": [
+            {
+              "titre": "San Leonardo Vigneti delle Dolomiti IGT 75 CL",
+              "marchand": "matasci-vini.ch",
+              "prix": 92,
+              "lien": "https://matasci-vini.ch/products/san-leonardo-vigneti-delle-dolomiti-igt-75-cl",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même cuvée et contenance (75 cl), mais la page propose les millésimes 2019 et 2020, et non 2022 ; le produit est indiqué comme non disponible.",
+              "source": "web",
+              "citation": "CHF 92.00 Prezzo unitario / Non disponibile",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 82
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : San Leonardo Villa Gresti di San Leonardo 2022, Vigneti delle Dolomiti IGT."
+        ]
+      }
+    },
+    {
+      "id": "173882",
+      "nom": "Dégustation",
+      "prixQoqa": 43,
+      "prixBarreQoqa": null,
+      "variante": "2 bouteilles: 1 de chaque",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 158,
+      "composants": [
+        {
+          "description": "San Leonardo Terre di San Leonardo 2023, Vigneti delle Dolomiti IGT",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Terre di San Leonardo 2023",
+          "preuves": [
+            {
+              "titre": "Vigneti delle Dolomiti IGT \"Terre di San Leonardo\" 2023 - San Leonardo",
+              "marchand": "tannico.ch",
+              "prix": 15.3,
+              "lien": "https://www.tannico.ch/it/products/vigneti-delle-dolomiti-igt-terre-di-san-leonardo-2023-san-leonardo",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même cuvée et millésime ; prix dégressif à la bouteille (-10 %) à partir de 6 bouteilles.",
+              "source": "web",
+              "citation": "Da 6 bottiglie -10% CHF 15.30 a bottiglia",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Vigneti delle Dolomiti IGT \"Terre di San Leonardo\" 2023 - San Leonardo",
+              "marchand": "tannico.ch",
+              "prix": 17,
+              "lien": "https://www.tannico.ch/it/products/vigneti-delle-dolomiti-igt-terre-di-san-leonardo-2023-san-leonardo",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même cuvée, millésime 2023 et contenance 75 cl ; prix à la bouteille pour 1 à 5 bouteilles.",
+              "source": "web",
+              "citation": "CHF 17.00 a bottiglia",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Tenuta San Leonardo Vigneti delle Dolomiti IGT \"Terre di San Leonardo\" 2023",
+              "marchand": "by Vinello.ch",
+              "prix": 19.15,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Terre+di+San+Leonardo+2023&prds=localAnnotatedOfferId:1,catalogid:5169221234130773425,gpcid:9048280733369323175,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même vin, même millésime 2023 et même appellation, vendu à la bouteille.",
+              "source": "shopping"
+            },
+            {
+              "titre": "6x Terre di San Leonardo Vigneti delle Dolomiti rosso IGT San Leonardo - 2023 - Trentino, Italie",
+              "marchand": "flaschenpost.ch",
+              "prix": 101.7,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même vin et même millésime, mais vendu par carton de 6 bouteilles, soit un autre lot.",
+              "source": "shopping"
+            },
+            {
+              "titre": "6x Terre di San Leonardo Vigneti delle Dolomiti rosso IGT San Leonardo - 2023 - Trentino, Italy",
+              "marchand": "flaschenpost.ch",
+              "prix": 101.7,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même vin et même millésime, mais vendu par carton de 6 bouteilles, soit un autre lot.",
+              "source": "shopping"
+            },
+            {
+              "titre": "6x Terre di San Leonardo Vigneti delle Dolomiti rosso IGT San Leonardo - 2023 - Trentino, Italien",
+              "marchand": "flaschenpost.ch",
+              "prix": 101.7,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même vin et même millésime, mais vendu par carton de 6 bouteilles, soit un autre lot.",
+              "source": "shopping"
+            },
+            {
+              "titre": "6x Terre di San Leonardo Vigneti delle Dolomiti rosso IGT San Leonardo - 2023 - Trentino, Italia",
+              "marchand": "flaschenpost.ch",
+              "prix": 101.7,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même vin et même millésime, mais vendu par carton de 6 bouteilles, soit un autre lot.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 76
+        },
+        {
+          "description": "San Leonardo Villa Gresti di San Leonardo 2022, Vigneti delle Dolomiti IGT",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "San Leonardo Villa Gresti",
+          "preuves": [
+            {
+              "titre": "San Leonardo Vigneti delle Dolomiti IGT 75 CL",
+              "marchand": "matasci-vini.ch",
+              "prix": 92,
+              "lien": "https://matasci-vini.ch/products/san-leonardo-vigneti-delle-dolomiti-igt-75-cl",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même cuvée et contenance (75 cl), mais la page propose les millésimes 2019 et 2020, et non 2022 ; le produit est indiqué comme non disponible.",
+              "source": "web",
+              "citation": "CHF 92.00 Prezzo unitario / Non disponibile",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 82
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : San Leonardo Villa Gresti di San Leonardo 2022, Vigneti delle Dolomiti IGT."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 45.9,
+    "ecart": 0,
+    "reserves": [
+      "Trouvé à 45.90 CHF chez un seul vendeur ; les autres sont plus chers que QoQa : à confirmer avant de conclure."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

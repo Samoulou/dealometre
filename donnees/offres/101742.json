@@ -1,0 +1,144 @@
+{
+  "id": "101742",
+  "titre": "Comptoir du Diamant Bijoux en or 9 carats (375/1000) et diamants",
+  "univers": "Horlogerie",
+  "lien": "https://www.qoqa.ch/fr/offers/101742",
+  "prixMin": 189,
+  "prixMax": 379,
+  "debut": "2026-12-14T10:00:00.000+01:00",
+  "fin": "2026-12-16T10:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "171619",
+      "nom": "Puce Grande Illusion – Or blanc 375 – Diamants 0.01ct",
+      "prixQoqa": 289,
+      "prixBarreQoqa": null,
+      "variante": "Puce Grande Illusion – Or blanc 375 – Diamants 0.01ct",
+      "requete": "Comptoir du Diamant Grande Illusion",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 80,
+      "composants": [
+        {
+          "description": "Comptoir du Diamant Puce Grande Illusion, or blanc 375, 2 diamants 0.01 ct, référence EY9868DXG",
+          "quantite": 1,
+          "unite": "paire",
+          "requete": "Comptoir du Diamant Grande Illusion",
+          "preuves": [],
+          "ecartes": 80
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "171620",
+      "nom": "Puce Grande Illusion – Or jaune 375 – Diamants 0.01ct",
+      "prixQoqa": 289,
+      "prixBarreQoqa": null,
+      "variante": "Puce Grande Illusion – Or jaune 375 – Diamants 0.01ct",
+      "requete": "Comptoir du Diamant Grande Illusion",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 2,
+      "composants": [
+        {
+          "description": "Comptoir du Diamant Puce Grande Illusion, or jaune 375, 2 diamants 0.01 ct, référence EY9868DXJ",
+          "quantite": 1,
+          "unite": "paire",
+          "requete": "Comptoir du Diamant Grande Illusion",
+          "preuves": [],
+          "ecartes": 2
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "171621",
+      "nom": "Boucles d'oreilles Precious barrette – Or blanc 375 – Diamants 0.03ct",
+      "prixQoqa": 189,
+      "prixBarreQoqa": null,
+      "variante": "Boucles d'oreilles Precious barrette – Or blanc 375 – Diamants 0.03ct",
+      "requete": "Comptoir du Diamant Precious barrette",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 26,
+      "composants": [
+        {
+          "description": "Comptoir du Diamant Boucles d'oreilles Precious barrette, or blanc 375, 12 diamants 0.03 ct, référence EB91904DXG",
+          "quantite": 1,
+          "unite": "paire",
+          "requete": "Comptoir du Diamant Precious barrette",
+          "preuves": [],
+          "ecartes": 26
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "171622",
+      "nom": "Boucles d'oreilles Precious barrette – Or jaune 375 – Diamants 0.03ct",
+      "prixQoqa": 189,
+      "prixBarreQoqa": null,
+      "variante": "Boucles d'oreilles Precious barrette – Or jaune 375 – Diamants 0.03ct",
+      "requete": "Comptoir du Diamant Precious barrette",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 80,
+      "composants": [
+        {
+          "description": "Comptoir du Diamant Boucles d'oreilles Precious barrette, or jaune 375, 12 diamants 0.03 ct, référence EB91904DXJ",
+          "quantite": 1,
+          "unite": "paire",
+          "requete": "Comptoir du Diamant Precious barrette",
+          "preuves": [],
+          "ecartes": 80
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 10,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

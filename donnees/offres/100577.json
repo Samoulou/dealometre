@@ -1,0 +1,157 @@
+{
+  "id": "100577",
+  "titre": "JOLI NOUS Lot de 2 langes XL ou doudou lapin",
+  "univers": "Enfants",
+  "lien": "https://www.qoqa.ch/fr/offers/100577",
+  "prixMin": 39.9,
+  "prixMax": 59.9,
+  "debut": "2026-12-14T12:00:00.000+01:00",
+  "fin": "2026-12-15T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "167446",
+      "nom": "Lot de 2 langes XL – 120x120cm",
+      "prixQoqa": 59.9,
+      "prixBarreQoqa": 86.5,
+      "variante": "Jaune",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 79,
+      "composants": [
+        {
+          "description": "JOLI NOUS lange XL 120 × 120 cm, mélange 70 % bambou et 30 % coton biologique",
+          "quantite": 2,
+          "unite": "article",
+          "requete": "JOLI NOUS Lot de 2 langes XL",
+          "preuves": [
+            {
+              "titre": "Die XL-Windel in schlichtem Gelb",
+              "marchand": "Joli Nous",
+              "prix": 39,
+              "lien": "https://www.google.com/search?ibp=oshop&q=JOLI+NOUS+Lot+de+2+langes+XL&prds=localAnnotatedOfferId:1,catalogid:17745362035922258582,gpcid:15374809218325847952,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": true,
+              "correspondance": "meme",
+              "raison": "Même marque et même format XL, seule la couleur (jaune) diffère.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Le Lange XL Petits skieurs",
+              "marchand": "Joli Nous",
+              "prix": 39,
+              "lien": "https://www.google.com/search?ibp=oshop&q=JOLI+NOUS+Lot+de+2+langes+XL&prds=localAnnotatedOfferId:1,catalogid:10817690125440792515,gpcid:6397131300520181631,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": true,
+              "correspondance": "meme",
+              "raison": "Même modèle Lange XL Joli Nous, seul le motif (petits skieurs) diffère.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Le Lange XL",
+              "marchand": "Joli Nous",
+              "prix": 39,
+              "lien": "https://www.google.com/search?ibp=oshop&q=JOLI+NOUS+Lot+de+2+langes+XL&prds=localAnnotatedOfferId:1,catalogid:489091313675432563,gpcid:15136205013979173168,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": true,
+              "correspondance": "meme",
+              "raison": "Même marque et même modèle Le Lange XL.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Lange XL bébé JOLI NOUS l’indispensables des parents",
+              "marchand": "etoilesenportage.ch",
+              "prix": 39,
+              "lien": "https://etoilesenportage.ch/produit/lange-xl-bebe-joli-nous/?srsltid=AY6E9631KWOBMusd05DNjB0GiXAEGQ5TLDm8qMqbQjObLq0kd0JVCJ-Y",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même Lange XL 120 × 120 cm, 70 % bambou et 30 % coton bio certifié GOTS, prix à l'unité affiché en CHF.",
+              "source": "web",
+              "citation": "Lange XL bébé JOLI NOUS l’indispensables des parents CHF 39.00",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 79
+        }
+      ],
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 78,
+        "ecart": 0.23205128205128206,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Référence : 2 × 39.00 CHF (JOLI NOUS lange XL 120 × 120 cm, mélange 70 % bambou et 30 % coton biologique)."
+        ]
+      }
+    },
+    {
+      "id": "167447",
+      "nom": "Doudou lapin",
+      "prixQoqa": 39.9,
+      "prixBarreQoqa": 53.4,
+      "variante": "Brun",
+      "requete": "Joli Nous doudou lapin",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Le Doudou beige",
+          "marchand": "jolinous.ch",
+          "prix": 49,
+          "lien": "https://jolinous.ch/products/le-doudou?srsltid=AY6E960ggUNSNB5poEf9XOlaQ5eIkdCgj_Kp7CKmjmafCkv3cI45UzVU",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même doudou lapin Joli Nous, taille unique indiquée à 35 cm debout, prix à l'unité.",
+          "source": "web",
+          "citation": "{{amount}} CHF \" data-oldcurrency=\"CHF\"> 49.00 CHF",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 42,
+      "composants": [
+        {
+          "description": "JOLI NOUS doudou lapin, 35 cm debout",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Joli Nous doudou lapin",
+          "preuves": [
+            {
+              "titre": "Le Doudou beige",
+              "marchand": "jolinous.ch",
+              "prix": 49,
+              "lien": "https://jolinous.ch/products/le-doudou?srsltid=AY6E960ggUNSNB5poEf9XOlaQ5eIkdCgj_Kp7CKmjmafCkv3cI45UzVU",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même doudou lapin Joli Nous, taille unique indiquée à 35 cm debout, prix à l'unité.",
+              "source": "web",
+              "citation": "{{amount}} CHF \" data-oldcurrency=\"CHF\"> 49.00 CHF",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 42
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 49,
+        "ecart": 0.18571428571428575,
+        "reserves": [
+          "Trouvé à 49.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "vert",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "1 produit(s) de l'offre invérifiable(s)."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

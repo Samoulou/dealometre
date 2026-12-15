@@ -1,0 +1,108 @@
+{
+  "id": "102062",
+  "titre": "Odlo Baselayer Active Eco Warm en set",
+  "univers": "Sport",
+  "lien": "https://www.qoqa.ch/fr/offers/102062",
+  "prixMin": 69.9,
+  "prixMax": 69.9,
+  "debut": "2026-12-14T12:00:00.000+01:00",
+  "fin": "2026-12-16T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "172348",
+      "nom": "Ensemble de sous-vêtements techniques ACTIVE WARM ECO – Femme",
+      "prixQoqa": 69.9,
+      "prixBarreQoqa": 120,
+      "variante": "Couleur: Black/Stormy Weather - Tailles universelles: XS",
+      "requete": "Odlo Active Warm Eco",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 80,
+      "composants": [
+        {
+          "description": "Odlo Active Warm Eco ensemble de sous-vêtements techniques femme (haut à manches longues et collant), polyester recyclé, zone de confort -10 à 5°C",
+          "quantite": 1,
+          "unite": "ensemble",
+          "requete": "Odlo Active Warm Eco",
+          "preuves": [],
+          "ecartes": 80
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "172349",
+      "nom": "Ensemble de sous-vêtements techniques ACTIVE WARM ECO – Homme",
+      "prixQoqa": 69.9,
+      "prixBarreQoqa": 120,
+      "variante": "Couleur: Black/Stormy Weather - Tailles universelles: S",
+      "requete": "Odlo Ensemble de sous-vêtements techniques ACTIVE WARM",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Odlo Ensemble de sous-vêtements techniques WINTER SPECIALS Active Warm Eco pour homme",
+          "marchand": "Bächli Bergsport",
+          "prix": 89,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Odlo+Ensemble+de+sous-v%C3%AAtements+techniques+ACTIVE+WARM&prds=localAnnotatedOfferId:1,catalogid:17577638085758840907,gpcid:13099375639348311081,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Ensemble homme Active Warm Eco ; « WINTER SPECIALS » est un libellé marketing qui ne change pas le modèle.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 81,
+      "composants": [
+        {
+          "description": "Odlo Active Warm Eco ensemble de sous-vêtements techniques homme (haut à manches longues et collant), polyester recyclé, zone de confort -10 à 5°C",
+          "quantite": 1,
+          "unite": "ensemble",
+          "requete": "Odlo Ensemble de sous-vêtements techniques ACTIVE WARM",
+          "preuves": [
+            {
+              "titre": "Odlo Ensemble de sous-vêtements techniques WINTER SPECIALS Active Warm Eco pour homme",
+              "marchand": "Bächli Bergsport",
+              "prix": 89,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Odlo+Ensemble+de+sous-v%C3%AAtements+techniques+ACTIVE+WARM&prds=localAnnotatedOfferId:1,catalogid:17577638085758840907,gpcid:13099375639348311081,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Ensemble homme Active Warm Eco ; « WINTER SPECIALS » est un libellé marketing qui ne change pas le modèle.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 81
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 89,
+        "ecart": 0.21460674157303364,
+        "reserves": [
+          "Trouvé à 89.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

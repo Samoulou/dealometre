@@ -1,0 +1,244 @@
+{
+  "id": "95180",
+  "titre": "López de Heredia - 2005, 2015 & 2018 La légende de Rioja noté jusqu'à 99/100",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/95180",
+  "prixMin": 55,
+  "prixMax": 1559,
+  "debut": "2026-12-14T12:00:00.000+01:00",
+  "fin": "2026-12-16T12:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "151676",
+      "nom": "Viña Gravonia Crianza Blanc 2018",
+      "prixQoqa": 55,
+      "prixBarreQoqa": null,
+      "variante": "1 bouteille",
+      "requete": "Viña Gravonia 2018",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Vina Gravonia White Rioja Crianza Bodega Lopez Heredia – 2017",
+          "marchand": "realwines.ch",
+          "prix": 35.9,
+          "lien": "https://realwines.ch/product/vina-gravonia-white-rioja-crianza-bodega-lopez-heredia-2017/",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même producteur et même contenance (75 cl), mais millésime 2017 au lieu de 2018 et mention Crianza au lieu de Reserva ; prix de vente actuel, l'ancien prix barré de 42.50 est ignoré.",
+          "source": "web",
+          "citation": "Current price is: CHF 35.90.",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 62,
+      "composants": [
+        {
+          "description": "López de Heredia Viña Gravonia Blanco 2018 Rioja Reserva DO, 75 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Viña Gravonia 2018",
+          "preuves": [
+            {
+              "titre": "Vina Gravonia White Rioja Crianza Bodega Lopez Heredia – 2017",
+              "marchand": "realwines.ch",
+              "prix": 35.9,
+              "lien": "https://realwines.ch/product/vina-gravonia-white-rioja-crianza-bodega-lopez-heredia-2017/",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même producteur et même contenance (75 cl), mais millésime 2017 au lieu de 2018 et mention Crianza au lieu de Reserva ; prix de vente actuel, l'ancien prix barré de 42.50 est ignoré.",
+              "source": "web",
+              "citation": "Current price is: CHF 35.90.",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 62
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        ]
+      }
+    },
+    {
+      "id": "151773",
+      "nom": "Viña Tondonia Reserva Blanc 2015",
+      "prixQoqa": 75,
+      "prixBarreQoqa": null,
+      "variante": "1 bouteille",
+      "requete": "Viña Tondonia Reserva 2015",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Viña Tondonia Blanco Reserva 2015",
+          "marchand": "Decantalo.ch",
+          "prix": 146.91,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Contenance non indiquée chez le marchand. Même vin, même cuvée Viña Tondonia Blanco Reserva, même millésime 2015 et même contenance de 75 cl.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 57,
+      "composants": [
+        {
+          "description": "López de Heredia Viña Tondonia Reserva Blanco 2015 Rioja Reserva DO, 75 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Viña Tondonia Reserva 2015",
+          "preuves": [
+            {
+              "titre": "Viña Tondonia Blanco Reserva 2015",
+              "marchand": "Decantalo.ch",
+              "prix": 146.91,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Contenance non indiquée chez le marchand. Même vin, même cuvée Viña Tondonia Blanco Reserva, même millésime 2015 et même contenance de 75 cl.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 57
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        ]
+      }
+    },
+    {
+      "id": "151677",
+      "nom": "Viña Tondonia Gran Reserva Blanc 2005",
+      "prixQoqa": 249,
+      "prixBarreQoqa": null,
+      "variante": "1 bouteille",
+      "requete": "Viña Tondonia Gran Reserva 2005",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Vina Tondonia White Rioja Gran Reserva Bodega Lopez Heredia – 2004",
+          "marchand": "realwines.ch",
+          "prix": 360,
+          "lien": "https://realwines.ch/product/vina-tondonia-white-rioja-gran-reserva-bodega-lopez-heredia-2004/",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même vin blanc Gran Reserva en 75 cl de la même maison, mais millésime 2004 au lieu de 2005.",
+          "source": "web",
+          "citation": "CHF 360.00 Please note that we only receive very limited quantities of this white Rioja",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 82,
+      "composants": [
+        {
+          "description": "López de Heredia Viña Tondonia Gran Reserva Blanco 2005 Rioja Gran Reserva DO, 75 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Viña Tondonia Gran Reserva 2005",
+          "preuves": [
+            {
+              "titre": "Vina Tondonia White Rioja Gran Reserva Bodega Lopez Heredia – 2004",
+              "marchand": "realwines.ch",
+              "prix": 360,
+              "lien": "https://realwines.ch/product/vina-tondonia-white-rioja-gran-reserva-bodega-lopez-heredia-2004/",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même vin blanc Gran Reserva en 75 cl de la même maison, mais millésime 2004 au lieu de 2005.",
+              "source": "web",
+              "citation": "CHF 360.00 Please note that we only receive very limited quantities of this white Rioja",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 82
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        ]
+      }
+    },
+    {
+      "id": "151772",
+      "nom": "Viña Bosconia Gran Reserva Rouge 2005",
+      "prixQoqa": 199,
+      "prixBarreQoqa": null,
+      "variante": "1 bouteille",
+      "requete": "Bosconia Gran Reserva 2005",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Vina Bosconia Red Rioja Gran Reserva Bodega Lopez Heredia – 2005",
+          "marchand": "realwines.ch",
+          "prix": 180,
+          "lien": "https://realwines.ch/product/vina-bosconia-red-rioja-gran-reserva-bodega-lopez-heredia-2005/",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même cuvée, même millésime (2005) et même contenance (75 cl) ; le prix est par bouteille.",
+          "source": "web",
+          "citation": "Vina Bosconia Red Rioja Gran Reserva Bodega Lopez Heredia – 2005 CHF 180.00",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 67,
+      "composants": [
+        {
+          "description": "López de Heredia Viña Bosconia Gran Reserva Rouge 2005 Rioja Gran Reserva DO, 75 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Bosconia Gran Reserva 2005",
+          "preuves": [
+            {
+              "titre": "Vina Bosconia Red Rioja Gran Reserva Bodega Lopez Heredia – 2005",
+              "marchand": "realwines.ch",
+              "prix": 180,
+              "lien": "https://realwines.ch/product/vina-bosconia-red-rioja-gran-reserva-bodega-lopez-heredia-2005/",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même cuvée, même millésime (2005) et même contenance (75 cl) ; le prix est par bouteille.",
+              "source": "web",
+              "citation": "Vina Bosconia Red Rioja Gran Reserva Bodega Lopez Heredia – 2005 CHF 180.00",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 67
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 180,
+        "ecart": -0.10555555555555556,
+        "reserves": [
+          "Trouvé à 180.00 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 5,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "98668",
+  "titre": "Viens découvrir le cyclisme sur piste à Aigle Initiation pour tous niveaux au Centre Mondial du Cyclisme UCI",
+  "univers": "Expériences",
+  "lien": "https://www.qoqa.ch/fr/offers/98668",
+  "prixMin": 49,
+  "prixMax": 49,
+  "debut": "2026-12-14T10:00:00.000+01:00",
+  "fin": "2026-12-16T10:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "160898-ecada180-e5fc-4ffe-af46-69c2f77fcfdf",
+      "nom": "Centre Mondial du Cyclisme UCI",
+      "prixQoqa": 49,
+      "prixBarreQoqa": 65,
+      "variante": "1 initiation au cyclisme sur piste",
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "composants": [
+        {
+          "description": "Initiation au cyclisme sur piste 2 h",
+          "quantite": 1,
+          "unite": "personne",
+          "requete": "Centre Mondial du Cyclisme UCI Aigle site officiel initiation cyclisme sur piste",
+          "preuves": [
+            {
+              "titre": "Initiations individuelles",
+              "marchand": "cmc-aigle.ch",
+              "prix": 65,
+              "lien": "https://www.cmc-aigle.ch/initiations-velo-sur-piste",
+              "correspondance": "meme",
+              "raison": "Initiation de 2 heures sur piste, facturée par personne, comme demandé.",
+              "source": "site",
+              "citation": "CHF 65.– par personne"
+            }
+          ],
+          "ecartes": 0
+        }
+      ],
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 65,
+        "ecart": 0.24615384615384617,
+        "reserves": [
+          "Prix lus sur le site officiel de l'établissement ; boissons et suppléments non compris sauf mention.",
+          "Référence : 1 × 65.00 CHF (Initiation au cyclisme sur piste 2 h).",
+          "Conditions du bon : Valable du 23 décembre 2026 au 18 décembre 2027, selon le calendrier des initiations (2 sessions minimum par mois). ; Groupe de 15 personnes maximum ; dès 10 ans et 145 cm minimum. ; Bon non remboursable, non nominatif et transmissible ; cumul possible jusqu'à 15 bons QoQa par compte. ; Matériel (vélo, casque, chaussures) et encadrement par un moniteur agréé fournis.."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "vert",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": []
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

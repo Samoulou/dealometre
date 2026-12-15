@@ -1,0 +1,54 @@
+{
+  "id": "92858",
+  "titre": "Signatory Vintage Jura 2009 Cask Strength Collection",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/92858",
+  "prixMin": 95,
+  "prixMax": 273,
+  "debut": "2026-12-14T12:00:00.000+01:00",
+  "fin": "2026-12-16T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "144677",
+      "nom": "Jura 2009 16 yo Cask Strength",
+      "prixQoqa": 95,
+      "prixBarreQoqa": null,
+      "variante": "1 bouteille",
+      "requete": "Signatory Jura 2009",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 82,
+      "composants": [
+        {
+          "description": "Signatory Vintage Jura 2009 16 ans Cask Strength, single malt Scotch whisky non réduit 54,2 % vol, 70 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Signatory Jura 2009",
+          "preuves": [],
+          "ecartes": 82
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Aucun marchand suisse sérieux ne vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

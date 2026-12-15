@@ -1,0 +1,241 @@
+{
+  "id": "102111",
+  "titre": "Stylla Compléments alimentaires suisses pour chats et chiens",
+  "univers": "Brico, Jardin & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/102111",
+  "prixMin": 38.9,
+  "prixMax": 94,
+  "debut": "2026-12-14T12:00:00.000+01:00",
+  "fin": "2026-12-16T12:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "172642",
+      "nom": "Complément liquide pour chiens - Calmness",
+      "prixQoqa": 38.9,
+      "prixBarreQoqa": 46.8,
+      "variante": "x1",
+      "requete": "Stylla Calmness chien",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "STYLLA CALMNESS - Complément apaisant pour chiens",
+          "marchand": "petshopping.ch",
+          "prix": 44.9,
+          "lien": "https://www.petshopping.ch/fr-ch/products/stylla-calmness-pour-chiens?srsltid=AY6E962hrbgxvbOcvbiS8Erlf6TXXjc5uz-e_F3k-hlMsnQJ3-qux8wU",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même produit, complément pour chiens de 30 ml, prix affiché pour un flacon.",
+          "source": "web",
+          "citation": "4490 CHF 44.90",
+          "unitesPrix": 1
+        },
+        {
+          "titre": "Stylla calmness pour chiens gouttes fl pip 30 ml",
+          "marchand": "Apo24.ch",
+          "prix": 46.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Stylla+Calmness+chien&prds=localAnnotatedOfferId:1,catalogid:8767852287996560219,gpcid:12193239051432675328,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même marque Stylla, même produit Calmness pour chiens, même contenance de 30 ml ; le titre mentionne simplement le format goutte et flacon pipette.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 41,
+      "composants": [
+        {
+          "description": "Stylla Calmness pour chiens, complément liquide, 30 mL",
+          "quantite": 1,
+          "unite": "flacon",
+          "requete": "Stylla Calmness chien",
+          "preuves": [
+            {
+              "titre": "STYLLA CALMNESS - Complément apaisant pour chiens",
+              "marchand": "petshopping.ch",
+              "prix": 44.9,
+              "lien": "https://www.petshopping.ch/fr-ch/products/stylla-calmness-pour-chiens?srsltid=AY6E962hrbgxvbOcvbiS8Erlf6TXXjc5uz-e_F3k-hlMsnQJ3-qux8wU",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même produit, complément pour chiens de 30 ml, prix affiché pour un flacon.",
+              "source": "web",
+              "citation": "4490 CHF 44.90",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Stylla calmness pour chiens gouttes fl pip 30 ml",
+              "marchand": "Apo24.ch",
+              "prix": 46.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Stylla+Calmness+chien&prds=localAnnotatedOfferId:1,catalogid:8767852287996560219,gpcid:12193239051432675328,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même marque Stylla, même produit Calmness pour chiens, même contenance de 30 ml ; le titre mentionne simplement le format goutte et flacon pipette.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 41
+        }
+      ],
+      "verdict": {
+        "couleur": "jaune",
+        "confiance": "haute",
+        "reference": 44.9,
+        "ecart": 0.133630289532294,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte."
+        ]
+      }
+    },
+    {
+      "id": "172645",
+      "nom": "Complément liquide pour chiens - Mobility",
+      "prixQoqa": 38.9,
+      "prixBarreQoqa": 46.8,
+      "variante": "x1",
+      "requete": "Stylla Mobility chien",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Stylla Mobility pour chiens (30ml)",
+          "marchand": "kanela.ch",
+          "prix": 38.9,
+          "lien": "https://kanela.ch/fr/products/stylla-mobility-fuer-hunde-30ml?srsltid=AY6E963FI_U8mydyU7vR3fMFAgsHlNmucLcVpG7QYTELdZ_ox5s-i6WN",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même produit Stylla Mobility pour chiens, contenance de 30 ml, prix d'un flacon.",
+          "source": "web",
+          "citation": "Prix ​​régulier CHF 38.90",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 82,
+      "composants": [
+        {
+          "description": "Stylla Mobility pour chiens, complément liquide, 30 mL",
+          "quantite": 1,
+          "unite": "flacon",
+          "requete": "Stylla Mobility chien",
+          "preuves": [
+            {
+              "titre": "Stylla Mobility pour chiens (30ml)",
+              "marchand": "kanela.ch",
+              "prix": 38.9,
+              "lien": "https://kanela.ch/fr/products/stylla-mobility-fuer-hunde-30ml?srsltid=AY6E963FI_U8mydyU7vR3fMFAgsHlNmucLcVpG7QYTELdZ_ox5s-i6WN",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même produit Stylla Mobility pour chiens, contenance de 30 ml, prix d'un flacon.",
+              "source": "web",
+              "citation": "Prix ​​régulier CHF 38.90",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 82
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 38.9,
+        "ecart": 0,
+        "reserves": [
+          "Trouvé à 38.90 CHF chez un seul marchand suisse : pas assez de sources pour conclure."
+        ]
+      }
+    },
+    {
+      "id": "172737",
+      "nom": "Complément liquide pour chiens – Dental",
+      "prixQoqa": 38.9,
+      "prixBarreQoqa": 46.8,
+      "variante": "Complément liquide pour chiens – Dental",
+      "requete": "Stylla Dental chien",
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 57,
+      "composants": [
+        {
+          "description": "Stylla Dental pour chiens, complément liquide",
+          "quantite": 1,
+          "unite": "flacon",
+          "requete": "Stylla Dental chien",
+          "preuves": [],
+          "ecartes": 57
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Aucun marchand suisse sérieux ne vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "172647",
+      "nom": "Complément liquide pour chiens - Resilience",
+      "prixQoqa": 38.9,
+      "prixBarreQoqa": 46.8,
+      "variante": "x1",
+      "requete": "Stylla Complément liquide pour chiens",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Stylla resilience pour chiens gouttes fl pip 30 ml",
+          "marchand": "Apo24.ch",
+          "prix": 46.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Stylla+Compl%C3%A9ment+liquide+pour+chiens&prds=localAnnotatedOfferId:1,catalogid:12847610732117751733,gpcid:5780018911522054685,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même marque, même modèle Stylla Résilience pour chiens, même contenance de 30 mL.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 56,
+      "composants": [
+        {
+          "description": "Stylla Résilience pour chiens, complément liquide, 30 mL",
+          "quantite": 1,
+          "unite": "flacon",
+          "requete": "Stylla Complément liquide pour chiens",
+          "preuves": [
+            {
+              "titre": "Stylla resilience pour chiens gouttes fl pip 30 ml",
+              "marchand": "Apo24.ch",
+              "prix": 46.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Stylla+Compl%C3%A9ment+liquide+pour+chiens&prds=localAnnotatedOfferId:1,catalogid:12847610732117751733,gpcid:5780018911522054685,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même marque, même modèle Stylla Résilience pour chiens, même contenance de 30 mL.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 56
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 46.9,
+        "ecart": 0.17057569296375266,
+        "reserves": [
+          "Trouvé à 46.90 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 11,
+  "verdict": {
+    "couleur": "jaune",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "3 produit(s) de l'offre invérifiable(s)."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

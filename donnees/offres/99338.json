@@ -1,0 +1,84 @@
+{
+  "id": "99338",
+  "titre": "Cap de Mourlin 2010 🪎 Saint-Émilion Grand Cru",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/99338",
+  "prixMin": 33.9,
+  "prixMax": 289,
+  "debut": "2026-12-14T20:00:00.000+01:00",
+  "fin": "2026-12-15T20:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "163264",
+      "nom": "Cap de Mourlin 2010",
+      "prixQoqa": 33.9,
+      "prixBarreQoqa": 69.5,
+      "variante": "1 bouteille",
+      "requete": "Cap de Mourlin 2010",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Château Cap de Mourlin 2010",
+          "marchand": "fr.millesima.ch",
+          "prix": 39.5,
+          "lien": "https://fr.millesima.ch/producteur-chateau-cap-de-mourlin.html",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même millésime 2010, même contenance de 75 cl et même appellation Saint-Émilion Grand Cru, à l'unité.",
+          "source": "web",
+          "citation": "1 Bouteille (75cL) - 39.50 CHF",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 40,
+      "composants": [
+        {
+          "description": "Château Cap de Mourlin 2010 Saint-Émilion Grand Cru, 75 cl",
+          "quantite": 1,
+          "unite": "bouteille",
+          "requete": "Cap de Mourlin 2010",
+          "preuves": [
+            {
+              "titre": "Château Cap de Mourlin 2010",
+              "marchand": "fr.millesima.ch",
+              "prix": 39.5,
+              "lien": "https://fr.millesima.ch/producteur-chateau-cap-de-mourlin.html",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même millésime 2010, même contenance de 75 cl et même appellation Saint-Émilion Grand Cru, à l'unité.",
+              "source": "web",
+              "citation": "1 Bouteille (75cL) - 39.50 CHF",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 40
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 39.5,
+        "ecart": 0.1417721518987342,
+        "reserves": [
+          "Trouvé à 39.50 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": 39.5,
+    "ecart": 0.1417721518987342,
+    "reserves": [
+      "Trouvé à 39.50 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+      "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+      "Un seul marchand suisse vend ce produit."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

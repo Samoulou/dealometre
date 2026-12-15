@@ -1,0 +1,232 @@
+{
+  "id": "101621",
+  "titre": "Torres Novas Linge de bain éponge en coton",
+  "univers": "Maison",
+  "lien": "https://www.qoqa.ch/fr/offers/101621",
+  "prixMin": 35,
+  "prixMax": 54.9,
+  "debut": "2026-12-14T12:00:00.000+01:00",
+  "fin": "2026-12-16T12:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "170953",
+      "nom": "Set de 3 linges éponge luxe",
+      "prixQoqa": 35,
+      "prixBarreQoqa": null,
+      "variante": "Blanc",
+      "requete": "Torres Novas Luxe",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Torres Novas Linge de bain de luxe",
+          "marchand": "bawitex.ch",
+          "prix": 10,
+          "lien": "https://bawitex.ch/fr/TN-LUXU-54-035?srsltid=AY6E96267CEonXGDum7mmLC8RswdlMb6q6wXnkFU0Ae2fv5L_1feMn5J",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même collection en coton 550 g/m² de Torres Novas, mais couleur gris foncé et taille 30 x 50 cm, et le prix ne couvre qu'une pièce (contenu 1 pcs), pas un set de 3.",
+          "source": "web",
+          "citation": "Prix régulier : 10.00 CHF* Contenu : 1 pcs.",
+          "unitesPrix": 1
+        }
+      ],
+      "ecartes": 82,
+      "composants": [
+        {
+          "description": "Torres Novas Luxe, set de 3 linges éponge coton 550 g/m² 30 × 30 cm, blanc",
+          "quantite": 1,
+          "unite": "set",
+          "requete": "Torres Novas Luxe",
+          "preuves": [
+            {
+              "titre": "Torres Novas Linge de bain de luxe",
+              "marchand": "bawitex.ch",
+              "prix": 10,
+              "lien": "https://bawitex.ch/fr/TN-LUXU-54-035?srsltid=AY6E96267CEonXGDum7mmLC8RswdlMb6q6wXnkFU0Ae2fv5L_1feMn5J",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même collection en coton 550 g/m² de Torres Novas, mais couleur gris foncé et taille 30 x 50 cm, et le prix ne couvre qu'une pièce (contenu 1 pcs), pas un set de 3.",
+              "source": "web",
+              "citation": "Prix régulier : 10.00 CHF* Contenu : 1 pcs.",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 82
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+        ]
+      }
+    },
+    {
+      "id": "170951",
+      "nom": "Drap de douche Torres Novas Luxe - 70x140cm",
+      "prixQoqa": 39.9,
+      "prixBarreQoqa": null,
+      "variante": "Gris argent",
+      "requete": "Torres Novas Luxe",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Torres Novas Linge de bain de luxe",
+          "marchand": "bawitex.ch",
+          "prix": 40,
+          "lien": "https://bawitex.ch/fr/TN-LUXU-54-070?srsltid=AY6E9608vzOzBHWSbbc7ojBw6dVSjP-TTMS498qkUjGo0fcZGb42JxJU",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même drap de bain Torres Novas 70 x 140 cm en coton 550 g/m², mais la variante affichée est gris foncé et non gris argenté.",
+          "source": "web",
+          "citation": "Prix régulier : 40.00 CHF*",
+          "unitesPrix": 1
+        },
+        {
+          "titre": "Torres Novas Linge éponge de luxe",
+          "marchand": "bawitex.ch",
+          "prix": 60,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Torres+Novas+Luxe&prds=localAnnotatedOfferId:1,catalogid:12417642111932913399,gpcid:11176539610397847604,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Le titre « Linge éponge de luxe » désigne la gamme Torres Novas Luxe sous une forme abrégée, et le prix de 60 CHF est cohérent avec un drap de douche.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 41,
+      "composants": [
+        {
+          "description": "Torres Novas Luxe, drap de douche éponge coton 550 g/m² 70 × 140 cm, gris argent",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Torres Novas Luxe",
+          "preuves": [
+            {
+              "titre": "Torres Novas Linge de bain de luxe",
+              "marchand": "bawitex.ch",
+              "prix": 40,
+              "lien": "https://bawitex.ch/fr/TN-LUXU-54-070?srsltid=AY6E9608vzOzBHWSbbc7ojBw6dVSjP-TTMS498qkUjGo0fcZGb42JxJU",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même drap de bain Torres Novas 70 x 140 cm en coton 550 g/m², mais la variante affichée est gris foncé et non gris argenté.",
+              "source": "web",
+              "citation": "Prix régulier : 40.00 CHF*",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "Torres Novas Linge éponge de luxe",
+              "marchand": "bawitex.ch",
+              "prix": 60,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Torres+Novas+Luxe&prds=localAnnotatedOfferId:1,catalogid:12417642111932913399,gpcid:11176539610397847604,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Le titre « Linge éponge de luxe » désigne la gamme Torres Novas Luxe sous une forme abrégée, et le prix de 60 CHF est cohérent avec un drap de douche.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 41
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 60,
+        "ecart": 0.335,
+        "reserves": [
+          "Trouvé à 60.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    },
+    {
+      "id": "170952",
+      "nom": "Drap de bain Torres Novas Luxe - 100x150cm",
+      "prixQoqa": 54.9,
+      "prixBarreQoqa": null,
+      "variante": "Gris argent",
+      "requete": "Torres Novas Luxe",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "Torres Novas Linge éponge de luxe",
+          "marchand": "galaxus.ch",
+          "prix": 5.5,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Torres+Novas+Luxe&prds=localAnnotatedOfferId:1,catalogid:12417642111932913399,gpcid:11176539610397847604,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Prix très inférieur à celui de QoQa : à vérifier. Même gamme Torres Novas Luxe (« éponge de luxe »), le titre est simplement moins précis sur le format et la couleur.",
+          "source": "shopping"
+        },
+        {
+          "titre": "Torres Novas Linge éponge de luxe",
+          "marchand": "bawitex.ch",
+          "prix": 60,
+          "lien": "https://www.google.com/search?ibp=oshop&q=Torres+Novas+Luxe&prds=localAnnotatedOfferId:1,catalogid:12417642111932913399,gpcid:11176539610397847604,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même gamme Torres Novas Luxe (« éponge de luxe »), le titre est simplement moins précis sur le format et la couleur.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 38,
+      "composants": [
+        {
+          "description": "Torres Novas Luxe, drap de bain éponge coton 550 g/m² 100 × 150 cm, gris argent",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Torres Novas Luxe",
+          "preuves": [
+            {
+              "titre": "Torres Novas Linge éponge de luxe",
+              "marchand": "galaxus.ch",
+              "prix": 5.5,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Torres+Novas+Luxe&prds=localAnnotatedOfferId:1,catalogid:12417642111932913399,gpcid:11176539610397847604,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Prix très inférieur à celui de QoQa : à vérifier. Même gamme Torres Novas Luxe (« éponge de luxe »), le titre est simplement moins précis sur le format et la couleur.",
+              "source": "shopping"
+            },
+            {
+              "titre": "Torres Novas Linge éponge de luxe",
+              "marchand": "bawitex.ch",
+              "prix": 60,
+              "lien": "https://www.google.com/search?ibp=oshop&q=Torres+Novas+Luxe&prds=localAnnotatedOfferId:1,catalogid:12417642111932913399,gpcid:11176539610397847604,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même gamme Torres Novas Luxe (« éponge de luxe »), le titre est simplement moins précis sur le format et la couleur.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 38
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 60,
+        "ecart": 0.08500000000000002,
+        "reserves": [
+          "Trouvé à 60.00 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Seuls des produits proches (autre version, contenance ou lot) sont vendus ailleurs : pas de comparaison sûre."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

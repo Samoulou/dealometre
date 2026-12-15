@@ -1,0 +1,42 @@
+{
+  "id": "101657",
+  "titre": "Powengo by QoQa Sac à dos étanche compressible ultralight 2.0",
+  "univers": "Sport",
+  "lien": "https://www.qoqa.ch/fr/offers/101657",
+  "prixMin": 39.9,
+  "prixMax": 39.9,
+  "debut": "2026-12-14T12:00:00.000+01:00",
+  "fin": "2026-12-16T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "172771",
+      "nom": "Sac à dos étanche compressible ultralight 2.0",
+      "prixQoqa": 39.9,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

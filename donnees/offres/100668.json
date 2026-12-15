@@ -1,0 +1,55 @@
+{
+  "id": "100668",
+  "titre": "Becane.ch – Moudon 4 stages au choix pour apprendre à entretenir et réparer ta moto",
+  "univers": "Expériences",
+  "lien": "https://www.qoqa.ch/fr/offers/100668",
+  "prixMin": 319,
+  "prixMax": 319,
+  "debut": "2026-12-14T10:00:00.000+01:00",
+  "fin": "2026-12-16T10:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "168725-90d0afce-a493-4a73-9d51-d6c37803bbb2",
+      "nom": "Becane.ch",
+      "prixQoqa": 319,
+      "prixBarreQoqa": 399,
+      "variante": "1 stage à choix",
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "composants": [
+        {
+          "description": "1 stage à choix d'une journée (service complet, partie cycle, voyage ou moteur)",
+          "quantite": 1,
+          "unite": "forfait",
+          "requete": "Becane.ch Moudon site officiel stage moto",
+          "preuves": [],
+          "ecartes": 0
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Le site becane.ch n'a pas pu être lu (fermé aux robots ou illisible).",
+          "Conditions du bon : Bon non remboursable, non nominatif et transmissible à la personne de ton choix. ; Réservation directement auprès du partenaire, en indiquant nom, prénom, date souhaitée et le code unique du bon. ; Validité selon les dates de stage disponibles (voir le lien indiqué dans l'offre). ; Maximum 6 bons par compte QoQa. Ouvert dès 16 ans.."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Le site becane.ch n'a pas pu être lu (fermé aux robots ou illisible).",
+      "Conditions du bon : Bon non remboursable, non nominatif et transmissible à la personne de ton choix. ; Réservation directement auprès du partenaire, en indiquant nom, prénom, date souhaitée et le code unique du bon. ; Validité selon les dates de stage disponibles (voir le lien indiqué dans l'offre). ; Maximum 6 bons par compte QoQa. Ouvert dès 16 ans.."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

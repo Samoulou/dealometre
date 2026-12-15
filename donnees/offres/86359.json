@@ -1,0 +1,300 @@
+{
+  "id": "86359",
+  "titre": "On Running Chaussure de loisirs Cloud 6",
+  "univers": "Mode",
+  "lien": "https://www.qoqa.ch/fr/offers/86359",
+  "prixMin": 125,
+  "prixMax": 125,
+  "debut": "2026-12-14T20:00:00.000+01:00",
+  "fin": "2026-12-16T20:15:00.000+01:00",
+  "type": "marque",
+  "produits": [
+    {
+      "id": "172953",
+      "nom": "Cloud 6 - Femme",
+      "prixQoqa": 125,
+      "prixBarreQoqa": 189.9,
+      "variante": "Couleur: Black/Black - Pointure: 36",
+      "requete": "On Cloud 6",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "On Cloud 6 Waterproof chaussures de course",
+          "marchand": "intersport.ch",
+          "prix": 147,
+          "lien": "https://www.intersport.ch/fr/products/on-cloud-6-wp-chaussures-de-loisirs-384137?srsltid=AY6E960syL1vECahIaDBl16DSuQmjob-nGWo-fYf9v47CYEO-WDx1igL",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même modèle On Cloud 6 pour femmes, mais en version Waterproof, et prix promotionnel affiché par paire.",
+          "source": "web",
+          "citation": "Prix promotionnel CHF 147.00",
+          "unitesPrix": 1
+        },
+        {
+          "titre": "On Cloud 6 chaussure de course à pied pour femmes blanc, 39",
+          "marchand": "ottos.ch",
+          "prix": 149,
+          "lien": "https://www.ottos.ch/fr/sport-loisirs/sports/running/chaussures-de-running/on-cloud-6-chaussure-de-course-a-pied-pour-femmes/p/4113730062?srsltid=AY6E962g6UbxbnuKrqE_6DwmY4H6MbYKfnFa1ieAFWkELztEng_0JrBq",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle On Cloud 6 pour femmes, prix d'une paire (pointure 39 sélectionnée).",
+          "source": "web",
+          "citation": "CHF 149.00 Prix de la concurrence: CHF 190.00",
+          "unitesPrix": 1
+        },
+        {
+          "titre": "On Women's Cloud 6 Coast Sneakers",
+          "marchand": "tennisfactory.ch",
+          "prix": 179,
+          "lien": "https://www.google.com/search?ibp=oshop&q=On+Cloud+6&prds=localAnnotatedOfferId:1,catalogid:10637464353401295484,gpcid:10141272536401610715,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "On Cloud 6 femme ; « Coast » désigne a priori un coloris du même modèle.",
+          "source": "shopping"
+        },
+        {
+          "titre": "On Femme Cloud 6",
+          "marchand": "Ochsner Sport",
+          "prix": 209.9,
+          "lien": "https://www.google.com/search?ibp=oshop&q=On+Cloud+6&prds=localAnnotatedOfferId:1,catalogid:3280362919551819135,gpcid:4262296781973950119,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "On Femme Cloud 6, même modèle et même genre.",
+          "source": "shopping"
+        },
+        {
+          "titre": "On Cloud 6 Geo Femme",
+          "marchand": "it.zalando.ch",
+          "prix": 240,
+          "lien": "https://www.google.com/search?ibp=oshop&q=On+Cloud+6&prds=localAnnotatedOfferId:1,catalogid:5534323866776707257,gpcid:15990498191145030559,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Cloud 6 femme, mais en édition au motif Geo, différente du modèle de base.",
+          "source": "shopping"
+        },
+        {
+          "titre": "On Running, Femmes, Baskets, Cloud 6, Rouge, Beige, (43)",
+          "marchand": "galaxus.ch",
+          "prix": 500,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Cloud 6 femme (baskets), seule la couleur diffère.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 37,
+      "composants": [
+        {
+          "description": "On Cloud 6 Femme, chaussure de loisirs",
+          "quantite": 1,
+          "unite": "paire",
+          "requete": "On Cloud 6",
+          "preuves": [
+            {
+              "titre": "On Cloud 6 Waterproof chaussures de course",
+              "marchand": "intersport.ch",
+              "prix": 147,
+              "lien": "https://www.intersport.ch/fr/products/on-cloud-6-wp-chaussures-de-loisirs-384137?srsltid=AY6E960syL1vECahIaDBl16DSuQmjob-nGWo-fYf9v47CYEO-WDx1igL",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même modèle On Cloud 6 pour femmes, mais en version Waterproof, et prix promotionnel affiché par paire.",
+              "source": "web",
+              "citation": "Prix promotionnel CHF 147.00",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "On Cloud 6 chaussure de course à pied pour femmes blanc, 39",
+              "marchand": "ottos.ch",
+              "prix": 149,
+              "lien": "https://www.ottos.ch/fr/sport-loisirs/sports/running/chaussures-de-running/on-cloud-6-chaussure-de-course-a-pied-pour-femmes/p/4113730062?srsltid=AY6E962g6UbxbnuKrqE_6DwmY4H6MbYKfnFa1ieAFWkELztEng_0JrBq",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle On Cloud 6 pour femmes, prix d'une paire (pointure 39 sélectionnée).",
+              "source": "web",
+              "citation": "CHF 149.00 Prix de la concurrence: CHF 190.00",
+              "unitesPrix": 1
+            },
+            {
+              "titre": "On Women's Cloud 6 Coast Sneakers",
+              "marchand": "tennisfactory.ch",
+              "prix": 179,
+              "lien": "https://www.google.com/search?ibp=oshop&q=On+Cloud+6&prds=localAnnotatedOfferId:1,catalogid:10637464353401295484,gpcid:10141272536401610715,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "On Cloud 6 femme ; « Coast » désigne a priori un coloris du même modèle.",
+              "source": "shopping"
+            },
+            {
+              "titre": "On Femme Cloud 6",
+              "marchand": "Ochsner Sport",
+              "prix": 209.9,
+              "lien": "https://www.google.com/search?ibp=oshop&q=On+Cloud+6&prds=localAnnotatedOfferId:1,catalogid:3280362919551819135,gpcid:4262296781973950119,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "On Femme Cloud 6, même modèle et même genre.",
+              "source": "shopping"
+            },
+            {
+              "titre": "On Cloud 6 Geo Femme",
+              "marchand": "it.zalando.ch",
+              "prix": 240,
+              "lien": "https://www.google.com/search?ibp=oshop&q=On+Cloud+6&prds=localAnnotatedOfferId:1,catalogid:5534323866776707257,gpcid:15990498191145030559,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Cloud 6 femme, mais en édition au motif Geo, différente du modèle de base.",
+              "source": "shopping"
+            },
+            {
+              "titre": "On Running, Femmes, Baskets, Cloud 6, Rouge, Beige, (43)",
+              "marchand": "galaxus.ch",
+              "prix": 500,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Cloud 6 femme (baskets), seule la couleur diffère.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 37
+        }
+      ],
+      "verdict": {
+        "couleur": "jaune",
+        "confiance": "haute",
+        "reference": 149,
+        "ecart": 0.1610738255033557,
+        "reserves": [
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Prix lus sur les pages des marchands, extraits par l'IA avec la phrase qui les porte.",
+          "Une version proche est vendue 147.00 CHF chez intersport.ch."
+        ]
+      }
+    },
+    {
+      "id": "172954",
+      "nom": "Cloud 6 - Homme",
+      "prixQoqa": 125,
+      "prixBarreQoqa": 189.9,
+      "variante": "Couleur: Black/White - Pointure: 42",
+      "requete": "On Cloud 6",
+      "bonus": null,
+      "preuves": [
+        {
+          "titre": "On Femme Running Cloud 6",
+          "marchand": "bergerschuhe.ch",
+          "prix": 139,
+          "lien": "https://www.google.com/search?ibp=oshop&q=On+Cloud+6&prds=localAnnotatedOfferId:1,catalogid:2058054646173325143,gpcid:16028778926029430461,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même modèle Cloud 6 mais version femme, avec une grille de tailles différente.",
+          "source": "shopping"
+        },
+        {
+          "titre": "On Running Baskets Cloud 6",
+          "marchand": "Ayzeze.ch",
+          "prix": 140.01,
+          "lien": "https://www.google.com/search?ibp=oshop&q=On+Cloud+6&prds=localAnnotatedOfferId:1,catalogid:9718121004223273839,gpcid:6645038666777829627,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "meme",
+          "raison": "Même modèle Cloud 6 sans précision de genre, donc compatible avec la version homme.",
+          "source": "shopping"
+        },
+        {
+          "titre": "On Femme Cloud 6",
+          "marchand": "bergzeit.ch",
+          "prix": 168.2,
+          "lien": "https://www.google.com/search?ibp=oshop&q=On+Cloud+6&prds=localAnnotatedOfferId:1,catalogid:4436641426405725575,gpcid:4262296781973950119,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même modèle Cloud 6 mais version femme, avec une grille de tailles différente.",
+          "source": "shopping"
+        },
+        {
+          "titre": "On Running Cloud 6-All Black (Women's) US W 12",
+          "marchand": "Hypedstuff CH",
+          "prix": 289.9,
+          "lien": null,
+          "officiel": false,
+          "correspondance": "proche",
+          "raison": "Même modèle Cloud 6 mais version femme (US W 12) et coloris All Black.",
+          "source": "shopping"
+        }
+      ],
+      "ecartes": 36,
+      "composants": [
+        {
+          "description": "On Cloud 6 Homme, chaussure de loisirs",
+          "quantite": 1,
+          "unite": "paire",
+          "requete": "On Cloud 6",
+          "preuves": [
+            {
+              "titre": "On Femme Running Cloud 6",
+              "marchand": "bergerschuhe.ch",
+              "prix": 139,
+              "lien": "https://www.google.com/search?ibp=oshop&q=On+Cloud+6&prds=localAnnotatedOfferId:1,catalogid:2058054646173325143,gpcid:16028778926029430461,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même modèle Cloud 6 mais version femme, avec une grille de tailles différente.",
+              "source": "shopping"
+            },
+            {
+              "titre": "On Running Baskets Cloud 6",
+              "marchand": "Ayzeze.ch",
+              "prix": 140.01,
+              "lien": "https://www.google.com/search?ibp=oshop&q=On+Cloud+6&prds=localAnnotatedOfferId:1,catalogid:9718121004223273839,gpcid:6645038666777829627,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "meme",
+              "raison": "Même modèle Cloud 6 sans précision de genre, donc compatible avec la version homme.",
+              "source": "shopping"
+            },
+            {
+              "titre": "On Femme Cloud 6",
+              "marchand": "bergzeit.ch",
+              "prix": 168.2,
+              "lien": "https://www.google.com/search?ibp=oshop&q=On+Cloud+6&prds=localAnnotatedOfferId:1,catalogid:4436641426405725575,gpcid:4262296781973950119,pvo:2,pvt:hg&gl=ch&udm=28&pvorigin=2",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même modèle Cloud 6 mais version femme, avec une grille de tailles différente.",
+              "source": "shopping"
+            },
+            {
+              "titre": "On Running Cloud 6-All Black (Women's) US W 12",
+              "marchand": "Hypedstuff CH",
+              "prix": 289.9,
+              "lien": null,
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même modèle Cloud 6 mais version femme (US W 12) et coloris All Black.",
+              "source": "shopping"
+            }
+          ],
+          "ecartes": 36
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": 140.01,
+        "ecart": 0.10720662809799295,
+        "reserves": [
+          "Trouvé à 140.01 CHF chez un seul vendeur : pas assez de sources pour conclure.",
+          "Prix des marchands relevés sur Google Shopping, sans les frais de port ; le prix QoQa inclut la livraison.",
+          "Un seul marchand suisse vend ce produit."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "jaune",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "1 produit(s) de l'offre invérifiable(s)."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

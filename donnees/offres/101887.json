@@ -1,0 +1,149 @@
+{
+  "id": "101887",
+  "titre": "Domaine skiable de Bruson 1 journée de ski",
+  "univers": "Expériences",
+  "lien": "https://www.qoqa.ch/fr/offers/101887",
+  "prixMin": 19,
+  "prixMax": 39,
+  "debut": "2026-12-14T10:00:00.000+01:00",
+  "fin": "2026-12-16T10:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "171900-83bdbbcf-6f2d-4bda-a4d7-1e559d90fca8",
+      "nom": "1 journée de ski à Bruson",
+      "prixQoqa": 39,
+      "prixBarreQoqa": 48.5,
+      "variante": "Adulte",
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "composants": [
+        {
+          "description": "Journée de ski secteur Bruson, 1 jour",
+          "quantite": 1,
+          "unite": "personne",
+          "requete": "Domaine skiable de Bruson site officiel Bruson Valais",
+          "preuves": [
+            {
+              "titre": "1 jour Bruson",
+              "marchand": "verbier4vallees.ch",
+              "prix": 63,
+              "lien": "https://verbier4vallees.ch/fr/informations-utiles/prix-des-forfaits-hiver",
+              "correspondance": "meme",
+              "raison": "Même forfait 1 jour secteur Bruson, tarif adulte affiché sur la page officielle des tarifs hiver 26-27.",
+              "source": "site",
+              "citation": "1 jour Bruson 63,00 CHF 54,00 CHF 32,00 CHF"
+            }
+          ],
+          "ecartes": 0
+        }
+      ],
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 63,
+        "ecart": 0.38095238095238093,
+        "reserves": [
+          "Prix lus sur le site officiel de l'établissement ; boissons et suppléments non compris sauf mention.",
+          "Référence : 1 × 63.00 CHF (Journée de ski secteur Bruson, 1 jour).",
+          "Conditions du bon : Valable du 19 décembre 2026 au 4 avril 2027, selon l'enneigement, de 8h45 à 17h, sauf les dates d'exclusion (17 décembre 2026, 14, 21 et 28 janvier 2027, 6, 11, ; Forfait pour le secteur de Bruson uniquement ; la liaison depuis Verbier par Le Châble n'est pas incluse. ; Supplément de 5 CHF en ligne si tu n'as pas de keycard à l'activation ; assurance ski possible en supplément. ; Maximum 6 tickets par compte QoQa.."
+        ]
+      }
+    },
+    {
+      "id": "171900-a9f4b9df-f00c-48eb-a2e6-e4cf1e9f48a2",
+      "nom": "1 journée de ski à Bruson",
+      "prixQoqa": 19,
+      "prixBarreQoqa": 24,
+      "variante": "Enfant",
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "composants": [
+        {
+          "description": "Journée de ski secteur Bruson, 1 jour",
+          "quantite": 1,
+          "unite": "personne",
+          "requete": "Domaine skiable de Bruson site officiel Bruson Valais",
+          "preuves": [
+            {
+              "titre": "1 jour Bruson",
+              "marchand": "verbier4vallees.ch",
+              "prix": 63,
+              "lien": "https://verbier4vallees.ch/fr/informations-utiles/prix-des-forfaits-hiver",
+              "correspondance": "meme",
+              "raison": "Même forfait 1 jour secteur Bruson, tarif adulte affiché sur la page officielle des tarifs hiver 26-27.",
+              "source": "site",
+              "citation": "1 jour Bruson 63,00 CHF 54,00 CHF 32,00 CHF"
+            }
+          ],
+          "ecartes": 0
+        }
+      ],
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 63,
+        "ecart": 0.6984126984126984,
+        "reserves": [
+          "Prix lus sur le site officiel de l'établissement ; boissons et suppléments non compris sauf mention.",
+          "Référence : 1 × 63.00 CHF (Journée de ski secteur Bruson, 1 jour).",
+          "Conditions du bon : Valable du 19 décembre 2026 au 4 avril 2027, selon l'enneigement, de 8h45 à 17h, sauf les dates d'exclusion (17 décembre 2026, 14, 21 et 28 janvier 2027, 6, 11, ; Forfait pour le secteur de Bruson uniquement ; la liaison depuis Verbier par Le Châble n'est pas incluse. ; Supplément de 5 CHF en ligne si tu n'as pas de keycard à l'activation ; assurance ski possible en supplément. ; Maximum 6 tickets par compte QoQa.."
+        ]
+      }
+    },
+    {
+      "id": "171900-f8cb97a1-1b87-4597-af5e-29fd4cfcde0d",
+      "nom": "1 journée de ski à Bruson",
+      "prixQoqa": 33,
+      "prixBarreQoqa": 41,
+      "variante": "Jeune",
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "composants": [
+        {
+          "description": "Journée de ski secteur Bruson, 1 jour",
+          "quantite": 1,
+          "unite": "personne",
+          "requete": "Domaine skiable de Bruson site officiel Bruson Valais",
+          "preuves": [
+            {
+              "titre": "1 jour Bruson",
+              "marchand": "verbier4vallees.ch",
+              "prix": 63,
+              "lien": "https://verbier4vallees.ch/fr/informations-utiles/prix-des-forfaits-hiver",
+              "correspondance": "meme",
+              "raison": "Même forfait 1 jour secteur Bruson, tarif adulte affiché sur la page officielle des tarifs hiver 26-27.",
+              "source": "site",
+              "citation": "1 jour Bruson 63,00 CHF 54,00 CHF 32,00 CHF"
+            }
+          ],
+          "ecartes": 0
+        }
+      ],
+      "verdict": {
+        "couleur": "vert",
+        "confiance": "haute",
+        "reference": 63,
+        "ecart": 0.47619047619047616,
+        "reserves": [
+          "Prix lus sur le site officiel de l'établissement ; boissons et suppléments non compris sauf mention.",
+          "Référence : 1 × 63.00 CHF (Journée de ski secteur Bruson, 1 jour).",
+          "Conditions du bon : Valable du 19 décembre 2026 au 4 avril 2027, selon l'enneigement, de 8h45 à 17h, sauf les dates d'exclusion (17 décembre 2026, 14, 21 et 28 janvier 2027, 6, 11, ; Forfait pour le secteur de Bruson uniquement ; la liaison depuis Verbier par Le Châble n'est pas incluse. ; Supplément de 5 CHF en ligne si tu n'as pas de keycard à l'activation ; assurance ski possible en supplément. ; Maximum 6 tickets par compte QoQa.."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "weekend": "Valable le samedi et le dimanche, sauf le samedi 6 mars 2027.",
+  "verdict": {
+    "couleur": "vert",
+    "confiance": "haute",
+    "reference": null,
+    "ecart": null,
+    "reserves": []
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}

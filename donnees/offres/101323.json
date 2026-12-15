@@ -1,0 +1,149 @@
+{
+  "id": "101323",
+  "titre": "Nougats André Boyer et L'Amandoria Nougats traditionnels ou aux saveurs originales faits en France",
+  "univers": "Cuisine",
+  "lien": "https://www.qoqa.ch/fr/offers/101323",
+  "prixMin": 31.9,
+  "prixMax": 39.9,
+  "debut": "2026-12-14T12:00:00.000+01:00",
+  "fin": "2026-12-15T12:15:00.000+01:00",
+  "type": "producteur",
+  "produits": [
+    {
+      "id": "169560",
+      "nom": "Nougats Label Rouge & Montélimar IGP",
+      "prixQoqa": 39.9,
+      "prixBarreQoqa": null,
+      "variante": "500g (3x 100g + 1x 200g)",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 80,
+      "composants": [
+        {
+          "description": "L'Amandoria Barre nougat de Montélimar IGP 100g",
+          "quantite": 3,
+          "unite": "article",
+          "requete": "Amandoria nougat Montélimar IGP",
+          "preuves": [],
+          "ecartes": 40
+        },
+        {
+          "description": "L'Amandoria Sachet nougat de Montélimar IGP 200g",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Amandoria nougat Montélimar IGP",
+          "preuves": [
+            {
+              "titre": "Nougats assortis – Sachet 200 g – Diane de Poytiers",
+              "marchand": "pepinieres-constantin.ch",
+              "prix": 14.2,
+              "lien": "https://pepinieres-constantin.ch/nougats-diane-de-poytiers/9590-nougats-assortis-sachet-200-g-diane-de-poytiers.html",
+              "officiel": false,
+              "correspondance": "proche",
+              "raison": "Même contenance (200 g) et nougat de Montélimar IGP, mais assortiment de 4 recettes dont des nougats enrobés de chocolat, et autre marque.",
+              "source": "web",
+              "citation": "14,20 CHF TTC",
+              "unitesPrix": 1
+            }
+          ],
+          "ecartes": 40
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : L'Amandoria Barre nougat de Montélimar IGP 100g ; L'Amandoria Sachet nougat de Montélimar IGP 200g."
+        ]
+      }
+    },
+    {
+      "id": "170257",
+      "nom": "100% Nougats Blancs",
+      "prixQoqa": 37.9,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Produit non reconnu par l'analyse de l'offre : pas de recherche de prix."
+        ]
+      }
+    },
+    {
+      "id": "170035",
+      "nom": "Nougats assortis (et calissons)",
+      "prixQoqa": 31.9,
+      "prixBarreQoqa": null,
+      "variante": "350g (1x 150g + 1x 200g)",
+      "requete": null,
+      "bonus": null,
+      "preuves": [],
+      "ecartes": 80,
+      "composants": [
+        {
+          "description": "André Boyer Coffret collector assortiments de nougats et mini-calissons 150g",
+          "quantite": 1,
+          "unite": "coffret",
+          "requete": "Boyer coffret collector nougat",
+          "preuves": [],
+          "ecartes": 40
+        },
+        {
+          "description": "André Boyer Sachet papillotes nougat Noir/Blanc 200g",
+          "quantite": 1,
+          "unite": "article",
+          "requete": "Boyer papillotes nougat noir blanc",
+          "preuves": [],
+          "ecartes": 40
+        }
+      ],
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Pas de prix sûr pour : André Boyer Coffret collector assortiments de nougats et mini-calissons 150g ; André Boyer Sachet papillotes nougat Noir/Blanc 200g."
+        ]
+      }
+    },
+    {
+      "id": "170036",
+      "nom": "Nougats aromatisés",
+      "prixQoqa": 34.9,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Produit non reconnu par l'analyse de l'offre : pas de recherche de prix."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Pas de prix sûr pour : L'Amandoria Barre nougat de Montélimar IGP 100g ; L'Amandoria Sachet nougat de Montélimar IGP 200g."
+    ]
+  },
+  "releveLe": "2026-12-15T08:49:44.589Z"
+}
