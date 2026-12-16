@@ -1,0 +1,42 @@
+{
+  "id": "101257",
+  "titre": "Karafe.ch Ton vin sur mesure en 3 minutes à -50%",
+  "univers": "Vins & Spiritueux",
+  "lien": "https://www.qoqa.ch/fr/offers/101257",
+  "prixMin": 35,
+  "prixMax": 35,
+  "debut": "2026-12-16T20:00:00.000+01:00",
+  "fin": "2026-12-17T20:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "171653",
+      "nom": "Bon d'une valeur de CHF 70.–",
+      "prixQoqa": 35,
+      "prixBarreQoqa": 70,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-16T20:22:39.711Z"
+}

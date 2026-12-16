@@ -1,0 +1,96 @@
+{
+  "id": "102110",
+  "titre": "Aspire Lounges Accès aux salons des aéroports de Zurich ou de l'EuroAirport Bâle-Mulhouse",
+  "univers": "Expériences",
+  "lien": "https://www.qoqa.ch/fr/offers/102110",
+  "prixMin": 19,
+  "prixMax": 59,
+  "debut": "2026-12-16T10:00:00.000+01:00",
+  "fin": "2026-12-18T10:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "172755",
+      "nom": "Salon Aspire Lounge – Aéroport de Zurich",
+      "prixQoqa": 33.5,
+      "prixBarreQoqa": 48,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+        ]
+      }
+    },
+    {
+      "id": "172758",
+      "nom": "Salon Suite by Aspire – Aéroport de Zurich",
+      "prixQoqa": 59,
+      "prixBarreQoqa": 75,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+        ]
+      }
+    },
+    {
+      "id": "172756",
+      "nom": "Salon Sky Café by Aspire – L’Aéroport de Bâle-Mulhouse",
+      "prixQoqa": 19,
+      "prixBarreQoqa": 25,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+        ]
+      }
+    },
+    {
+      "id": "172757",
+      "nom": "Salon Sky View by Aspire – L’Aéroport de Bâle-Mulhouse",
+      "prixQoqa": 34.5,
+      "prixBarreQoqa": 55,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+    ]
+  },
+  "releveLe": "2026-12-16T20:22:39.711Z"
+}
