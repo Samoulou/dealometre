@@ -268,5 +268,25 @@
     "recherchesHotels": 0,
     "pagesLues": 4,
     "appelsIa": 13
+  },
+  {
+    "le": "2026-12-16T08:58:32.649Z",
+    "enCours": 31,
+    "nouvelles": 0,
+    "erreurs": [
+      {
+        "id": "100677",
+        "message": "https://google.serper.dev/shopping : HTTP 400"
+      },
+      {
+        "id": "102088",
+        "message": "https://google.serper.dev/shopping : HTTP 400"
+      }
+    ],
+    "recherchesPrix": 2,
+    "recherchesWeb": 0,
+    "recherchesHotels": 0,
+    "pagesLues": 0,
+    "appelsIa": 2
   }
 ]
