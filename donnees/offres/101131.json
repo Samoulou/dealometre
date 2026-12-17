@@ -1,0 +1,96 @@
+{
+  "id": "101131",
+  "titre": "Calicosy Tables basses",
+  "univers": "Maison",
+  "lien": "https://www.qoqa.ch/fr/offers/101131",
+  "prixMin": 89.9,
+  "prixMax": 149,
+  "debut": "2026-12-16T12:00:00.000+01:00",
+  "fin": "2026-12-18T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "168836",
+      "nom": "Lot de 2 tables basses gigognes rondes",
+      "prixQoqa": 89.9,
+      "prixBarreQoqa": 99.9,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "168837",
+      "nom": "Lot de 2 tables basses gigognes rondes pieds chromés plateau en verre",
+      "prixQoqa": 129,
+      "prixBarreQoqa": 152.4,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "168838",
+      "nom": "Lot de 2 tables basses rondes empilables",
+      "prixQoqa": 129,
+      "prixBarreQoqa": 149.01,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "168839",
+      "nom": "Table basse ronde avec rangement",
+      "prixQoqa": 149,
+      "prixBarreQoqa": 189,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 4,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-17T22:58:00.653Z"
+}
