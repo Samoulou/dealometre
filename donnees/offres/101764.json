@@ -1,0 +1,42 @@
+{
+  "id": "101764",
+  "titre": "Ginga Néons LED muraux",
+  "univers": "Enfants",
+  "lien": "https://www.qoqa.ch/fr/offers/101764",
+  "prixMin": 19.9,
+  "prixMax": 19.9,
+  "debut": "2026-12-16T12:00:00.000+01:00",
+  "fin": "2026-12-17T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "171333",
+      "nom": "Lampe néon LED murale",
+      "prixQoqa": 19.9,
+      "prixBarreQoqa": 32.4,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-17T00:59:59.656Z"
+}
