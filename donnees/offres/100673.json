@@ -1,0 +1,42 @@
+{
+  "id": "100673",
+  "titre": "Villars-Gryon-Diablerets Crédit de CHF 50.- à faire valoir dans un des 6 restaurants à choix sur les pistes",
+  "univers": "Expériences",
+  "lien": "https://www.qoqa.ch/fr/offers/100673",
+  "prixMin": 39,
+  "prixMax": 39,
+  "debut": "2026-12-18T10:00:00.000+01:00",
+  "fin": "2026-12-21T10:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "167769",
+      "nom": "Télé-Villars-Gryon-Diablerets",
+      "prixQoqa": 39,
+      "prixBarreQoqa": 50,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+    ]
+  },
+  "releveLe": "2026-12-18T22:59:08.000Z"
+}

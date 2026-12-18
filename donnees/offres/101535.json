@@ -1,0 +1,42 @@
+{
+  "id": "101535",
+  "titre": "Cœur à cœur Don à la Chaîne du Bonheur pour les jeunes en souffrance en Suisse",
+  "univers": "Enfants",
+  "lien": "https://www.qoqa.ch/fr/offers/101535",
+  "prixMin": 20,
+  "prixMax": 100,
+  "debut": "2026-12-18T20:00:00.000+01:00",
+  "fin": "2026-12-20T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "174720",
+      "nom": "Chaîne du Bonheur Suisse",
+      "prixQoqa": 20,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-18T22:59:08.000Z"
+}
