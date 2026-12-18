@@ -1,0 +1,42 @@
+{
+  "id": "101411",
+  "titre": "Famileo 1 an d'abonnement au journal familial",
+  "univers": "Enfants",
+  "lien": "https://www.qoqa.ch/fr/offers/101411",
+  "prixMin": 64.7,
+  "prixMax": 64.7,
+  "debut": "2026-12-18T12:00:00.000+01:00",
+  "fin": "2026-12-20T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "169897",
+      "nom": "Abonnement Famileo",
+      "prixQoqa": 64.7,
+      "prixBarreQoqa": 83.85,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-18T16:51:39.072Z"
+}
