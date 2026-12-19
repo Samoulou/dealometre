@@ -1,0 +1,96 @@
+{
+  "id": "101132",
+  "titre": "Calicosy Meubles d'entrée",
+  "univers": "Maison",
+  "lien": "https://www.qoqa.ch/fr/offers/101132",
+  "prixMin": 59.9,
+  "prixMax": 179,
+  "debut": "2026-12-18T12:00:00.000+01:00",
+  "fin": "2026-12-20T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "168845",
+      "nom": "Penderie industrielle 1 tablette basse avec 4 étagères - LEXIE",
+      "prixQoqa": 79.9,
+      "prixBarreQoqa": 99.91,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "168846",
+      "nom": "Étagère d'angle 5 étages Décor Bois H180cm",
+      "prixQoqa": 79.9,
+      "prixBarreQoqa": 91.78,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "168847",
+      "nom": "Portant 2 étagères style industriel - LEXIE",
+      "prixQoqa": 59.9,
+      "prixBarreQoqa": 138.2,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "168848",
+      "nom": "Penderie avec étagères et rangements 2 portes - H167 cm - LENNY",
+      "prixQoqa": 109,
+      "prixBarreQoqa": 169,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 14,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-19T15:58:33.602Z"
+}
