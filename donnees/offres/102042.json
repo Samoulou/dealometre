@@ -1,0 +1,60 @@
+{
+  "id": "102042",
+  "titre": "Otter Beer Festival 2027 Ton pass festival pour notre festival de bière à Bussigny",
+  "univers": "Bière, NoLo & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/102042",
+  "prixMin": 44,
+  "prixMax": 44,
+  "debut": "2026-12-20T20:00:00.000+01:00",
+  "fin": "2026-12-22T20:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "172266",
+      "nom": "Samedi 30.01.2027",
+      "prixQoqa": 44,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+        ]
+      }
+    },
+    {
+      "id": "172267",
+      "nom": "Dimanche 31.01.2027",
+      "prixQoqa": 44,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+    ]
+  },
+  "releveLe": "2026-12-20T22:40:26.218Z"
+}

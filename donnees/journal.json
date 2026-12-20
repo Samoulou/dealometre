@@ -1264,5 +1264,89 @@
     "recherchesHotels": 8,
     "pagesLues": 0,
     "appelsIa": 23
+  },
+  {
+    "le": "2026-12-20T22:40:26.218Z",
+    "enCours": 20,
+    "nouvelles": 1,
+    "erreurs": [
+      {
+        "id": "95235",
+        "message": "https://google.serper.dev/shopping : HTTP 400"
+      },
+      {
+        "id": "97449",
+        "message": "https://google.serper.dev/shopping : HTTP 400"
+      },
+      {
+        "id": "99947",
+        "message": "https://google.serper.dev/shopping : HTTP 400"
+      },
+      {
+        "id": "100495",
+        "message": "https://google.serper.dev/shopping : HTTP 400"
+      },
+      {
+        "id": "100585",
+        "message": "https://google.serper.dev/search : HTTP 400"
+      },
+      {
+        "id": "101409",
+        "message": "https://google.serper.dev/search : HTTP 400"
+      },
+      {
+        "id": "101619",
+        "message": "https://google.serper.dev/shopping : HTTP 400"
+      },
+      {
+        "id": "101849",
+        "message": "https://google.serper.dev/search : HTTP 400"
+      },
+      {
+        "id": "101851",
+        "message": "https://google.serper.dev/shopping : HTTP 400"
+      },
+      {
+        "id": "101961",
+        "message": "https://google.serper.dev/shopping : HTTP 400"
+      },
+      {
+        "id": "101975",
+        "message": "https://google.serper.dev/shopping : HTTP 400"
+      },
+      {
+        "id": "101977",
+        "message": "https://google.serper.dev/search : HTTP 400"
+      },
+      {
+        "id": "102097",
+        "message": "https://google.serper.dev/shopping : HTTP 400"
+      },
+      {
+        "id": "102136",
+        "message": "https://google.serper.dev/search : HTTP 400"
+      },
+      {
+        "id": "102145",
+        "message": "https://google.serper.dev/shopping : HTTP 400"
+      },
+      {
+        "id": "102168",
+        "message": "https://google.serper.dev/shopping : HTTP 400"
+      },
+      {
+        "id": "102298",
+        "message": "https://google.serper.dev/shopping : HTTP 400"
+      },
+      {
+        "id": "102327",
+        "message": "https://google.serper.dev/shopping : HTTP 400"
+      }
+    ],
+    "recherchesPrix": 13,
+    "recherchesWeb": 5,
+    "recherchesHotels": 8,
+    "pagesLues": 0,
+    "appelsIa": 21
   }
 ]
