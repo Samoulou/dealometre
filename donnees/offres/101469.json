@@ -1,0 +1,42 @@
+{
+  "id": "101469",
+  "titre": "Naviguer et manger sur le Léman avec la CGN Carte Journalière 1ère classe et CHF 50.- de crédit pour te régaler à bord",
+  "univers": "Expériences",
+  "lien": "https://www.qoqa.ch/fr/offers/101469",
+  "prixMin": 89,
+  "prixMax": 89,
+  "debut": "2026-12-21T10:00:00.000+01:00",
+  "fin": "2026-12-23T10:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "171226",
+      "nom": "CGN ",
+      "prixQoqa": 89,
+      "prixBarreQoqa": 146,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+    ]
+  },
+  "releveLe": "2026-12-21T20:21:52.023Z"
+}
