@@ -1,0 +1,96 @@
+{
+  "id": "101452",
+  "titre": "Idomya Lits coffre",
+  "univers": "Maison",
+  "lien": "https://www.qoqa.ch/fr/offers/101452",
+  "prixMin": 379,
+  "prixMax": 529,
+  "debut": "2026-12-21T12:00:00.000+01:00",
+  "fin": "2026-12-23T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "170025",
+      "nom": "Lit coffre en bouclette Bubble",
+      "prixQoqa": 499,
+      "prixBarreQoqa": 1213.07,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "170026",
+      "nom": "Lit coffre en velours Bubble 160x200cm",
+      "prixQoqa": 499,
+      "prixBarreQoqa": 1213.07,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "170027",
+      "nom": "Lit coffre en bouclette Louise",
+      "prixQoqa": 439,
+      "prixBarreQoqa": 839.79,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "170028",
+      "nom": "Lit coffre en tissu Louise",
+      "prixQoqa": 439,
+      "prixBarreQoqa": 839.79,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 3,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-22T01:45:13.413Z"
+}
