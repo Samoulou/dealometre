@@ -1,0 +1,96 @@
+{
+  "id": "101888",
+  "titre": "Homitis Coiffeuses",
+  "univers": "Maison",
+  "lien": "https://www.qoqa.ch/fr/offers/101888",
+  "prixMin": 224,
+  "prixMax": 279,
+  "debut": "2026-12-23T12:00:00.000+01:00",
+  "fin": "2026-12-25T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "171906",
+      "nom": "Coiffeuse Lucia",
+      "prixQoqa": 224,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "171910",
+      "nom": "Set coiffeuse Lady avec Led",
+      "prixQoqa": 279,
+      "prixBarreQoqa": 819,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "171907",
+      "nom": "Set coiffeuse Boucle",
+      "prixQoqa": 269,
+      "prixBarreQoqa": 763,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "171908",
+      "nom": "Set coiffeuse Elegance",
+      "prixQoqa": 259,
+      "prixBarreQoqa": 366,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 4,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-23T23:49:10.974Z"
+}
