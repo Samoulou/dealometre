@@ -1,0 +1,42 @@
+{
+  "id": "102502",
+  "titre": "CroisiEurope City Trip de 3 nuits à Paris à bord d'un hôtel flottant",
+  "univers": "Expériences",
+  "lien": "https://www.qoqa.ch/fr/offers/102502",
+  "prixMin": 655,
+  "prixMax": 885,
+  "debut": "2026-12-23T10:00:00.000+01:00",
+  "fin": "2026-12-25T10:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "174621",
+      "nom": "CroisiEurope Paris",
+      "prixQoqa": 655,
+      "prixBarreQoqa": 794,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+    ]
+  },
+  "releveLe": "2026-12-23T18:00:51.192Z"
+}

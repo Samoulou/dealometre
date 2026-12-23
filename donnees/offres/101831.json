@@ -1,0 +1,42 @@
+{
+  "id": "101831",
+  "titre": "Terre & Nature Junior Bon pour 1 an d'abonnement Junior",
+  "univers": "Enfants",
+  "lien": "https://www.qoqa.ch/fr/offers/101831",
+  "prixMin": 49.9,
+  "prixMax": 49.9,
+  "debut": "2026-12-23T12:00:00.000+01:00",
+  "fin": "2026-12-24T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "171507",
+      "nom": "Bon pour 1 an d'abonnement Junior",
+      "prixQoqa": 49.9,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-23T18:00:51.192Z"
+}
