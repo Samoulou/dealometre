@@ -1,0 +1,42 @@
+{
+  "id": "99975",
+  "titre": "BACtrack C8 Alcootest connecté ou service de calibrage",
+  "univers": "Tech & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/99975",
+  "prixMin": 39,
+  "prixMax": 99,
+  "debut": "2026-12-24T20:00:00.000+01:00",
+  "fin": "2026-12-26T20:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "165430",
+      "nom": "BACtrack",
+      "prixQoqa": 39,
+      "prixBarreQoqa": 49,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-24T23:41:14.522Z"
+}
