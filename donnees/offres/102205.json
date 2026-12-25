@@ -1,0 +1,96 @@
+{
+  "id": "102205",
+  "titre": "Puzzleok Puzzles en bois",
+  "univers": "Enfants",
+  "lien": "https://www.qoqa.ch/fr/offers/102205",
+  "prixMin": 19.9,
+  "prixMax": 19.9,
+  "debut": "2026-12-25T12:00:00.000+01:00",
+  "fin": "2026-12-27T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "173432",
+      "nom": "Puzzle en bois figuratif – A3 - Pingouin",
+      "prixQoqa": 19.9,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "173433",
+      "nom": "Puzzle en bois figuratif – A3 - Lion",
+      "prixQoqa": 19.9,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "173434",
+      "nom": "Puzzle en bois figuratif – A3 - Papillon",
+      "prixQoqa": 19.9,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "173435",
+      "nom": "Puzzle en bois figuratif – A3 - Raton laveur",
+      "prixQoqa": 19.9,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 17,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-25T23:31:02.023Z"
+}

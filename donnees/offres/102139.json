@@ -1,0 +1,60 @@
+{
+  "id": "102139",
+  "titre": "Powengo by QoQa Raquettes à neige Explorer, 2 tailles et 3 coloris au choix",
+  "univers": "Sport",
+  "lien": "https://www.qoqa.ch/fr/offers/102139",
+  "prixMin": 119,
+  "prixMax": 119,
+  "debut": "2026-12-24T12:00:00.000+01:00",
+  "fin": "2026-12-26T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "172863",
+      "nom": "Explorer 25\"",
+      "prixQoqa": 119,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "172864",
+      "nom": "Explorer 29\"",
+      "prixQoqa": 119,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-25T23:31:02.023Z"
+}
