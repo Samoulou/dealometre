@@ -1,0 +1,42 @@
+{
+  "id": "101357",
+  "titre": "Animan – Magazine suisse de reportage et de photographie d’exception 1 année d’abonnement",
+  "univers": "Expériences",
+  "lien": "https://www.qoqa.ch/fr/offers/101357",
+  "prixMin": 33,
+  "prixMax": 33,
+  "debut": "2026-12-25T10:00:00.000+01:00",
+  "fin": "2026-12-28T10:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "169899",
+      "nom": "Abonnement annuel",
+      "prixQoqa": 33,
+      "prixBarreQoqa": 94,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+    ]
+  },
+  "releveLe": "2026-12-25T17:52:29.093Z"
+}
