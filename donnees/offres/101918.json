@@ -1,0 +1,96 @@
+{
+  "id": "101918",
+  "titre": "Sky Décor Grands miroirs",
+  "univers": "Maison",
+  "lien": "https://www.qoqa.ch/fr/offers/101918",
+  "prixMin": 199,
+  "prixMax": 249,
+  "debut": "2026-12-27T12:00:00.000+01:00",
+  "fin": "2026-12-28T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "171921",
+      "nom": "Miroir Asimetrik - 80x180cm",
+      "prixQoqa": 199,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "171922",
+      "nom": "Miroir Dalga - 80x180cm",
+      "prixQoqa": 199,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "171918",
+      "nom": "Miroir Nero velours - 70x165cm",
+      "prixQoqa": 249,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "171914",
+      "nom": "Miroir Doga - 65x170cm",
+      "prixQoqa": 249,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 5,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-27T17:27:28.070Z"
+}

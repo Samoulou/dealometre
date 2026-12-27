@@ -1,0 +1,42 @@
+{
+  "id": "102571",
+  "titre": "Championnats du monde FIS de ski alpin 2027 – Crans-Montana Ta journée VIP au Cisalpin Lounge, avec vue sur l'arrivée et autres exclusivités",
+  "univers": "Expériences",
+  "lien": "https://www.qoqa.ch/fr/offers/102571",
+  "prixMin": 599,
+  "prixMax": 799,
+  "debut": "2026-12-27T10:00:00.000+01:00",
+  "fin": "2026-12-28T10:15:00.000+01:00",
+  "type": "experience",
+  "produits": [
+    {
+      "id": "175099",
+      "nom": "1 place pour l'expérience VIP au Cisalpin Lounge",
+      "prixQoqa": 599,
+      "prixBarreQoqa": 695,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Forfait avec voyage, billets ou spectacle : comparaison pas encore en service."
+    ]
+  },
+  "releveLe": "2026-12-27T17:27:28.070Z"
+}
