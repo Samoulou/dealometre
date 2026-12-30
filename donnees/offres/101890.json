@@ -1,0 +1,96 @@
+{
+  "id": "101890",
+  "titre": "Sinji Chauffages à pellets d’extérieur",
+  "univers": "Brico, Jardin & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/101890",
+  "prixMin": 94.9,
+  "prixMax": 369,
+  "debut": "2026-12-29T12:00:00.000+01:00",
+  "fin": "2026-12-31T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "171781",
+      "nom": "Chauffage d'extérieur à pellets Sinji – S (59cm)",
+      "prixQoqa": 94.9,
+      "prixBarreQoqa": 164.9,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "171783",
+      "nom": "Chauffage d'extérieur à pellets Sinji – M carré (95cm)",
+      "prixQoqa": 199,
+      "prixBarreQoqa": 264.9,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "171782",
+      "nom": "Chauffage d'extérieur à pellets Sinji – M rond (102cm)",
+      "prixQoqa": 199,
+      "prixBarreQoqa": 264.9,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "171784",
+      "nom": "Chauffage d'extérieur à pellets Sinji – XL (146cm)",
+      "prixQoqa": 369,
+      "prixBarreQoqa": 464.9,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-30T00:56:02.231Z"
+}
