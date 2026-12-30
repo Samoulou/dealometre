@@ -1,0 +1,96 @@
+{
+  "id": "101605",
+  "titre": "Calicosy Rangements pour toute la maison",
+  "univers": "Maison",
+  "lien": "https://www.qoqa.ch/fr/offers/101605",
+  "prixMin": 23.9,
+  "prixMax": 69.9,
+  "debut": "2026-12-30T12:00:00.000+01:00",
+  "fin": "2026-12-31T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "170961",
+      "nom": "Panier à linge rond bambou",
+      "prixQoqa": 34.9,
+      "prixBarreQoqa": 71.73,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "170960",
+      "nom": "Panier à Linge d'Angle en Jacinthe d'Eau",
+      "prixQoqa": 69.9,
+      "prixBarreQoqa": 89,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "170962",
+      "nom": "Panier à linge rectangulaire bambou",
+      "prixQoqa": 34.9,
+      "prixBarreQoqa": 73.6,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "170963",
+      "nom": "Panier à linge d’angle bambou",
+      "prixQoqa": 34.9,
+      "prixBarreQoqa": 72.76,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 9,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-30T18:36:57.538Z"
+}

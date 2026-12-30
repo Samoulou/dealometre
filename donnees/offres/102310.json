@@ -1,0 +1,96 @@
+{
+  "id": "102310",
+  "titre": "Pantone Meubles en métal pour la chambre",
+  "univers": "Maison",
+  "lien": "https://www.qoqa.ch/fr/offers/102310",
+  "prixMin": 59,
+  "prixMax": 399,
+  "debut": "2026-12-30T12:00:00.000+01:00",
+  "fin": "2027-01-01T12:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "173619",
+      "nom": "Table de chevet double tiroirs",
+      "prixQoqa": 109,
+      "prixBarreQoqa": 129,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "173620",
+      "nom": "Table de chevet",
+      "prixQoqa": 95,
+      "prixBarreQoqa": 109,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "173621",
+      "nom": "Commode 4 tiroirs",
+      "prixQoqa": 249,
+      "prixBarreQoqa": 299,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    },
+    {
+      "id": "173622",
+      "nom": "Vestiaire métal avec penderie",
+      "prixQoqa": 239,
+      "prixBarreQoqa": 279,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 5,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2026-12-30T18:36:57.538Z"
+}
