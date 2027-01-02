@@ -1,0 +1,42 @@
+{
+  "id": "102106",
+  "titre": "Hguitare.com Abonnement de 6 mois pour apprendre à jouer de la guitare",
+  "univers": "Tech & Co",
+  "lien": "https://www.qoqa.ch/fr/offers/102106",
+  "prixMin": 69.9,
+  "prixMax": 69.9,
+  "debut": "2027-01-01T20:00:00.000+01:00",
+  "fin": "2027-01-03T20:15:00.000+01:00",
+  "type": "non_comparable",
+  "produits": [
+    {
+      "id": "172626",
+      "nom": "HGuitare",
+      "prixQoqa": 69.9,
+      "prixBarreQoqa": null,
+      "requete": null,
+      "preuves": [],
+      "ecartes": 0,
+      "verdict": {
+        "couleur": "blanc",
+        "confiance": null,
+        "reference": null,
+        "ecart": null,
+        "reserves": [
+          "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+        ]
+      }
+    }
+  ],
+  "produitsNonVerifies": 0,
+  "verdict": {
+    "couleur": "blanc",
+    "confiance": null,
+    "reference": null,
+    "ecart": null,
+    "reserves": [
+      "Bon d'achat, lot ou produit sans équivalent vendu ailleurs : pas de comparaison possible."
+    ]
+  },
+  "releveLe": "2027-01-02T00:53:27.059Z"
+}
